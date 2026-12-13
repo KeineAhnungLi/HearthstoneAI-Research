@@ -1,0 +1,4 @@
+left,right,seeds,games,wins,draws,losses,score_rate,score_low,score_high,delta_vs_half,p_two_sided,p_holm,same_actions,diverged_no_flip,double_win,double_loss,draw,divergent_seeds
+adaptive,old,80,160,80,0,80,0.5,0.46875,0.53125,0.0,1.0,1.0,30,44,3,3,0,50
+fixed,old,80,160,80,0,80,0.5,0.46875,0.53125,0.0,1.0,1.0,29,45,3,3,0,51
+adaptive,fixed,80,160,79,0,81,0.49375,0.46875,0.5125,-0.00625,1.0,1.0,51,26,1,2,0,29

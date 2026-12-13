@@ -1,0 +1,82 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra × SoloStone ｜ 逐手复盘</title>
+<style>
+:root{--ink:#192f38;--mut:#617477;--p:#fbfaf6;--rule:#dfdfd6;--teal:#006553;--red:#ad4d28;--wash:#e6f1ec}
+*{box-sizing:border-box}body{font:15px/1.6 "Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--p);margin:0}
+main{max-width:1200px;width:94%;margin:30px auto 70px}nav,header,.buttons{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+h1,h2,h3,p{margin:0}h1{font:600 clamp(26px,4vw,44px)/1.25 Georgia,"Microsoft YaHei",serif}h2{font-size:21px}h3{font-size:16px}
+small,.muted{color:var(--mut);font-size:13px}b.eyebrow{color:var(--teal);font-size:12px;letter-spacing:2px}
+button,select{font:inherit;background:transparent;color:var(--ink);padding:6px 13px;cursor:pointer;border-radius:7px;border:1px solid #ced5ce}
+button:hover,.chosen{background:var(--wash)}button:disabled{opacity:.4;cursor:default}
+.active{background:var(--ink);border-color:var(--ink);color:white}.active:hover{background:var(--ink)}
+nav{margin:17px 0}.record{font:bold 26px/1.3 Georgia,"Microsoft YaHei",serif;letter-spacing:.5px}
+.green{color:var(--teal)}.red{color:var(--red)}.active span{color:#f7ddaa}
+#tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin:17px 0 14px}#tabs button{text-align:left;display:flex;flex-direction:column;align-items:start}
+#tabs span{font-size:19px;font-weight:600}
+article{border:1px solid var(--rule);border-radius:12px;background:white;overflow:hidden}.inside{padding:18px}
+#columns{display:grid;grid-template-columns:300px 1fr;gap:16px;margin-top:14px}#list{overflow:auto;max-height:73vh;scrollbar-width:thin}
+#list button{text-align:left;display:block;border-radius:0;padding:11px 14px;width:100%;border:0;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.5}
+#list .chosen{border-left:4px solid var(--teal)}#list .chosen small{color:var(--teal)}
+.buttons{justify-content:space-between}#slider{width:100%;accent-color:var(--teal);margin:12px 0 15px}
+#state{white-space:pre-line;overflow-wrap:anywhere;font-size:14px}#state div{background:#f5f5f1;padding:14px;border-radius:8px;margin-top:12px;line-height:1.9}#state div:first-child{background:#f9f0e9}
+#why{margin-top:7px;white-space:pre-wrap;color:var(--teal)}details{margin-top:12px;border-top:1px solid var(--rule);padding-top:10px}
+summary{font-weight:bold;cursor:pointer}details p{padding:4px}#cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:15px}
+#cases h3{margin:4px 0 9px}#cases p{margin:4px 0}#cases article{border-left:4px solid #66978b}#cases .plan{padding:8px;background:var(--wash);margin-top:10px}
+[hidden]{display:none!important}#note{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+@media(max-width:840px){#tabs{grid-template-columns:repeat(3,1fr)}#tabs button{padding:7px;font-size:13px}#columns,#cases{grid-template-columns:1fr}#list{max-height:185px}#columns article:last-child{grid-row:1}.inside{padding:12px}.buttons{gap:4px;font-size:13px}button{padding:6px 9px}main{margin:18px auto}}
+</style>
+<main>
+<header><div><b class="eyebrow">SOLOSTONE　/　2026.12.14</b><h1>Astra × 寻罪克瞎 V6</h1></div><div><p id="record" class="record"></p><small id="summary"></small></div></header>
+<nav><button data-v="api">API 逐手对战</button><button data-v="codex">Codex 对照</button><button data-v="lethal">16 场漏斩</button></nav>
+<div id="duel"><div id="tabs"></div><p class="muted" id="info"></p>
+<div id="columns"><article id="list"></article><article class="inside">
+<div class="buttons"><button id="prev">← 上一步</button><strong id="counter"></strong><button id="next">下一步 →</button><button id="end">看收尾</button></div>
+<input aria-label="对局步骤" type="range" min="0" value="0" id="slider">
+<h2 id="action"></h2><p id="why"></p><section id="state"></section>
+<details><summary id="optitle">本步合法动作</summary><div id="options"></div></details>
+<details><summary>可见卡文</summary><div id="text"></div></details>
+<details><summary>Astra 起始牌表</summary><div id="deck"></div></details>
+</article></div></div>
+<p id="note"></p><section id="cases" hidden></section>
+</main>
+<script>
+const [series,rows,meta]=@@DATA@@;
+const el=id=>document.getElementById(id);let mode='api',group,game,at=0;
+const make=(tag,txt='',cls='')=>{let n=document.createElement(tag);n.textContent=txt;n.className=cls;return n};
+function jump(i){
+ at=Math.max(0,Math.min(i,game.trace.length-1));let r=game.trace[at];
+ el('counter').textContent='第 '+(at+1)+' / '+game.trace.length+' 步';
+ el('slider').value=at;el('prev').disabled=!at;el('next').disabled=at===game.trace.length-1;
+ el('action').textContent=r.who+'　'+r.action;el('why').textContent=r.why;
+ el('state').replaceChildren(make('div',r.board[1]),make('div',r.board[0]));
+ el('optitle').textContent='本步合法动作 · '+r.choices.length+' 项';
+ el('options').replaceChildren(...r.choices.map((x,j)=>make('p',(j==r.ix?'✓ ':'')+j+'　'+x,j==r.ix?'chosen':'')));
+ el('text').replaceChildren(...r.txt.map(x=>make('p',x)));el('deck').textContent=game.deck.join('　');
+ let list=el('list');[...list.children].forEach((b,j)=>b.classList.toggle('chosen',j==at));
+ let b=list.children[at];list.scrollTop+=b.getBoundingClientRect().top-list.getBoundingClientRect().top-list.clientHeight*.4
+}
+function select(i){
+ game=group[i];[...el('tabs').children].forEach((b,j)=>b.classList.toggle('active',j==i));
+ el('info').textContent='种子 '+game.seed+'　·　Astra 自主选择 '+game.picks+' 次　·　同座位本地对照 '+game.baseline+'　·　显示动作执行前、当前行动方可见的局面。';
+ let l=el('list');l.replaceChildren();game.trace.forEach((r,j)=>{
+ let b=make('button');b.append(make('small',(j+1)+'　'+(r.action.startsWith('换')||r.action=='全留'?'起手':'T'+r.turn)+'　'+r.who),make('p',r.action));b.onclick=()=>jump(j);l.append(b)});
+ el('slider').max=game.trace.length-1;jump(0)
+}
+function show(m){
+ mode=m;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.v==m));
+ el('duel').hidden=m=='lethal';el('cases').hidden=m!='lethal';
+ if(m=='lethal'){
+ el('record').textContent='16 / 281';el('summary').textContent='对血 DK 12 场　·　对瞎子 4 场';
+ el('note').textContent='对手血甲不超过 12 时，最多向前找 5 步，每个起点最多查 72 条路径。下列路线均在原引擎和原种子执行至胜利。名次取自首处分歧时的原模型，多个站位可对应同一打法。';
+ el('cases').replaceChildren(...rows.map(r=>{let box=make('article','','inside');box.append(make('small','R'+r.round+'　'+r.file+'　·　第 '+r.step+' 步'),make('h3',r.name+'　vs　'+r.opp),make('p','第 '+r.turn+' 回合　·　余 '+r.mana+' 费　·　对方 '+r.enemy+' 血甲'),make('p','实战　'+r.orig,'red'),make('p',r.plan,'plan'),make('small','获胜路线的第一手在模型中排第 '+r.rank+' / '+r.n+(r.source=='bc'?'':'　·　实战被战术工具改选')));return box}));return}
+ group=series[m];let won=group.filter(g=>g.outcome=='胜').length;el('record').textContent=won+' 胜 '+(group.length-won)+' 负';
+ el('summary').textContent=(m=='api'?'API　·　$'+meta.cost.toFixed(4):'Codex　·　未另调用付费 API')+'　·　'+group.length+' 局';
+ el('note').textContent=(m=='api'?'每步独立请求，忽略唯一合法动作。只给当前观察、可见历史、起始牌表与合法动作，未给模型推荐。':'Codex 组由两个独立会话分别控制一侧的三桌。直伤法后手第 41 步原输入合并显示了同名裂片的卡文。这里按复走结果分开标注。')+' 牌面和候选按存档回放。简短注释来自当时的选择者，可能有误。';
+ el('tabs').replaceChildren(...group.map((g,j)=>{let b=make('button',g.title);b.append(make('span',g.outcome,g.outcome=='胜'?'green':'red'));b.onclick=()=>select(j);return b}));select(0)
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
+el('slider').oninput=()=>jump(+el('slider').value);el('prev').onclick=()=>jump(at-1);el('next').onclick=()=>jump(at+1);el('end').onclick=()=>jump(game.trace.length-6);
+document.addEventListener('keydown',e=>{if(mode=='lethal'||e.target.id=='slider')return;if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();jump(at+(e.key=='ArrowRight'?1:-1))}});
+show(series.api.length?'api':'codex');
+</script></html>

@@ -1,0 +1,27 @@
+{
+  "model_config": {
+    "dim": 128,
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.15
+  },
+  "parameters": 654337,
+  "seed": 1121,
+  "max_epochs": 8,
+  "patience": 12,
+  "batch_size": 48,
+  "learning_rate": 0.0004,
+  "weight_decay": 0.02,
+  "device": "cpu",
+  "torch": "2.15.0+cpu",
+  "gpu": null,
+  "input_contract_version": 1,
+  "training_target": "exact recorded action index; multi-candidate decisions only",
+  "selection_metric": "validation NLL: 80% non-mulligan + 20% mulligan",
+  "test_used_for_selection": false,
+  "mulligan_sampling": "All normal training rows once per epoch; oversample training-only mulligans to about 20% of draws",
+  "code_sha256": {
+    "deck_policy.py": "c3d0b1135ab11d2c577c3382148d54af9cda925e041f2cda4929e9110ae0fd26",
+    "train_deck_policy.py": "7009c21dbbe71fb5e373f1de03bbfa7f7b2032fd13b1e176e0aaf5006a017a8b"
+  }
+}

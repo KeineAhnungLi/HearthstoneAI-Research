@@ -1,0 +1,5160 @@
+{
+  "source": "Installed client CARD table, GLOBAL zhCN, plus hearthstone-data 254477.1 CRAFTABLE_OUTPUT_POWER tag",
+  "clientDllSha256": "786376bddad544709639d4b3ab60ce8799d4b1c6c7d7fc4c225ce79fe07228c6",
+  "stringsSha256": "0dfad57007d5d5ebe63ce1fd2fbb624d3943c4d812149cde76c12e3510f4ec52",
+  "observedClientContract": {
+    "delimiter": "&",
+    "localizedVariantDelimiter": "~",
+    "donorCards": 2,
+    "halfChoices": 4,
+    "replacementHalves": 1,
+    "firstHalfTag": 4572,
+    "secondHalfTag": 4573
+  },
+  "note": "原始带标记记录，不等于去重后的实际可选池；客户端从服务端接收候选，生成与结算仍需本项目实现。非标准组件不能直接组牌。",
+  "records": [
+    {
+      "id": "AV_337",
+      "dbfId": 70245,
+      "name": "山岭野熊",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 7,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "召唤两只2/4并具有<b>嘲讽</b>的山熊宝宝。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&召唤两只2/4并具有<b>嘲讽</b>的山熊宝宝。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BAR_310",
+      "dbfId": 62874,
+      "name": "光沐元素",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 6,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "为所有友方角色恢复#8点生命值。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&为所有友方角色恢复#8点生命值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BAR_313",
+      "dbfId": 62877,
+      "name": "安瑟祭司",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 5,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>如果你在本回合中恢复过生命值，",
+      "secondHalf": "获得+3/+3。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>如果你在本回合中恢复过生命值，&获得+3/+3。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BAR_551",
+      "dbfId": 63461,
+      "name": "巴拉克·科多班恩",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 5,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "抽取法力值消耗为（1），（2）和（3）点的法术牌各一张。",
+      "text": "<b>战吼：</b>&抽取法力值消耗为（1），（2）和（3）点的法术牌各一张。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BAR_878",
+      "dbfId": 62933,
+      "name": "战地医师老兵",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 4,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你施放一个神圣法术后，",
+      "secondHalf": "召唤一个2/2并具有<b>吸血</b>的医师。",
+      "text": "在你施放一个神圣法术后，&召唤一个2/2并具有<b>吸血</b>的医师。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_008",
+      "dbfId": 132535,
+      "name": "魔古将领",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你使用一张中立牌后，",
+      "secondHalf": "在本回合中，你的下一张法术牌法力值消耗减少（1）点。",
+      "text": "在你使用一张中立牌后，&在本回合中，你的下一张法术牌法力值消耗减少（1）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_150",
+      "dbfId": 130441,
+      "name": "线圈携载机",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张法术牌并置于你的牌库顶，其法力值消耗减少（2）点。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张法术牌并置于你的牌库顶，其法力值消耗减少（2）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_151",
+      "dbfId": 129093,
+      "name": "库区守卫",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼，亡语：</b>",
+      "secondHalf": "使相邻的随从获得+2/+2。",
+      "text": "<b>战吼，亡语：</b>&使相邻的随从获得+2/+2。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_152",
+      "dbfId": 129131,
+      "name": "太阳舞者",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "获取一张法力值消耗为（2）的祝福。祝福可以使随从获得+2/+3。",
+      "text": "在你的回合结束时，&获取一张法力值消耗为（2）的祝福。祝福可以使随从获得+2/+3。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_204",
+      "dbfId": 128215,
+      "name": "滑行者巨怪",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "选择并触发一项克苏恩的技能。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&选择并触发一项克苏恩的技能。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_207",
+      "dbfId": 131236,
+      "name": "不稳定的原型机",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b><b>复生</b></b>。<b>亡语：</b>",
+      "secondHalf": "使你手牌中的所有随从牌获得+1/+1。",
+      "text": "<b><b>复生</b></b>。<b>亡语：</b>&使你手牌中的所有随从牌获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_255",
+      "dbfId": 129797,
+      "name": "始生浮龙",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你使用一张随从牌后，",
+      "secondHalf": "获得+1生命值。",
+      "text": "在你使用一张随从牌后，&获得+1生命值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_256",
+      "dbfId": 129798,
+      "name": "星界斡旋者",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼，亡语：</b>",
+      "secondHalf": "随机施放一个法力值消耗为（3）的法术。",
+      "text": "<b>战吼，亡语：</b>&随机施放一个法力值消耗为（3）的法术。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_264",
+      "dbfId": 130785,
+      "name": "盲眼掠心者",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>流放，亡语：</b>",
+      "secondHalf": "随机获取一张<b>流放</b>牌。",
+      "text": "<b>流放，亡语：</b>&随机获取一张<b>流放</b>牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_270",
+      "dbfId": 129889,
+      "name": "冰轮法师",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>抽两张牌，其中每有一张非随从牌，",
+      "secondHalf": "召唤一个3/6的水元素。",
+      "text": "<b>战吼：</b>抽两张牌，其中每有一张非随从牌，&召唤一个3/6的水元素。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_337",
+      "dbfId": 131010,
+      "name": "地母塞拉赞恩",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "你每个派系的下一张法术牌会施放两次。",
+      "text": "<b>战吼：</b>&你每个派系的下一张法术牌会施放两次。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_349",
+      "dbfId": 130871,
+      "name": "附眼战槌",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "召唤两个2/2并具有<b>突袭</b>的元素。",
+      "text": "在你的英雄攻击后，&召唤两个2/2并具有<b>突袭</b>的元素。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_550",
+      "dbfId": 129792,
+      "name": "坦克战团",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>召唤本随从的两个复制。<b>亡语：</b>",
+      "secondHalf": "随机对一个敌人造成3点伤害。",
+      "text": "<b>战吼：</b>召唤本随从的两个复制。<b>亡语：</b>&随机对一个敌人造成3点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_552",
+      "dbfId": 129820,
+      "name": "喷火器",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "获取一张超负荷运转。",
+      "text": "在你的英雄攻击后，&获取一张超负荷运转。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_572",
+      "dbfId": 130567,
+      "name": "托维尔先锋",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼，亡语：</b>",
+      "secondHalf": "获得3点护甲值。",
+      "text": "<b>嘲讽</b>。<b>战吼，亡语：</b>&获得3点护甲值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_701",
+      "dbfId": 129943,
+      "name": "OC91战车",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你使用一张随从牌后，",
+      "secondHalf": "抽一张牌。",
+      "text": "在你使用一张随从牌后，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_723",
+      "dbfId": 130113,
+      "name": "游荡巡逻者",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你使用一张<b>连击</b>牌后，",
+      "secondHalf": "随机对一个敌人造成3点伤害。",
+      "text": "在你使用一张<b>连击</b>牌后，&随机对一个敌人造成3点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_734",
+      "dbfId": 130815,
+      "name": "同化软泥怪",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "在本回合结束时，召唤一个本随从的复制。",
+      "text": "<b>战吼：</b>&在本回合结束时，召唤一个本随从的复制。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_749",
+      "dbfId": 131157,
+      "name": "萨恩诺斯巨兽",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>随机召唤两个法力值消耗为（1）的随从。",
+      "secondHalf": "使你的随从获得+3攻击力。",
+      "text": "<b>亡语：</b>随机召唤两个法力值消耗为（1）的随从。&使你的随从获得+3攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_855",
+      "dbfId": 129893,
+      "name": "始生怪熊",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "在本回合中，使你的英雄获得本随从的攻击力。",
+      "text": "<b>战吼：</b>&在本回合中，使你的英雄获得本随从的攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_859",
+      "dbfId": 134936,
+      "name": "觅食的狐龙",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "抽取等同于本随从攻击力的数量的牌。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&抽取等同于本随从攻击力的数量的牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_861",
+      "dbfId": 133415,
+      "name": "晶石魔像",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>复生</b>。<b>亡语：</b>",
+      "secondHalf": "为你的英雄恢复#3点生命值。",
+      "text": "<b>嘲讽</b>。<b>复生</b>。<b>亡语：</b>&为你的英雄恢复#3点生命值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_873",
+      "dbfId": 130680,
+      "name": "孵化咒符",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的下个回合开始时，",
+      "secondHalf": "召唤三只3/1并具有<b>突袭</b>的裂爪兽。",
+      "text": "在你的下个回合开始时，&召唤三只3/1并具有<b>突袭</b>的裂爪兽。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_900",
+      "dbfId": 132177,
+      "name": "机轮车",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b><b>嘲讽</b></b>。<b>亡语：</b>",
+      "secondHalf": "随机召唤消耗总计4点法力值的机械。",
+      "text": "<b><b>嘲讽</b></b>。<b>亡语：</b>&随机召唤消耗总计4点法力值的机械。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_994",
+      "dbfId": 131454,
+      "name": "石头穴居人",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 8,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>对一个随从造成6点伤害。如果该随从依然存活，",
+      "secondHalf": "本随从获得+6生命值和<b>嘲讽</b>。",
+      "text": "<b>战吼：</b>对一个随从造成6点伤害。如果该随从依然存活，&本随从获得+6生命值和<b>嘲讽</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_996",
+      "dbfId": 131432,
+      "name": "锋线铁裔",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合中，在一个敌方随从死亡后，",
+      "secondHalf": "获得+2/+2和一项随机<b>额外效果</b>。",
+      "text": "在你的回合中，在一个敌方随从死亡后，&获得+2/+2和一项随机<b>额外效果</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_997",
+      "dbfId": 132135,
+      "name": "原始熊猫人",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在一张卡牌进入你的手牌后<i>（通过本随从进入的除外）</i>，",
+      "secondHalf": "使双方玩家各获得一张随机法术牌。",
+      "text": "在一张卡牌进入你的手牌后<i>（通过本随从进入的除外）</i>，&使双方玩家各获得一张随机法术牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_998",
+      "dbfId": 131433,
+      "name": "猎物搜寻者",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>扰魔</b>。在本随从受到伤害后，",
+      "secondHalf": "随机消灭一个敌方随从。",
+      "text": "<b>扰魔</b>。在本随从受到伤害后，&随机消灭一个敌方随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BE_999",
+      "dbfId": 131418,
+      "name": "强能机械虎",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在每个玩家的回合开始时，",
+      "secondHalf": "随机攻击一个敌人。",
+      "text": "在每个玩家的回合开始时，&随机攻击一个敌人。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BOT_256",
+      "dbfId": 48195,
+      "name": "星术师",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 7,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机召唤一个法力值消耗等同于你手牌数量的随从。",
+      "text": "<b>战吼：</b>&随机召唤一个法力值消耗等同于你手牌数量的随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BT_014",
+      "dbfId": 56439,
+      "name": "星占师",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "抽一张法术牌。",
+      "text": "<b>亡语：</b>&抽一张法术牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BT_321",
+      "dbfId": 56985,
+      "name": "虚无行者",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张恶魔牌。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张恶魔牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BT_351",
+      "dbfId": 58487,
+      "name": "战斗邪犬",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 1,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "获得+1攻击力。",
+      "text": "在你的英雄攻击后，&获得+1攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BT_416",
+      "dbfId": 56765,
+      "name": "暴怒邪吼者",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "你的下一张恶魔牌的法力值消耗减少（2）点。",
+      "text": "<b>战吼：</b>&你的下一张恶魔牌的法力值消耗减少（2）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BT_480",
+      "dbfId": 58170,
+      "name": "火色魔印奔行者",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 1,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>流放：</b>",
+      "secondHalf": "抽一张牌。",
+      "text": "<b>流放：</b>&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BT_493",
+      "dbfId": 58455,
+      "name": "愤怒的女祭司",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 7,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "造成6点伤害，随机分配到所有敌人身上。",
+      "text": "在你的回合结束时，&造成6点伤害，随机分配到所有敌人身上。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "BT_510",
+      "dbfId": 59865,
+      "name": "怒刺蛮兵",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 5,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。在本随从被攻击后，",
+      "secondHalf": "对所有敌人造成1点伤害。",
+      "text": "<b>嘲讽</b>。在本随从被攻击后，&对所有敌人造成1点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CAP_003",
+      "dbfId": 127054,
+      "name": "军情七处补给官",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>潜行</b>。在本随从攻击后，",
+      "secondHalf": "抽一张牌。",
+      "text": "<b>潜行</b>。在本随从攻击后，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CAP_005",
+      "dbfId": 127056,
+      "name": "马迪亚斯·肖尔",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b><b>潜行</b>。</b>每当一个<b><b>潜行</b>的</b>友方随从攻击，",
+      "secondHalf": "随机使你手牌中一张牌的法力值消耗减少（3）点。",
+      "text": "<b><b>潜行</b>。</b>每当一个<b><b>潜行</b>的</b>友方随从攻击，&随机使你手牌中一张牌的法力值消耗减少（3）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_130",
+      "dbfId": 122966,
+      "name": "炫晶小熊",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "每当你消耗掉最后一个法力水晶，",
+      "secondHalf": "获得+1/+1。",
+      "text": "每当你消耗掉最后一个法力水晶，&获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_133",
+      "dbfId": 122970,
+      "name": "彩翼灵龙",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>扰魔</b>。在你的回合结束时，",
+      "secondHalf": "使你的其他随从获得+1/+1。",
+      "text": "<b>扰魔</b>。在你的回合结束时，&使你的其他随从获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_300",
+      "dbfId": 122755,
+      "name": "黑血",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>巨型+3</b>。在你为一个角色恢复生命值后，",
+      "secondHalf": "随机攻击一个敌方随从。",
+      "text": "<b>巨型+3</b>。在你为一个角色恢复生命值后，&随机攻击一个敌方随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_304",
+      "dbfId": 122881,
+      "name": "受伤的侍者",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b><b>吸血</b>。战吼：</b>",
+      "secondHalf": "对本随从造成4点伤害。",
+      "text": "<b><b>吸血</b>。战吼：</b>&对本随从造成4点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_305",
+      "dbfId": 122878,
+      "name": "盛怒主母",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，如果本随从具有所有生命值，",
+      "secondHalf": "获得+3生命值。",
+      "text": "在你的回合结束时，如果本随从具有所有生命值，&获得+3生命值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_458",
+      "dbfId": 122632,
+      "name": "大法师卡雷",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "使你手牌和牌库中所有法术牌获得<b>法术伤害+1</b>。",
+      "text": "<b>战吼：</b>&使你手牌和牌库中所有法术牌获得<b>法术伤害+1</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_464",
+      "dbfId": 122759,
+      "name": "黑翼实验品",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "获取一张法力值消耗为（2）的法术，该法术可以造成等同于本随从攻击力的伤害。",
+      "text": "<b>亡语：</b>&获取一张法力值消耗为（2）的法术，该法术可以造成等同于本随从攻击力的伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_469",
+      "dbfId": 122771,
+      "name": "多彩龙巢母",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。每当本随从攻击时，",
+      "secondHalf": "复原等同于本随从攻击力的法力水晶。",
+      "text": "<b>突袭</b>。每当本随从攻击时，&复原等同于本随从攻击力的法力水晶。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_474",
+      "dbfId": 123112,
+      "name": "矛心哨卫",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "随机获取一张神圣法术牌，其法力值消耗减少（3）点。",
+      "text": "在你的回合结束时，&随机获取一张神圣法术牌，其法力值消耗减少（3）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_475",
+      "dbfId": 123114,
+      "name": "破鳞盾卫",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "对所有敌人造成2点伤害。",
+      "text": "在你的回合结束时，&对所有敌人造成2点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_476",
+      "dbfId": 123115,
+      "name": "青铜护卫者",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 8,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "召唤一条6/6并具有<b>圣盾</b>的元素巨龙。",
+      "text": "在你的回合结束时，&召唤一条6/6并具有<b>圣盾</b>的元素巨龙。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_478",
+      "dbfId": 123123,
+      "name": "青铜救赎者",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "召唤一条属性值等同于本随从的龙。",
+      "text": "在你的回合结束时，&召唤一条属性值等同于本随从的龙。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_483",
+      "dbfId": 123351,
+      "name": "不稳定的施法者",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>法术伤害+1</b>。<b>战吼：</b>如果你在本回合中用法术造成过伤害，",
+      "secondHalf": "召唤一个本随从的复制。",
+      "text": "<b>法术伤害+1</b>。<b>战吼：</b>如果你在本回合中用法术造成过伤害，&召唤一个本随从的复制。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_484",
+      "dbfId": 123398,
+      "name": "冬泉雏龙",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张任意职业的法力值消耗为（1）的法术牌。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张任意职业的法力值消耗为（1）的法术牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_487",
+      "dbfId": 123419,
+      "name": "祈雨元素",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "每回合中，你第一次用法术造成伤害时，",
+      "secondHalf": "获得+2攻击力。",
+      "text": "每回合中，你第一次用法术造成伤害时，&获得+2攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_488",
+      "dbfId": 123665,
+      "name": "沃坎诺斯",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>巨型+2</b>。在你的回合结束时，",
+      "secondHalf": "对所有其他随从造成3点伤害。",
+      "text": "<b>巨型+2</b>。在你的回合结束时，&对所有其他随从造成3点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_528",
+      "dbfId": 122773,
+      "name": "海洋咒符",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的下个回合开始时，",
+      "secondHalf": "召唤一个3/3并具有<b>嘲讽</b>的纳迦。",
+      "text": "在你的下个回合开始时，&召唤一个3/3并具有<b>嘲讽</b>的纳迦。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_556",
+      "dbfId": 122933,
+      "name": "载蛋雏龙",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机获取一张法力值消耗小于或等于（3）点的龙牌。",
+      "text": "<b>战吼：</b>&随机获取一张法力值消耗小于或等于（3）点的龙牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_723",
+      "dbfId": 122641,
+      "name": "龙脉混血兽",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机召唤两个法力值消耗为（4）的随从。",
+      "text": "<b>亡语：</b>&随机召唤两个法力值消耗为（4）的随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_999",
+      "dbfId": 128058,
+      "name": "土石幼龙",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "对敌方英雄造成4点伤害。",
+      "text": "在你的回合结束时，&对敌方英雄造成4点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CATA_EVENT_000",
+      "dbfId": 126698,
+      "name": "始源领主",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 6,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机获取一张来自过去的<b>巨型</b>随从牌。",
+      "text": "<b>战吼：</b>&随机获取一张来自过去的<b>巨型</b>随从牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CFM_753",
+      "dbfId": 40567,
+      "name": "污手街供货商",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "使你手牌中的所有随从牌获得+1/+1。",
+      "text": "<b>战吼：</b>&使你手牌中的所有随从牌获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CFM_781",
+      "dbfId": 40905,
+      "name": "收集者沙库尔",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 3,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>潜行</b>。每当本随从攻击时，",
+      "secondHalf": "将一张另一职业的牌置入你的手牌。",
+      "text": "<b>潜行</b>。每当本随从攻击时，&将一张另一职业的牌置入你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CFM_790",
+      "dbfId": 41567,
+      "name": "卑劣的脏鼠",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "使你的对手随机从手牌中召唤一个随从。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&使你的对手随机从手牌中召唤一个随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_AV_337",
+      "dbfId": 117038,
+      "name": "山岭野熊",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": 70245,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "召唤两只2/4并具有<b>嘲讽</b>的山熊宝宝。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&召唤两只2/4并具有<b>嘲讽</b>的山熊宝宝。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_BAR_310",
+      "dbfId": 120787,
+      "name": "光沐元素",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": 62874,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "为所有友方角色恢复#8点生命值。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&为所有友方角色恢复#8点生命值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_BAR_313",
+      "dbfId": 129172,
+      "name": "安瑟祭司",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": 62877,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>如果你在本回合中恢复过生命值，",
+      "secondHalf": "获得+3/+3。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>如果你在本回合中恢复过生命值，&获得+3/+3。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_BAR_551",
+      "dbfId": 111357,
+      "name": "巴拉克·科多班恩",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 5,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "抽取法力值消耗为（1），（2）和（3）点的法术牌各一张。",
+      "text": "<b>战吼：</b>&抽取法力值消耗为（1），（2）和（3）点的法术牌各一张。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_BAR_878",
+      "dbfId": 130580,
+      "name": "战地医师老兵",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": 62933,
+      "variantKey": null,
+      "firstHalf": "在你施放一个神圣法术后，",
+      "secondHalf": "召唤一个2/2并具有<b>吸血</b>的医师。",
+      "text": "在你施放一个神圣法术后，&召唤一个2/2并具有<b>吸血</b>的医师。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_BOT_256",
+      "dbfId": 129846,
+      "name": "星术师",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": 48195,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机召唤一个法力值消耗等同于你手牌数量的随从。",
+      "text": "<b>战吼：</b>&随机召唤一个法力值消耗等同于你手牌数量的随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_BT_321",
+      "dbfId": 129167,
+      "name": "虚无行者",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": 56985,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张恶魔牌。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张恶魔牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_BT_351",
+      "dbfId": 69586,
+      "name": "战斗邪犬",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "获得+1攻击力。",
+      "text": "在你的英雄攻击后，&获得+1攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_BT_416",
+      "dbfId": 69588,
+      "name": "暴怒邪吼者",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "你的下一张恶魔牌的法力值消耗减少（2）点。",
+      "text": "<b>战吼：</b>&你的下一张恶魔牌的法力值消耗减少（2）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_BT_480",
+      "dbfId": 69683,
+      "name": "火色魔印奔行者",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>流放：</b>",
+      "secondHalf": "抽一张牌。",
+      "text": "<b>流放：</b>&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_BT_493",
+      "dbfId": 120878,
+      "name": "愤怒的女祭司",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": 58455,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "造成6点伤害，随机分配到所有敌人身上。",
+      "text": "在你的回合结束时，&造成6点伤害，随机分配到所有敌人身上。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_BT_510",
+      "dbfId": 129168,
+      "name": "怒刺蛮兵",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": 59865,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。在本随从被攻击后，",
+      "secondHalf": "对所有敌人造成1点伤害。",
+      "text": "<b>嘲讽</b>。在本随从被攻击后，&对所有敌人造成1点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_CATA_001",
+      "dbfId": 126887,
+      "name": "提克迪奥斯",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 9,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "你的英雄<b>免疫</b>。<b>战吼：</b>",
+      "secondHalf": "在本回合中，你的下一张恶魔牌的法力值消耗为（0）。",
+      "text": "你的英雄<b>免疫</b>。<b>战吼：</b>&在本回合中，你的下一张恶魔牌的法力值消耗为（0）。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_CATA_004",
+      "dbfId": 127407,
+      "name": "雷加尔·大地之怒",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在本随从或相邻的随从攻击后，",
+      "secondHalf": "获取一张闪电箭。",
+      "text": "在本随从或相邻的随从攻击后，&获取一张闪电箭。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_CFM_753",
+      "dbfId": 102196,
+      "name": "污手街供货商",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "使你手牌中的所有随从牌获得+1/+1。",
+      "text": "<b>战吼：</b>&使你手牌中的所有随从牌获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_CFM_781",
+      "dbfId": 120463,
+      "name": "收集者沙库尔",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": 40905,
+      "variantKey": null,
+      "firstHalf": "<b>潜行</b>。每当本随从攻击时，",
+      "secondHalf": "将一张另一职业的牌置入你的手牌。",
+      "text": "<b>潜行</b>。每当本随从攻击时，&将一张另一职业的牌置入你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_CFM_790",
+      "dbfId": 102225,
+      "name": "卑劣的脏鼠",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "使你的对手随机从手牌中召唤一个随从。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&使你的对手随机从手牌中召唤一个随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_DMF_067",
+      "dbfId": 120429,
+      "name": "奖品商贩",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": 61622,
+      "variantKey": null,
+      "firstHalf": "<b>战吼，亡语：</b>",
+      "secondHalf": "每个玩家抽一张牌。",
+      "text": "<b>战吼，亡语：</b>&每个玩家抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_DRG_024",
+      "dbfId": 127088,
+      "name": "空中悍匪",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": 55005,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机将一张海盗牌置入你的手牌。",
+      "text": "<b>战吼：</b>&随机将一张海盗牌置入你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_DRG_256",
+      "dbfId": 102191,
+      "name": "灭龙弩炮",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你使用你的英雄技能后，",
+      "secondHalf": "随机对一个敌人造成5点伤害。",
+      "text": "在你使用你的英雄技能后，&随机对一个敌人造成5点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_EDR_001",
+      "dbfId": 117307,
+      "name": "呓语魔橱",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机将2张法师法术牌置入你的手牌。",
+      "text": "<b>战吼：</b>&随机将2张法师法术牌置入你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_EDR_003",
+      "dbfId": 118765,
+      "name": "法瑞克",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "你获得的<b>残骸</b>量为正常的两倍。<b>战吼：</b>",
+      "secondHalf": "抽一张消耗<b>残骸</b>的牌。",
+      "text": "你获得的<b>残骸</b>量为正常的两倍。<b>战吼：</b>&抽一张消耗<b>残骸</b>的牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_EX1_007",
+      "dbfId": 76316,
+      "name": "苦痛侍僧",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "每当本随从受到伤害，",
+      "secondHalf": "抽一张牌。",
+      "text": "每当本随从受到伤害，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_EX1_110",
+      "dbfId": 69667,
+      "name": "凯恩·血蹄",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "召唤一个5/5的贝恩·血蹄。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&召唤一个5/5的贝恩·血蹄。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_EX1_131",
+      "dbfId": 120571,
+      "name": "迪菲亚头目",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": 201,
+      "variantKey": null,
+      "firstHalf": "<b>连击：</b>",
+      "secondHalf": "召唤一个2/1的迪菲亚强盗。",
+      "text": "<b>连击：</b>&召唤一个2/1的迪菲亚强盗。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_EX1_310",
+      "dbfId": 111457,
+      "name": "末日守卫",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>冲锋</b>。<b>战吼：</b>",
+      "secondHalf": "随机弃两张牌。",
+      "text": "<b>冲锋</b>。<b>战吼：</b>&随机弃两张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_EX1_319",
+      "dbfId": 69636,
+      "name": "烈焰小鬼",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "对你的英雄造成3点伤害。",
+      "text": "<b>战吼：</b>&对你的英雄造成3点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_EX1_323",
+      "dbfId": 69637,
+      "name": "加拉克苏斯大王",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 8,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "装备一把3/8的血怒。",
+      "text": "<b>战吼：</b>&装备一把3/8的血怒。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_EX1_383",
+      "dbfId": 69613,
+      "name": "提里奥·弗丁",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 8,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>圣盾</b>。<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "装备一把5/3的灰烬使者。",
+      "text": "<b>圣盾</b>。<b>嘲讽</b>。<b>亡语：</b>&装备一把5/3的灰烬使者。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_EX1_559",
+      "dbfId": 120426,
+      "name": "大法师安东尼达斯",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": 1080,
+      "variantKey": null,
+      "firstHalf": "每当你施放一个法术，",
+      "secondHalf": "将一张“火球术”法术牌置入你的手牌。",
+      "text": "每当你施放一个法术，&将一张“火球术”法术牌置入你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_GVG_059",
+      "dbfId": 130820,
+      "name": "齿轮光锤",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": 2027,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机使一个友方随从获得<b>圣盾</b>和<b>嘲讽</b>。",
+      "text": "<b>战吼：</b>&随机使一个友方随从获得<b>圣盾</b>和<b>嘲讽</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_GVG_114",
+      "dbfId": 120575,
+      "name": "斯尼德的伐木机",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": 2082,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机召唤一个<b>传说</b>随从。",
+      "text": "<b>亡语：</b>&随机召唤一个<b>传说</b>随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_ICC_210",
+      "dbfId": 95746,
+      "name": "暗影升腾者",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "随机使另一个友方随从获得+1/+1。",
+      "text": "在你的回合结束时，&随机使另一个友方随从获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_ICC_214",
+      "dbfId": 95732,
+      "name": "黑曜石雕像",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 9,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>吸血</b>。<b>亡语：</b>",
+      "secondHalf": "随机消灭一个敌方随从。",
+      "text": "<b>嘲讽</b>。<b>吸血</b>。<b>亡语：</b>&随机消灭一个敌方随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_ICC_407",
+      "dbfId": 95710,
+      "name": "侏儒吸血鬼",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "移除你对手的牌库顶的一张牌。",
+      "text": "<b>战吼：</b>&移除你对手的牌库顶的一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_KAR_061",
+      "dbfId": 120180,
+      "name": "馆长",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": 39225,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "抽取野兽牌，龙牌和鱼人牌各一张。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&抽取野兽牌，龙牌和鱼人牌各一张。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_KAR_069",
+      "dbfId": 69742,
+      "name": "吹嘘海盗",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机将一张另一职业的卡牌置入你的手牌。",
+      "text": "<b>战吼：</b>&随机将一张另一职业的卡牌置入你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_LOE_039",
+      "dbfId": 86548,
+      "name": "A3型机械金刚",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果你控制着其他机械，",
+      "secondHalf": "<b>发现</b>一张机械牌。",
+      "text": "<b>战吼：</b>如果你控制着其他机械，&<b>发现</b>一张机械牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_LOOT_013",
+      "dbfId": 117060,
+      "name": "粗俗的矮劣魔",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": 43121,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "对你的英雄造成2点伤害。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&对你的英雄造成2点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_LOOT_368",
+      "dbfId": 126893,
+      "name": "虚空领主",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 9,
+      "standardLegal": true,
+      "copyOfDbfId": 46056,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "召唤三个1/3并具有<b>嘲讽</b>的恶魔。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&召唤三个1/3并具有<b>嘲讽</b>的恶魔。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_LOOT_413",
+      "dbfId": 76323,
+      "name": "硬壳甲虫",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "获得3点护甲值。",
+      "text": "<b>亡语：</b>&获得3点护甲值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_NEW1_020",
+      "dbfId": 76321,
+      "name": "狂野炎术师",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你施放一个法术后，",
+      "secondHalf": "对所有随从造成1点伤害。",
+      "text": "在你施放一个法术后，&对所有随从造成1点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_NEW1_021",
+      "dbfId": 76317,
+      "name": "末日预言者",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合开始时，",
+      "secondHalf": "消灭所有随从。",
+      "text": "在你的回合开始时，&消灭所有随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_NX2_028",
+      "dbfId": 120574,
+      "name": "钩拳-3000型",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": 86692,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "获得4点护甲值并抽一张牌。",
+      "text": "在你的英雄攻击后，&获得4点护甲值并抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_OG_031",
+      "dbfId": 126892,
+      "name": "暮光神锤",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": 38270,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "召唤一个4/2的元素。",
+      "text": "<b>亡语：</b>&召唤一个4/2的元素。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_OG_330",
+      "dbfId": 120880,
+      "name": "幽暗城商贩",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": 39026,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机获取一张<i>（你对手职业的）</i>卡牌。",
+      "text": "<b>亡语：</b>&随机获取一张<i>（你对手职业的）</i>卡牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_ONY_022",
+      "dbfId": 128336,
+      "name": "武装教士",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": 71248,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张神圣法术牌。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张神圣法术牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_REV_308",
+      "dbfId": 118076,
+      "name": "迷宫向导",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": 77491,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机召唤一个法力值消耗为（2）的随从。",
+      "text": "<b>战吼：</b>&随机召唤一个法力值消耗为（2）的随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_RLK_066",
+      "dbfId": 111320,
+      "name": "鲜血魔术师",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>消耗一份<b>残骸</b>，",
+      "secondHalf": "<b>发现</b>一张鲜血符文牌。",
+      "text": "<b>战吼：</b>消耗一份<b>残骸</b>，&<b>发现</b>一张鲜血符文牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_RLK_083",
+      "dbfId": 117027,
+      "name": "死亡寒冰",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": 78649,
+      "variantKey": null,
+      "firstHalf": "在你施放一个法术后，",
+      "secondHalf": "随机对两个敌人造成1点伤害。",
+      "text": "在你施放一个法术后，&随机对两个敌人造成1点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_RLK_121",
+      "dbfId": 111318,
+      "name": "死亡侍僧",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在一个友方亡灵死亡后，",
+      "secondHalf": "抽一张牌。",
+      "text": "在一个友方亡灵死亡后，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_RLK_657",
+      "dbfId": 129171,
+      "name": "地底虫王",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": 85052,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。<b>战吼，亡语：</b>",
+      "secondHalf": "获得6点护甲值。",
+      "text": "<b>突袭</b>。<b>战吼，亡语：</b>&获得6点护甲值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_RLK_814",
+      "dbfId": 129166,
+      "name": "异教水晶工匠",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": 84204,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果你的手牌中有暗影法术牌，",
+      "secondHalf": "获得+1/+1。",
+      "text": "<b>战吼：</b>如果你的手牌中有暗影法术牌，&获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_SCH_713",
+      "dbfId": 102224,
+      "name": "异教低阶牧师",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "下个回合你的对手法术的法力值消耗增加（1）点。",
+      "text": "<b>战吼：</b>&下个回合你的对手法术的法力值消耗增加（1）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_SW_047",
+      "dbfId": 129847,
+      "name": "大领主弗塔根",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": 64546,
+      "variantKey": null,
+      "firstHalf": "<b>圣盾</b>。在一个友方随从失去<b>圣盾</b>后，",
+      "secondHalf": "使你手牌中的一张随从牌获得+5/+5。",
+      "text": "<b>圣盾</b>。在一个友方随从失去<b>圣盾</b>后，&使你手牌中的一张随从牌获得+5/+5。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_SW_072",
+      "dbfId": 102221,
+      "name": "锈烂蝰蛇",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>可交易</b>。<b>战吼：</b>",
+      "secondHalf": "摧毁对手的武器。",
+      "text": "<b>可交易</b>。<b>战吼：</b>&摧毁对手的武器。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_TRL_900",
+      "dbfId": 126891,
+      "name": "哈尔拉兹，山猫之神",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": 50659,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。<b>战吼：</b>",
+      "secondHalf": "用1/1并具有<b>突袭</b>的山猫填满你的手牌。",
+      "text": "<b>突袭</b>。<b>战吼：</b>&用1/1并具有<b>突袭</b>的山猫填满你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_TTN_843",
+      "dbfId": 127589,
+      "name": "艾瑞达欺诈者",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": 97479,
+      "variantKey": null,
+      "firstHalf": "每当你抽一张牌，",
+      "secondHalf": "召唤一个1/1并具有<b>突袭</b>的恶魔。",
+      "text": "每当你抽一张牌，&召唤一个1/1并具有<b>突袭</b>的恶魔。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_TTN_866",
+      "dbfId": 129169,
+      "name": "神秘恐魔",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": 98469,
+      "variantKey": null,
+      "firstHalf": "<b>吸血</b>。在你的回合结束时，",
+      "secondHalf": "迫使所有敌方随从攻击本随从。",
+      "text": "<b>吸血</b>。在你的回合结束时，&迫使所有敌方随从攻击本随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_ULD_133",
+      "dbfId": 129170,
+      "name": "水晶商人",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": 53545,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，如果你有未使用的法力水晶，",
+      "secondHalf": "抽一张牌。",
+      "text": "在你的回合结束时，如果你有未使用的法力水晶，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_UNG_848",
+      "dbfId": 76327,
+      "name": "始生幼龙",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 8,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "对所有其他随从造成2点伤害。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&对所有其他随从造成2点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_UNG_912",
+      "dbfId": 97376,
+      "name": "宝石鹦鹉",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机将一张野兽牌置入你的手牌。",
+      "text": "<b>战吼：</b>&随机将一张野兽牌置入你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_WC_701",
+      "dbfId": 117030,
+      "name": "邪能响尾蛇",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": 63407,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。<b>亡语：</b>",
+      "secondHalf": "对所有敌方随从造成1点伤害。",
+      "text": "<b>突袭</b>。<b>亡语：</b>&对所有敌方随从造成1点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_WON_096",
+      "dbfId": 120467,
+      "name": "黑市摊贩",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": 102639,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张法力值消耗为（1）的卡牌。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张法力值消耗为（1）的卡牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_WW_329",
+      "dbfId": 127469,
+      "name": "机甲爆王",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": 100062,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "使你手牌中的<b>嘲讽</b>随从牌获得+2/+2。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&使你手牌中的<b>嘲讽</b>随从牌获得+2/+2。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_YOD_026",
+      "dbfId": 117061,
+      "name": "邪魔仆从",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": 56112,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机使一个友方随从获得本随从的攻击力。",
+      "text": "<b>亡语：</b>&随机使一个友方随从获得本随从的攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CORE_YOP_034",
+      "dbfId": 121240,
+      "name": "窜逃的黑翼龙",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 10,
+      "standardLegal": true,
+      "copyOfDbfId": 61972,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "随机对一个敌方随从造成10点伤害。",
+      "text": "在你的回合结束时，&随机对一个敌方随从造成10点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CS3_024",
+      "dbfId": 66856,
+      "name": "泰兰·弗丁",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b><b>嘲讽</b>。圣盾</b>。<b>亡语：</b>",
+      "secondHalf": "抽取你的法力值消耗最高的随从牌。",
+      "text": "<b><b>嘲讽</b>。圣盾</b>。<b>亡语：</b>&抽取你的法力值消耗最高的随从牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "CS3_025",
+      "dbfId": 66858,
+      "name": "伦萨克大王",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。每当本随从攻击时，",
+      "secondHalf": "使你手牌中的所有随从牌获得+1/+1。",
+      "text": "<b>突袭</b>。每当本随从攻击时，&使你手牌中的所有随从牌获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DINO_130",
+      "dbfId": 118490,
+      "name": "长颈龙蛋",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "召唤一只3/3的野兽。使你的随从获得+1/+1。",
+      "text": "<b>亡语：</b>&召唤一只3/3的野兽。使你的随从获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DINO_132",
+      "dbfId": 118497,
+      "name": "绝息剑龙",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 8,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。在你的回合结束时，",
+      "secondHalf": "随机对一个敌方随从造成5点伤害。",
+      "text": "<b>嘲讽</b>。在你的回合结束时，&随机对一个敌方随从造成5点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DINO_138",
+      "dbfId": 118507,
+      "name": "魔神暴龙",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>延系：</b>",
+      "secondHalf": "对你的对手最左边和最右边的随从造成6点伤害。",
+      "text": "<b>延系：</b>&对你的对手最左边和最右边的随从造成6点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DINO_404",
+      "dbfId": 118410,
+      "name": "火鳃鱼人",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>延系：</b>",
+      "secondHalf": "使你的其他随从获得<b>突袭</b>。",
+      "text": "<b>延系：</b>&使你的其他随从获得<b>突袭</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DINO_416",
+      "dbfId": 118558,
+      "name": "空角恐角龙",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。在一个友方随从死亡后，",
+      "secondHalf": "消耗3份<b>残骸</b>以获得<b>复生</b>。",
+      "text": "<b>突袭</b>。在一个友方随从死亡后，&消耗3份<b>残骸</b>以获得<b>复生</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DINO_421",
+      "dbfId": 118617,
+      "name": "震地雷龙",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 8,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>扰魔</b>。<b>亡语：</b>",
+      "secondHalf": "使你的手牌和牌库中的所有随从牌获得+3/+3。",
+      "text": "<b>嘲讽</b>。<b>扰魔</b>。<b>亡语：</b>&使你的手牌和牌库中的所有随从牌获得+3/+3。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DINO_431",
+      "dbfId": 118656,
+      "name": "擎天雷龙",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 8,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "随机召唤一个法力值消耗大于或等于（5）点的<b>嘲讽</b>随从。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&随机召唤一个法力值消耗大于或等于（5）点的<b>嘲讽</b>随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DINO_434",
+      "dbfId": 118766,
+      "name": "迅猛龙巢护工",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>随机获取一张法力值消耗为（1）的随从牌。<b><b>亡语：</b></b>",
+      "secondHalf": "随机获取一张法力值消耗为（1）的法术牌。",
+      "text": "<b>战吼：</b>随机获取一张法力值消耗为（1）的随从牌。<b><b>亡语：</b></b>&随机获取一张法力值消耗为（1）的法术牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DMF_067",
+      "dbfId": 61622,
+      "name": "奖品商贩",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼，亡语：</b>",
+      "secondHalf": "每个玩家抽一张牌。",
+      "text": "<b>战吼，亡语：</b>&每个玩家抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DRG_024",
+      "dbfId": 55005,
+      "name": "空中悍匪",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 1,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机将一张海盗牌置入你的手牌。",
+      "text": "<b>战吼：</b>&随机将一张海盗牌置入你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DRG_254",
+      "dbfId": 55294,
+      "name": "始生龙探险者",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 3,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>剧毒</b>。<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张龙牌。",
+      "text": "<b>剧毒</b>。<b>战吼：</b>&<b>发现</b>一张龙牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "DRG_256",
+      "dbfId": 55303,
+      "name": "灭龙弩炮",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你使用你的英雄技能后，",
+      "secondHalf": "随机对一个敌人造成5点伤害。",
+      "text": "在你使用你的英雄技能后，&随机对一个敌人造成5点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_014",
+      "dbfId": 113371,
+      "name": "茏葱梦刃豹",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果本牌的法力值消耗小于或等于（3）点，",
+      "secondHalf": "随机攻击两个敌方随从。",
+      "text": "<b>战吼：</b>如果本牌的法力值消耗小于或等于（3）点，&随机攻击两个敌方随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_031",
+      "dbfId": 113434,
+      "name": "欧恩哈拉",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 9,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "使用你牌库顶的3张牌。",
+      "text": "在你的回合结束时，&使用你牌库顶的3张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_102",
+      "dbfId": 113822,
+      "name": "狡诈拷问者",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张具有<b>黑暗之赐</b>的<b>传说</b>随从牌。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张具有<b>黑暗之赐</b>的<b>传说</b>随从牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_230",
+      "dbfId": 114280,
+      "name": "豆蔓蛮兵",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "使你牌库中最上方的3张随从牌获得+4/+4。",
+      "text": "<b>战吼：</b>&使你牌库中最上方的3张随从牌获得+4/+4。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_253",
+      "dbfId": 114632,
+      "name": "巨熊之槌",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "抽一张牌。",
+      "text": "在你的英雄攻击后，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_457",
+      "dbfId": 114219,
+      "name": "龙巢守护者",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果你的手牌中有龙牌，",
+      "secondHalf": "装备一把2/2的剑。",
+      "text": "<b>战吼：</b>如果你的手牌中有龙牌，&装备一把2/2的剑。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_462",
+      "dbfId": 114308,
+      "name": "逐月幼龙",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>扰魔</b>。在你的回合结束时，",
+      "secondHalf": "随机获取一张龙牌。",
+      "text": "<b>扰魔</b>。在你的回合结束时，&随机获取一张龙牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_464",
+      "dbfId": 114326,
+      "name": "泰兰德",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "你使用的下三张法术牌会施放两次。",
+      "text": "<b>战吼：</b>&你使用的下三张法术牌会施放两次。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_470",
+      "dbfId": 114346,
+      "name": "树皮盾哨兵",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。在你使用你的英雄技能后，",
+      "secondHalf": "获得+2生命值。",
+      "text": "<b>嘲讽</b>。在你使用你的英雄技能后，&获得+2生命值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_471",
+      "dbfId": 114353,
+      "name": "托尔托拉",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 10,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>扰魔</b>。在本随从受到伤害后，",
+      "secondHalf": "获得1点护甲值并使本随从获得+1攻击力。",
+      "text": "<b>嘲讽</b>。<b>扰魔</b>。在本随从受到伤害后，&获得1点护甲值并使本随从获得+1攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_485",
+      "dbfId": 115039,
+      "name": "腐心树妖",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "抽一张法力值消耗大于或等于（7）点的随从牌。",
+      "text": "<b>亡语：</b>&抽一张法力值消耗大于或等于（7）点的随从牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_492",
+      "dbfId": 115365,
+      "name": "鸭妈妈",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "召唤三只1/1并具有<b>突袭</b>的小鸭子。",
+      "text": "<b>战吼：</b>&召唤三只1/1并具有<b>突袭</b>的小鸭子。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_530",
+      "dbfId": 115364,
+      "name": "痴梦树精",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "随机获取一张自然法术牌。",
+      "text": "在你的回合结束时，&随机获取一张自然法术牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_540",
+      "dbfId": 115612,
+      "name": "扭曲的织网蛛",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "每当你使用其他的你已经使用过的随从牌，",
+      "secondHalf": "抽一张牌。",
+      "text": "每当你使用其他的你已经使用过的随从牌，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_780",
+      "dbfId": 115174,
+      "name": "血蓟幻术师",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "召唤一个本随从的复制。本体和复制中会秘密区分出一个，在受到伤害时死亡。",
+      "text": "<b>战吼：</b>&召唤一个本随从的复制。本体和复制中会秘密区分出一个，在受到伤害时死亡。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_816",
+      "dbfId": 116296,
+      "name": "怪异魔蚊",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "使你的其他随从获得+1攻击力。",
+      "text": "在你的回合结束时，&使你的其他随从获得+1攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_841",
+      "dbfId": 114663,
+      "name": "恐魂腐蚀者",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼，亡语：</b>",
+      "secondHalf": "随机召唤一个<b>休眠</b>的魔种。",
+      "text": "<b>战吼，亡语：</b>&随机召唤一个<b>休眠</b>的魔种。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_847",
+      "dbfId": 114912,
+      "name": "梦缚信徒",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼，亡语：</b>",
+      "secondHalf": "你的下一个英雄技能的法力值消耗为（0）点。",
+      "text": "<b>战吼，亡语：</b>&你的下一个英雄技能的法力值消耗为（0）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_853",
+      "dbfId": 114857,
+      "name": "布罗尔·熊皮",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你施放一个法术后，",
+      "secondHalf": "随机召唤一个动物伙伴。",
+      "text": "在你施放一个法术后，&随机召唤一个动物伙伴。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_861",
+      "dbfId": 116292,
+      "name": "宁静树人",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "双方玩家各获得一个空的法力水晶。",
+      "text": "<b>亡语：</b>&双方玩家各获得一个空的法力水晶。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_890",
+      "dbfId": 114496,
+      "name": "梦魇龙裔",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "使你最右边的手牌法力值消耗减少（2）点。",
+      "text": "<b>亡语：</b>&使你最右边的手牌法力值消耗减少（2）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_942",
+      "dbfId": 115867,
+      "name": "好奇的积云",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "使你的英雄获得<b>圣盾</b>。",
+      "text": "在你的回合结束时，&使你的英雄获得<b>圣盾</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EDR_971",
+      "dbfId": 115938,
+      "name": "小动物看护者",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "为双方英雄各恢复#3点生命值。",
+      "text": "在你的回合结束时，&为双方英雄各恢复#3点生命值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "END_004",
+      "dbfId": 121058,
+      "name": "愤怒残魂",
+      "classes": [
+        "DEATHKNIGHT",
+        "DEMONHUNTER"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在本回合中每有一个随从死亡，本牌的法力值消耗便减少（1）点。<b>战吼：</b>",
+      "secondHalf": "抽两张牌。",
+      "text": "在本回合中每有一个随从死亡，本牌的法力值消耗便减少（1）点。<b>战吼：</b>&抽两张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "END_008",
+      "dbfId": 121106,
+      "name": "永存蟑螂",
+      "classes": [
+        "DRUID",
+        "DEMONHUNTER"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你使用你的英雄技能后，",
+      "secondHalf": "复原2个法力水晶。",
+      "text": "在你使用你的英雄技能后，&复原2个法力水晶。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "END_013",
+      "dbfId": 121153,
+      "name": "戮屠末日巨口",
+      "classes": [
+        "HUNTER",
+        "PALADIN"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张具有<b>黑暗之赐</b>的法力值消耗为（1）的随从牌。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张具有<b>黑暗之赐</b>的法力值消耗为（1）的随从牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "END_015",
+      "dbfId": 121157,
+      "name": "三纪暴龙",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>延系，亡语：</b>",
+      "secondHalf": "随机获取一张<b>亡语</b>随从牌，其法力值消耗减少（2）点。",
+      "text": "<b>延系，亡语：</b>&随机获取一张<b>亡语</b>随从牌，其法力值消耗减少（2）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "END_019",
+      "dbfId": 121166,
+      "name": "末世幸存者",
+      "classes": [
+        "WARLOCK",
+        "WARRIOR"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>如果你的英雄在本回合受到过伤害，",
+      "secondHalf": "获得+3/+3。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>如果你的英雄在本回合受到过伤害，&获得+3/+3。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "END_021",
+      "dbfId": 121171,
+      "name": "次元武器匠",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "使你手牌中所有随从牌和武器牌获得+2攻击力。",
+      "text": "<b>战吼：</b>&使你手牌中所有随从牌和武器牌获得+2攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "END_026",
+      "dbfId": 121189,
+      "name": "虚无残遗",
+      "classes": [
+        "MAGE",
+        "PRIEST"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你对随从施放法术后，",
+      "secondHalf": "抽一张牌。",
+      "text": "在你对随从施放法术后，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EX1_007",
+      "dbfId": 1659,
+      "name": "苦痛侍僧",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 3,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "每当本随从受到伤害，",
+      "secondHalf": "抽一张牌。",
+      "text": "每当本随从受到伤害，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EX1_110",
+      "dbfId": 420,
+      "name": "凯恩·血蹄",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 6,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "召唤一个5/5的贝恩·血蹄。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&召唤一个5/5的贝恩·血蹄。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EX1_131",
+      "dbfId": 201,
+      "name": "迪菲亚头目",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>连击：</b>",
+      "secondHalf": "召唤一个2/1的迪菲亚强盗。",
+      "text": "<b>连击：</b>&召唤一个2/1的迪菲亚强盗。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EX1_310",
+      "dbfId": 631,
+      "name": "末日守卫",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 5,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>冲锋</b>。<b>战吼：</b>",
+      "secondHalf": "随机弃两张牌。",
+      "text": "<b>冲锋</b>。<b>战吼：</b>&随机弃两张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EX1_319",
+      "dbfId": 1090,
+      "name": "烈焰小鬼",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 1,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "对你的英雄造成3点伤害。",
+      "text": "<b>战吼：</b>&对你的英雄造成3点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EX1_323",
+      "dbfId": 777,
+      "name": "加拉克苏斯大王",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 8,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "装备一把3/8的血怒。",
+      "text": "<b>战吼：</b>&装备一把3/8的血怒。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EX1_383",
+      "dbfId": 890,
+      "name": "提里奥·弗丁",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 8,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>圣盾</b>。<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "装备一把5/3的灰烬使者。",
+      "text": "<b>圣盾</b>。<b>嘲讽</b>。<b>亡语：</b>&装备一把5/3的灰烬使者。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "EX1_559",
+      "dbfId": 1080,
+      "name": "大法师安东尼达斯",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 7,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "每当你施放一个法术，",
+      "secondHalf": "将一张“火球术”法术牌置入你的手牌。",
+      "text": "每当你施放一个法术，&将一张“火球术”法术牌置入你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_778",
+      "dbfId": 117294,
+      "name": "毁灭化身",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 9,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "对所有敌方随从造成9点伤害。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&对所有敌方随从造成9点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_901",
+      "dbfId": 115625,
+      "name": "霜灼巢母",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果你的手牌中有具有<b>黑暗之赐</b>的随从牌，",
+      "secondHalf": "召唤两条4/4并具有<b>嘲讽</b>的龙。",
+      "text": "<b>战吼：</b>如果你的手牌中有具有<b>黑暗之赐</b>的随从牌，&召唤两条4/4并具有<b>嘲讽</b>的龙。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_902",
+      "dbfId": 115626,
+      "name": "燃薪咒符",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的下回合开始时，",
+      "secondHalf": "造成$6点伤害，随机分配到所有敌人身上。",
+      "text": "在你的下回合开始时，&造成$6点伤害，随机分配到所有敌人身上。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_904",
+      "dbfId": 115628,
+      "name": "邪火爆焰",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你施放一个邪能法术后，",
+      "secondHalf": "消灭本随从并对所有敌人造成2点伤害。",
+      "text": "在你施放一个邪能法术后，&消灭本随从并对所有敌人造成2点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_913",
+      "dbfId": 115637,
+      "name": "地狱火先锋",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你施放一个火焰法术后，",
+      "secondHalf": "随机获取一张元素牌，其法力值消耗减少（3）点。",
+      "text": "在你施放一个火焰法术后，&随机获取一张元素牌，其法力值消耗减少（3）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_924",
+      "dbfId": 115651,
+      "name": "影焰猎豹",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张具有<b>黑暗之赐</b>的恶魔牌，并获取一张它的复制。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张具有<b>黑暗之赐</b>的恶魔牌，并获取一张它的复制。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_927",
+      "dbfId": 115656,
+      "name": "烬鳞雏龙",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b><b>发现</b>一张法力值消耗为（5）的牌。",
+      "secondHalf": "仅在下回合，获得1个法力水晶。",
+      "text": "<b>战吼：</b><b>发现</b>一张法力值消耗为（5）的牌。&仅在下回合，获得1个法力水晶。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_952",
+      "dbfId": 115749,
+      "name": "灼热掠夺者",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b><b>发现</b>一张邪能法术牌。",
+      "secondHalf": "使你手牌中邪能法术牌的法力值消耗减少（1）点。",
+      "text": "<b>战吼：</b><b>发现</b>一张邪能法术牌。&使你手牌中邪能法术牌的法力值消耗减少（1）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_953",
+      "dbfId": 115751,
+      "name": "熔岩猎犬",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 8,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。在本随从攻击随从并存活下来后，",
+      "secondHalf": "造成等同于本随从攻击力的伤害，随机分配到所有敌人身上。",
+      "text": "<b>突袭</b>。在本随从攻击随从并存活下来后，&造成等同于本随从攻击力的伤害，随机分配到所有敌人身上。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_955",
+      "dbfId": 115754,
+      "name": "烬根毁灭者",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "每当你的英雄在你的回合受到伤害，",
+      "secondHalf": "随机对一个敌方随从造成3点伤害。",
+      "text": "每当你的英雄在你的回合受到伤害，&随机对一个敌方随从造成3点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_956",
+      "dbfId": 115755,
+      "name": "龙龟",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果你的手牌中有具有<b>黑暗之赐</b>的随从牌，",
+      "secondHalf": "使你的英雄获得6点护甲值以及本回合中的+3攻击力。",
+      "text": "<b>战吼：</b>如果你的手牌中有具有<b>黑暗之赐</b>的随从牌，&使你的英雄获得6点护甲值以及本回合中的+3攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_960",
+      "dbfId": 115960,
+      "name": "龙裔护育师",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "复制你手牌中法力值消耗最低的野兽牌。",
+      "text": "<b>战吼：</b>&复制你手牌中法力值消耗最低的野兽牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "FIR_961",
+      "dbfId": 115972,
+      "name": "灰叶树精",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果你的手牌中有法力值消耗大于或等于（5）点的法术牌，",
+      "secondHalf": "获得<b>圣盾</b>和<b>吸血</b>。",
+      "text": "<b>战吼：</b>如果你的手牌中有法力值消耗大于或等于（5）点的法术牌，&获得<b>圣盾</b>和<b>吸血</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "GVG_059",
+      "dbfId": 2027,
+      "name": "齿轮光锤",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 3,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机使一个友方随从获得<b>圣盾</b>和<b>嘲讽</b>。",
+      "text": "<b>战吼：</b>&随机使一个友方随从获得<b>圣盾</b>和<b>嘲讽</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "GVG_114",
+      "dbfId": 2082,
+      "name": "斯尼德的伐木机",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 7,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机召唤一个<b>传说</b>随从。",
+      "text": "<b>亡语：</b>&随机召唤一个<b>传说</b>随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "ICC_210",
+      "dbfId": 42574,
+      "name": "暗影升腾者",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "随机使另一个友方随从获得+1/+1。",
+      "text": "在你的回合结束时，&随机使另一个友方随从获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "ICC_214",
+      "dbfId": 42598,
+      "name": "黑曜石雕像",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 9,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>吸血</b>。<b>亡语：</b>",
+      "secondHalf": "随机消灭一个敌方随从。",
+      "text": "<b>嘲讽</b>。<b>吸血</b>。<b>亡语：</b>&随机消灭一个敌方随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "ICC_407",
+      "dbfId": 42670,
+      "name": "侏儒吸血鬼",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "移除你对手的牌库顶的一张牌。",
+      "text": "<b>战吼：</b>&移除你对手的牌库顶的一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_007",
+      "dbfId": 123995,
+      "name": "下水道小鬼",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "对所有敌人造成2点伤害。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&对所有敌人造成2点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_123",
+      "dbfId": 126354,
+      "name": "越狱构造师",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张法力值消耗大于或等于（5）点的法术牌，该牌被使用时会施放两次。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张法力值消耗大于或等于（5）点的法术牌，该牌被使用时会施放两次。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_328",
+      "dbfId": 126618,
+      "name": "血色斗士",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>如果你的牌库中没有中立卡牌，",
+      "secondHalf": "随机获取一张圣骑士牌，其法力值消耗减少（2）点。",
+      "text": "<b>亡语：</b>如果你的牌库中没有中立卡牌，&随机获取一张圣骑士牌，其法力值消耗减少（2）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_376",
+      "dbfId": 126597,
+      "name": "铁球锁链",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "使你的受伤的随从获得+1/+2。",
+      "text": "<b>亡语：</b>&使你的受伤的随从获得+1/+2。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_379",
+      "dbfId": 126355,
+      "name": "尖塔保安",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>揭示你牌库中的一张法术牌。如果其法力值消耗大于或等于（5）点，",
+      "secondHalf": "造成5点伤害，随机分配到所有敌方随从身上。",
+      "text": "<b>战吼：</b>揭示你牌库中的一张法术牌。如果其法力值消耗大于或等于（5）点，&造成5点伤害，随机分配到所有敌方随从身上。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_380",
+      "dbfId": 125996,
+      "name": "私运的铁铲",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "抽一张你的套牌之外的法术牌。",
+      "text": "<b>亡语：</b>&抽一张你的套牌之外的法术牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_435",
+      "dbfId": 126136,
+      "name": "狂乱的猎犬",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>预备</b>。<b>战吼：</b>",
+      "secondHalf": "迫使所有敌方随从攻击本随从。",
+      "text": "<b>预备</b>。<b>战吼：</b>&迫使所有敌方随从攻击本随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_440",
+      "dbfId": 126252,
+      "name": "累叠食尸鬼",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在本随从受到伤害后，",
+      "secondHalf": "召唤两个1/1的脆弱的食尸鬼。",
+      "text": "在本随从受到伤害后，&召唤两个1/1的脆弱的食尸鬼。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_446",
+      "dbfId": 126365,
+      "name": "鲜血医师萨安娜",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "获得一项消耗<b>残骸</b>的第二英雄技能。",
+      "text": "<b>战吼：</b>&获得一项消耗<b>残骸</b>的第二英雄技能。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_450",
+      "dbfId": 126502,
+      "name": "残骸大炮",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "召唤一个1/1的脆弱的食尸鬼。",
+      "text": "在你的英雄攻击后，&召唤一个1/1的脆弱的食尸鬼。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_457",
+      "dbfId": 127688,
+      "name": "被破解的安保机器人",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>预备</b>。<b>战吼：</b>",
+      "secondHalf": "使你的其他随从获得+1/+1。",
+      "text": "<b>预备</b>。<b>战吼：</b>&使你的其他随从获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_462",
+      "dbfId": 128053,
+      "name": "跑路狂猪",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>抽两张牌。如果两张都是随从牌，",
+      "secondHalf": "获得<b>冲锋</b>。",
+      "text": "<b>战吼：</b>抽两张牌。如果两张都是随从牌，&获得<b>冲锋</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_513",
+      "dbfId": 126135,
+      "name": "笼中颅骨",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "你每有一张手牌，便获得+1生命值。 ",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&你每有一张手牌，便获得+1生命值。 ",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_718",
+      "dbfId": 126210,
+      "name": "黑市拍卖师",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 9,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>预备</b>。每当你施放一个法术，",
+      "secondHalf": "抽一张牌。",
+      "text": "<b>预备</b>。每当你施放一个法术，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_720",
+      "dbfId": 126221,
+      "name": "玉莲帮荷官",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "获取一张幸运币。",
+      "text": "<b>亡语：</b>&获取一张幸运币。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_730",
+      "dbfId": 126660,
+      "name": "星尘之镰",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "获取一张虚空灵魂。",
+      "text": "在你的英雄攻击后，&获取一张虚空灵魂。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_733",
+      "dbfId": 126663,
+      "name": "邪恶的虚鳞纳迦",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "获取一张虚空灵魂。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&获取一张虚空灵魂。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_872",
+      "dbfId": 126225,
+      "name": "蜘蛛骑手",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "抽一张牌。",
+      "text": "在你的英雄攻击后，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_878",
+      "dbfId": 126299,
+      "name": "警卫犬",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机召唤一个法力值消耗为（1）的<b>亡语</b>随从。",
+      "text": "<b>亡语：</b>&随机召唤一个法力值消耗为（1）的<b>亡语</b>随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_883",
+      "dbfId": 126472,
+      "name": "激活的魔像",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在每个回合结束时，",
+      "secondHalf": "获得<b>复生</b>。",
+      "text": "在每个回合结束时，&获得<b>复生</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "JAIL_912",
+      "dbfId": 124079,
+      "name": "预言师",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 7,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>预备</b>。<b>嘲讽</b>。<b>亡语：</b>为你的英雄恢复#6点生命值。",
+      "secondHalf": "随机召唤一个法力值消耗为（6）的随从。",
+      "text": "<b>预备</b>。<b>嘲讽</b>。<b>亡语：</b>为你的英雄恢复#6点生命值。&随机召唤一个法力值消耗为（6）的随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "KAR_061",
+      "dbfId": 39225,
+      "name": "馆长",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 5,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "抽取野兽牌，龙牌和鱼人牌各一张。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&抽取野兽牌，龙牌和鱼人牌各一张。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "KAR_069",
+      "dbfId": 39698,
+      "name": "吹嘘海盗",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 1,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机将一张另一职业的卡牌置入你的手牌。",
+      "text": "<b>战吼：</b>&随机将一张另一职业的卡牌置入你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "LOE_023",
+      "dbfId": 2895,
+      "name": "黑市摊贩",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张法力值消耗为（1）的卡牌。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张法力值消耗为（1）的卡牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "LOE_039",
+      "dbfId": 2911,
+      "name": "A3型机械金刚",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 3,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果你控制着其他机械，",
+      "secondHalf": "<b>发现</b>一张机械牌。",
+      "text": "<b>战吼：</b>如果你控制着其他机械，&<b>发现</b>一张机械牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "LOOT_013",
+      "dbfId": 43121,
+      "name": "粗俗的矮劣魔",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "对你的英雄造成2点伤害。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&对你的英雄造成2点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "LOOT_368",
+      "dbfId": 46056,
+      "name": "虚空领主",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 9,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "召唤三个1/3并具有<b>嘲讽</b>的恶魔。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&召唤三个1/3并具有<b>嘲讽</b>的恶魔。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "LOOT_413",
+      "dbfId": 45930,
+      "name": "硬壳甲虫",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "获得3点护甲值。",
+      "text": "<b>亡语：</b>&获得3点护甲值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "MEND_045",
+      "dbfId": 123482,
+      "name": "播种的绿龙",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "随机获取一张龙牌，其法力值消耗减少（2）点。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&随机获取一张龙牌，其法力值消耗减少（2）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "MEND_301",
+      "dbfId": 123488,
+      "name": "灵语猎手",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "选择并召唤一个动物伙伴。",
+      "text": "<b>战吼：</b>&选择并召唤一个动物伙伴。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "MEND_800",
+      "dbfId": 123620,
+      "name": "莽撞的战场军官",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。<b>亡语：</b>",
+      "secondHalf": "在本局对战中，使你的白银之手新兵获得+1攻击力。",
+      "text": "<b>突袭</b>。<b>亡语：</b>&在本局对战中，使你的白银之手新兵获得+1攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "MEND_801",
+      "dbfId": 123621,
+      "name": "坚定的救援者",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>圣盾</b>。在本随从失去<b>圣盾</b>后，",
+      "secondHalf": "在本局对战中，使你的白银之手新兵获得+1生命值。",
+      "text": "<b>圣盾</b>。在本随从失去<b>圣盾</b>后，&在本局对战中，使你的白银之手新兵获得+1生命值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "MEND_803",
+      "dbfId": 123623,
+      "name": "砺胆重剑",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "在本局对战中，使你的白银之手新兵获得+1/+1。",
+      "text": "<b>战吼：</b>&在本局对战中，使你的白银之手新兵获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "NEW1_020",
+      "dbfId": 1014,
+      "name": "狂野炎术师",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你施放一个法术后，",
+      "secondHalf": "对所有随从造成1点伤害。",
+      "text": "在你施放一个法术后，&对所有随从造成1点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "NEW1_021",
+      "dbfId": 138,
+      "name": "末日预言者",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合开始时，",
+      "secondHalf": "消灭所有随从。",
+      "text": "在你的回合开始时，&消灭所有随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "NX2_028",
+      "dbfId": 86692,
+      "name": "钩拳-3000型",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 3,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "获得4点护甲值并抽一张牌。",
+      "text": "在你的英雄攻击后，&获得4点护甲值并抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "OG_031",
+      "dbfId": 38270,
+      "name": "暮光神锤",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 5,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "召唤一个4/2的元素。",
+      "text": "<b>亡语：</b>&召唤一个4/2的元素。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "OG_330",
+      "dbfId": 39026,
+      "name": "幽暗城商贩",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机获取一张<i>（你对手职业的）</i>卡牌。",
+      "text": "<b>亡语：</b>&随机获取一张<i>（你对手职业的）</i>卡牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "ONY_022",
+      "dbfId": 71248,
+      "name": "武装教士",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张神圣法术牌。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张神圣法术牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "REV_308",
+      "dbfId": 77491,
+      "name": "迷宫向导",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机召唤一个法力值消耗为（2）的随从。",
+      "text": "<b>战吼：</b>&随机召唤一个法力值消耗为（2）的随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "RLK_061",
+      "dbfId": 78353,
+      "name": "战场通灵师",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "将一份<b>残骸</b>复活为1/3并具有<b>嘲讽</b>的复活的步兵。 ",
+      "text": "在你的回合结束时，&将一份<b>残骸</b>复活为1/3并具有<b>嘲讽</b>的复活的步兵。 ",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "RLK_066",
+      "dbfId": 78356,
+      "name": "鲜血魔术师",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>消耗一份<b>残骸</b>，",
+      "secondHalf": "<b>发现</b>一张鲜血符文牌。",
+      "text": "<b>战吼：</b>消耗一份<b>残骸</b>，&<b>发现</b>一张鲜血符文牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "RLK_083",
+      "dbfId": 78649,
+      "name": "死亡寒冰",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你施放一个法术后，",
+      "secondHalf": "随机对两个敌人造成1点伤害。",
+      "text": "在你施放一个法术后，&随机对两个敌人造成1点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "RLK_121",
+      "dbfId": 80089,
+      "name": "死亡侍僧",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 3,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在一个友方亡灵死亡后，",
+      "secondHalf": "抽一张牌。",
+      "text": "在一个友方亡灵死亡后，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "RLK_223",
+      "dbfId": 86731,
+      "name": "萨萨里安",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>复生</b>。<b>战吼，亡语：</b>",
+      "secondHalf": "随机对一个敌人造成2点伤害。",
+      "text": "<b>复生</b>。<b>战吼，亡语：</b>&随机对一个敌人造成2点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "RLK_511",
+      "dbfId": 81972,
+      "name": "寒冬先锋",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "抽一张冰霜法术牌。",
+      "text": "<b>亡语：</b>&抽一张冰霜法术牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "RLK_657",
+      "dbfId": 85052,
+      "name": "地底虫王",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 7,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。<b>战吼，亡语：</b>",
+      "secondHalf": "获得6点护甲值。",
+      "text": "<b>突袭</b>。<b>战吼，亡语：</b>&获得6点护甲值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "RLK_708",
+      "dbfId": 80647,
+      "name": "堕寒男爵",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼，亡语：</b>",
+      "secondHalf": "抽一张牌。",
+      "text": "<b>战吼，亡语：</b>&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "RLK_720",
+      "dbfId": 80819,
+      "name": "侏儒嚼嚼怪",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>吸血</b>。在你的回合结束时，",
+      "secondHalf": "攻击生命值最低的敌人。",
+      "text": "<b>嘲讽</b>。<b>吸血</b>。在你的回合结束时，&攻击生命值最低的敌人。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "RLK_814",
+      "dbfId": 84204,
+      "name": "异教水晶工匠",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 1,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果你的手牌中有暗影法术牌，",
+      "secondHalf": "获得+1/+1。",
+      "text": "<b>战吼：</b>如果你的手牌中有暗影法术牌，&获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "SCH_713",
+      "dbfId": 60043,
+      "name": "异教低阶牧师",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "下个回合你的对手法术的法力值消耗增加（1）点。",
+      "text": "<b>战吼：</b>&下个回合你的对手法术的法力值消耗增加（1）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "SW_047",
+      "dbfId": 64546,
+      "name": "大领主弗塔根",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 6,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>圣盾</b>。在一个友方随从失去<b>圣盾</b>后，",
+      "secondHalf": "使你手牌中的一张随从牌获得+5/+5。",
+      "text": "<b>圣盾</b>。在一个友方随从失去<b>圣盾</b>后，&使你手牌中的一张随从牌获得+5/+5。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "SW_072",
+      "dbfId": 64720,
+      "name": "锈烂蝰蛇",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 3,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>可交易</b>。<b>战吼：</b>",
+      "secondHalf": "摧毁对手的武器。",
+      "text": "<b>可交易</b>。<b>战吼：</b>&摧毁对手的武器。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_013",
+      "dbfId": 119686,
+      "name": "先知者沃",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>扰魔</b>。在你施放一个法术后，",
+      "secondHalf": "<b>发现</b>一张来自过去的自然法术牌。",
+      "text": "<b>扰魔</b>。在你施放一个法术后，&<b>发现</b>一张来自过去的自然法术牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_019",
+      "dbfId": 120011,
+      "name": "时间流具象",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果你控制着光环，",
+      "secondHalf": "对所有敌人造成3点伤害。",
+      "text": "<b>战吼：</b>如果你控制着光环，&对所有敌人造成3点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_021",
+      "dbfId": 120179,
+      "name": "末日准备狂",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>流放：</b>",
+      "secondHalf": "直到你的下个回合，你的英雄<b>免疫</b>。",
+      "text": "<b>流放：</b>&直到你的下个回合，你的英雄<b>免疫</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_035",
+      "dbfId": 120506,
+      "name": "时间机器",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "随机获取一张<b>回溯</b>牌。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&随机获取一张<b>回溯</b>牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_037",
+      "dbfId": 120547,
+      "name": "白鸽学徒",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>抽一张随从牌。",
+      "secondHalf": "使你手牌中的随从牌获得+2生命值。",
+      "text": "<b>战吼：</b>抽一张随从牌。&使你手牌中的随从牌获得+2生命值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_040",
+      "dbfId": 120782,
+      "name": "消散的回忆",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机获取一张来自过去的法力值消耗为（5）的随从牌。",
+      "text": "<b>亡语：</b>&随机获取一张来自过去的法力值消耗为（5）的随从牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_049",
+      "dbfId": 120944,
+      "name": "危险的异变体",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合开始时，",
+      "secondHalf": "随机变形成为一个法力值消耗为（5）的随从。",
+      "text": "在你的回合开始时，&随机变形成为一个法力值消耗为（5）的随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_051",
+      "dbfId": 120949,
+      "name": "永恒龙士兵",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。<b>战吼：</b>",
+      "secondHalf": "本随从的攻击力翻倍。",
+      "text": "<b>突袭</b>。<b>战吼：</b>&本随从的攻击力翻倍。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_052",
+      "dbfId": 120951,
+      "name": "琥珀守卫",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 8,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "随机召唤一个来自过去的随从。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&随机召唤一个来自过去的随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_059",
+      "dbfId": 120966,
+      "name": "悖论活体",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>扰魔</b>。<b>战吼：</b>",
+      "secondHalf": "召唤两个2/1并具有<b>扰魔</b>的悖论活体。",
+      "text": "<b>扰魔</b>。<b>战吼：</b>&召唤两个2/1并具有<b>扰魔</b>的悖论活体。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_062",
+      "dbfId": 120979,
+      "name": "史书守护者",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果你的手牌中有龙牌，",
+      "secondHalf": "获得<b>嘲讽</b>和<b>圣盾</b>。",
+      "text": "<b>战吼：</b>如果你的手牌中有龙牌，&获得<b>嘲讽</b>和<b>圣盾</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_100",
+      "dbfId": 121051,
+      "name": "沙漏侍者",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>圣盾</b>。在你的回合结束时，",
+      "secondHalf": "使你手牌中的所有随从牌获得+1/+1。",
+      "text": "<b>圣盾</b>。在你的回合结束时，&使你手牌中的所有随从牌获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_213",
+      "dbfId": 120437,
+      "name": "始源监督者",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>如果你在本牌在你手中时施放过自然法术，",
+      "secondHalf": "获得+1/+1并抽一张牌。",
+      "text": "<b>战吼：</b>如果你在本牌在你手中时施放过自然法术，&获得+1/+1并抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_428",
+      "dbfId": 120452,
+      "name": "昨日鱼人",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "使你的其他随从获得+1生命值。",
+      "text": "在你的回合结束时，&使你的其他随从获得+1生命值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_444",
+      "dbfId": 120993,
+      "name": "迷时战刃",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机获取一张来自过去的恶魔牌。",
+      "text": "<b>亡语：</b>&随机获取一张来自过去的恶魔牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_601",
+      "dbfId": 120788,
+      "name": "拾箭龙鹰",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "抽牌，直到你拥有三张手牌。",
+      "text": "<b>战吼：</b>&抽牌，直到你拥有三张手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_603",
+      "dbfId": 119702,
+      "name": "计时炸弹",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机消灭一个敌方随从。",
+      "text": "<b>亡语：</b>&随机消灭一个敌方随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_605",
+      "dbfId": 119703,
+      "name": "纪元追猎者",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。<b>扰魔</b>。<b>战吼：</b>",
+      "secondHalf": "召唤一个本随从的复制。",
+      "text": "<b>突袭</b>。<b>扰魔</b>。<b>战吼：</b>&召唤一个本随从的复制。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_613",
+      "dbfId": 120481,
+      "name": "时空冰封勇士",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机获取一张<b>传说</b>随从牌，其法力值消耗减少（1）点。",
+      "text": "<b>亡语：</b>&随机获取一张<b>传说</b>随从牌，其法力值消耗减少（1）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_720",
+      "dbfId": 120847,
+      "name": "青铜龙士兵",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "本随从的生命值翻倍。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&本随从的生命值翻倍。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_871",
+      "dbfId": 119780,
+      "name": "后世之嗣",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "每有一个受伤的随从，便获得+2/+2。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&每有一个受伤的随从，便获得+2/+2。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TIME_872",
+      "dbfId": 119783,
+      "name": "不败冠军",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 8,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。<b>战吼：</b>",
+      "secondHalf": "用随机的法力值消耗为（1）的随从填满你对手的面板。",
+      "text": "<b>突袭</b>。<b>战吼：</b>&用随机的法力值消耗为（1）的随从填满你对手的面板。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_220",
+      "dbfId": 117531,
+      "name": "扫页疾风",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你召唤一个元素后，",
+      "secondHalf": "随机对一个敌人造成3点伤害。",
+      "text": "在你召唤一个元素后，&随机对一个敌人造成3点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_225",
+      "dbfId": 117612,
+      "name": "烬鳍鱼人",
+      "classes": [
+        "SHAMAN"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "召唤一个2/1的炽烈烬火。",
+      "text": "<b>亡语：</b>&召唤一个2/1的炽烈烬火。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_226",
+      "dbfId": 117535,
+      "name": "咒术图书管理员",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>抽一张法术牌。<b>延系：</b>",
+      "secondHalf": "召唤一个本随从的复制。",
+      "text": "<b>亡语：</b>抽一张法术牌。<b>延系：</b>&召唤一个本随从的复制。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_232",
+      "dbfId": 117650,
+      "name": "待哺群雏",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的下个回合开始时，",
+      "secondHalf": "召唤三只2/1的啸天龙宝宝。",
+      "text": "在你的下个回合开始时，&召唤三只2/1的啸天龙宝宝。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_233",
+      "dbfId": 117652,
+      "name": "孵化辅助师",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "使你的其他攻击力小于或等于2的随从获得+1/+1和<b>嘲讽</b>。",
+      "text": "<b>战吼：</b>&使你的其他攻击力小于或等于2的随从获得+1/+1和<b>嘲讽</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_237",
+      "dbfId": 117657,
+      "name": "啸天龙蛋",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "召唤四只2/1的啸天龙宝宝。",
+      "text": "<b>亡语：</b>&召唤四只2/1的啸天龙宝宝。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_249",
+      "dbfId": 118222,
+      "name": "炽烈烬火",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "造成2点伤害，随机分配到所有敌人身上。",
+      "text": "<b>亡语：</b>&造成2点伤害，随机分配到所有敌人身上。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_254",
+      "dbfId": 118257,
+      "name": "讲故事的始祖龟",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "使每个不同类型的各一个友方随从获得+1/+1。",
+      "text": "在你的回合结束时，&使每个不同类型的各一个友方随从获得+1/+1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_256",
+      "dbfId": 118260,
+      "name": "沼地蛇颈龙",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你施放一个法术后，",
+      "secondHalf": "获得<b>圣盾</b>。",
+      "text": "在你施放一个法术后，&获得<b>圣盾</b>。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_257",
+      "dbfId": 118575,
+      "name": "洛，在世传奇",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 9,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "在本局对战中，你的随从牌的法力值消耗为（5）点。",
+      "text": "<b>战吼：</b>&在本局对战中，你的随从牌的法力值消耗为（5）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_427",
+      "dbfId": 117381,
+      "name": "抛石鱼人",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "获取一张法力值消耗为（1）的石头。石头可以造成$3点伤害。",
+      "text": "<b>战吼：</b>&获取一张法力值消耗为（1）的石头。石头可以造成$3点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_429",
+      "dbfId": 117383,
+      "name": "蒸鳍偷蛋贼",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 4,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>延系：</b>",
+      "secondHalf": "召唤两个1/1并具有<b>突袭</b>的鱼人。",
+      "text": "<b>延系：</b>&召唤两个1/1并具有<b>突袭</b>的鱼人。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_443",
+      "dbfId": 117666,
+      "name": "不情愿的饲养员",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>复生</b>。<b>亡语：</b>",
+      "secondHalf": "召唤一只2/2并具有<b>嘲讽</b>的亡灵野兽。",
+      "text": "<b>复生</b>。<b>亡语：</b>&召唤一只2/2并具有<b>嘲讽</b>的亡灵野兽。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_450",
+      "dbfId": 117890,
+      "name": "洞穴专家",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "你的下一张<b>临时</b>牌的法力值消耗减少（2）点。",
+      "text": "<b>战吼：</b>&你的下一张<b>临时</b>牌的法力值消耗减少（2）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_461",
+      "dbfId": 118192,
+      "name": "拾荒清道夫",
+      "classes": [
+        "MAGE"
+      ],
+      "cost": 1,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张法力值消耗等同于你剩余法力水晶数量的卡牌。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张法力值消耗等同于你剩余法力水晶数量的卡牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_469",
+      "dbfId": 118282,
+      "name": "坑道恐怪",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机获取两张<b>临时</b>的法力值消耗为（2）的随从牌。",
+      "text": "<b>亡语：</b>&随机获取两张<b>临时</b>的法力值消耗为（2）的随从牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_478",
+      "dbfId": 119637,
+      "name": "远祖之斧",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "对所有随从造成1点伤害。",
+      "text": "在你的英雄攻击后，&对所有随从造成1点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_479",
+      "dbfId": 119789,
+      "name": "死烂巨口",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>亡语：</b>",
+      "secondHalf": "随机召唤一只邪能野兽。",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>&随机召唤一只邪能野兽。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_480",
+      "dbfId": 119809,
+      "name": "克罗格，环形山之王",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 9,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "将所有敌方随从的攻击力和生命值变为1。",
+      "text": "在你的回合结束时，&将所有敌方随从的攻击力和生命值变为1。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_522",
+      "dbfId": 119532,
+      "name": "潜踪大师奥普",
+      "classes": [
+        "ROGUE"
+      ],
+      "cost": 6,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b><b>潜行</b>。</b><b>战吼，连击，亡语：</b>",
+      "secondHalf": "施放刀扇。",
+      "text": "<b><b>潜行</b>。</b><b>战吼，连击，亡语：</b>&施放刀扇。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_606",
+      "dbfId": 117771,
+      "name": "拉特维亚护甲师",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>对一个敌方随从造成2点伤害。如果该随从死亡，",
+      "secondHalf": "获得5点护甲值。",
+      "text": "<b>战吼：</b>对一个敌方随从造成2点伤害。如果该随从死亡，&获得5点护甲值。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_623",
+      "dbfId": 117918,
+      "name": "石雕工匠",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "使一个受伤的其他友方随从获得+2/+2。",
+      "text": "在你的回合结束时，&使一个受伤的其他友方随从获得+2/+2。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_630",
+      "dbfId": 117869,
+      "name": "格里什异种虫",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。每当本随从受到伤害，",
+      "secondHalf": "获取一张法力值消耗为（1）的格里什毒刺虫。",
+      "text": "<b>突袭</b>。每当本随从受到伤害，&获取一张法力值消耗为（1）的格里什毒刺虫。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_814",
+      "dbfId": 117312,
+      "name": "暮光治愈者",
+      "classes": [
+        "PRIEST"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机获取神圣和暗影法术牌各一张。",
+      "text": "<b>亡语：</b>&随机获取神圣和暗影法术牌各一张。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_822",
+      "dbfId": 117574,
+      "name": "恐龙保育师",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 2,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "随机使你手牌中一张野兽牌的法力值消耗减少（1）点。",
+      "text": "在你的回合结束时，&随机使你手牌中一张野兽牌的法力值消耗减少（1）点。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_833",
+      "dbfId": 117813,
+      "name": "昆虫利爪",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的英雄攻击后，",
+      "secondHalf": "召唤一只2/1并具有<b>突袭</b>的异种虫幼体。",
+      "text": "在你的英雄攻击后，&召唤一只2/1并具有<b>突袭</b>的异种虫幼体。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_840",
+      "dbfId": 119754,
+      "name": "格里什掘洞虫",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 3,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>潜行</b>。在本随从攻击后，",
+      "secondHalf": "对敌方英雄造成2点伤害。",
+      "text": "<b>潜行</b>。在本随从攻击后，&对敌方英雄造成2点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_903",
+      "dbfId": 117687,
+      "name": "异种虫女王",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 5,
+      "standardLegal": true,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。<b>延系：</b>",
+      "secondHalf": "在本回合中，使你的英雄获得+5攻击力。",
+      "text": "<b>突袭</b>。<b>延系：</b>&在本回合中，使你的英雄获得+5攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TLC_EVENT_402",
+      "dbfId": 120658,
+      "name": "末日使者之杖",
+      "classes": [
+        "DEATHKNIGHT"
+      ],
+      "cost": 3,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "消灭所有随从。",
+      "text": "<b>亡语：</b>&消灭所有随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TRL_900",
+      "dbfId": 50659,
+      "name": "哈尔拉兹，山猫之神",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。<b>战吼：</b>",
+      "secondHalf": "用1/1并具有<b>突袭</b>的山猫填满你的手牌。",
+      "text": "<b>突袭</b>。<b>战吼：</b>&用1/1并具有<b>突袭</b>的山猫填满你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TTN_843",
+      "dbfId": 97479,
+      "name": "艾瑞达欺诈者",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 4,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "每当你抽一张牌，",
+      "secondHalf": "召唤一个1/1并具有<b>突袭</b>的恶魔。",
+      "text": "每当你抽一张牌，&召唤一个1/1并具有<b>突袭</b>的恶魔。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TTN_866",
+      "dbfId": 98469,
+      "name": "神秘恐魔",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 7,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>吸血</b>。在你的回合结束时，",
+      "secondHalf": "迫使所有敌方随从攻击本随从。",
+      "text": "<b>吸血</b>。在你的回合结束时，&迫使所有敌方随从攻击本随从。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "TTN_907",
+      "dbfId": 100984,
+      "name": "星界翔龙",
+      "classes": [
+        "PALADIN"
+      ],
+      "cost": 4,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，如果本随从未攻击，",
+      "secondHalf": "抽两张牌。",
+      "text": "在你的回合结束时，如果本随从未攻击，&抽两张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "ULD_133",
+      "dbfId": 53545,
+      "name": "水晶商人",
+      "classes": [
+        "DRUID"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，如果你有未使用的法力水晶，",
+      "secondHalf": "抽一张牌。",
+      "text": "在你的回合结束时，如果你有未使用的法力水晶，&抽一张牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "UNG_848",
+      "dbfId": 41929,
+      "name": "始生幼龙",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 8,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "对所有其他随从造成2点伤害。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&对所有其他随从造成2点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "UNG_912",
+      "dbfId": 41353,
+      "name": "宝石鹦鹉",
+      "classes": [
+        "HUNTER"
+      ],
+      "cost": 1,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "随机将一张野兽牌置入你的手牌。",
+      "text": "<b>战吼：</b>&随机将一张野兽牌置入你的手牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "WC_701",
+      "dbfId": 63407,
+      "name": "邪能响尾蛇",
+      "classes": [
+        "DEMONHUNTER"
+      ],
+      "cost": 3,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>突袭</b>。<b>亡语：</b>",
+      "secondHalf": "对所有敌方随从造成1点伤害。",
+      "text": "<b>突袭</b>。<b>亡语：</b>&对所有敌方随从造成1点伤害。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "WON_096",
+      "dbfId": 102639,
+      "name": "黑市摊贩",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 2,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>战吼：</b>",
+      "secondHalf": "<b>发现</b>一张法力值消耗为（1）的卡牌。",
+      "text": "<b>战吼：</b>&<b>发现</b>一张法力值消耗为（1）的卡牌。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "WW_329",
+      "dbfId": 100062,
+      "name": "机甲爆王",
+      "classes": [
+        "WARRIOR"
+      ],
+      "cost": 4,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>嘲讽</b>。<b>战吼：</b>",
+      "secondHalf": "使你手牌中的<b>嘲讽</b>随从牌获得+2/+2。",
+      "text": "<b>嘲讽</b>。<b>战吼：</b>&使你手牌中的<b>嘲讽</b>随从牌获得+2/+2。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "YOD_026",
+      "dbfId": 56112,
+      "name": "邪魔仆从",
+      "classes": [
+        "WARLOCK"
+      ],
+      "cost": 1,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "<b>亡语：</b>",
+      "secondHalf": "随机使一个友方随从获得本随从的攻击力。",
+      "text": "<b>亡语：</b>&随机使一个友方随从获得本随从的攻击力。",
+      "status": "data_only_not_executable"
+    },
+    {
+      "id": "YOP_034",
+      "dbfId": 61972,
+      "name": "窜逃的黑翼龙",
+      "classes": [
+        "NEUTRAL"
+      ],
+      "cost": 10,
+      "standardLegal": false,
+      "copyOfDbfId": null,
+      "variantKey": null,
+      "firstHalf": "在你的回合结束时，",
+      "secondHalf": "随机对一个敌方随从造成10点伤害。",
+      "text": "在你的回合结束时，&随机对一个敌方随从造成10点伤害。",
+      "status": "data_only_not_executable"
+    }
+  ],
+  "recordCount": 321,
+  "splitCount": 321
+}

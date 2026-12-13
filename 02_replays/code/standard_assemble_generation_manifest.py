@@ -1,0 +1,49 @@
+"""Standard-only generated candidates; incomplete candidate pools are explicit."""
+HALVES={
+ 'BE_150':('battle',''),'BE_264':('outcast_death',''),
+ 'CATA_474':('end',''),'CATA_484':('battle',''),'CATA_556':('battle',''),
+ 'CATA_723':('death',''),'CORE_DRG_024':('battle',''),
+ 'CORE_LOE_039':('battle_other_mech',''),'CORE_RLK_066':('battle_spend_corpse',''),
+ 'DINO_431':('death','taunt'),'EDR_462':('end','elusive'),'EDR_530':('end',''),
+ 'FIR_913':('fire_after',''),'FIR_952':('battle_discover_fel',''),
+ 'JAIL_878':('death',''),'JAIL_912':('death_heal','prepare taunt'),
+ 'MEND_045':('death','taunt'),'TIME_613':('death',''),'TIME_872':('battle','rush'),
+ 'TLC_461':('battle',''),'TLC_814':('death',''),
+ 'DINO_434':('battle_one_minion_death',''),'BE_749':('death_two_one_minions',''),
+ 'TLC_450':('battle',''),'TLC_469':('death',''),
+ 'BE_734':('battle',''),'CORE_KAR_069':('battle',''),'CORE_CFM_781':('self_attack_on','stealth'),
+ 'FIR_927':('battle_discover_five',''),
+ 'CORE_GVG_114':('death',''),'END_015':('kindred_death',''),
+ 'JAIL_328':('death_no_neutral',''),'TIME_049':('start',''),
+ 'EDR_841':('battle_death',''),'TLC_479':('death','taunt'),
+ 'BE_256':('battle_death',''),'TLC_522':('battle_combo_death','stealth'),
+}
+NEW_CARDS=set(HALVES)
+LIMITED=set(HALVES)
+LIMITED.remove('TLC_450')
+LIMITED.remove('BE_734')
+LIMITED.difference_update({'EDR_841','TLC_479','TLC_522'})
+TOKENS={'EX1_129'}
+# (pool, class filter, cost); also powers the user-visible missing-candidate report.
+POOL_SPECS={
+ 'BE_256':[('cost_spell',None,3)],
+ 'BE_150':[('spell','MAGE',None)],'BE_264':[('outcast',None,None)],
+ 'CATA_474':[('holy',None,None)],'CATA_484':[('cost_spell',None,1)],
+ 'CATA_556':[('cheap_dragon',None,None)],'CATA_723':[('cost_minion',None,4)],
+ 'CORE_DRG_024':[('pirate',None,None)],'CORE_LOE_039':[('mechanical','HUNTER',None)],
+ 'CORE_RLK_066':[('blood','DEATHKNIGHT',None)],'DINO_431':[('big_taunt',None,None)],
+ 'EDR_462':[('dragon',None,None)],'EDR_530':[('nature',None,None)],
+ 'FIR_913':[('elemental',None,None)],'FIR_952':[('fel','DEMONHUNTER',None)],
+ 'JAIL_878':[('one_deathrattle',None,None)],'JAIL_912':[('cost_minion',None,6)],
+ 'MEND_045':[('dragon',None,None)],'TIME_613':[('legendary',None,None)],
+ 'TIME_872':[('cost_minion',None,1)],
+ 'TLC_461':[('cost_card','ROGUE',i) for i in range(11)],
+ 'TLC_814':[('holy',None,None),('shadow',None,None)],
+ 'DINO_434':[('cost_minion',None,1),('cost_spell',None,1)],
+ 'BE_749':[('cost_minion',None,1)],
+ 'TLC_469':[('cost_minion',None,2)],
+ 'CORE_KAR_069':[('other_class','ROGUE',None)],'CORE_CFM_781':[('other_class','ROGUE',None)],
+ 'FIR_927':[('cost_card','SHAMAN',5)],
+ 'CORE_GVG_114':[('legendary',None,None)],'END_015':[('deathrattle',None,None)],
+ 'JAIL_328':[('paladin',None,None)],'TIME_049':[('cost_minion',None,5)],
+}

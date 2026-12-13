@@ -1,0 +1,371 @@
+{
+  "m28": {
+    "n": 35,
+    "base_hit": 20,
+    "hit": 23,
+    "base_nll": 1.41579,
+    "nll": 1.35384,
+    "changed": 3,
+    "gained": 3,
+    "lost": 0
+  },
+  "internal": {
+    "n": 1155,
+    "base_hit": 566,
+    "hit": 575,
+    "base_nll": 1.47994,
+    "nll": 1.43283,
+    "changed": 81,
+    "gained": 27,
+    "lost": 18,
+    "games": 62,
+    "more_correct": 15,
+    "fewer_correct": 10
+  },
+  "internal.mulligan": {
+    "n": 62,
+    "base_hit": 31,
+    "hit": 31,
+    "base_nll": 1.50405,
+    "nll": 1.4695,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0
+  },
+  "internal.hero_power": {
+    "n": 58,
+    "base_hit": 16,
+    "hit": 22,
+    "base_nll": 2.498,
+    "nll": 2.22835,
+    "changed": 8,
+    "gained": 6,
+    "lost": 0
+  },
+  "internal.play": {
+    "n": 693,
+    "base_hit": 320,
+    "hit": 317,
+    "base_nll": 1.58478,
+    "nll": 1.57201,
+    "changed": 55,
+    "gained": 12,
+    "lost": 15
+  },
+  "internal.activate": {
+    "n": 56,
+    "base_hit": 32,
+    "hit": 35,
+    "base_nll": 1.42981,
+    "nll": 1.12894,
+    "changed": 5,
+    "gained": 3,
+    "lost": 0
+  },
+  "internal.end_turn": {
+    "n": 181,
+    "base_hit": 116,
+    "hit": 116,
+    "base_nll": 0.77601,
+    "nll": 0.78431,
+    "changed": 8,
+    "gained": 3,
+    "lost": 3
+  },
+  "internal.attack": {
+    "n": 95,
+    "base_hit": 47,
+    "hit": 49,
+    "base_nll": 1.49066,
+    "nll": 1.36306,
+    "changed": 4,
+    "gained": 2,
+    "lost": 0
+  },
+  "m03": {
+    "n": 594,
+    "base_hit": 298,
+    "hit": 299,
+    "base_nll": 1.4546,
+    "nll": 1.41424,
+    "changed": 50,
+    "gained": 14,
+    "lost": 13
+  },
+  "m26": {
+    "n": 65,
+    "base_hit": 33,
+    "hit": 36,
+    "base_nll": 1.23599,
+    "nll": 1.24038,
+    "changed": 3,
+    "gained": 3,
+    "lost": 0
+  },
+  "internal.choose": {
+    "n": 10,
+    "base_hit": 4,
+    "hit": 5,
+    "base_nll": 1.08008,
+    "nll": 1.0486,
+    "changed": 1,
+    "gained": 1,
+    "lost": 0
+  },
+  "m24": {
+    "n": 87,
+    "base_hit": 26,
+    "hit": 27,
+    "base_nll": 1.86896,
+    "nll": 1.76979,
+    "changed": 2,
+    "gained": 1,
+    "lost": 0
+  },
+  "m01": {
+    "n": 53,
+    "base_hit": 34,
+    "hit": 34,
+    "base_nll": 0.9224,
+    "nll": 0.92692,
+    "changed": 1,
+    "gained": 0,
+    "lost": 0
+  },
+  "m22": {
+    "n": 113,
+    "base_hit": 41,
+    "hit": 45,
+    "base_nll": 1.98474,
+    "nll": 1.83922,
+    "changed": 13,
+    "gained": 5,
+    "lost": 1
+  },
+  "m08": {
+    "n": 4,
+    "base_hit": 4,
+    "hit": 4,
+    "base_nll": 0.28995,
+    "nll": 0.32662,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0
+  },
+  "m15": {
+    "n": 52,
+    "base_hit": 30,
+    "hit": 30,
+    "base_nll": 1.35378,
+    "nll": 1.35673,
+    "changed": 1,
+    "gained": 0,
+    "lost": 0
+  },
+  "m16": {
+    "n": 152,
+    "base_hit": 80,
+    "hit": 77,
+    "base_nll": 1.36899,
+    "nll": 1.34248,
+    "changed": 8,
+    "gained": 1,
+    "lost": 4
+  },
+  "m05": {
+    "n": 334,
+    "base_hit": 151,
+    "hit": 150,
+    "base_nll": 1.65538,
+    "nll": 1.63024,
+    "changed": 27,
+    "gained": 7,
+    "lost": 8
+  },
+  "recent_clean": {
+    "n": 507,
+    "base_hit": 233,
+    "hit": 234,
+    "base_nll": 1.68764,
+    "nll": 1.64915,
+    "changed": 42,
+    "gained": 10,
+    "lost": 9,
+    "games": 24,
+    "more_correct": 6,
+    "fewer_correct": 6
+  },
+  "recent_clean.mulligan": {
+    "n": 24,
+    "base_hit": 12,
+    "hit": 12,
+    "base_nll": 2.11048,
+    "nll": 2.00814,
+    "changed": 2,
+    "gained": 0,
+    "lost": 0
+  },
+  "recent_clean.activate": {
+    "n": 28,
+    "base_hit": 14,
+    "hit": 17,
+    "base_nll": 1.53616,
+    "nll": 1.43689,
+    "changed": 3,
+    "gained": 3,
+    "lost": 0
+  },
+  "recent_clean.choose": {
+    "n": 27,
+    "base_hit": 9,
+    "hit": 9,
+    "base_nll": 1.11315,
+    "nll": 1.08198,
+    "changed": 4,
+    "gained": 2,
+    "lost": 2
+  },
+  "recent_clean.end_turn": {
+    "n": 64,
+    "base_hit": 44,
+    "hit": 44,
+    "base_nll": 0.72731,
+    "nll": 0.70055,
+    "changed": 4,
+    "gained": 2,
+    "lost": 2
+  },
+  "recent_clean.play": {
+    "n": 319,
+    "base_hit": 133,
+    "hit": 130,
+    "base_nll": 1.88255,
+    "nll": 1.86196,
+    "changed": 27,
+    "gained": 2,
+    "lost": 5
+  },
+  "recent_clean.hero_power": {
+    "n": 13,
+    "base_hit": 0,
+    "hit": 1,
+    "base_nll": 3.32492,
+    "nll": 3.19545,
+    "changed": 2,
+    "gained": 1,
+    "lost": 0
+  },
+  "recent_clean.attack": {
+    "n": 32,
+    "base_hit": 21,
+    "hit": 21,
+    "base_nll": 1.30028,
+    "nll": 1.19174,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0
+  },
+  "m06": {
+    "n": 148,
+    "base_hit": 67,
+    "hit": 69,
+    "base_nll": 1.76865,
+    "nll": 1.71359,
+    "changed": 14,
+    "gained": 3,
+    "lost": 1
+  },
+  "m07": {
+    "n": 174,
+    "base_hit": 82,
+    "hit": 83,
+    "base_nll": 1.55144,
+    "nll": 1.51521,
+    "changed": 13,
+    "gained": 3,
+    "lost": 2
+  },
+  "recorder_overlap": {
+    "n": 174,
+    "base_hit": 82,
+    "hit": 83,
+    "base_nll": 1.55144,
+    "nll": 1.51521,
+    "changed": 13,
+    "gained": 3,
+    "lost": 2,
+    "games": 6,
+    "more_correct": 1,
+    "fewer_correct": 1
+  },
+  "recorder_overlap.mulligan": {
+    "n": 6,
+    "base_hit": 3,
+    "hit": 3,
+    "base_nll": 3.49938,
+    "nll": 3.13172,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0
+  },
+  "recorder_overlap.play": {
+    "n": 119,
+    "base_hit": 53,
+    "hit": 55,
+    "base_nll": 1.53266,
+    "nll": 1.49607,
+    "changed": 10,
+    "gained": 3,
+    "lost": 1
+  },
+  "recorder_overlap.choose": {
+    "n": 9,
+    "base_hit": 3,
+    "hit": 3,
+    "base_nll": 1.56588,
+    "nll": 1.49491,
+    "changed": 1,
+    "gained": 0,
+    "lost": 0
+  },
+  "recorder_overlap.end_turn": {
+    "n": 11,
+    "base_hit": 7,
+    "hit": 6,
+    "base_nll": 0.9289,
+    "nll": 1.06255,
+    "changed": 1,
+    "gained": 0,
+    "lost": 1
+  },
+  "recorder_overlap.hero_power": {
+    "n": 13,
+    "base_hit": 5,
+    "hit": 5,
+    "base_nll": 1.72327,
+    "nll": 1.90002,
+    "changed": 1,
+    "gained": 0,
+    "lost": 0
+  },
+  "recorder_overlap.attack": {
+    "n": 16,
+    "base_hit": 11,
+    "hit": 11,
+    "base_nll": 1.24094,
+    "nll": 1.06137,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0
+  },
+  "m04": {
+    "n": 25,
+    "base_hit": 15,
+    "hit": 15,
+    "base_nll": 1.63904,
+    "nll": 1.5202,
+    "changed": 1,
+    "gained": 0,
+    "lost": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "train_games": 452,
+  "decisions": 9475,
+  "phases": {
+    "mulligan": 451,
+    "action": 8864,
+    "choice": 160
+  },
+  "filters": {
+    "forced_action": 1467,
+    "rejected_turn_rows": 66
+  },
+  "splits": {
+    "fresh": 30,
+    "train": 440,
+    "valid": 62,
+    "personal": 13
+  },
+  "lists": 32,
+  "exact": 22,
+  "transfer": 10,
+  "personal": 3
+}

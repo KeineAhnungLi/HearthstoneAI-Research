@@ -1,0 +1,253 @@
+{
+  "scores": {
+    "initial": {
+      "comparison": "direct",
+      "n_seeds": 32,
+      "n_games": 64,
+      "n_seat_pairs": 64,
+      "learned_rate": 0.53125,
+      "manual_rate": 0.46875,
+      "delta": 0.03125,
+      "delta_definition": "learned - 0.5",
+      "learned_ci95": [
+        0.5,
+        0.578125
+      ],
+      "manual_ci95": [
+        0.421875,
+        0.5
+      ],
+      "delta_ci95": [
+        0.0,
+        0.078125
+      ],
+      "learned_wdl": {
+        "wins": 34,
+        "draws": 0,
+        "losses": 30
+      },
+      "manual_wdl": {
+        "wins": 30,
+        "draws": 0,
+        "losses": 34
+      },
+      "seed_wdl": {
+        "wins": 2,
+        "draws": 30,
+        "losses": 0
+      },
+      "p_two_sided": 0.5,
+      "test": "exact whole-seed sign flip",
+      "ci": "whole-seed percentile bootstrap",
+      "bootstrap_seed": 12128731,
+      "bootstrap_replicates": 20000,
+      "notes": []
+    },
+    "replication": {
+      "comparison": "direct",
+      "n_seeds": 48,
+      "n_games": 96,
+      "n_seat_pairs": 96,
+      "learned_rate": 0.5,
+      "manual_rate": 0.5,
+      "delta": 0.0,
+      "delta_definition": "learned - 0.5",
+      "learned_ci95": [
+        0.46875,
+        0.53125
+      ],
+      "manual_ci95": [
+        0.46875,
+        0.53125
+      ],
+      "delta_ci95": [
+        -0.03125,
+        0.03125
+      ],
+      "learned_wdl": {
+        "wins": 48,
+        "draws": 0,
+        "losses": 48
+      },
+      "manual_wdl": {
+        "wins": 48,
+        "draws": 0,
+        "losses": 48
+      },
+      "seed_wdl": {
+        "wins": 1,
+        "draws": 46,
+        "losses": 1
+      },
+      "p_two_sided": 1.0,
+      "test": "exact whole-seed sign flip",
+      "ci": "whole-seed percentile bootstrap",
+      "bootstrap_seed": 12128731,
+      "bootstrap_replicates": 20000,
+      "notes": []
+    },
+    "combined": {
+      "comparison": "direct",
+      "n_seeds": 80,
+      "n_games": 160,
+      "n_seat_pairs": 160,
+      "learned_rate": 0.5125,
+      "manual_rate": 0.4875,
+      "delta": 0.0125,
+      "delta_definition": "learned - 0.5",
+      "learned_ci95": [
+        0.4875,
+        0.5375
+      ],
+      "manual_ci95": [
+        0.4625,
+        0.5125
+      ],
+      "delta_ci95": [
+        -0.012500000000000011,
+        0.03749999999999998
+      ],
+      "learned_wdl": {
+        "wins": 82,
+        "draws": 0,
+        "losses": 78
+      },
+      "manual_wdl": {
+        "wins": 78,
+        "draws": 0,
+        "losses": 82
+      },
+      "seed_wdl": {
+        "wins": 3,
+        "draws": 76,
+        "losses": 1
+      },
+      "p_two_sided": 0.625,
+      "test": "exact whole-seed sign flip",
+      "ci": "whole-seed percentile bootstrap",
+      "bootstrap_seed": 12128731,
+      "bootstrap_replicates": 20000,
+      "notes": []
+    },
+    "blood": {
+      "comparison": "common_opponent",
+      "n_seeds": 10,
+      "n_games": 40,
+      "n_seat_pairs": 20,
+      "learned_rate": 0.65,
+      "manual_rate": 0.65,
+      "delta": 0.0,
+      "delta_definition": "learned - manual",
+      "learned_ci95": [
+        0.45,
+        0.85
+      ],
+      "manual_ci95": [
+        0.45,
+        0.85
+      ],
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "learned_wdl": {
+        "wins": 13,
+        "draws": 0,
+        "losses": 7
+      },
+      "manual_wdl": {
+        "wins": 13,
+        "draws": 0,
+        "losses": 7
+      },
+      "seed_wdl": {
+        "wins": 0,
+        "draws": 10,
+        "losses": 0
+      },
+      "p_two_sided": 1.0,
+      "test": "exact whole-seed sign flip",
+      "ci": "whole-seed percentile bootstrap",
+      "bootstrap_seed": 12128731,
+      "bootstrap_replicates": 20000,
+      "notes": [
+        "No observed between-seed variation. A point interval does not imply certainty."
+      ]
+    }
+  },
+  "turns": {
+    "two_or_more": 628,
+    "scored": 504,
+    "new_leader": 132,
+    "gate_accepted": 75,
+    "followed_labels": 49,
+    "no_extra_moves": 34
+  },
+  "divergence": {
+    "initial": {
+      "status": {
+        "done": 10,
+        "identical": 19,
+        "unmatched": 3
+      },
+      "same_seat_winner": 30,
+      "rejected_on_divergence": 4,
+      "new_better": 1,
+      "new_worse": 1,
+      "equal": 8,
+      "points": {
+        "learned": 18.0,
+        "manual": 19.0
+      }
+    },
+    "replication": {
+      "status": {
+        "identical": 27,
+        "unmatched": 6,
+        "done": 15
+      },
+      "same_seat_winner": 46,
+      "rejected_on_divergence": 5,
+      "new_better": 2,
+      "new_worse": 2,
+      "equal": 11,
+      "points": {
+        "learned": 21.0,
+        "manual": 24.0
+      }
+    },
+    "blood": {
+      "status": {
+        "identical": 11,
+        "done": 8,
+        "unmatched": 1
+      },
+      "same_seat_winner": 20,
+      "rejected_on_divergence": 0,
+      "new_better": 1,
+      "new_worse": 0,
+      "equal": 7,
+      "points": {
+        "learned": 25.0,
+        "manual": 22.0
+      }
+    },
+    "all": {
+      "status": {
+        "done": 33,
+        "identical": 57,
+        "unmatched": 10
+      },
+      "same_seat_winner": 96,
+      "rejected_on_divergence": 9,
+      "new_better": 4,
+      "new_worse": 3,
+      "equal": 26,
+      "points": {
+        "learned": 64.0,
+        "manual": 65.0
+      }
+    }
+  },
+  "workers_seconds": 2406.207
+}

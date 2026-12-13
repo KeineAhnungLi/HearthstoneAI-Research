@@ -1,0 +1,97 @@
+{
+  "demonhunter": {
+    "decisions": {
+      "train": 1201,
+      "validation": 131,
+      "test": 167
+    },
+    "independent_matches": {
+      "train": 92,
+      "validation": 10,
+      "test": 10
+    },
+    "labels": {
+      "train": {
+        "tactical:state_mismatch": 238,
+        "tactical:lethal:blocked": 239,
+        "tactical:guard:unknown:restore_incomplete": 13,
+        "rejected_turns": 2,
+        "mulligan": 92,
+        "engine_action": 881,
+        "missing_verified_label": 469,
+        "native_other_choice": 145,
+        "native_discover": 85,
+        "tactical:lethal:unresolved": 254,
+        "tactical:lethal:no_lethal_in_scope": 58,
+        "tactical:guard:ended:no_lethal_in_scope": 18,
+        "tactical:guard:ended:unresolved": 7,
+        "tactical:lethal:model_certain_lethal": 1,
+        "excluded_tactical": 1,
+        "tactical:guard:ended:model_certain_lethal": 1
+      },
+      "validation": {
+        "rejected_turns": 0,
+        "mulligan": 10,
+        "engine_action": 110,
+        "missing_verified_label": 32,
+        "native_discover": 6,
+        "native_other_choice": 5
+      },
+      "test": {
+        "rejected_turns": 0,
+        "mulligan": 10,
+        "engine_action": 144,
+        "missing_verified_label": 59,
+        "native_discover": 11,
+        "native_other_choice": 3
+      }
+    }
+  },
+  "blood_dk": {
+    "decisions": {
+      "train": 4000,
+      "validation": 721,
+      "test": 550
+    },
+    "independent_matches": {
+      "train": 171,
+      "validation": 23,
+      "test": 19
+    },
+    "labels": {
+      "train": {
+        "tactical:lethal:no_lethal_in_scope": 119,
+        "tactical:lethal:unresolved": 360,
+        "rejected_turns": 2,
+        "mulligan": 171,
+        "engine_action": 3290,
+        "missing_verified_label": 1161,
+        "native_discover": 247,
+        "tactical:guard:ended:no_lethal_in_scope": 19,
+        "tactical:lethal:blocked": 681,
+        "tactical:guard:unknown:restore_incomplete": 112,
+        "tactical:guard:ended:unresolved": 24,
+        "tactical:state_mismatch": 673,
+        "native_other_choice": 298,
+        "tactical:guard:unknown:unobserved_random": 1,
+        "excluded_tactical": 1
+      },
+      "validation": {
+        "rejected_turns": 0,
+        "mulligan": 22,
+        "missing_verified_label": 138,
+        "engine_action": 639,
+        "native_other_choice": 30,
+        "native_discover": 32
+      },
+      "test": {
+        "rejected_turns": 0,
+        "mulligan": 19,
+        "engine_action": 501,
+        "missing_verified_label": 115,
+        "native_discover": 28,
+        "native_other_choice": 3
+      }
+    }
+  }
+}

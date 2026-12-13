@@ -1,0 +1,21 @@
+{
+  "id": "m29",
+  "trainable": 165649,
+  "support_games": 439,
+  "exact": 1,
+  "exact_mass": 0.057692307692307696,
+  "game_ess": 145.81751221593197,
+  "support_rows": 9192,
+  "mulligan": 438,
+  "steps": 126,
+  "resampled_steps": 54,
+  "draws": 12648,
+  "l2_change": 0.4138126923811882,
+  "head_sha256": "7fcbbafe0d8fb4fb60ceba890cd0fd85831ad0880b8c51c1a698bce00ee27457",
+  "head_digest": "01ff2a5a5377f84d0c10c152843ba8ae461974d0fc2632f8af28f03bdc75533d",
+  "checkpoint_sha256": "ad9b895c1cf61e13bd58b58b7a5b32339f8413442ebca700281e6b9dc13c0c99",
+  "source_sha256": "449b7d4c0f6e40a99432743ad749dae514da274a029cc354fba02f5764aef189",
+  "recorders": 1,
+  "transfer_only": false,
+  "personal": false
+}

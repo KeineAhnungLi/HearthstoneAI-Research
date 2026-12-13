@@ -1,0 +1,128 @@
+{
+  "train": {
+    "manual": {
+      "n": 167,
+      "informative": 62,
+      "hits": 46,
+      "changed": 0,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.6107784431137725,
+      "regret": 0.02844311377245509,
+      "mse": 0.06137283354902357
+    },
+    "old": {
+      "n": 167,
+      "informative": 62,
+      "hits": 46,
+      "changed": 15,
+      "changed_nonzero": 2,
+      "chosen_rate": 0.6092814371257484,
+      "regret": 0.029940119760479042,
+      "mse": 0.060063793202643934
+    },
+    "refit": {
+      "n": 167,
+      "informative": 62,
+      "hits": 46,
+      "changed": 2,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.6107784431137725,
+      "regret": 0.02844311377245509,
+      "mse": 0.06051328710981158
+    },
+    "new": {
+      "n": 167,
+      "informative": 62,
+      "hits": 47,
+      "changed": 5,
+      "changed_nonzero": 1,
+      "chosen_rate": 0.6122754491017964,
+      "regret": 0.02694610778443114,
+      "mse": 0.05957631464647106
+    }
+  },
+  "validation": {
+    "manual": {
+      "n": 14,
+      "informative": 6,
+      "hits": 4,
+      "changed": 0,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.3392857142857143,
+      "regret": 0.05357142857142857,
+      "mse": 0.12057930492804911
+    },
+    "old": {
+      "n": 14,
+      "informative": 6,
+      "hits": 4,
+      "changed": 1,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.3392857142857143,
+      "regret": 0.05357142857142857,
+      "mse": 0.11889583817135763
+    },
+    "refit": {
+      "n": 14,
+      "informative": 6,
+      "hits": 4,
+      "changed": 0,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.3392857142857143,
+      "regret": 0.05357142857142857,
+      "mse": 0.1197079389262274
+    },
+    "new": {
+      "n": 14,
+      "informative": 6,
+      "hits": 4,
+      "changed": 0,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.3392857142857143,
+      "regret": 0.05357142857142857,
+      "mse": 0.12043980102861111
+    }
+  },
+  "test": {
+    "manual": {
+      "n": 16,
+      "informative": 7,
+      "hits": 7,
+      "changed": 0,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.734375,
+      "regret": 0.0,
+      "mse": 0.13640449629510937
+    },
+    "old": {
+      "n": 16,
+      "informative": 7,
+      "hits": 7,
+      "changed": 2,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.734375,
+      "regret": 0.0,
+      "mse": 0.1416504701482081
+    },
+    "refit": {
+      "n": 16,
+      "informative": 7,
+      "hits": 7,
+      "changed": 0,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.734375,
+      "regret": 0.0,
+      "mse": 0.13812796517396808
+    },
+    "new": {
+      "n": 16,
+      "informative": 7,
+      "hits": 7,
+      "changed": 1,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.734375,
+      "regret": 0.0,
+      "mse": 0.1382267829709178
+    }
+  }
+}

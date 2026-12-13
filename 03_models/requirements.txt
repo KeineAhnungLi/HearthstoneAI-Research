@@ -1,0 +1,3 @@
+numpy>=1.26
+torch>=2.2
+hearthstone>=9.20.1

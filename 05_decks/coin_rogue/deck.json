@@ -1,0 +1,201 @@
+{
+  "name": "硬币贼",
+  "archetype": "coin_rogue",
+  "model_id": "old-rogue-2f9517083c8e",
+  "hero": "rogue",
+  "format": "standard",
+  "evaluation_snapshot": "37.2.2-standard-260263-candidate1",
+  "deck_hash": "3a6edbf92530feffdd5b745178bb55924bab099314ce46f7b178aba1af14e14e",
+  "card_count": 30,
+  "card_ids": [
+    "BE_009",
+    "CATA_200",
+    "CATA_200",
+    "CATA_203",
+    "CATA_203",
+    "CATA_785",
+    "CATA_785",
+    "CATA_EVENT_402",
+    "CORE_CS2_072",
+    "CORE_CS2_072",
+    "CORE_EX1_129",
+    "CORE_EX1_129",
+    "CORE_EX1_145",
+    "CORE_EX1_145",
+    "CORE_RLK_567",
+    "JAIL_503",
+    "JAIL_503",
+    "JAIL_504",
+    "JAIL_720",
+    "JAIL_720",
+    "TIME_003",
+    "TIME_003",
+    "TIME_039",
+    "TIME_039",
+    "TIME_713",
+    "TIME_875",
+    "TIME_875t",
+    "TIME_875t1",
+    "TLC_515",
+    "TLC_515"
+  ],
+  "cards": [
+    {
+      "id": "BE_009",
+      "count": 1,
+      "dbf_id": 132547,
+      "name": "古神主谋尤格-萨隆",
+      "cost": 9,
+      "collectible": true
+    },
+    {
+      "id": "CATA_200",
+      "count": 2,
+      "dbf_id": 123060,
+      "name": "古神的眼线",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "CATA_203",
+      "count": 2,
+      "dbf_id": 123077,
+      "name": "迦罗娜的奋战",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "CATA_785",
+      "count": 2,
+      "dbf_id": 123605,
+      "name": "暮光祭礼",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "CATA_EVENT_402",
+      "count": 1,
+      "dbf_id": 126097,
+      "name": "致命贿赂",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "CORE_CS2_072",
+      "count": 2,
+      "dbf_id": 69521,
+      "name": "背刺",
+      "cost": 0,
+      "collectible": true
+    },
+    {
+      "id": "CORE_EX1_129",
+      "count": 2,
+      "dbf_id": 102745,
+      "name": "刀扇",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "CORE_EX1_145",
+      "count": 2,
+      "dbf_id": 69623,
+      "name": "伺机待发",
+      "cost": 0,
+      "collectible": true
+    },
+    {
+      "id": "CORE_RLK_567",
+      "count": 1,
+      "dbf_id": 126088,
+      "name": "殒命暗影",
+      "cost": 0,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_503",
+      "count": 2,
+      "dbf_id": 125988,
+      "name": "黑掌的链镖",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_504",
+      "count": 1,
+      "dbf_id": 125989,
+      "name": "艾雅，玉莲帮主",
+      "cost": 6,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_720",
+      "count": 2,
+      "dbf_id": 126221,
+      "name": "玉莲帮荷官",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "TIME_003",
+      "count": 2,
+      "dbf_id": 119314,
+      "name": "传送门卫士",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "TIME_039",
+      "count": 2,
+      "dbf_id": 120647,
+      "name": "似曾相识",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "TIME_713",
+      "count": 1,
+      "dbf_id": 120805,
+      "name": "时空上将钩尾",
+      "cost": 5,
+      "collectible": true
+    },
+    {
+      "id": "TIME_875",
+      "count": 1,
+      "dbf_id": 119814,
+      "name": "半兽人迦罗娜",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "TIME_875t",
+      "count": 1,
+      "dbf_id": 119815,
+      "name": "莱恩国王",
+      "cost": 3,
+      "collectible": false
+    },
+    {
+      "id": "TIME_875t1",
+      "count": 1,
+      "dbf_id": 119816,
+      "name": "弑君者",
+      "cost": 2,
+      "collectible": false
+    },
+    {
+      "id": "TLC_515",
+      "count": 2,
+      "dbf_id": 117697,
+      "name": "异教地图",
+      "cost": 2,
+      "collectible": true
+    }
+  ],
+  "deckstring": null,
+  "engine_only_components": [
+    "TIME_875t",
+    "TIME_875t1"
+  ]
+}

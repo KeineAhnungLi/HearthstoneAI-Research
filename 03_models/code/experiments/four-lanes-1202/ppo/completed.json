@@ -1,0 +1,497 @@
+{
+  "planned_games_per_policy": 320,
+  "common_seed_blocks": 159,
+  "excluded_blocks": [
+    {
+      "opponent": "old_specialist",
+      "seed": 81720027,
+      "failed_cases": [
+        {
+          "arm": "new",
+          "opponent": "old_specialist",
+          "seed": 81720027,
+          "model_seat": 1,
+          "internal": false,
+          "errors": [
+            "Effect requires a declared pool for its recipe, filter template and cost binding. Source=JAIL_EVENT_100t; recipe=133446; binding=None",
+            "Effect requires a declared pool for its recipe, filter template and cost binding. Source=JAIL_EVENT_100t; recipe=133446; binding=None"
+          ]
+        }
+      ]
+    }
+  ],
+  "panel": {
+    "games_each": 318,
+    "old_outcomes": {
+      "WON": 252,
+      "LOST": 66
+    },
+    "new_outcomes": {
+      "WON": 258,
+      "LOST": 60
+    },
+    "old_score": 0.7924528301886793,
+    "new_score": 0.8113207547169812,
+    "score_difference": 0.018867924528301883,
+    "old_win_rate": 0.7924528301886793,
+    "new_win_rate": 0.8113207547169812,
+    "win_rate_difference": 0.018867924528301886,
+    "score_bootstrap_95": [
+      -0.0220125786163522,
+      0.06289308176100629
+    ],
+    "win_rate_bootstrap_95": [
+      -0.0220125786163522,
+      0.06289308176100629
+    ],
+    "transitions": {
+      "WON->WON": 229,
+      "WON->LOST": 23,
+      "LOST->WON": 29,
+      "LOST->LOST": 37
+    }
+  },
+  "by_opponent": {
+    "burn_mage": {
+      "games_each": 80,
+      "old_outcomes": {
+        "WON": 80
+      },
+      "new_outcomes": {
+        "WON": 80
+      },
+      "old_score": 1.0,
+      "new_score": 1.0,
+      "score_difference": 0.0,
+      "old_win_rate": 1.0,
+      "new_win_rate": 1.0,
+      "win_rate_difference": 0.0,
+      "score_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "win_rate_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "transitions": {
+        "WON->WON": 80
+      }
+    },
+    "blood_dk": {
+      "games_each": 80,
+      "old_outcomes": {
+        "WON": 62,
+        "LOST": 18
+      },
+      "new_outcomes": {
+        "LOST": 18,
+        "WON": 62
+      },
+      "old_score": 0.775,
+      "new_score": 0.775,
+      "score_difference": 0.0,
+      "old_win_rate": 0.775,
+      "new_win_rate": 0.775,
+      "win_rate_difference": 0.0,
+      "score_bootstrap_95": [
+        -0.0875,
+        0.0875
+      ],
+      "win_rate_bootstrap_95": [
+        -0.0875,
+        0.0875
+      ],
+      "transitions": {
+        "WON->LOST": 9,
+        "WON->WON": 53,
+        "LOST->WON": 9,
+        "LOST->LOST": 9
+      }
+    },
+    "void_dh": {
+      "games_each": 80,
+      "old_outcomes": {
+        "WON": 52,
+        "LOST": 28
+      },
+      "new_outcomes": {
+        "WON": 59,
+        "LOST": 21
+      },
+      "old_score": 0.65,
+      "new_score": 0.7375,
+      "score_difference": 0.08750000000000002,
+      "old_win_rate": 0.65,
+      "new_win_rate": 0.7375,
+      "win_rate_difference": 0.0875,
+      "score_bootstrap_95": [
+        -0.0125,
+        0.1875
+      ],
+      "win_rate_bootstrap_95": [
+        -0.0125,
+        0.1875
+      ],
+      "transitions": {
+        "WON->WON": 47,
+        "LOST->WON": 12,
+        "LOST->LOST": 16,
+        "WON->LOST": 5
+      }
+    },
+    "old_specialist": {
+      "games_each": 78,
+      "old_outcomes": {
+        "WON": 58,
+        "LOST": 20
+      },
+      "new_outcomes": {
+        "WON": 57,
+        "LOST": 21
+      },
+      "old_score": 0.7435897435897436,
+      "new_score": 0.7307692307692307,
+      "score_difference": -0.012820512820512886,
+      "old_win_rate": 0.7435897435897436,
+      "new_win_rate": 0.7307692307692307,
+      "win_rate_difference": -0.01282051282051282,
+      "score_bootstrap_95": [
+        -0.1282051282051282,
+        0.08974358974358974
+      ],
+      "win_rate_bootstrap_95": [
+        -0.1282051282051282,
+        0.08974358974358974
+      ],
+      "transitions": {
+        "WON->WON": 49,
+        "LOST->WON": 8,
+        "LOST->LOST": 12,
+        "WON->LOST": 9
+      }
+    }
+  },
+  "interval_method": "Percentile paired bootstrap of 40 seed clusters, preserving both seats and all opponent matches for each sampled seed",
+  "representative_flips": [
+    {
+      "opponent": "blood_dk",
+      "seed": 81720003,
+      "seat": 1,
+      "old": "WON",
+      "new": "LOST",
+      "old_terminal_turn": 15,
+      "new_terminal_turn": 17,
+      "first_different_action": {
+        "turn": 5,
+        "step": 15,
+        "old_action": {
+          "kind": "power",
+          "source": 5,
+          "target": null,
+          "player": 2,
+          "label": "[HEROPOWER]'Demon Claws[5]'[P1]",
+          "card": "HERO_10bp",
+          "index": null
+        },
+        "new_action": {
+          "kind": "play",
+          "source": 21,
+          "target": null,
+          "player": 2,
+          "label": "[PLAY_CARD] 'Illidari Studies[21]'[P1]",
+          "card": "CORE_YOP_001",
+          "index": -1
+        },
+        "old_model_turn": true,
+        "new_model_turn": true
+      },
+      "old_terminal_heroes": [
+        {
+          "health": 26,
+          "armor": 0
+        },
+        {
+          "health": 0,
+          "armor": 0
+        }
+      ],
+      "new_terminal_heroes": [
+        {
+          "health": 0,
+          "armor": 0
+        },
+        {
+          "health": 9,
+          "armor": 0
+        }
+      ]
+    },
+    {
+      "opponent": "blood_dk",
+      "seed": 81720004,
+      "seat": 2,
+      "old": "LOST",
+      "new": "WON",
+      "old_terminal_turn": 26,
+      "new_terminal_turn": 17,
+      "first_different_action": {
+        "turn": 15,
+        "step": 64,
+        "old_action": {
+          "kind": "play",
+          "source": 43,
+          "target": null,
+          "player": 3,
+          "label": "[PLAY_CARD] 'Wormriddled Wriggler[43]'(Pos 0)[P2]",
+          "card": "BE_566",
+          "index": 0
+        },
+        "new_action": {
+          "kind": "play",
+          "source": 65,
+          "target": 4,
+          "player": 3,
+          "label": "[PLAY_CARD] 'Cosmic Manifestations[65]' => 'The Lich King[4]'[P2]",
+          "card": "JAIL_892",
+          "index": -1
+        },
+        "old_model_turn": true,
+        "new_model_turn": true
+      },
+      "old_terminal_heroes": [
+        {
+          "health": 15,
+          "armor": 0
+        },
+        {
+          "health": -10,
+          "armor": 0
+        }
+      ],
+      "new_terminal_heroes": [
+        {
+          "health": -1,
+          "armor": 0
+        },
+        {
+          "health": 29,
+          "armor": 0
+        }
+      ]
+    },
+    {
+      "opponent": "void_dh",
+      "seed": 81720008,
+      "seat": 1,
+      "old": "LOST",
+      "new": "WON",
+      "old_terminal_turn": 14,
+      "new_terminal_turn": 15,
+      "first_different_action": {
+        "turn": 9,
+        "step": 32,
+        "old_action": {
+          "kind": "power",
+          "source": 5,
+          "target": null,
+          "player": 2,
+          "label": "[HEROPOWER]'Demon Claws[5]'[P1]",
+          "card": "HERO_10bp",
+          "index": null
+        },
+        "new_action": {
+          "kind": "play",
+          "source": 36,
+          "target": 6,
+          "player": 2,
+          "label": "[PLAY_CARD] 'Cosmic Manifestations[36]' => 'Illidan Stormrage[6]'[P1]",
+          "card": "JAIL_892",
+          "index": -1
+        },
+        "old_model_turn": true,
+        "new_model_turn": true
+      },
+      "old_terminal_heroes": [
+        {
+          "health": -1,
+          "armor": 0
+        },
+        {
+          "health": 4,
+          "armor": 0
+        }
+      ],
+      "new_terminal_heroes": [
+        {
+          "health": 9,
+          "armor": 0
+        },
+        {
+          "health": -3,
+          "armor": 0
+        }
+      ]
+    },
+    {
+      "opponent": "void_dh",
+      "seed": 81720011,
+      "seat": 2,
+      "old": "WON",
+      "new": "LOST",
+      "old_terminal_turn": 18,
+      "new_terminal_turn": 15,
+      "first_different_action": {
+        "turn": 2,
+        "step": 5,
+        "old_action": {
+          "kind": "power",
+          "source": 7,
+          "target": null,
+          "player": 3,
+          "label": "[HEROPOWER]'Demon Claws[7]'[P2]",
+          "card": "HERO_10bp",
+          "index": null
+        },
+        "new_action": {
+          "kind": "end",
+          "source": null,
+          "target": null,
+          "player": 3,
+          "label": "[END_TURN][P2]",
+          "card": null,
+          "index": null
+        },
+        "old_model_turn": true,
+        "new_model_turn": true
+      },
+      "old_terminal_heroes": [
+        {
+          "health": -1,
+          "armor": 0
+        },
+        {
+          "health": 3,
+          "armor": 0
+        }
+      ],
+      "new_terminal_heroes": [
+        {
+          "health": 26,
+          "armor": 0
+        },
+        {
+          "health": -1,
+          "armor": 0
+        }
+      ]
+    },
+    {
+      "opponent": "old_specialist",
+      "seed": 81720018,
+      "seat": 2,
+      "old": "LOST",
+      "new": "WON",
+      "old_terminal_turn": 17,
+      "new_terminal_turn": 16,
+      "first_different_action": {
+        "turn": 2,
+        "step": 4,
+        "old_action": {
+          "kind": "power",
+          "source": 7,
+          "target": null,
+          "player": 3,
+          "label": "[HEROPOWER]'Demon Claws[7]'[P2]",
+          "card": "HERO_10bp",
+          "index": null
+        },
+        "new_action": {
+          "kind": "play",
+          "source": 51,
+          "target": null,
+          "player": 3,
+          "label": "[PLAY_CARD] 'Illidari Studies[51]'[P2]",
+          "card": "CORE_YOP_001",
+          "index": -1
+        },
+        "old_model_turn": true,
+        "new_model_turn": true
+      },
+      "old_terminal_heroes": [
+        {
+          "health": 10,
+          "armor": 0
+        },
+        {
+          "health": -2,
+          "armor": 0
+        }
+      ],
+      "new_terminal_heroes": [
+        {
+          "health": 0,
+          "armor": 0
+        },
+        {
+          "health": 10,
+          "armor": 0
+        }
+      ]
+    },
+    {
+      "opponent": "old_specialist",
+      "seed": 81720015,
+      "seat": 1,
+      "old": "WON",
+      "new": "LOST",
+      "old_terminal_turn": 13,
+      "new_terminal_turn": 16,
+      "first_different_action": {
+        "turn": 1,
+        "step": 2,
+        "old_action": {
+          "kind": "power",
+          "source": 5,
+          "target": null,
+          "player": 2,
+          "label": "[HEROPOWER]'Demon Claws[5]'[P1]",
+          "card": "HERO_10bp",
+          "index": null
+        },
+        "new_action": {
+          "kind": "end",
+          "source": null,
+          "target": null,
+          "player": 2,
+          "label": "[END_TURN][P1]",
+          "card": null,
+          "index": null
+        },
+        "old_model_turn": true,
+        "new_model_turn": true
+      },
+      "old_terminal_heroes": [
+        {
+          "health": 12,
+          "armor": 0
+        },
+        {
+          "health": 0,
+          "armor": 0
+        }
+      ],
+      "new_terminal_heroes": [
+        {
+          "health": 0,
+          "armor": 0
+        },
+        {
+          "health": 4,
+          "armor": 0
+        }
+      ]
+    }
+  ],
+  "evaluation_retried_valid_cases": 0
+}

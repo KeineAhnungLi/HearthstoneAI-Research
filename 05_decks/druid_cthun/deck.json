@@ -1,0 +1,206 @@
+{
+  "name": "克苏恩德",
+  "archetype": "druid_cthun",
+  "model_id": "dr-druid-planner",
+  "hero": "druid",
+  "format": "standard",
+  "evaluation_snapshot": "37.2.2-standard-260263-candidate1",
+  "deck_hash": "ae64e16b42a0e2c46afb3a98d492b19dc2e7a8900483c13cc5bdea306fab9db2",
+  "card_count": 30,
+  "card_ids": [
+    "BE_013",
+    "BE_014",
+    "BE_014",
+    "BE_204",
+    "BE_204",
+    "BE_EVENT_106",
+    "BE_EVENT_106",
+    "CATA_131",
+    "CATA_131",
+    "CATA_139",
+    "CATA_140",
+    "CORE_EX1_169",
+    "CORE_EX1_169",
+    "CORE_UNG_205",
+    "CORE_UNG_205",
+    "EDR_000",
+    "EDR_844",
+    "EDR_856",
+    "END_007",
+    "END_007",
+    "END_011",
+    "END_011",
+    "FIR_907",
+    "FIR_959",
+    "MEND_046",
+    "TIME_701",
+    "TIME_701",
+    "TIME_702",
+    "TIME_702",
+    "TLC_100"
+  ],
+  "cards": [
+    {
+      "id": "BE_013",
+      "count": 1,
+      "dbf_id": 132339,
+      "name": "克苏恩，帝国之眼",
+      "cost": 10,
+      "collectible": true
+    },
+    {
+      "id": "BE_014",
+      "count": 2,
+      "dbf_id": 132347,
+      "name": "克苏恩的子嗣",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "BE_204",
+      "count": 2,
+      "dbf_id": 128215,
+      "name": "滑行者巨怪",
+      "cost": 6,
+      "collectible": true
+    },
+    {
+      "id": "BE_EVENT_106",
+      "count": 2,
+      "dbf_id": 132663,
+      "name": "奥术封印",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "CATA_131",
+      "count": 2,
+      "dbf_id": 122967,
+      "name": "费伍德树人",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "CATA_139",
+      "count": 1,
+      "dbf_id": 122976,
+      "name": "柳牙",
+      "cost": 6,
+      "collectible": true
+    },
+    {
+      "id": "CATA_140",
+      "count": 1,
+      "dbf_id": 122978,
+      "name": "梦境之龙麦琳瑟拉",
+      "cost": 8,
+      "collectible": true
+    },
+    {
+      "id": "CORE_EX1_169",
+      "count": 2,
+      "dbf_id": 69550,
+      "name": "激活",
+      "cost": 0,
+      "collectible": true
+    },
+    {
+      "id": "CORE_UNG_205",
+      "count": 2,
+      "dbf_id": 102227,
+      "name": "冰川裂片",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "EDR_000",
+      "count": 1,
+      "dbf_id": 113321,
+      "name": "伊瑟拉，翡翠守护巨龙",
+      "cost": 9,
+      "collectible": true
+    },
+    {
+      "id": "EDR_844",
+      "count": 1,
+      "dbf_id": 114849,
+      "name": "纳拉雷克斯，龙群先锋",
+      "cost": 7,
+      "collectible": true
+    },
+    {
+      "id": "EDR_856",
+      "count": 1,
+      "dbf_id": 115139,
+      "name": "梦魇之王萨维斯",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "END_007",
+      "count": 2,
+      "dbf_id": 121064,
+      "name": "发挥优势",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "END_011",
+      "count": 2,
+      "dbf_id": 121150,
+      "name": "加速光环",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "FIR_907",
+      "count": 1,
+      "dbf_id": 115631,
+      "name": "阿梅达希尔",
+      "cost": 5,
+      "collectible": true
+    },
+    {
+      "id": "FIR_959",
+      "count": 1,
+      "dbf_id": 115756,
+      "name": "火光之龙菲莱克",
+      "cost": 10,
+      "collectible": true
+    },
+    {
+      "id": "MEND_046",
+      "count": 1,
+      "dbf_id": 123493,
+      "name": "巴珊娜·符文图腾",
+      "cost": 7,
+      "collectible": true
+    },
+    {
+      "id": "TIME_701",
+      "count": 2,
+      "dbf_id": 120746,
+      "name": "波涛形塑",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "TIME_702",
+      "count": 2,
+      "dbf_id": 120748,
+      "name": "潮起潮落",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "TLC_100",
+      "count": 1,
+      "dbf_id": 117762,
+      "name": "导航员伊莉斯",
+      "cost": 4,
+      "collectible": true
+    }
+  ],
+  "deckstring": "AAECAZICCqn1BqGBB8ODB6+HB6yIB4KYB+DAB+LAB+XEB/OJCAqunwTTngaqrwesrwfosQe+sgfXwAfX6Qf7iQi3jAgAAA==",
+  "engine_only_components": []
+}

@@ -1,0 +1,26 @@
+{
+  "seed": 12241001,
+  "deck_seed": 12242001,
+  "future_seed": 12243001,
+  "adapter": "e0de6d20d7ff76888478976cd0eb67fea0c0da9b088d08477e4592530ec9099b",
+  "base": "3988eba63fec9014ebea3b9663bd3dd272293336381bb1c421133a7699f3a344",
+  "root": "0a2fe5a2f7e37332e65a1c51b5eab3d494fa4250ccba3e2462e6be3cae473aee",
+  "counts": [
+    26,
+    26
+  ],
+  "inventory": "aaca25e1595fa832bfb8eccce3fa1f4f1ebd69d723c169f2d93605c21f33a7bc",
+  "initial_order": "26a25ab698a6f8019ab59578b97a58164c4817f73b5d90d6a2d1cac9af6214ae",
+  "sample_order": "64fc9a62d8821302fb046be1681a0e15951ce0b82a4fa7704728f82e2c060891",
+  "changed_order": "9fa6b124157cfc9a5b8615980b0364a9bb00191340645879673188c6f30ec401",
+  "locked": [
+    26,
+    2
+  ],
+  "reference_actions": 63,
+  "control_actions": 39,
+  "commands_equal": true,
+  "visible_unchanged": true,
+  "fixed_positions": true,
+  "control_equal": true
+}

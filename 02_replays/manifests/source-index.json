@@ -1,0 +1,907 @@
+{
+  "files": [
+    {
+      "source": "solostone/audit_3702_tactics.py",
+      "release_file": "02_replays/code/audit_3702_tactics.py",
+      "original_sha256": "4eaf3fea783aa1336136127c73535a1f80f0731cd13df5ad0dd3af4a61798a76",
+      "release_sha256": "4eaf3fea783aa1336136127c73535a1f80f0731cd13df5ad0dd3af4a61798a76"
+    },
+    {
+      "source": "solostone/replay_patch_labels.py",
+      "release_file": "02_replays/code/replay_patch_labels.py",
+      "original_sha256": "9e2d6b915a224f7899b4dc14350274bbfc5df2d10d5b99b58ba3a71635cc5908",
+      "release_sha256": "9e2d6b915a224f7899b4dc14350274bbfc5df2d10d5b99b58ba3a71635cc5908"
+    },
+    {
+      "source": "solostone/annotate_public_matches.py",
+      "release_file": "02_replays/code/annotate_public_matches.py",
+      "original_sha256": "74f30e601107f7f065b67663049556b6724e6a2c93ee05ca0523405700be5087",
+      "release_sha256": "74f30e601107f7f065b67663049556b6724e6a2c93ee05ca0523405700be5087"
+    },
+    {
+      "source": "solostone/public_replay_batch_summary.py",
+      "release_file": "02_replays/code/public_replay_batch_summary.py",
+      "original_sha256": "99179a9e89778e64a99c3dd7c12e0bddb35ced74228e2c14f46b591ba89051f9",
+      "release_sha256": "99179a9e89778e64a99c3dd7c12e0bddb35ced74228e2c14f46b591ba89051f9"
+    },
+    {
+      "source": "solostone/rank_3702_first_blockers.py",
+      "release_file": "02_replays/code/rank_3702_first_blockers.py",
+      "original_sha256": "416379d7538177273832ade183c16f88676593ef3ffd471071dd74683279d5be",
+      "release_sha256": "48d711009eee56c7a17667e1efde718e6103fdb55a37b339486dacb6697a1d2d"
+    },
+    {
+      "source": "solostone/replay_rule_history.py",
+      "release_file": "02_replays/code/replay_rule_history.py",
+      "original_sha256": "167322165efc635079b7830e78d98da3287275e1a5db3cfc767276f1242046df",
+      "release_sha256": "d201ca10dab9c5561fbf5790b491a7f95f128f62f5414a612ee10caddfbf1144"
+    },
+    {
+      "source": "solostone/public_replay_download.py",
+      "release_file": "02_replays/code/public_replay_download.py",
+      "original_sha256": "ce6c8eeb15e9a154900aed6cde45cfe19fba682a4a5f8ca655913670820343c3",
+      "release_sha256": "ce6c8eeb15e9a154900aed6cde45cfe19fba682a4a5f8ca655913670820343c3"
+    },
+    {
+      "source": "solostone/hsbox_wire.py",
+      "release_file": "02_replays/code/hsbox_wire.py",
+      "original_sha256": "826b0775953e0223442ca2e4f1e687d4cf3855e8850f83821e1c5a781541dc08",
+      "release_sha256": "826b0775953e0223442ca2e4f1e687d4cf3855e8850f83821e1c5a781541dc08"
+    },
+    {
+      "source": "solostone/replay_cross_turn_check.py",
+      "release_file": "02_replays/code/replay_cross_turn_check.py",
+      "original_sha256": "593b324d3723db7f049c4c33ebdce852af69ebba910544a7462e1e8d9a13468c",
+      "release_sha256": "e5c96c62c68d120aebd1c3ed4c505f1989d4b6eb601a32af44dce3e7ac040a86"
+    },
+    {
+      "source": "solostone/replay_sequence_check.py",
+      "release_file": "02_replays/code/replay_sequence_check.py",
+      "original_sha256": "82160c7587ca42d445a4bd7543efca286633927fae562ebd5d2ba61f78586e0f",
+      "release_sha256": "8933eadc25fe18f4d78d91087ae2efe13ee7c180123b035d892bc8b192e5fead"
+    },
+    {
+      "source": "solostone/ranked_replay_clean.py",
+      "release_file": "02_replays/code/ranked_replay_clean.py",
+      "original_sha256": "90846f676720d6cbb606394742479c87ac44fb8948f4d08ee535b9b62444cf8a",
+      "release_sha256": "ef0254c8719f327ef114d112f5055a548d749fbad635ebd339fc32b2ec597107"
+    },
+    {
+      "source": "solostone/replay_void.py",
+      "release_file": "02_replays/code/replay_void.py",
+      "original_sha256": "50409aff596a6b93e207601855849304bfaa8234487b782dc9e0145154fa00fc",
+      "release_sha256": "50409aff596a6b93e207601855849304bfaa8234487b782dc9e0145154fa00fc"
+    },
+    {
+      "source": "solostone/mulligan_cleaning.py",
+      "release_file": "02_replays/code/mulligan_cleaning.py",
+      "original_sha256": "350e78b3900d1ac4358f0733d5cd5dbd13a5bf54086730853c1b053396218895",
+      "release_sha256": "350e78b3900d1ac4358f0733d5cd5dbd13a5bf54086730853c1b053396218895"
+    },
+    {
+      "source": "solostone/recount_3702_observable.py",
+      "release_file": "02_replays/code/recount_3702_observable.py",
+      "original_sha256": "1592d7983133033554324017565cc67ebd550579213a314f1e53c0a2af910c89",
+      "release_sha256": "3dd296a4fb206605907f2ef5f8d1f90d652f4dd6772082deacf0116b065dea40"
+    },
+    {
+      "source": "solostone/audit_3702_draw_blockers.py",
+      "release_file": "02_replays/code/audit_3702_draw_blockers.py",
+      "original_sha256": "5f19c003a070cd1a62df25e2ab1fc07bb845755dd08b51787238bbe85c19e162",
+      "release_sha256": "0821580b482536515c04d9609c4e477b2423ce4d9711196cf2c12902a2b4e2b6"
+    },
+    {
+      "source": "solostone/replay_engine.py",
+      "release_file": "02_replays/code/replay_engine.py",
+      "original_sha256": "bb0f1e22baaedb6a4b43cdcf84ca9d4b9a3db8fe5ab756caf773f4391239102e",
+      "release_sha256": "bb0f1e22baaedb6a4b43cdcf84ca9d4b9a3db8fe5ab756caf773f4391239102e"
+    },
+    {
+      "source": "solostone/hsbox_replay.py",
+      "release_file": "02_replays/code/hsbox_replay.py",
+      "original_sha256": "b37237df38bff3def052c6f09c9de7278a31e009d9e987f7a00cf3280743d9a9",
+      "release_sha256": "b37237df38bff3def052c6f09c9de7278a31e009d9e987f7a00cf3280743d9a9"
+    },
+    {
+      "source": "solostone/hsbox_batch.py",
+      "release_file": "02_replays/code/hsbox_batch.py",
+      "original_sha256": "4fb035bd96d35d80d7bf7a0eb389fe0f581ee92b08dd9c97af0d5463540c5d51",
+      "release_sha256": "4fb035bd96d35d80d7bf7a0eb389fe0f581ee92b08dd9c97af0d5463540c5d51"
+    },
+    {
+      "source": "solostone/clean_mulligan_dataset.py",
+      "release_file": "02_replays/code/clean_mulligan_dataset.py",
+      "original_sha256": "697bf9ca2a8aa1dde992c02857caa1c67c5b949c1b4f1e550852dc7b61bcf38e",
+      "release_sha256": "697bf9ca2a8aa1dde992c02857caa1c67c5b949c1b4f1e550852dc7b61bcf38e"
+    },
+    {
+      "source": "solostone/diagnose_3702_identity.py",
+      "release_file": "02_replays/code/diagnose_3702_identity.py",
+      "original_sha256": "21fb30a042436c51d0e7c40a78d9503cd4e293be621edcb883fc1482871ac8c7",
+      "release_sha256": "d768cba7793605378dcabac66fd80e5ef84fcb17f5e52d850e78bb99f2d94e19"
+    },
+    {
+      "source": "solostone/public_replay_incremental.py",
+      "release_file": "02_replays/code/public_replay_incremental.py",
+      "original_sha256": "1e288cd771afad2948846017a3528223ebc6ae49bfe00342961f9aff1257ca26",
+      "release_sha256": "72c708a16b57401dff08322a81e5fe4eeb31798fa1f5b8eb3d2df431e4372d3d"
+    },
+    {
+      "source": "solostone/public_replay_month.py",
+      "release_file": "02_replays/code/public_replay_month.py",
+      "original_sha256": "e147d4c4a6a87cf78303fd301db5d192858f4b5e0a2656248057c494bd40658d",
+      "release_sha256": "e147d4c4a6a87cf78303fd301db5d192858f4b5e0a2656248057c494bd40658d"
+    },
+    {
+      "source": "solostone/public_replay_bulk.py",
+      "release_file": "02_replays/code/public_replay_bulk.py",
+      "original_sha256": "0099c087765ef5f345966166bf08b857f3590ff93947924ce6b9fec85f85e42f",
+      "release_sha256": "0099c087765ef5f345966166bf08b857f3590ff93947924ce6b9fec85f85e42f"
+    },
+    {
+      "source": "solostone/clean_burn_mage_choices.py",
+      "release_file": "02_replays/code/clean_burn_mage_choices.py",
+      "original_sha256": "b9cb8861af3db3938cffc2d35ad4cce970a39e7859f9dcca94bf52212ec7e093",
+      "release_sha256": "b9cb8861af3db3938cffc2d35ad4cce970a39e7859f9dcca94bf52212ec7e093"
+    },
+    {
+      "source": "solostone/replay_follow_ghosts.py",
+      "release_file": "02_replays/code/replay_follow_ghosts.py",
+      "original_sha256": "266c3ca44dfadefbcc8308077e2643b8cdd0d1772a7e676d9d76312845dcef79",
+      "release_sha256": "266c3ca44dfadefbcc8308077e2643b8cdd0d1772a7e676d9d76312845dcef79"
+    },
+    {
+      "source": "solostone/replay_import.py",
+      "release_file": "02_replays/code/replay_import.py",
+      "original_sha256": "f36120ea30695a7a9708f8e3ea4da73f43745d06952745c18a4bd1095bd74638",
+      "release_sha256": "b9fd37ceaf3bf3fb4894a4544c87849745eaa7a7d659e93ae869d31bbd0bbdc3"
+    },
+    {
+      "source": "solostone/replay_candidate_repair.py",
+      "release_file": "02_replays/code/replay_candidate_repair.py",
+      "original_sha256": "4e1a84754ec4f90a90df0b861eec8839727f3b6717c85e05eab5af961815f00e",
+      "release_sha256": "4e1a84754ec4f90a90df0b861eec8839727f3b6717c85e05eab5af961815f00e"
+    },
+    {
+      "source": "solostone/audit_batch_3702.py",
+      "release_file": "02_replays/code/audit_batch_3702.py",
+      "original_sha256": "b6323e39007af3267e55e619601df522503f787fb5a67e883ccb314febbe4d6b",
+      "release_sha256": "f56979cb93037eec9c989fa54aaa512963e277ee22b8a0d33fd4b47c5aee592d"
+    },
+    {
+      "source": "solostone/public_replay_import.py",
+      "release_file": "02_replays/code/public_replay_import.py",
+      "original_sha256": "b11cdd5f7e018c76a231f48f9a93a5a1c8655a5c10f64922de8e80161284d73d",
+      "release_sha256": "b11cdd5f7e018c76a231f48f9a93a5a1c8655a5c10f64922de8e80161284d73d"
+    },
+    {
+      "source": "solostone/audit_3702_suite.py",
+      "release_file": "02_replays/code/audit_3702_suite.py",
+      "original_sha256": "e0b3f77cf434694cb6963ef48aaa2927c5a43bb8ed47b77dc16de137740cab36",
+      "release_sha256": "e0b3f77cf434694cb6963ef48aaa2927c5a43bb8ed47b77dc16de137740cab36"
+    },
+    {
+      "source": "solostone/dedupe_burn_mage_expansion.py",
+      "release_file": "02_replays/code/dedupe_burn_mage_expansion.py",
+      "original_sha256": "cbbd6e5140bc663236547fea02127df7d0d0de9c750b41ee53e83a6e1928d008",
+      "release_sha256": "cbbd6e5140bc663236547fea02127df7d0d0de9c750b41ee53e83a6e1928d008"
+    },
+    {
+      "source": "solostone/summarize_3702_recompile.py",
+      "release_file": "02_replays/code/summarize_3702_recompile.py",
+      "original_sha256": "670d2d0d6898b06c60209ca6125751941a5f01b7be5fcf3ca65a765712e5499b",
+      "release_sha256": "04a64952d4c417aad2fba02bb789e59f2f3fe796addcc23737f20e470b433eb9"
+    },
+    {
+      "source": "solostone/public_replay_collector.py",
+      "release_file": "02_replays/code/public_replay_collector.py",
+      "original_sha256": "c647ec585ad22f255e1d5f8d65bfa02a7369045b881c3bd35e8acf53a089ed72",
+      "release_sha256": "c647ec585ad22f255e1d5f8d65bfa02a7369045b881c3bd35e8acf53a089ed72"
+    },
+    {
+      "source": "solostone/backend.py",
+      "release_file": "02_replays/code/backend.py",
+      "original_sha256": "e1a9cef68715bfcab2cb792ae5ff019a826975930e85f3b40b92a9e13ec31efc",
+      "release_sha256": "4e5101010734f92c98d1c873c0a238f6a57bc5057a7a7ae0b33bd2a5cb71b24a"
+    },
+    {
+      "source": "solostone/align_replay_focus.py",
+      "release_file": "02_replays/code/align_replay_focus.py",
+      "original_sha256": "436909c34140effde7aa61c9808a484cfab3d7db2f340fd41eaadc434c9b2057",
+      "release_sha256": "f16d8950f0b8e81bb8f46a209363476e319b4574c6edd239d5e7976f324a9de0"
+    },
+    {
+      "source": "solostone/recompile_3702.py",
+      "release_file": "02_replays/code/recompile_3702.py",
+      "original_sha256": "9760488f2354ed90b94dd24addaa35c34d05b61669063e7cb049ff24ff886fa4",
+      "release_sha256": "6be8b94235ee944517228109b59c29514979dc842b75c7b55d6c829bc7b4a459"
+    },
+    {
+      "source": "solostone/public_replay_pipeline.py",
+      "release_file": "02_replays/code/public_replay_pipeline.py",
+      "original_sha256": "3c805b43f23f5e48332109e543e0d57ff359e35e97fe59a9d203d666f9e0a3c3",
+      "release_sha256": "3c805b43f23f5e48332109e543e0d57ff359e35e97fe59a9d203d666f9e0a3c3"
+    },
+    {
+      "source": "solostone/replay_training.py",
+      "release_file": "02_replays/code/replay_training.py",
+      "original_sha256": "53a7610212aa9a5a69b20bd7ab715c2b23d0a031025ab3b364952ddfad6a911d",
+      "release_sha256": "19e07c7355cbe4734ea5f452eba1b5fcc7ee0c1c4e51f6d00b1670e082517eba"
+    },
+    {
+      "source": "solostone/ai_contract.py",
+      "release_file": "02_replays/code/ai_contract.py",
+      "original_sha256": "feb2d74c135ea6da854ed9250d91d1aa62c9b45e35c914678f7f74b9a4a02c62",
+      "release_sha256": "57d877416792ddd57c53c4b8982d2bbc7c0203ca91ba4b7eef785850c478b9b9"
+    },
+    {
+      "source": "solostone/classify_3702_attachments.py",
+      "release_file": "02_replays/code/classify_3702_attachments.py",
+      "original_sha256": "ddae48aeafe6c294edd45f3eb7424bb17b7e89a0f134b0f2d16faf39cfa242c4",
+      "release_sha256": "a22d67cd419d7aab7c1af9b91010ed95c2b8b1231c12239c860e39b0b5c74ac0"
+    },
+    {
+      "source": "solostone/support_directory.py",
+      "release_file": "02_replays/code/support_directory.py",
+      "original_sha256": "8134b769ade3c7df231428179ab663e15fc0499c22fb6d3a24cf3bebaa369bed",
+      "release_sha256": "da54e58ef60bef45962f7280730e58b1ea46f14f56ddf02629139c92b9d552a0"
+    },
+    {
+      "source": "solostone/collect_baseline_actions_3702.py",
+      "release_file": "02_replays/code/collect_baseline_actions_3702.py",
+      "original_sha256": "17979c095dfb1604467fb596bee5e6c4dd738abf11c2e0c9f8948cf5c1e184fb",
+      "release_sha256": "17979c095dfb1604467fb596bee5e6c4dd738abf11c2e0c9f8948cf5c1e184fb"
+    },
+    {
+      "source": "solostone/select_burn_mage_replays.py",
+      "release_file": "02_replays/code/select_burn_mage_replays.py",
+      "original_sha256": "5b5009a640b95f323522d1db3a818f730db87e32fdacc04b93ec2d6e70a3f34e",
+      "release_sha256": "5b5009a640b95f323522d1db3a818f730db87e32fdacc04b93ec2d6e70a3f34e"
+    },
+    {
+      "source": "solostone/ranked_replay_sources.py",
+      "release_file": "02_replays/code/ranked_replay_sources.py",
+      "original_sha256": "ad7e7d793d18686a6d0b62159a88d9aeb90c5a39fc15fe599db8a53b06ad2923",
+      "release_sha256": "b957646ce40b51402d137001082c0ebd9d6f3272e1715003d28c34928b5b6aa4"
+    },
+    {
+      "source": "solostone/restore_replay_batch.py",
+      "release_file": "02_replays/code/restore_replay_batch.py",
+      "original_sha256": "cc1a4355dcbfc82d422e3326882d3af1736b1f5da31d99276080cdf74883821d",
+      "release_sha256": "cc1a4355dcbfc82d422e3326882d3af1736b1f5da31d99276080cdf74883821d"
+    },
+    {
+      "source": "solostone/REPLAY_BACKEND.md",
+      "release_file": "02_replays/docs/REPLAY_BACKEND.md",
+      "original_sha256": "15d9247c8b95de4c7af0b875ee0f499a5a5e2183e8b6105f91b477e76e321928",
+      "release_sha256": "e213c64bf63e34ea805a3cdf95574359f66bbeccd155718eedde37993dca8f21"
+    },
+    {
+      "source": "solostone/REPLAY_EVENTS_1118.md",
+      "release_file": "02_replays/docs/REPLAY_EVENTS_1118.md",
+      "original_sha256": "e7e6899edeade9c9454c2d75ff5884436df573db67c3dd4ea206322f024fe413",
+      "release_sha256": "0603e289689e4bf545008a1fc19f0ba956bd5a3539809cf3cb221f8a5fc699c7"
+    },
+    {
+      "source": "solostone/REPLAY_OPERATIONS_CONTRACT_1203.md",
+      "release_file": "02_replays/docs/REPLAY_OPERATIONS_CONTRACT_1203.md",
+      "original_sha256": "cca9461f728afc4b9821195d872649e0160637710d6b49858f68518729b8a1b6",
+      "release_sha256": "cca9461f728afc4b9821195d872649e0160637710d6b49858f68518729b8a1b6"
+    },
+    {
+      "source": "solostone/REPLAY_REPAIR_GOAL_1203.md",
+      "release_file": "02_replays/docs/REPLAY_REPAIR_GOAL_1203.md",
+      "original_sha256": "bdf3c6604cba883258d909cf44fb610f7e77c488c0d6e59aa50f8790cd691ab1",
+      "release_sha256": "bdf3c6604cba883258d909cf44fb610f7e77c488c0d6e59aa50f8790cd691ab1"
+    },
+    {
+      "source": "solostone/IMPORT_RESEARCH.md",
+      "release_file": "02_replays/docs/IMPORT_RESEARCH.md",
+      "original_sha256": "dbbf8744587d282dbaa79e3ac159b196b9f51387141d34df11ef932890777049",
+      "release_sha256": "6f176877fa1576d9e7db6bdf1059efa311823b4a8521e951f4479c0e2df7dffa"
+    },
+    {
+      "source": "solostone/DATA_SOURCES_1119.md",
+      "release_file": "02_replays/docs/DATA_SOURCES_1119.md",
+      "original_sha256": "7d3cc6b86557117a2336dfbee838273626e71aff9fa50052a94d60f1f5ed6eb9",
+      "release_sha256": "7d3cc6b86557117a2336dfbee838273626e71aff9fa50052a94d60f1f5ed6eb9"
+    },
+    {
+      "source": "solostone/CROSS_TURN_ALIGNMENT_1119.md",
+      "release_file": "02_replays/docs/CROSS_TURN_ALIGNMENT_1119.md",
+      "original_sha256": "3165214d1a0e30102cf7d4a153b5e66cc906ad4cd402f79d021056fb122b5913",
+      "release_sha256": "3165214d1a0e30102cf7d4a153b5e66cc906ad4cd402f79d021056fb122b5913"
+    },
+    {
+      "source": "solostone/ENGINE_RESTORATION_1119.md",
+      "release_file": "02_replays/docs/ENGINE_RESTORATION_1119.md",
+      "original_sha256": "cbc06cb7e361ef28fd725380368329eb3629e1fe3f04cc46677a3bba2c49a81a",
+      "release_sha256": "286febc83a725d26acb4c2268ddfc151d570b140a570a189f0511035a7ceba50"
+    },
+    {
+      "source": "hearthstone/standard_assemble_manifest.py",
+      "release_file": "02_replays/code/standard_assemble_manifest.py",
+      "original_sha256": "8b1c425f03c78b84fe36f80cef71ec032faed6182d5fe7e5c52d32f5f93b3835",
+      "release_sha256": "8b1c425f03c78b84fe36f80cef71ec032faed6182d5fe7e5c52d32f5f93b3835"
+    },
+    {
+      "source": "hearthstone/standard_assemble_stateful_manifest.py",
+      "release_file": "02_replays/code/standard_assemble_stateful_manifest.py",
+      "original_sha256": "dbf53f464fa1612f8af4f094405201b8918cef9162a4d7879cec5718ae2709da",
+      "release_sha256": "dbf53f464fa1612f8af4f094405201b8918cef9162a4d7879cec5718ae2709da"
+    },
+    {
+      "source": "hearthstone/catalog.py",
+      "release_file": "02_replays/code/catalog.py",
+      "original_sha256": "da2c2a5c28e0e1a9bdd4ce65fc7e189de688dc640edc160fabcca48fa6eb8a01",
+      "release_sha256": "08e14d920dbef19e1c058c55663bb67def67fec13da6e70cdb6250a32efdbfbc"
+    },
+    {
+      "source": "hearthstone/standard_support.py",
+      "release_file": "02_replays/code/standard_support.py",
+      "original_sha256": "2e1f9dfc00ce9e3995e2b88f74849a7f38d19182eea5532ba3975513531e2afd",
+      "release_sha256": "6c2f957bd8106bf6040f03cdec6bd80dbaf184b702264d369122344042756eba"
+    },
+    {
+      "source": "hearthstone/standard_topdeck_manifest.py",
+      "release_file": "02_replays/code/standard_topdeck_manifest.py",
+      "original_sha256": "e65f3c7cd1ff879521ac7163336928bb677999a95b6f6f5c4a98fcd473d083a7",
+      "release_sha256": "e65f3c7cd1ff879521ac7163336928bb677999a95b6f6f5c4a98fcd473d083a7"
+    },
+    {
+      "source": "hearthstone/standard_history_manifest.py",
+      "release_file": "02_replays/code/standard_history_manifest.py",
+      "original_sha256": "02cd873ada02f8c14857a8f3e0f7b196becc26ea88cbb3d8addce59d6f665b6b",
+      "release_sha256": "39522513df97af96928a8bf3788b06302ac149d67436d2aa03c5d53aa15eaa85"
+    },
+    {
+      "source": "hearthstone/standard_darkgift.py",
+      "release_file": "02_replays/code/standard_darkgift.py",
+      "original_sha256": "3ce8bd9246f50e41e2b2159263bf2a42a22e7456c819bd2c414d7a664ec9a3d1",
+      "release_sha256": "3ce8bd9246f50e41e2b2159263bf2a42a22e7456c819bd2c414d7a664ec9a3d1"
+    },
+    {
+      "source": "hearthstone/standard_dormant_manifest.py",
+      "release_file": "02_replays/code/standard_dormant_manifest.py",
+      "original_sha256": "bf5c43bbbfa45582d607380f0d05b796a1b5fe0226ef9076d3e39131de76c355",
+      "release_sha256": "bf5c43bbbfa45582d607380f0d05b796a1b5fe0226ef9076d3e39131de76c355"
+    },
+    {
+      "source": "hearthstone/standard_mech_pool.py",
+      "release_file": "02_replays/code/standard_mech_pool.py",
+      "original_sha256": "8cb286de5de962fb3866ddbb42d446d69446f5bd5eed455649ca8af02be808cd",
+      "release_sha256": "8cb286de5de962fb3866ddbb42d446d69446f5bd5eed455649ca8af02be808cd"
+    },
+    {
+      "source": "hearthstone/standard_batch17.py",
+      "release_file": "02_replays/code/standard_batch17.py",
+      "original_sha256": "805470086659fa3ccb8422e3e62dfe500395ecd528cb9dac4dea2e7593be01c9",
+      "release_sha256": "805470086659fa3ccb8422e3e62dfe500395ecd528cb9dac4dea2e7593be01c9"
+    },
+    {
+      "source": "hearthstone/standard_hand_copy_manifest.py",
+      "release_file": "02_replays/code/standard_hand_copy_manifest.py",
+      "original_sha256": "eb25aa1275833aac7d2797f6da245a95fb5b8647a0d2a0700008a17535c37d2c",
+      "release_sha256": "eb25aa1275833aac7d2797f6da245a95fb5b8647a0d2a0700008a17535c37d2c"
+    },
+    {
+      "source": "hearthstone/standard_batch6.py",
+      "release_file": "02_replays/code/standard_batch6.py",
+      "original_sha256": "ba583cff6c2d2427270d8eaa46acf5da81f19ea4bb942e9e055497f71ac131ba",
+      "release_sha256": "5d48b1d980d4363fea20f0b30acc3e0881608e5eb5ca399dce69d8c581a90372"
+    },
+    {
+      "source": "hearthstone/standard_dormant.py",
+      "release_file": "02_replays/code/standard_dormant.py",
+      "original_sha256": "e7db8116f0a57418fa3d36a4c03e43c6236b1790c03906f0259f4cc701fb5955",
+      "release_sha256": "e7db8116f0a57418fa3d36a4c03e43c6236b1790c03906f0259f4cc701fb5955"
+    },
+    {
+      "source": "hearthstone/standard_resurrection.py",
+      "release_file": "02_replays/code/standard_resurrection.py",
+      "original_sha256": "95dff6de3a2e50cd787accfd4995798db62f3ddca925ce799912a8b970ecd842",
+      "release_sha256": "95dff6de3a2e50cd787accfd4995798db62f3ddca925ce799912a8b970ecd842"
+    },
+    {
+      "source": "hearthstone/standard_hand_copy.py",
+      "release_file": "02_replays/code/standard_hand_copy.py",
+      "original_sha256": "e69eb6144b87ff8aa6ecb2471556d382a9f4a56ea58202ecb3034c7b36f7e1a3",
+      "release_sha256": "e69eb6144b87ff8aa6ecb2471556d382a9f4a56ea58202ecb3034c7b36f7e1a3"
+    },
+    {
+      "source": "hearthstone/standard_rajh.py",
+      "release_file": "02_replays/code/standard_rajh.py",
+      "original_sha256": "bf8197a6f830c514d41d3be1052ee6deba01edbdbe3e94af5200b2f31bc9328c",
+      "release_sha256": "f98e5d172352c8e26cf85bc90f06985994adea8ca97dbcf352084b275d5d88b6"
+    },
+    {
+      "source": "hearthstone/standard_taunts.py",
+      "release_file": "02_replays/code/standard_taunts.py",
+      "original_sha256": "1495860e52219e3d5d686752ea871d7e00dad04e4e8730259d95d2d0662023c3",
+      "release_sha256": "ef03a3a9e5d079ea9c7d59c14c386bf48426b9a2885fb02c8c36cf11afe7e8bd"
+    },
+    {
+      "source": "hearthstone/standard_candidates17.py",
+      "release_file": "02_replays/code/standard_candidates17.py",
+      "original_sha256": "6775ce9445219200834e40865413bacce4cd7928485b7651fc0452639dc76f7b",
+      "release_sha256": "6775ce9445219200834e40865413bacce4cd7928485b7651fc0452639dc76f7b"
+    },
+    {
+      "source": "hearthstone/standard_batch15.py",
+      "release_file": "02_replays/code/standard_batch15.py",
+      "original_sha256": "3811deee63de0a3c95cb057973f76b0055a2c9eb83c7405c6dec51d0ceb476b5",
+      "release_sha256": "3811deee63de0a3c95cb057973f76b0055a2c9eb83c7405c6dec51d0ceb476b5"
+    },
+    {
+      "source": "hearthstone/standard_void_soul.py",
+      "release_file": "02_replays/code/standard_void_soul.py",
+      "original_sha256": "90388fc28658ed2c6fdba34ba46cfaadf3a11ec007e4444d57149d48161ade68",
+      "release_sha256": "2822d9eb4fc2debdecc8b11f6e75132fadbaf74906ee36f4d5503ccc4585dcb8"
+    },
+    {
+      "source": "hearthstone/standard_hand_entry.py",
+      "release_file": "02_replays/code/standard_hand_entry.py",
+      "original_sha256": "5a5d3292ace7ffd06132e69fbb923aed265d40108f7fc09aeae877891a7a5188",
+      "release_sha256": "5a5d3292ace7ffd06132e69fbb923aed265d40108f7fc09aeae877891a7a5188"
+    },
+    {
+      "source": "hearthstone/standard_rewind_manifest.py",
+      "release_file": "02_replays/code/standard_rewind_manifest.py",
+      "original_sha256": "c11e7027968165a9471c5d897bf75313e6cef1576968dd7a839ec972e42edbaf",
+      "release_sha256": "c11e7027968165a9471c5d897bf75313e6cef1576968dd7a839ec972e42edbaf"
+    },
+    {
+      "source": "hearthstone/standard_repeat_spell_manifest.py",
+      "release_file": "02_replays/code/standard_repeat_spell_manifest.py",
+      "original_sha256": "9ba0efce99ce0a73fe324597b303a1377d21491a8a732561935a2779f5ad7f03",
+      "release_sha256": "9ba0efce99ce0a73fe324597b303a1377d21491a8a732561935a2779f5ad7f03"
+    },
+    {
+      "source": "hearthstone/standard_second_power_manifest.py",
+      "release_file": "02_replays/code/standard_second_power_manifest.py",
+      "original_sha256": "3edea48fdf2a0ba0a8681a2d543333887086f0043f2228cfd9eb155a81b2fef2",
+      "release_sha256": "3edea48fdf2a0ba0a8681a2d543333887086f0043f2228cfd9eb155a81b2fef2"
+    },
+    {
+      "source": "hearthstone/standard_colossal.py",
+      "release_file": "02_replays/code/standard_colossal.py",
+      "original_sha256": "012dab5627cfe9109eff9455ae7f08661ed1f521518f8e2c542678041e81e1ee",
+      "release_sha256": "012dab5627cfe9109eff9455ae7f08661ed1f521518f8e2c542678041e81e1ee"
+    },
+    {
+      "source": "hearthstone/standard_rewind_cards.py",
+      "release_file": "02_replays/code/standard_rewind_cards.py",
+      "original_sha256": "acf30829b5db16773f01d355e69795daa1b4a97fedc0c65cdc673b3439bd27b4",
+      "release_sha256": "acf30829b5db16773f01d355e69795daa1b4a97fedc0c65cdc673b3439bd27b4"
+    },
+    {
+      "source": "hearthstone/standard_assemble_video.py",
+      "release_file": "02_replays/code/standard_assemble_video.py",
+      "original_sha256": "989e3e0557a47366e9b86c385f35db8a13102535bb978b80cf3e11d78c557b02",
+      "release_sha256": "989e3e0557a47366e9b86c385f35db8a13102535bb978b80cf3e11d78c557b02"
+    },
+    {
+      "source": "hearthstone/standard_kindred_manifest.py",
+      "release_file": "02_replays/code/standard_kindred_manifest.py",
+      "original_sha256": "c6d3d676f40e4b46383e12430df9649ffa2f2249e58715a2e45342d85dcf9596",
+      "release_sha256": "c6d3d676f40e4b46383e12430df9649ffa2f2249e58715a2e45342d85dcf9596"
+    },
+    {
+      "source": "hearthstone/standard_darkgift_sources.py",
+      "release_file": "02_replays/code/standard_darkgift_sources.py",
+      "original_sha256": "bdc619f74d5f80ded9d8240dfc173e7a35d909192348ae09ca5dc4680c0367ea",
+      "release_sha256": "bdc619f74d5f80ded9d8240dfc173e7a35d909192348ae09ca5dc4680c0367ea"
+    },
+    {
+      "source": "hearthstone/generation_pools.py",
+      "release_file": "02_replays/code/generation_pools.py",
+      "original_sha256": "36b6c86ec9ee88da97e337cc5780fa0c4f2473aece5675347f3a5f4597872e24",
+      "release_sha256": "082f65378193b25c4818e2af802e6b0fd1c4802ccb1a381d8bc9018001919ef6"
+    },
+    {
+      "source": "hearthstone/standard_hand_entry_manifest.py",
+      "release_file": "02_replays/code/standard_hand_entry_manifest.py",
+      "original_sha256": "1b0c31e6ac54a32d11ea1e82a355767cd3dd3cb706e0d4e4194f8cf712f22c7a",
+      "release_sha256": "1b0c31e6ac54a32d11ea1e82a355767cd3dd3cb706e0d4e4194f8cf712f22c7a"
+    },
+    {
+      "source": "hearthstone/standard_candidates16.py",
+      "release_file": "02_replays/code/standard_candidates16.py",
+      "original_sha256": "3760dcbf9ddd495eb1438460a5f82b5c6fa065c3b5cec8ec6ebd6b832bbb0dcb",
+      "release_sha256": "2fb172edd00c57f53fb339e7403acceff0115db1c7a360d6a74b8e876e9c999b"
+    },
+    {
+      "source": "hearthstone/standard_illusion_tribes_manifest.py",
+      "release_file": "02_replays/code/standard_illusion_tribes_manifest.py",
+      "original_sha256": "4ed42ae9f3a53a017d78951b26759c136555146bdc22e7d0d1bed9a4a7202484",
+      "release_sha256": "4ed42ae9f3a53a017d78951b26759c136555146bdc22e7d0d1bed9a4a7202484"
+    },
+    {
+      "source": "hearthstone/standard_topdeck.py",
+      "release_file": "02_replays/code/standard_topdeck.py",
+      "original_sha256": "8de5915f6046237884e47d112aa6f0d885af1ef50ec80381819143143ecf3d9e",
+      "release_sha256": "8de5915f6046237884e47d112aa6f0d885af1ef50ec80381819143143ecf3d9e"
+    },
+    {
+      "source": "hearthstone/historical_pools.py",
+      "release_file": "02_replays/code/historical_pools.py",
+      "original_sha256": "7ecbba69b92a1baba325088095eab0cb8e1f30ffc0b707233a861b54f7400040",
+      "release_sha256": "09ff3fbc46522238f90dc85da21742f65c12accbe7e6f2695c5afda2b4b4ab05"
+    },
+    {
+      "source": "hearthstone/standard_morchie.py",
+      "release_file": "02_replays/code/standard_morchie.py",
+      "original_sha256": "5173e3ba691f4bbe36855048d3bcdd291486f385ca264135857fcd776fafa6e9",
+      "release_sha256": "e6546698bf1452f4b1f79a4f4b9ad09dedda862ccce7ed5d0ecba102ad33da9e"
+    },
+    {
+      "source": "hearthstone/standard_batch8.py",
+      "release_file": "02_replays/code/standard_batch8.py",
+      "original_sha256": "582eec73ae13c6ac292fac341ac691d9bb1bbf90732e2ee25e34504d4be57735",
+      "release_sha256": "fca299c47383cf27cf4c5869fa2403dc902b4d363bce9c594598eb7ae39856e9"
+    },
+    {
+      "source": "hearthstone/standard_darkgift_manifest.py",
+      "release_file": "02_replays/code/standard_darkgift_manifest.py",
+      "original_sha256": "38b39eca41845e6230dd506640a73173910d0ac345e838a7e22d1c4a03f3bda6",
+      "release_sha256": "38b39eca41845e6230dd506640a73173910d0ac345e838a7e22d1c4a03f3bda6"
+    },
+    {
+      "source": "hearthstone/standard_fixed_pools_manifest.py",
+      "release_file": "02_replays/code/standard_fixed_pools_manifest.py",
+      "original_sha256": "8b0c8d171ce50b30498005d898cabd7a0980f2eac95b86544ba957e3568bb4f0",
+      "release_sha256": "8b0c8d171ce50b30498005d898cabd7a0980f2eac95b86544ba957e3568bb4f0"
+    },
+    {
+      "source": "hearthstone/standard_candidates15.py",
+      "release_file": "02_replays/code/standard_candidates15.py",
+      "original_sha256": "cde23c133808a738019205bf32baed086370cdf4d2979bcae8d513fa003b5ed3",
+      "release_sha256": "cde23c133808a738019205bf32baed086370cdf4d2979bcae8d513fa003b5ed3"
+    },
+    {
+      "source": "hearthstone/standard_cthun.py",
+      "release_file": "02_replays/code/standard_cthun.py",
+      "original_sha256": "f6b814dc9d46aa80ca0b7d711b345a58ddccff61545e481cee5cc1483e530b5c",
+      "release_sha256": "9134bc7fac4c425e30c36c03a898843f16b6e0e29f3817d5b19bb298f929cf80"
+    },
+    {
+      "source": "hearthstone/standard_assemble_generation_manifest.py",
+      "release_file": "02_replays/code/standard_assemble_generation_manifest.py",
+      "original_sha256": "5fa416b64c09432689cbac8b7c3882344a7317e2aa6be197d57366caa11a2cee",
+      "release_sha256": "5fa416b64c09432689cbac8b7c3882344a7317e2aa6be197d57366caa11a2cee"
+    },
+    {
+      "source": "hearthstone/standard_assemble_generation.py",
+      "release_file": "02_replays/code/standard_assemble_generation.py",
+      "original_sha256": "25b38218ff08b9246825e3260661597a04fb5ebdaa2fd327dd06062879e5d0cf",
+      "release_sha256": "df58988b3dd079aabb8956568185000de1f7df3c3a93f6e0b3b65d75a05a5d6a"
+    },
+    {
+      "source": "hearthstone/standard_rules.py",
+      "release_file": "02_replays/code/standard_rules.py",
+      "original_sha256": "ad69b12822844075fbebaa5e0fe1b02ac8072c83560e13d8d7870030300a8068",
+      "release_sha256": "ad69b12822844075fbebaa5e0fe1b02ac8072c83560e13d8d7870030300a8068"
+    },
+    {
+      "source": "hearthstone/standard_wallow.py",
+      "release_file": "02_replays/code/standard_wallow.py",
+      "original_sha256": "47aae25dc608bf818a2d1b589e5250aa3bd7c11c86ce2986c5c0ccb30f01b714",
+      "release_sha256": "47aae25dc608bf818a2d1b589e5250aa3bd7c11c86ce2986c5c0ccb30f01b714"
+    },
+    {
+      "source": "hearthstone/standard_assemble_lifecycle_manifest.py",
+      "release_file": "02_replays/code/standard_assemble_lifecycle_manifest.py",
+      "original_sha256": "e6c430d8119f405cd72f45a113fe5e9d8785732a78762e9a822e3dab47ddaf71",
+      "release_sha256": "e6c430d8119f405cd72f45a113fe5e9d8785732a78762e9a822e3dab47ddaf71"
+    },
+    {
+      "source": "hearthstone/standard_mech_pool_manifest.py",
+      "release_file": "02_replays/code/standard_mech_pool_manifest.py",
+      "original_sha256": "3828a8fcd56be69c9adf87befc42c0408465c428e1c18c5292412fa2541af64f",
+      "release_sha256": "3828a8fcd56be69c9adf87befc42c0408465c428e1c18c5292412fa2541af64f"
+    },
+    {
+      "source": "hearthstone/standard_repeat_spell.py",
+      "release_file": "02_replays/code/standard_repeat_spell.py",
+      "original_sha256": "97a632c3323cd9b295a69be404c78f45815560a116e576ce4c8c073336bb0f5f",
+      "release_sha256": "97a632c3323cd9b295a69be404c78f45815560a116e576ce4c8c073336bb0f5f"
+    },
+    {
+      "source": "hearthstone/standard_fire_batch_manifest.py",
+      "release_file": "02_replays/code/standard_fire_batch_manifest.py",
+      "original_sha256": "0b0e0e70de4f713771f7439fff37ab77bb68e579dbd9affaf5478e200163d3ff",
+      "release_sha256": "0b0e0e70de4f713771f7439fff37ab77bb68e579dbd9affaf5478e200163d3ff"
+    },
+    {
+      "source": "hearthstone/standard_history.py",
+      "release_file": "02_replays/code/standard_history.py",
+      "original_sha256": "b03fed4377f9de7d22c9eca8e56ad7b923912e9da4b377836e588dea74c806fb",
+      "release_sha256": "b03fed4377f9de7d22c9eca8e56ad7b923912e9da4b377836e588dea74c806fb"
+    },
+    {
+      "source": "hearthstone/standard_fixed_pools.py",
+      "release_file": "02_replays/code/standard_fixed_pools.py",
+      "original_sha256": "1e99ce8280873dda2b60eb1dc102e961bc9f8e23fc4f20ef489aed1a01b6d0bf",
+      "release_sha256": "1e99ce8280873dda2b60eb1dc102e961bc9f8e23fc4f20ef489aed1a01b6d0bf"
+    },
+    {
+      "source": "hearthstone/standard_mana.py",
+      "release_file": "02_replays/code/standard_mana.py",
+      "original_sha256": "d498c3b54ca0eb9867f8005227149e58678982095d32dcefaefcfd8d64f51bc8",
+      "release_sha256": "d498c3b54ca0eb9867f8005227149e58678982095d32dcefaefcfd8d64f51bc8"
+    },
+    {
+      "source": "hearthstone/standard_demon_finish_manifest.py",
+      "release_file": "02_replays/code/standard_demon_finish_manifest.py",
+      "original_sha256": "4c5cdc51b6df4c16a80748637a22a3bf886c302e4628e4d4f4c11c35cb70deed",
+      "release_sha256": "4c5cdc51b6df4c16a80748637a22a3bf886c302e4628e4d4f4c11c35cb70deed"
+    },
+    {
+      "source": "hearthstone/standard_history_repeat.py",
+      "release_file": "02_replays/code/standard_history_repeat.py",
+      "original_sha256": "1346641b1d40b49dec286dafb7b99c0af80c57e13397d65343be20772a691f3e",
+      "release_sha256": "1346641b1d40b49dec286dafb7b99c0af80c57e13397d65343be20772a691f3e"
+    },
+    {
+      "source": "hearthstone/standard_temporary.py",
+      "release_file": "02_replays/code/standard_temporary.py",
+      "original_sha256": "30bb6b8daec589baf32e99e23497149e537505dcd6f037a7f1a8502a26cb51b3",
+      "release_sha256": "30bb6b8daec589baf32e99e23497149e537505dcd6f037a7f1a8502a26cb51b3"
+    },
+    {
+      "source": "hearthstone/standard_second_power.py",
+      "release_file": "02_replays/code/standard_second_power.py",
+      "original_sha256": "3ab12c0ec3872e09341d5d5b1da453ebd4ee978e56fe1761529eda84d68a17c2",
+      "release_sha256": "3ab12c0ec3872e09341d5d5b1da453ebd4ee978e56fe1761529eda84d68a17c2"
+    },
+    {
+      "source": "hearthstone/standard_assemble_expansion_manifest.py",
+      "release_file": "02_replays/code/standard_assemble_expansion_manifest.py",
+      "original_sha256": "b3c2b24bd8b92e75c7c15830edafc063b654c83344c2ea30ca46724bf4afcb8b",
+      "release_sha256": "b3c2b24bd8b92e75c7c15830edafc063b654c83344c2ea30ca46724bf4afcb8b"
+    },
+    {
+      "source": "hearthstone/standard_fire_batch.py",
+      "release_file": "02_replays/code/standard_fire_batch.py",
+      "original_sha256": "1c85b41026e1c4d050dd456bc4cc1a6130ff7a1ac5c728a75a47606c6a77ab81",
+      "release_sha256": "1c85b41026e1c4d050dd456bc4cc1a6130ff7a1ac5c728a75a47606c6a77ab81"
+    },
+    {
+      "source": "hearthstone/standard_weapons.py",
+      "release_file": "02_replays/code/standard_weapons.py",
+      "original_sha256": "62445635562e98cb9e0af066610d6e5ac15da97dfa75fcd62d5d9a680609d79b",
+      "release_sha256": "62445635562e98cb9e0af066610d6e5ac15da97dfa75fcd62d5d9a680609d79b"
+    },
+    {
+      "source": "hearthstone/standard_auras_manifest.py",
+      "release_file": "02_replays/code/standard_auras_manifest.py",
+      "original_sha256": "18e04c235e44c4848dd1d03143b817f562a05c9a15d095d0df16fa12ad024e1c",
+      "release_sha256": "18e04c235e44c4848dd1d03143b817f562a05c9a15d095d0df16fa12ad024e1c"
+    },
+    {
+      "source": "hearthstone/standard_kindred.py",
+      "release_file": "02_replays/code/standard_kindred.py",
+      "original_sha256": "2aa3daa628caca008201887e696d29c9f9c5230ea81506daf7cc9b533df29212",
+      "release_sha256": "63adb461b07296bb50fc748457034f5a961f6600a316ef0c9997170ae99506fc"
+    },
+    {
+      "source": "hearthstone/standard_batch16.py",
+      "release_file": "02_replays/code/standard_batch16.py",
+      "original_sha256": "e6a3f4ffe4884bc27067a694312053efccfc92763f3b988f6ad695100c4478d8",
+      "release_sha256": "e6a3f4ffe4884bc27067a694312053efccfc92763f3b988f6ad695100c4478d8"
+    },
+    {
+      "source": "hearthstone/standard_auras.py",
+      "release_file": "02_replays/code/standard_auras.py",
+      "original_sha256": "a9a09f6eb7e02f99f017aa65e9dd1aca883bab43974ccd1f2d675dd2e2becc73",
+      "release_sha256": "a9a09f6eb7e02f99f017aa65e9dd1aca883bab43974ccd1f2d675dd2e2becc73"
+    },
+    {
+      "source": "hearthstone/standard_batch5.py",
+      "release_file": "02_replays/code/standard_batch5.py",
+      "original_sha256": "8217c1c5bf39a61a7741737ceb708040408660621ab5c1631ec24d671837dc9d",
+      "release_sha256": "9247159f80a721aab53c7994a4a27d45456332c738f36626a304e431a4032059"
+    },
+    {
+      "source": "hearthstone/standard_batch4.py",
+      "release_file": "02_replays/code/standard_batch4.py",
+      "original_sha256": "3bca91a9322ce4503f77f95eb02896a43d3ed8554a473a0bf62364eac7984db2",
+      "release_sha256": "2b9ac7d669fb3e6bd06cbad678e3f4dd4ef5a5a5d5b54c4e9b3cc1d1e2d6894d"
+    },
+    {
+      "source": "hearthstone/standard_assemble_stateful.py",
+      "release_file": "02_replays/code/standard_assemble_stateful.py",
+      "original_sha256": "971110a589bd334da20b693b4b6a2e9b616da869ff94dc4548a423f79493fbad",
+      "release_sha256": "971110a589bd334da20b693b4b6a2e9b616da869ff94dc4548a423f79493fbad"
+    },
+    {
+      "source": "hearthstone/standard_assemble.py",
+      "release_file": "02_replays/code/standard_assemble.py",
+      "original_sha256": "c2be65c9c893e4174a1f6ef008da3dddc1f951c35dd5396424ae798f22f7e19e",
+      "release_sha256": "f65eda18d99c41ae5419da4120b8133e16e7a1dcbc81c0ae7885f414983c2b69"
+    },
+    {
+      "source": "hearthstone/standard_deck_actions.py",
+      "release_file": "02_replays/code/standard_deck_actions.py",
+      "original_sha256": "efdc75b329977a7b52574d367fc4db218e79db4f9a92691152d474d674d5e6f8",
+      "release_sha256": "efdc75b329977a7b52574d367fc4db218e79db4f9a92691152d474d674d5e6f8"
+    },
+    {
+      "source": "hearthstone/standard_offboard.py",
+      "release_file": "02_replays/code/standard_offboard.py",
+      "original_sha256": "db81f1ee22a3961bc330ce33bc96a43b22558efcf7d0e63549777155ae4c44f7",
+      "release_sha256": "db81f1ee22a3961bc330ce33bc96a43b22558efcf7d0e63549777155ae4c44f7"
+    },
+    {
+      "source": "hearthstone/standard_secrets.py",
+      "release_file": "02_replays/code/standard_secrets.py",
+      "original_sha256": "be32fad9f47a20eaa905455c10a08cdf29036951df8dfac75603a26e934afd3a",
+      "release_sha256": "4a8e45694a09a1ea2cb0e90f63bb0efb437e4b59f731a426bc50dcaf23fe7614"
+    },
+    {
+      "source": "hearthstone/standard_resolution.py",
+      "release_file": "02_replays/code/standard_resolution.py",
+      "original_sha256": "52ba6946d7940329cdbb529c341f655d51202c475eb86f9ae26843b3b9ae5363",
+      "release_sha256": "52ba6946d7940329cdbb529c341f655d51202c475eb86f9ae26843b3b9ae5363"
+    },
+    {
+      "source": "hearthstone/standard_candidates.py",
+      "release_file": "02_replays/code/standard_candidates.py",
+      "original_sha256": "f7dbb5ef890f253b75beae618f2d02539b91486ed76c5d7fe002a3da72205619",
+      "release_sha256": "48fbd1ef70eb789489d71a0ff6145e4e4f35922da18f1165699dc479c4428506"
+    },
+    {
+      "source": "hearthstone/standard_foundations.py",
+      "release_file": "02_replays/code/standard_foundations.py",
+      "original_sha256": "aa89b7729bfdf478e5d4d312cfd4b967925687d173cbc73e4c245cfecfa88c65",
+      "release_sha256": "d2108711ed38ea500df4ae756fed7bc3e8933e38d375d67cd663e36575e36409"
+    },
+    {
+      "source": "hearthstone/standard_assemble_advanced.py",
+      "release_file": "02_replays/code/standard_assemble_advanced.py",
+      "original_sha256": "ac2dbe4faef6bb0c478b85fce415f1a06af7f6edd5f39cb33176d29376a1129f",
+      "release_sha256": "ac2dbe4faef6bb0c478b85fce415f1a06af7f6edd5f39cb33176d29376a1129f"
+    },
+    {
+      "source": "hearthstone/standard_batch3.py",
+      "release_file": "02_replays/code/standard_batch3.py",
+      "original_sha256": "9477a295cb4c4e2a795fa6e389211187486345d541a622d0e579ac1086c0c64e",
+      "release_sha256": "90ccad145d015d858ec7d65cb0eb3395db02fa13a00d56f118ef679a16ecfe9e"
+    },
+    {
+      "source": "hearthstone/standard_history_generation.py",
+      "release_file": "02_replays/code/standard_history_generation.py",
+      "original_sha256": "d9d2f44ca19e69ca1c5427ee6b87e926f6404b6b6e427e055a0e59a03d1c5fa6",
+      "release_sha256": "d9d2f44ca19e69ca1c5427ee6b87e926f6404b6b6e427e055a0e59a03d1c5fa6"
+    },
+    {
+      "source": "hearthstone/standard_effects.py",
+      "release_file": "02_replays/code/standard_effects.py",
+      "original_sha256": "7378d316683ff2f9b6653ed3f99a8a89802b91d1a6c3cc26a6bb668d1992f1ec",
+      "release_sha256": "cf6ef79cf9666d43069df6eff80005649929e86a5809161a6728d239ff25c32e"
+    },
+    {
+      "source": "hearthstone/standard_colossal_manifest.py",
+      "release_file": "02_replays/code/standard_colossal_manifest.py",
+      "original_sha256": "d550b5c8865b36c7416d9351132de3fa87c0b2268ac3b4badae68a4562e23585",
+      "release_sha256": "d550b5c8865b36c7416d9351132de3fa87c0b2268ac3b4badae68a4562e23585"
+    },
+    {
+      "source": "hearthstone/standard_assemble_advanced_manifest.py",
+      "release_file": "02_replays/code/standard_assemble_advanced_manifest.py",
+      "original_sha256": "0937e127ba7fd47c69ee8bd5fd8b3b129e9fa454487180e70b3821938dcf9949",
+      "release_sha256": "0937e127ba7fd47c69ee8bd5fd8b3b129e9fa454487180e70b3821938dcf9949"
+    },
+    {
+      "source": "hearthstone/standard_batch12.py",
+      "release_file": "02_replays/code/standard_batch12.py",
+      "original_sha256": "251d94a01a2de42e32d21e8ab95e7f5137bf6b850709dc336f4a14230e5d306c",
+      "release_sha256": "251d94a01a2de42e32d21e8ab95e7f5137bf6b850709dc336f4a14230e5d306c"
+    },
+    {
+      "source": "hearthstone/standard_void_soul_manifest.py",
+      "release_file": "02_replays/code/standard_void_soul_manifest.py",
+      "original_sha256": "c39a2a9a770140c754aa80fd61a550ea794c8bd540c8a9d70ea95d8b45439019",
+      "release_sha256": "c39a2a9a770140c754aa80fd61a550ea794c8bd540c8a9d70ea95d8b45439019"
+    },
+    {
+      "source": "hearthstone/standard_assemble_combat_manifest.py",
+      "release_file": "02_replays/code/standard_assemble_combat_manifest.py",
+      "original_sha256": "31e9ba405a284a2293b2bf06ade8fb395bb6316496db7611ba9a5058eeb1b3f1",
+      "release_sha256": "31e9ba405a284a2293b2bf06ade8fb395bb6316496db7611ba9a5058eeb1b3f1"
+    },
+    {
+      "source": "hearthstone/decks.py",
+      "release_file": "02_replays/code/decks.py",
+      "original_sha256": "4293eb6fef3fd7c152ed63038d4a354b1f50372021d1d4fb21a10209ffaa515b",
+      "release_sha256": "03b552130f0fe2529d1d4baccafcf579a500f72f9484604eafcaf57353070c71"
+    },
+    {
+      "source": "hearthstone/standard_weapons_manifest.py",
+      "release_file": "02_replays/code/standard_weapons_manifest.py",
+      "original_sha256": "fb5bdb8c3ec1c33fbbe4e9ef1b577ad4ce395539ca4196a98129b76c0962a0ae",
+      "release_sha256": "fb5bdb8c3ec1c33fbbe4e9ef1b577ad4ce395539ca4196a98129b76c0962a0ae"
+    },
+    {
+      "source": "hearthstone/standard_demon_finish.py",
+      "release_file": "02_replays/code/standard_demon_finish.py",
+      "original_sha256": "156ecf96ed7411a07df151208b341a95618b11df9b88baa0072ce98fbe3859de",
+      "release_sha256": "156ecf96ed7411a07df151208b341a95618b11df9b88baa0072ce98fbe3859de"
+    },
+    {
+      "source": "hearthstone/standard_combat.py",
+      "release_file": "02_replays/code/standard_combat.py",
+      "original_sha256": "fc9f771f136631d1c3c881890e8b07f9ea2fa5fd5e18325ca24382a92a694a17",
+      "release_sha256": "fc9f771f136631d1c3c881890e8b07f9ea2fa5fd5e18325ca24382a92a694a17"
+    },
+    {
+      "source": "hearthstone/standard_pool_closure.py",
+      "release_file": "02_replays/code/standard_pool_closure.py",
+      "original_sha256": "e3814734f6ab421182efb9941d6390498af5da3daccfc3b2914d543a1b36bc43",
+      "release_sha256": "e3814734f6ab421182efb9941d6390498af5da3daccfc3b2914d543a1b36bc43"
+    },
+    {
+      "source": "hearthstone/standard_history_nature.py",
+      "release_file": "02_replays/code/standard_history_nature.py",
+      "original_sha256": "5de146f5256006c5f7be599cdf8dd3ba4803366f8b1c4a15af544dc45e4dde96",
+      "release_sha256": "5de146f5256006c5f7be599cdf8dd3ba4803366f8b1c4a15af544dc45e4dde96"
+    },
+    {
+      "source": "hearthstone/standard_illusion_tribes.py",
+      "release_file": "02_replays/code/standard_illusion_tribes.py",
+      "original_sha256": "3129010695182b6211f881f32e59d66ccdd809d5b333117dd0138632be074043",
+      "release_sha256": "3129010695182b6211f881f32e59d66ccdd809d5b333117dd0138632be074043"
+    },
+    {
+      "source": "hearthstone/standard_candidates12.py",
+      "release_file": "02_replays/code/standard_candidates12.py",
+      "original_sha256": "3dd86f788d01c35af0fb68d3d6d1183f4babde40e91bc9ae8befbd46afa1ffe4",
+      "release_sha256": "3dd86f788d01c35af0fb68d3d6d1183f4babde40e91bc9ae8befbd46afa1ffe4"
+    },
+    {
+      "source": "hearthstone/standard_choices.py",
+      "release_file": "02_replays/code/standard_choices.py",
+      "original_sha256": "240a191a271ad5389128fa7d8bf590d10ba01ceb704b8edbf1dd3ecfa60425a2",
+      "release_sha256": "62210d6c23130368444c317e7191bf47ab6d65dbe3d52cd8fc21fa4123182dce"
+    },
+    {
+      "source": "hearthstone/standard_phases.py",
+      "release_file": "02_replays/code/standard_phases.py",
+      "original_sha256": "4844ae031fa6cfab0b8142cf09c6181ddf4c21e25c189052837e2118d7f45c03",
+      "release_sha256": "6708cc78daf449555cf6a38077014f01f4d906acce480e034cae4005a41a85a3"
+    },
+    {
+      "source": "hearthstone/standard_assemble_expansion.py",
+      "release_file": "02_replays/code/standard_assemble_expansion.py",
+      "original_sha256": "84a2ff40aa9311d42a36757b0fd97d2b70d591a2b5014ab92805aab19aa5146f",
+      "release_sha256": "84a2ff40aa9311d42a36757b0fd97d2b70d591a2b5014ab92805aab19aa5146f"
+    },
+    {
+      "source": "hearthstone/standard_assemble_combat.py",
+      "release_file": "02_replays/code/standard_assemble_combat.py",
+      "original_sha256": "20b99adab78d04afe778d824633abfb17bf5fad6484b8d47752d7103bcaa4715",
+      "release_sha256": "20b99adab78d04afe778d824633abfb17bf5fad6484b8d47752d7103bcaa4715"
+    },
+    {
+      "source": "hearthstone/standard_autocast.py",
+      "release_file": "02_replays/code/standard_autocast.py",
+      "original_sha256": "53b7afe2b7baaedff9466121412bb6b354e5822d78d48ea389b35b4907de905c",
+      "release_sha256": "ce1e2e0b12c722a4ef6169a3f0f1acbb24e0bdd7a46bccd887603871f463d491"
+    },
+    {
+      "source": "hearthstone/standard_assemble_lifecycle.py",
+      "release_file": "02_replays/code/standard_assemble_lifecycle.py",
+      "original_sha256": "93812350a638d0e51f0e8e9590b2d69ddff7bd2646c3b61873c2878d26584d5c",
+      "release_sha256": "93812350a638d0e51f0e8e9590b2d69ddff7bd2646c3b61873c2878d26584d5c"
+    }
+  ],
+  "omitted_absolute_paths_or_credential_pattern": [
+    "dh-next-1130/verify-live-promotion.py",
+    "druid-1213/arena/assemble.py",
+    "four-lanes-1202/ppo/dispatch.py",
+    "solostone/AI_TRAINING_PLAN_1124.md",
+    "solostone/DECK_POLICY_1119.md",
+    "solostone/HSBOX_REPLAY.md",
+    "solostone/PUBLIC_REPLAYS_1119.md"
+  ]
+}

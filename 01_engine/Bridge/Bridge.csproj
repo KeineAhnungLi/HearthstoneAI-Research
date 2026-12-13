@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <StartupObject>EngineProtocol</StartupObject>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <EngineOutput Condition="'$(EngineOutput)' == ''">../runtime</EngineOutput>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="HsSim"><HintPath>$(EngineOutput)/HsSim.dll</HintPath></Reference>
+    <Reference Include="SabberStoneCore"><HintPath>$(EngineOutput)/SabberStoneCore.dll</HintPath></Reference>
+  </ItemGroup>
+  <PropertyGroup><DefineConstants>$(DefineConstants);ENGINE_SOURCE</DefineConstants><NoWarn>$(NoWarn);CS0436</NoWarn></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../solostone/plugin/AiFingerprint.cs" />
+    <Compile Include="../solostone/plugin/Npc/*.cs" />
+    <Compile Include="../solostone/plugin/BotSearch.cs" />
+    <Compile Include="../solostone/plugin/BotDriver.cs" />
+    <Compile Include="../solostone/plugin/LocalBot.cs" />
+    <Compile Include="../solostone/plugin/LocalDecks.cs" />
+    <Compile Include="../solostone/plugin/LocalDeckCards.cs" />
+    <Compile Include="../solostone/plugin/LocalCardCatalog.cs" />
+  </ItemGroup>
+</Project>

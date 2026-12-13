@@ -1,0 +1,22 @@
+### 直伤法
+# 模式：标准 · 2026-12-14 瑞士轮冻结构筑
+# 卡名沿用本地卡表，实战以卡牌 ID 为准。
+# 2x (1) 激寒急流 [CATA_485]
+# 2x (1) 紫罗兰魔翼鸦 [CORE_DRG_107]
+# 2x (1) 初始之火 [CORE_SW_108]
+# 2x (1) 时光扭曲先知 [END_022]
+# 2x (2) 寒冰箭 [CORE_CS2_024]
+# 1x (2) 焚火林地 [FIR_911]
+# 2x (2) 私藏魔杖 [JAIL_312]
+# 2x (2) 时空之门的故事 [TLC_364]
+# 2x (3) 星界之泉 [BE_251]
+# 2x (3) 坑道地卜师 [CATA_EVENT_401]
+# 1x (3) 灼烧之风 [FIR_910]
+# 2x (3) 奥术弹幕 [TIME_855]
+# 1x (4) 大法师卡雷 [CATA_458]
+# 2x (4) 奥术涌流 [CATA_489]
+# 1x (5) 冰轮法师 [BE_270]
+# 2x (6) 泰坦降临 [BE_EVENT_101]
+# 2x (10) 织法者的光辉 [CATA_452]
+#
+AAECAf0EBLKHB7OHB4i+B+H2Bw2F5gb5mwfopQeLsQfWsgfWvAeSxAesxgeqyQed2QeT2gf79Qe/jAgAAA==

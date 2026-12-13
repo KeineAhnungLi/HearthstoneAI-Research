@@ -1,0 +1,35 @@
+using System.Linq;
+using SabberStoneCore.EffectSystem;
+using SabberStoneCore.Enchants;
+using SabberStoneCore.Enums;
+using SabberStoneCore.Model;
+using SabberStoneCore.Model.Entities;
+using SabberStoneCore.Tasks.SimpleTasks;
+
+namespace SabberStoneCore.CardSets.Client.Sets
+{
+    internal static class VigilantSentry
+    {
+        internal const int DbfId = 125660;
+        internal static void Configure(Card card)
+        {
+            card.Implemented = true;
+            card.ExcludeFromLegacyRandomPools = true;
+            card.PoweredUpWhen(NoNeutralCards);
+            card.Power = new Power { PowerTask = new CustomTask((g, c, s, t, stack) => {
+                if (!g.IsAnalysisReadyPlay((IPlayable)s) && !NoNeutralCards((IPlayable)s)) return;
+                var ctx = new EffectContext(g, c.Id, s.Id, stack: stack);
+                if (s is Minion source && source.Zone == c.BoardZone) {
+                    ctx.Summon("JAIL_035", source.ZonePosition + 1);
+                    ctx.Summon("JAIL_035", source.ZonePosition);
+                } else {
+                    ctx.Summon("JAIL_035");
+                    ctx.Summon("JAIL_035");
+                }
+            }) };
+        }
+        internal static bool NoNeutralCards(IPlayable source) =>
+            !source.Controller.DeckZone.Any(p => p.Card.Class == CardClass.NEUTRAL && p.Card[GameTag.MULTIPLE_CLASSES] == 0 && p.Card.MultiClassGroup == 0);
+
+    }
+}

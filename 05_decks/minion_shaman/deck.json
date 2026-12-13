@@ -1,0 +1,198 @@
+{
+  "name": "随从萨",
+  "archetype": "minion_shaman",
+  "model_id": "dr-shaman-general",
+  "hero": "shaman",
+  "format": "standard",
+  "evaluation_snapshot": "37.2.2-standard-260263-candidate1",
+  "deck_hash": "cdf4aa0b82935c8964ce2cd126fc0ec7e6b0b9687f53693c425b4a6644ccadf4",
+  "card_count": 30,
+  "card_ids": [
+    "BE_349",
+    "BE_349",
+    "BE_870",
+    "BE_870",
+    "CATA_153",
+    "CATA_190h",
+    "CATA_497",
+    "CATA_565",
+    "CATA_565",
+    "CATA_722",
+    "CATA_722",
+    "CORE_DMF_067",
+    "CORE_DMF_067",
+    "CORE_GIL_531",
+    "CORE_GIL_531",
+    "CORE_KAR_061",
+    "CORE_UNG_205",
+    "CORE_UNG_809",
+    "CORE_UNG_809",
+    "CORE_WC_042",
+    "CORE_WC_042",
+    "DINO_411",
+    "DINO_411",
+    "EDR_856",
+    "JAIL_457",
+    "JAIL_457",
+    "JAIL_800",
+    "JAIL_850",
+    "TLC_603",
+    "TLC_603"
+  ],
+  "cards": [
+    {
+      "id": "BE_349",
+      "count": 2,
+      "dbf_id": 130871,
+      "name": "附眼战槌",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "BE_870",
+      "count": 2,
+      "dbf_id": 131008,
+      "name": "癫狂元素",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "CATA_153",
+      "count": 1,
+      "dbf_id": 125442,
+      "name": "奥拉基尔，风暴之主",
+      "cost": 8,
+      "collectible": true
+    },
+    {
+      "id": "CATA_190h",
+      "count": 1,
+      "dbf_id": 125467,
+      "name": "灭世者死亡之翼",
+      "cost": 10,
+      "collectible": true
+    },
+    {
+      "id": "CATA_497",
+      "count": 1,
+      "dbf_id": 122832,
+      "name": "奥卓克希昂",
+      "cost": 6,
+      "collectible": true
+    },
+    {
+      "id": "CATA_565",
+      "count": 2,
+      "dbf_id": 122953,
+      "name": "天空之墙哨兵",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "CATA_722",
+      "count": 2,
+      "dbf_id": 122639,
+      "name": "末世特使",
+      "cost": 5,
+      "collectible": true
+    },
+    {
+      "id": "CORE_DMF_067",
+      "count": 2,
+      "dbf_id": 120429,
+      "name": "奖品商贩",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "CORE_GIL_531",
+      "count": 2,
+      "dbf_id": 130790,
+      "name": "女巫的学徒",
+      "cost": 0,
+      "collectible": true
+    },
+    {
+      "id": "CORE_KAR_061",
+      "count": 1,
+      "dbf_id": 120180,
+      "name": "馆长",
+      "cost": 5,
+      "collectible": true
+    },
+    {
+      "id": "CORE_UNG_205",
+      "count": 1,
+      "dbf_id": 102227,
+      "name": "冰川裂片",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "CORE_UNG_809",
+      "count": 2,
+      "dbf_id": 111469,
+      "name": "火羽精灵",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "CORE_WC_042",
+      "count": 2,
+      "dbf_id": 120881,
+      "name": "哀嚎蒸汽",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "DINO_411",
+      "count": 2,
+      "dbf_id": 118496,
+      "name": "神圣布蛋者",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "EDR_856",
+      "count": 1,
+      "dbf_id": 115139,
+      "name": "梦魇之王萨维斯",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_457",
+      "count": 2,
+      "dbf_id": 127688,
+      "name": "被破解的安保机器人",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_800",
+      "count": 1,
+      "dbf_id": 126416,
+      "name": "穆格·兹伊",
+      "cost": 6,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_850",
+      "count": 1,
+      "dbf_id": 126600,
+      "name": "典狱官玛维",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "TLC_603",
+      "count": 2,
+      "dbf_id": 117719,
+      "name": "栉龙",
+      "cost": 1,
+      "collectible": true
+    }
+  ],
+  "deckstring": "AAECAaoICNOeBsODB/SqB9C/B4LUB5vUB9DbB4jdBwvt5gbXlwfgnQftrAexsAePvgfJwAfI5Qfm/Qe3/gfA/wcAAA==",
+  "engine_only_components": []
+}

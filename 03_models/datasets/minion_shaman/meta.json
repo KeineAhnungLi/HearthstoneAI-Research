@@ -1,0 +1,266 @@
+{
+  "schema": "BC1213-candidate-v1",
+  "scope": "general",
+  "smoke": false,
+  "excluded_views": {
+    "holdout_or_reserved": 21
+  },
+  "parts": {
+    "train": {
+      "games": 3317,
+      "mulligan_games": 3314,
+      "classes": {
+        "mage": 5169,
+        "rogue": 7820,
+        "demonhunter": 8134,
+        "warrior": 5754,
+        "deathknight": 7358,
+        "druid": 3912,
+        "warlock": 6207,
+        "priest": 3887,
+        "shaman": 8642,
+        "hunter": 817,
+        "paladin": 1098
+      },
+      "phases": {
+        "mulligan": 3340,
+        "action": 50575,
+        "choice": 4883
+      },
+      "clients": {
+        "255790": 58798
+      },
+      "filters": {
+        "forced_action": 13585,
+        "rejected_turn_rows": 29,
+        "oracle_rows": 5
+      },
+      "chunks": [
+        {
+          "file": "train-000.npz",
+          "sha256": "4f49b54f301c3f699bbe35a2466b3bda42605ab72a16571960e91bbbf4892772",
+          "rows": 2048
+        },
+        {
+          "file": "train-001.npz",
+          "sha256": "f50be1653844f7a7a47ca316382767d9f16eb3e5aab3572b9986eed8efe82ef3",
+          "rows": 2048
+        },
+        {
+          "file": "train-002.npz",
+          "sha256": "2b0242870abaf55b85212f7f5733a4321c6bbea948b3754478c1f3d4cdfb2c00",
+          "rows": 2048
+        },
+        {
+          "file": "train-003.npz",
+          "sha256": "f2f56d5cca5600f2cc90a501dc3636e23e9d47a9dd6dbd1809ca65deca3749b3",
+          "rows": 2048
+        },
+        {
+          "file": "train-004.npz",
+          "sha256": "9cfc364edb235724cae65bd58b9307955803ce304662cd85002fc916dc33efb0",
+          "rows": 2048
+        },
+        {
+          "file": "train-005.npz",
+          "sha256": "61448bcbff75bc08f3724fc4f816364cb870a1bcea9001f4b8dd3ef21c1855dc",
+          "rows": 2048
+        },
+        {
+          "file": "train-006.npz",
+          "sha256": "022731a8034b5e957685c9aee3f7fc1fb4d18b5c1e31c70c155fdb696cf4a2ab",
+          "rows": 2048
+        },
+        {
+          "file": "train-007.npz",
+          "sha256": "0ce7ad621ffffdf67b4970adcad49fd3d050884f07126e453ed5a60dcad320e4",
+          "rows": 2048
+        },
+        {
+          "file": "train-008.npz",
+          "sha256": "1e15589dd6e6a6030b68d5295aa21b11294b93dd038d0c58d0881eaf5af774c8",
+          "rows": 2048
+        },
+        {
+          "file": "train-009.npz",
+          "sha256": "3415b012848864167f00f86fcc90bc9d0e910b52ba56d5f3762b77248711e99c",
+          "rows": 2048
+        },
+        {
+          "file": "train-010.npz",
+          "sha256": "79959afe30cf5dd68fc666aa8a456c1ed922e11ebfd29f0e97960b338cbf8cb8",
+          "rows": 2048
+        },
+        {
+          "file": "train-011.npz",
+          "sha256": "44dbb8d196cbb37aa3b04c3c2be918a2a439fc7b1b1adea1eff331a06444a6aa",
+          "rows": 2048
+        },
+        {
+          "file": "train-012.npz",
+          "sha256": "c1c952288f4315ac1150b4d7d2a5f9ecd57d2c4605a95c6944fe686d634f6f4a",
+          "rows": 2048
+        },
+        {
+          "file": "train-013.npz",
+          "sha256": "d74144fb071a6fa3a2db368544a579b91cd417deb03b19f5a4b4977c6eefd11a",
+          "rows": 2048
+        },
+        {
+          "file": "train-014.npz",
+          "sha256": "b93f7cf4d6bce913c3b1b4f3324b9786071361dc635391c3e54c930fa0cdf39f",
+          "rows": 2048
+        },
+        {
+          "file": "train-015.npz",
+          "sha256": "3bca1ed96c5383733d5996d5ca9c71298dd8aa971b179ded7ce1e6fdc32e0fe6",
+          "rows": 2048
+        },
+        {
+          "file": "train-016.npz",
+          "sha256": "92ee8c4d6cbdf661bd2ff83c9134a2d6fc3a7192f1bd28ed22828d3686f50ce8",
+          "rows": 2048
+        },
+        {
+          "file": "train-017.npz",
+          "sha256": "a9761a20dc5357bd1f5d2a723040fedb5f96c96293b6909440762447ba5862e4",
+          "rows": 2048
+        },
+        {
+          "file": "train-018.npz",
+          "sha256": "56e2b34d10d5ee31a8cab9b33f50132314676e327a2d7c25623ed19bc84861b5",
+          "rows": 2048
+        },
+        {
+          "file": "train-019.npz",
+          "sha256": "56e801c70079571cbe6cdc41286e78e3bfba847878e1f237a24f169394efb0fc",
+          "rows": 2048
+        },
+        {
+          "file": "train-020.npz",
+          "sha256": "157eae81020ae49f1bf2eb083fc897588e9546404050e4900712b651e9adcc3b",
+          "rows": 2048
+        },
+        {
+          "file": "train-021.npz",
+          "sha256": "08b9b5fc02a22a85f9f3b9013f128890ebeb9931287a5841af2071bdaa9e700e",
+          "rows": 2048
+        },
+        {
+          "file": "train-022.npz",
+          "sha256": "2b44862b5bc7d0d214bc1d7c6eec827b0fe00e49dec6adf1893a7629e862aeea",
+          "rows": 2048
+        },
+        {
+          "file": "train-023.npz",
+          "sha256": "90d03f0a3bc2edaee4f3a078c42512fb6ef7f80df19b20f331d290ce4c6197e3",
+          "rows": 2048
+        },
+        {
+          "file": "train-024.npz",
+          "sha256": "21809c2272886e49b8493ab13f11bc129fd724deb7616d02d3115a6b1b797a74",
+          "rows": 2048
+        },
+        {
+          "file": "train-025.npz",
+          "sha256": "7ed6f97a8e8ace9e28b2f78b21fe7e5798c9bcd9ed5fdf6a6095de8bf73a7ed2",
+          "rows": 2048
+        },
+        {
+          "file": "train-026.npz",
+          "sha256": "1389e456036d277117f76714f7f55f86f6782cb703b9a5ecb59680fd7fb200b7",
+          "rows": 2048
+        },
+        {
+          "file": "train-027.npz",
+          "sha256": "e0704b530923eaeb8367c18d20f9d9fd21c1990d1a0da217d369e05603431b34",
+          "rows": 2048
+        },
+        {
+          "file": "train-028.npz",
+          "sha256": "eb57d5999723258b1210023cde04b36feb6afba95a65793d89a91878c3991d7c",
+          "rows": 1454
+        }
+      ]
+    },
+    "valid": {
+      "games": 369,
+      "mulligan_games": 369,
+      "classes": {
+        "druid": 563,
+        "demonhunter": 758,
+        "warrior": 622,
+        "priest": 292,
+        "warlock": 544,
+        "shaman": 933,
+        "deathknight": 614,
+        "rogue": 697,
+        "mage": 567,
+        "hunter": 109,
+        "paladin": 132
+      },
+      "phases": {
+        "mulligan": 372,
+        "action": 4948,
+        "choice": 511
+      },
+      "clients": {
+        "255790": 5831
+      },
+      "filters": {
+        "forced_action": 1487,
+        "rejected_turn_rows": 11,
+        "oracle_rows": 3
+      },
+      "chunks": [
+        {
+          "file": "valid-000.npz",
+          "sha256": "7f598de1d73c1f0bf4726716e5b3b6588936ba06fa2f05ac8b35c40616c9655d",
+          "rows": 2048
+        },
+        {
+          "file": "valid-001.npz",
+          "sha256": "e58ea523342a39a5dbf99641082ab2b7f8f9ec243f39ee722fbc908865be200d",
+          "rows": 2048
+        },
+        {
+          "file": "valid-002.npz",
+          "sha256": "5d25e3a329eca2db2967acaa26f8bab540741cbbfefd5c8ff1d4d3557b0ea2b8",
+          "rows": 1735
+        }
+      ]
+    }
+  },
+  "components": [
+    "shown_cost",
+    "mana_paid",
+    "life_paid",
+    "corpses_paid",
+    "mana_after_payment",
+    "base_hit",
+    "base_retaliation",
+    "defender_lethal_on_base_hit"
+  ],
+  "split_method": "sha256-bc1213-v1-original-train-match-10pct",
+  "deck": {
+    "class_name": "all",
+    "fingerprint": "standard-shared-1213",
+    "cards": [],
+    "policy_scope": "recorded_deck_conditioned",
+    "supported_classes": [
+      "deathknight",
+      "demonhunter",
+      "druid",
+      "hunter",
+      "mage",
+      "paladin",
+      "priest",
+      "rogue",
+      "shaman",
+      "warlock",
+      "warrior"
+    ]
+  },
+  "vocab_sha256": "0c5d054f46bd417c793aab31ee6375d76d341f66a6ebfda58fa3e39bba0367c6",
+  "policy_sha256": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130"
+}

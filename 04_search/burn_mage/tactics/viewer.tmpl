@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>直伤法 · 同局回看</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#192c30;font:14px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}main{width:min(1390px,96%);margin:auto;padding:26px 0}header,nav,.top,.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:28px;line-height:1.2;letter-spacing:1px;margin:6px 0}small,.hint{color:#5c7173;font-size:12px}b{font-weight:650}select,button,input{font:inherit;color:inherit;background:#fff;border:1px solid #d2d9d4;border-radius:7px;padding:7px 11px;max-width:100%}input{width:130px}button{cursor:pointer}button:hover,button:focus-visible{border-color:#087462}select:focus-visible,button:focus-visible{outline:2px solid #077a66}header select{background:#173d3d;color:#fff;padding:11px 18px}#meters{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 16px}.metric{border-top:3px solid #196855;padding:13px 18px;background:white;border-radius:5px;box-shadow:0 2px 5px #0f383505}.metric strong{font-size:28px;margin-right:10px;line-height:1.4}.good{color:#096151}.bad{color:#b7492d}.metric span{font-size:13px;font-weight:600}nav{justify-content:start;margin-bottom:16px;gap:8px}.layout{display:grid;grid-template-columns:300px 1fr;gap:14px;align-items:start}.panel,#matches{border:1px solid #d8ddd9;background:white;border-radius:10px;overflow:hidden}#matches{max-height:78vh;overflow-y:auto}.pick{display:block;width:100%;text-align:left;border:0;border-radius:0;border-bottom:1px solid #e8eae5;padding:11px 13px}.pick:hover{background:#f2f7f5}.pick[aria-current=true]{background:#e1efe8;border-left:4px solid #0c745f;padding-left:9px}.pick small,.pick span{display:block}.pick b{float:right}.meta{background:#173d3d;color:#fff;padding:13px 18px}.meta small{color:#bcd9d2}.meta a{color:#fff;text-decoration:underline;text-underline-offset:3px}.scene{background:#f7faf8;border-bottom:1px solid #dde7df;padding:14px 18px}.scene div{margin:3px 0}.scene b{display:inline-block;margin-right:15px;color:#22574b}.scene .mark{color:#99420e}.ctrl{display:flex;align-items:center;gap:6px;padding:12px 16px;flex-wrap:wrap}.ctrl input{width:150px;flex:1;accent-color:#0e6958}.ctrl button{font-size:12px}.bar{padding:9px 16px;background:#edf1ed;display:grid;grid-template-columns:44px 1fr 1fr;gap:10px}.row{display:grid;grid-template-columns:44px 1fr 1fr;align-items:stretch;gap:10px;text-align:left;border:0;background:white;border-radius:0;width:100%;padding:9px 16px;border-bottom:1px solid #eaedea;line-height:1.5}.row span{min-width:0;overflow-wrap:anywhere}.row b{font-size:12px;color:#386e5e;margin-right:8px}.row .rival{color:#766a54}.row em{font-size:12px;font-style:normal;display:block;color:#a2450f}.row:hover{background:#f6faf7}.row.focus{background:#fff3d9;box-shadow:inset 4px 0 #c88837}.row small{font-variant-numeric:tabular-nums}#tape{max-height:48vh;overflow:auto}.more{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:10px 16px;background:#fff9ed}.more p{font-size:12px;margin:4px 0}.note{padding:7px 0}a{color:inherit}#loading{padding:40px;text-align:center}#empty{padding:20px}.caption{color:#176350;font-size:12px;letter-spacing:2px;font-weight:600}
+@media(max-width:880px){.layout{grid-template-columns:1fr}#matches{max-height:190px}#meters{grid-template-columns:1fr 1fr}.metric{padding:9px 11px}.metric strong{font-size:22px}.bar,.row{grid-template-columns:26px 1fr 1fr;gap:6px;padding:9px}.row{font-size:12px}.more{grid-template-columns:1fr}.scene{padding:10px}h1{font-size:23px}}
+</style>
+<main><header><div><div class=caption>SOLOSTONE　/　37.2.2　　离线实验</div><h1>直伤法 · 同局回看</h1><small>32 套构筑　同种子换座　基准与策略共用一份构筑模型</small></div><select id=exp aria-label="实验组"></select></header>
+<div id=loading>正在本地解压对局…</div><div id=meters></div>
+<nav><select id=opp aria-label="对手"><option value="">所有对手</option><option value=dh>寻罪克瞎</option><option value=druid>克德</option><option value=shaman>萨满</option></select><select id=deck aria-label="构筑"><option value="">全部构筑</option></select>
+<select id=flips aria-label="胜负变化"><option value=both>胜负翻转</option><option value=up>负转胜</option><option value=down>胜转负</option><option value=all>全部对局</option><option value=same>同胜或同负</option></select>
+<input id=seed placeholder="查找种子" aria-label="种子" inputmode=numeric><span id=howmany class=hint></span></nav>
+<div class=layout><aside id=matches></aside><section class=panel id=match></section></div>
+<p class="hint note">顶部统计为该轮全体。列表可选对手、构筑、种子及结果。两列只在首次分歧前共用局面，分歧后按操作序号排版。血甲为生命值与护甲之和。公开打点估算没有扣除嘲讽，也没有计入未知手牌。初次分歧仅用于定位，不能单独解释胜负。</p>
+</main>
+<script>
+const $=k=>document.getElementById(k),esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let data,group,items,g,step;
+const win=s=>s=='WON'?'胜':s=='TIED'?'平':'负', direction=r=>r.flip>0?'负转胜':r.flip<0?'胜转负':'同'+win(r.plain);
+const beats=i=>i>0?'good':i<0?'bad':'';
+function load(){
+group=data.groups[Number($('exp').value)];
+$('meters').innerHTML=[['总计',group.all],['寻罪克瞎',group.op.dh],['克德',group.op.druid],['萨满',group.op.shaman]].map(([n,r])=>'<div class=metric><b>'+n+'　</b><small>'+r.n+' 对</small><div><strong>'+r.base+' → '+r.new+'</strong><span class='+beats(r.diff)+'>'+(r.diff>0?'+':'')+r.diff+' 胜</span></div><small>负转胜 '+r.up+'　胜转负 '+r.down+'</small></div>').join('');
+filter()}
+function filter(){
+let o=$('opp').value,d=$('deck').value,q=$('seed').value.trim(),f=$('flips').value;
+items=group.items.filter(r=>(!o||r.op==o)&&(!d||r.deck==d)&&String(r.seed).includes(q)&&(f=='all'||f=='both'&&r.flip||f=='up'&&r.flip>0||f=='down'&&r.flip<0||f=='same'&&!r.flip));
+$('howmany').textContent=items.length+' 对'+(d?' · 该构筑全轮 '+group.decks[d].base+' → '+group.decks[d].new+' 胜':'');
+$('matches').innerHTML=items.map((r,j)=>'<button data-j='+j+' class=pick><b class='+beats(r.flip)+'>'+direction(r)+'</b><span>'+r.deck+' · '+r.text+' · '+(r.first?'先手':'后手')+'</span><small>'+r.seed+'　'+esc(r.why)+'</small></button>').join('');
+$('matches').scrollTop=0;
+if(items.length)show(0);else $('match').innerHTML='<div id=empty>当前筛选下没有对局，可改选「全部对局」。</div>'}
+function cell(x){
+if(!x)return '<span>—</span>';return '<span><b class="'+(x[1]?'':'rival')+'">'+(x[1]?'法':'敌')+' T'+Math.ceil(x[0]/2)+'</b>'+esc(x[2])+(x[3]?'<em>'+esc(x[3])+'</em>':'')+'</span>'}
+function show(j){
+g=items[j];document.querySelectorAll('.pick').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.j==j)));
+let n=Math.max(g.a.length,g.b.length);
+$('match').innerHTML='<div class=meta><div><b>'+g.deck+'　'+esc(g.name)+'　对 '+g.text+'</b><br><small>种子 '+g.seed+'　座位 '+g.seat+'　'+(g.first?'先手':'后手')+'　策略共改选 '+g.changes+' 手</small></div><small><a href="'+g.folder+'/'+g.control+'/'+g.file+'">基准记录</a>　<a href="'+g.folder+'/'+g.model+'/'+g.file+'">策略记录</a></small></div><div class=scene>'+(g.step?'<div><b>首次分歧 · 第 '+g.step+' 手</b>'+esc(g.why)+'　'+esc(g.old)+' → <b class=mark>'+esc(g.new)+'</b></div><small>法师 '+g.hp[0]+' 血甲　对方 '+g.hp[1]+' 血甲　对方公开打点约 '+g.pressure+'</small>':'双方所有操作相同')+'</div><div class=ctrl><button id=prev>上一步</button><button id=jump>首次分歧</button><input aria-label="对局进度" type=range min=1 max='+n+' id=pos><span id=at></span><button id=next>下一步</button></div><div class=bar><small>序号</small><b>'+(g.control=='full'?'初版策略':'纯模仿')+' · '+win(g.plain)+'</b><b>加策略 · '+win(g.full)+'</b></div><div id=detail class=more></div><div id=tape>'+Array.from({length:n},(_,i)=>'<button class=row data-id='+i+'><small>'+(i+1)+'</small>'+cell(g.a[i])+cell(g.b[i])+'</button>').join('')+'</div>';
+$('prev').onclick=()=>move(step-1);$('next').onclick=()=>move(step+1);$('jump').onclick=()=>move((g.step||1)-1);$('pos').oninput=()=>move(+$('pos').value-1);
+$('tape').onclick=e=>{let b=e.target.closest('button');if(b)move(+b.dataset.id)};move((g.step||1)-1)}
+function move(i){
+let n=Math.max(g.a.length,g.b.length);step=Math.min(n-1,Math.max(0,i));$('pos').value=step+1;$('at').textContent=(step+1)+' / '+n;
+let tape=$('tape');tape.querySelector('.focus')?.classList.remove('focus');let b=tape.children[step];b.classList.add('focus');tape.scrollTop=b.offsetTop-tape.children[0].offsetTop-tape.clientHeight*.38;
+$('detail').innerHTML=[g.a[step],g.b[step]].map(x=>'<div>'+(!x?'本局已结束':!x[1]?'<small>对手操作，未展示对方私有信息</small>':x[4].map((s,j)=>'<p><b>'+['对方','我方','手牌'][j]+'　</b>'+esc(s||'空')+'</p>').join(''))+'</div>').join('')}
+async function init(){
+const buf=Uint8Array.from(atob('__DATA__'),c=>c.charCodeAt(0));
+data=await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+$('loading').remove();
+for(let [j,g] of data.groups.entries())$('exp').add(new Option(g.title,j));
+for(let [key,name]of Object.entries(data.decks))$('deck').add(new Option(key+' '+name,key));
+$('exp').onchange=load;for(let k of ['opp','deck','flips','seed'])$(k).oninput=filter;
+$('matches').onclick=e=>{let b=e.target.closest('button');if(b)show(+b.dataset.j)};
+const query=new URLSearchParams(location.search);
+if(query.has('round'))$('exp').value=query.get('round');
+if(query.has('seed')){$('seed').value=query.get('seed');$('flips').value='all'}load();
+if(query.has('seat')){let i=items.findIndex(x=>x.seat==query.get('seat'));if(i>=0)show(i)}
+if(query.has('step')&&items.length)move(+query.get('step')-1)}
+init().catch(e=>{$('loading').textContent=String(e)});
+</script></html>

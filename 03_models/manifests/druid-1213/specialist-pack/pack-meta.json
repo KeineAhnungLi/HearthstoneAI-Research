@@ -1,0 +1,161 @@
+{
+  "schema": "BC1213-candidate-v1",
+  "scope": "specialist",
+  "smoke": false,
+  "parts": {
+    "train": {
+      "games": 174,
+      "mulligan_games": 174,
+      "classes": {
+        "druid": 2608
+      },
+      "phases": {
+        "mulligan": 174,
+        "action": 1310,
+        "choice": 1124
+      },
+      "clients": {
+        "258741": 2608
+      },
+      "filters": {},
+      "chunks": [
+        {
+          "file": "train-000.npz",
+          "sha256": "82433fd55c965e19e399874c3a371ace2ac2f4e671b858f8076aa8dfcf9f7e5e",
+          "rows": 2048
+        },
+        {
+          "file": "train-001.npz",
+          "sha256": "f55910b298dd05bb5063f0770f2906fc222721dcd47d920a8a7cd7648de68d99",
+          "rows": 560
+        }
+      ]
+    },
+    "valid": {
+      "games": 19,
+      "mulligan_games": 19,
+      "classes": {
+        "druid": 286
+      },
+      "phases": {
+        "mulligan": 19,
+        "action": 126,
+        "choice": 141
+      },
+      "clients": {
+        "258741": 286
+      },
+      "filters": {},
+      "chunks": [
+        {
+          "file": "valid-000.npz",
+          "sha256": "bde6460ab4dbebc334c1b0812f922f5faa08026d6dcd2b8488576e7a20db499b",
+          "rows": 286
+        }
+      ]
+    }
+  },
+  "components": [
+    "shown_cost",
+    "mana_paid",
+    "life_paid",
+    "corpses_paid",
+    "mana_after_payment",
+    "base_hit",
+    "base_retaliation",
+    "defender_lethal_on_base_hit"
+  ],
+  "split_method": "sha256-bc1213-v1-original-train-match-10pct",
+  "deck": {
+    "class_name": "druid",
+    "fingerprint": "druid-strict-1213",
+    "cards": [
+      {
+        "cardId": "BE_013",
+        "count": 1
+      },
+      {
+        "cardId": "BE_014",
+        "count": 2
+      },
+      {
+        "cardId": "BE_204",
+        "count": 2
+      },
+      {
+        "cardId": "BE_EVENT_106",
+        "count": 2
+      },
+      {
+        "cardId": "CATA_131",
+        "count": 2
+      },
+      {
+        "cardId": "CATA_139",
+        "count": 1
+      },
+      {
+        "cardId": "CATA_140",
+        "count": 1
+      },
+      {
+        "cardId": "CORE_EX1_169",
+        "count": 2
+      },
+      {
+        "cardId": "EDR_000",
+        "count": 1
+      },
+      {
+        "cardId": "EDR_844",
+        "count": 1
+      },
+      {
+        "cardId": "EDR_856",
+        "count": 1
+      },
+      {
+        "cardId": "END_007",
+        "count": 2
+      },
+      {
+        "cardId": "END_010",
+        "count": 1
+      },
+      {
+        "cardId": "END_011",
+        "count": 2
+      },
+      {
+        "cardId": "FIR_907",
+        "count": 1
+      },
+      {
+        "cardId": "FIR_959",
+        "count": 1
+      },
+      {
+        "cardId": "JAIL_875",
+        "count": 1
+      },
+      {
+        "cardId": "MEND_046",
+        "count": 1
+      },
+      {
+        "cardId": "TIME_701",
+        "count": 2
+      },
+      {
+        "cardId": "TIME_702",
+        "count": 2
+      },
+      {
+        "cardId": "TLC_100",
+        "count": 1
+      }
+    ]
+  },
+  "vocab_sha256": "b63850fad0f364419bfe90b69e4b241138ff8100487b5b4d33a199e7ffcf6e2a",
+  "policy_sha256": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130"
+}

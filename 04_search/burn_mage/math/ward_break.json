@@ -1,0 +1,152 @@
+{
+  "3318": {
+    "ids": [
+      "CATA_489t",
+      "CATA_485",
+      "FIR_910",
+      "END_025",
+      "CATA_485",
+      "CORE_DRG_107"
+    ],
+    "engine_search": "unresolved",
+    "projected": 10,
+    "limits": [
+      "hero_weapon_or_attack",
+      "unmodeled_card:END_025",
+      "unmodeled_damage_reaction",
+      "visible_unmodeled_board_effect"
+    ],
+    "target": "HERO_02d",
+    "window": {
+      "line": null,
+      "nodes": 68,
+      "status": "unknown"
+    },
+    "two_pings_open_without_spending_draw": "7/16"
+  },
+  "3421": {
+    "ids": [
+      "CATA_489t",
+      "CATA_485",
+      "FIR_910",
+      "END_025",
+      "CATA_485",
+      "CORE_DRG_107",
+      "CORE_SW_108"
+    ],
+    "engine_search": "unresolved",
+    "projected": 10,
+    "limits": [
+      "hero_weapon_or_attack",
+      "unmodeled_card:END_025",
+      "unmodeled_damage_reaction",
+      "visible_unmodeled_board_effect"
+    ],
+    "target": "HERO_02d",
+    "window": {
+      "line": [
+        {
+          "kind": "play",
+          "source": "CORE_SW_108",
+          "target": "CORE_GIL_531",
+          "root_index": 24
+        },
+        {
+          "kind": "attack",
+          "source": "TLC_226",
+          "target": "HERO_02d",
+          "root_index": null
+        },
+        {
+          "kind": "play",
+          "source": "CATA_485",
+          "target": "HERO_02d",
+          "root_index": null
+        },
+        {
+          "kind": "play",
+          "source": "CATA_485",
+          "target": "HERO_02d",
+          "root_index": null
+        },
+        {
+          "kind": "play",
+          "source": "FIR_910",
+          "target": "HERO_02d",
+          "root_index": null
+        }
+      ],
+      "nodes": 15,
+      "status": "model_witness"
+    },
+    "reordered_line": [
+      [
+        "CORE_SW_108",
+        "CORE_GIL_531",
+        "play"
+      ],
+      [
+        "TLC_226",
+        "HERO_02d",
+        "attack"
+      ],
+      [
+        "CATA_485",
+        "HERO_02d",
+        "play"
+      ],
+      [
+        "CATA_485",
+        "HERO_02d",
+        "play"
+      ],
+      [
+        "FIR_910",
+        "HERO_02d",
+        "play"
+      ]
+    ],
+    "trials": [
+      {
+        "seed": 1213,
+        "hp": [
+          11,
+          9,
+          7,
+          5
+        ],
+        "enemy_result": "LOST"
+      },
+      {
+        "seed": 1214,
+        "hp": [
+          11,
+          9,
+          7,
+          5
+        ],
+        "enemy_result": "LOST"
+      },
+      {
+        "seed": 1215,
+        "hp": [
+          11,
+          9,
+          7,
+          5
+        ],
+        "enemy_result": "LOST"
+      },
+      {
+        "seed": 1216,
+        "hp": [
+          11,
+          9,
+          7,
+          5
+        ],
+        "enemy_result": "LOST"
+      }
+    ]
+  }
+}

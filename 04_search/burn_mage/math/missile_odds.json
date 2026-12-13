@@ -1,0 +1,74 @@
+[
+  {
+    "status": "complete",
+    "shots": 3,
+    "health": 3,
+    "targets": [],
+    "damage": {
+      "3": "1"
+    },
+    "lethal": "1",
+    "mean": "3"
+  },
+  {
+    "status": "complete",
+    "shots": 3,
+    "health": 3,
+    "targets": [
+      1
+    ],
+    "damage": {
+      "2": "7/8",
+      "3": "1/8"
+    },
+    "lethal": "1/8",
+    "mean": "17/8"
+  },
+  {
+    "status": "complete",
+    "shots": 3,
+    "health": 3,
+    "targets": [
+      1,
+      1
+    ],
+    "damage": {
+      "1": "11/18",
+      "2": "19/54",
+      "3": "1/27"
+    },
+    "lethal": "1/27",
+    "mean": "77/54"
+  },
+  {
+    "status": "complete",
+    "shots": 3,
+    "health": 3,
+    "targets": [
+      2
+    ],
+    "damage": {
+      "1": "1/2",
+      "2": "3/8",
+      "3": "1/8"
+    },
+    "lethal": "1/8",
+    "mean": "13/8"
+  },
+  {
+    "status": "complete",
+    "shots": 3,
+    "health": 3,
+    "targets": [
+      3
+    ],
+    "damage": {
+      "0": "1/8",
+      "1": "3/8",
+      "2": "3/8",
+      "3": "1/8"
+    },
+    "lethal": "1/8",
+    "mean": "3/2"
+  }
+]

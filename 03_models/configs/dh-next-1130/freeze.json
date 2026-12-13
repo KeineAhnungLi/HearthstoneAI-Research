@@ -1,0 +1,37 @@
+{
+  "files": {
+    "engine/Bridge.deps.json": "a51cc606b93d0b5d1a926d2dafafa02429172a65f0169188cf51ec429064760f",
+    "engine/Bridge.dll": "003a10fa60c68b4d293314ed494b10f8c5a1a668a5559fb8b5c9267fe0694ce7",
+    "engine/Bridge.exe": "96ae235392e86c9e388fecc1aae7a09dba97eeb7aaa845200a4a5da05010dfe5",
+    "engine/Bridge.pdb": "2827c790e91081932d883a998038ac532f5bcab921d6bc545e24a7506233cc9f",
+    "engine/Bridge.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+    "engine/HsSim.deps.json": "5c9191f3cbba624ef960339cca185c8c2b298e76791266d9ae570ac92a84b1b4",
+    "engine/HsSim.dll": "795cf2e158f7d04b78fc3f5bba5f4adf2380fbbee5afcddf24703f2a384d866e",
+    "engine/HsSim.exe": "ea667cd2c64a2aab6b29350723e707ad3fef2265cdab18db05e8b9ebfecc36f9",
+    "engine/HsSim.pdb": "8e887f5fba3c5513f53f01ab983b9a466abfc346b25559ff39560900527fbf7c",
+    "engine/HsSim.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+    "engine/SabberStoneCore.deps.json": "05dcfac72a157bf7835ddd711937617b959b41cb957a28d1d14070ee101a51f9",
+    "engine/SabberStoneCore.dll": "2584cf8a75df9d99c93850cb297d7e055b1a2ad9e3269dbf03590a5c6d4fefb9",
+    "engine/SabberStoneCore.pdb": "edd9b86a53168919a5be70186fa0f319b8c58b4ad68d584ac127a958c6e5816e",
+    "code/dh_scale_ppo.py": "3ca9304262fd265b6d95241f28bd64b19282a2c64324588376758b35cfa15408",
+    "code/deck_policy.py": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130",
+    "code/play_burn_mage.py": "b9b5d47f4c6ab6cf89cca38ce0f8c8e183e5115dce058ed21a89babddac7c189",
+    "code/ai_contract.py": "2b0d485d9e03d47d17c0c4b82ac480c243e3864c5e2d741d0d06c40a9cee3c5c",
+    "code/evaluate_blood_dk_field.py": "e1bd727bd49e2f5adfe8337fd02983769e95617e5cf5e29ea0c63607d9e31e5d",
+    "evidence/midgame-result.json": "2fc90a1dfdd38911b88ab9b8b0316b0d10b5bc9a1948a19342105385a6018d45",
+    "evidence/eye-replay-result.json": "06841d75d1eacb9ed8e79e209908628c04435e2a1461657f16453f8c87ac8c06",
+    "evidence/rule-probe/result.txt": "3d21b3b959485131e148398c8809467231524101f59128e9fe26e67dc30e75b1",
+    "initial/a.pt": "fd987dda045fce0049072856349005191dca00cbaf3f443b0cf977072206ab57",
+    "initial/b.pt": "b0b01e39dda130c7431d341538a3e6b3b25e894e42e95ab0b3c48ebe36357513",
+    "initial/bc.pt": "d2abfe5181ceb9d2a376f3a9b7d17e99482c9f2c7a39c17b8592c7c95496e39c",
+    "run_5080.py": "58df356404fb94823a2a925abfdb7ff7b9d55121907b4d7243a6869375658696"
+  },
+  "ruleset": "37.0.2-standard-v3",
+  "split_hash": "bedb1cfb0a1446f458599f13193d3da7997f1f7adb620875c4a46ac503597c3f",
+  "eval_hashes": {
+    "burn_mage": "316dbb10d3cde42d0ac0c0ae9dce05c19c3e88e879247aa46ccc77afb6663f2a",
+    "blood_dk": "8fce47dba5962dac18a655740675d0f32cc7878478394e11b39d5647573ef74a",
+    "void_dh": "6936d0410f75e4d8cfbeb76a636df1cd7e04de1e4bc3c9e1a8482b299d56bdf6",
+    "old_specialist": "89e2efdfafce779f4283a3dbe46d4616b343ae94229285b55c878b78e0b04b79"
+  }
+}

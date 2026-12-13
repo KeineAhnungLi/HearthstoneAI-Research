@@ -1,0 +1,1064 @@
+--- a/solostone/engine/SabberStoneCore/src/Actions/CostRules.cs
++++ b/solostone/engine/SabberStoneCore/src/Actions/CostRules.cs
+@@ -26,6 +26,19 @@
+             var before = Capture(owner.HandZone.OfType<Playable>());
+             Enchantment.GetInstance(owner, source, owner, Cards.FromId("EDR_489e1"));
+             Publish(before);
++        }
++
++        // Represent each native -1/-2 actor in addition to the existing scalar operation.
++        // The marker owns no arithmetic. HandZone resets the scalar once on exit.
++        internal static void RecordHandDiscount(IEntity source, IPlayable target, int amount)
++        {
++            if (target is Unknown && target.Game.HistoryFacts.IsProjected) return;
++            var card = Cards.FromId(amount switch {
++                1 => "GBL_003e", 2 => "GBL_002e",
++                _ => throw new ArgumentOutOfRangeException(nameof(amount))
++            });
++            var marker = Enchantment.GetInstance(target.Controller, (IPlayable)source, target, card);
++            marker[GameTag.CREATOR_DBID] = source.Card.AssetId;
+         }
+ 
+         internal static Playable.CostManager Manager(Playable target)
+--- a/solostone/engine/SabberStoneCore/src/Actions/InfinityRules.cs
++++ b/solostone/engine/SabberStoneCore/src/Actions/InfinityRules.cs
+@@ -72,6 +72,14 @@
+             if (c.HandZone.IsEmpty) return;
+             var target = (Playable)c.HandZone[c.Game.Random.Next(c.HandZone.Count)];
+             c.Game.OnRandomHappened(true);
++            MarkObservedTarget(source, target);
++        }
++
++        // Both paths own the same operation journal and source-to-residence link.
++        // Hydration binds an observed target without consuming a random choice.
++        internal static Enchantment MarkObservedTarget(IPlayable source, Playable target)
++        {
++            var c = source.Controller;
+             if (!HasCost(target)) {
+                 target[CostBase] = CostRules.CopyableScalar(target) ?? target.Card.Cost;
+                 target[OperationCount] = 1;
+@@ -87,6 +95,7 @@
+             link[PayloadRules.Generation] = Residence(target);
+             link[PayloadRules.Recipient] = target[DefinitionGeneration];
+             PublishCost(target);
++            return actor;
+         }
+         public static void RestoreCost(IEntity source)
+         {
+--- a/solostone/engine/SabberStoneCore/src/Actions/PlayCard.cs
++++ b/solostone/engine/SabberStoneCore/src/Actions/PlayCard.cs
+@@ -112,7 +112,9 @@
+                     foreach (var discount in source.AppliedEnchantments?.Where(e=>
+                         (e.Card.Id=="GBL_003e"&&(e.Creator?.Card.Id is "BE_771" or "BE_566" or "TIME_613" or "CORE_EDR_004_2026" or "CORE_EDR_004" or "EDR_004" or "JAIL_509e"
+                             || e[(GameTag)1284] is 130346 or 131356 or 126701 or 118265 or 120572 or 125451 or 125503 or 127003
+-                                or 130285 or 118505 or 116673))
++                                or 130285 or 118505 or 116673
++                                or 122352 or 123660 or 117574 or 126127 or 117656 or 130021))
++                        ||(e.Card.Id=="TIME_102e"&&e.Creator?.Card.Id=="TIME_102")
+                         ||(e.Card.Id=="GBL_016e"&&e[(GameTag)1284]==130285)
+                         ||(e.Card.Id=="GBL_005e"&&e.Creator?.Card.Id=="CORE_EX1_611"&&e[(GameTag)1284]==69604)
+                         ||e.Card.Id=="BE_257e2"
+@@ -124,6 +126,7 @@
+                                  &&e[(GameTag)1284]==discountSource.Card.AssetId))
+                         ||(e.Card.Id=="GBL_002e"&&(e.Creator?.Card.Id is "EDR_100t2" or "BE_005" or "TIME_448"
+                             ||e[(GameTag)1284] is 113798 or 132346 or 118223 or 120462 or 121023 or 123482
++                                or 126618 or 118250 or 131456 or 115654 or 124150
+                             ||e[(GameTag)1284]==121142&&e.Creator?.Card.Id=="TIME_770"
+                             ||e[(GameTag)1284]==131061&&e.Creator?.Card.Id=="BE_114"
+                             ||e[(GameTag)1284]==115624&&e.Creator?.Card.Id=="FIR_900"
+@@ -136,7 +139,10 @@
+                         ||(e.Card.Id=="CS2_053e"&&e.Creator?.Card.Id is "CS2_053" or "CORE_CS2_053")
+                         ||(e.Card.Id=="GBL_009e"&&(e.Creator?.Card.Id is "TLC_432" or "BE_722"
+                             || e[(GameTag)1284]==130118))
++                        ||(e.Card.Id=="GBL_006e"&&e.Creator?.Card.Id=="JAIL_225"&&e[GameTag.CREATOR_DBID]==125571)
++                        ||(e.Card.Id=="GBL_006e"&&e.Creator?.Card.Id=="TLC_830t"&&e[GameTag.CREATOR_DBID]==117673)
+                         ||(e.Card.Id=="GBL_001e"&&(e.Creator?.Card.Id=="CATA_190h"
++                            ||e.Creator?.Card.Id=="TLC_334"&&e[GameTag.CREATOR_DBID]==118616
+                             ||e.Creator?.Card.Id=="CATA_153"&&e[(GameTag)1284]==125442
+                             ||e[(GameTag)1284] is 122978 or 126482))).ToArray() ?? Array.Empty<Enchantment>()) discount.Remove();
+                 DarkGifts.PreparePlayTriggers(source, playedFromHand);
+--- a/solostone/engine/SabberStoneCore/src/Auras/Aura.cs
++++ b/solostone/engine/SabberStoneCore/src/Auras/Aura.cs
+@@ -111,6 +111,14 @@
+ 			Type = type;
+ 			EnchantmentCard = Cards.FromId(enchantmentId);
+ 		}
++
++        // Some aura children use a shared UI marker with no global Enchant power.
++        // Keep that card inert for permanent, independently owned discounts.
++        internal Aura(AuraType type, string enchantmentId, IEffect effect) : this(type, enchantmentId)
++        {
++            Effects = new[] { effect };
++            AlwaysTrackAttachments = true;
++        }
+ 
+ 		protected Aura(Aura prototype, IPlayable owner)
+ 		{
+--- a/solostone/engine/SabberStoneCore/src/Model/ObservedAttachments.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/ObservedAttachments.cs
+@@ -152,6 +152,59 @@
+             Enchantment Actor(Card definition=null) => Enchantment.GetInstance(
+                 row.Tag(GameTag.CONTROLLER)==2?g.Player2:g.Player1,source,target,definition??card,n,n2);
+             switch(row.CardId) {
++                case "MEND_800e": {
++                    if (target is not Controller owner || source is not Minion officer
++                        || officer.Card.Id != "MEND_800" || officer.Controller != owner
++                        || row.Tag(GameTag.CREATOR) != officer.Id || row.Tag(GameTag.CREATOR_DBID) != officer.Card.AssetId
++                        || row.Tag(GameTag.CONTROLLER) != owner.PlayerId || row.Tag(GameTag.ZONE) != 1
++                        || row.Tag(GameTag.TAG_ONE_TURN_EFFECT) != 0 || card?.Power?.Aura == null) return false;
++                    var aura = Actor();
++                    card.Power.Aura.Activate(aura);
++                    Done("brash_battlemaster_recruit_aura", aura);
++                    return true;
++                }
++                case "TLC_477e":
++                case "DINO_417e": {
++                    bool saddle = row.CardId == "TLC_477e";
++                    if (source is not Spell grant || grant.Card.Id != (saddle ? "TLC_477" : "DINO_417")
++                        || row.Tag(GameTag.CREATOR) != grant.Id || row.Tag(GameTag.CREATOR_DBID) != grant.Card.AssetId
++                        || row.Tag(GameTag.CONTROLLER) != grant.Controller.PlayerId || row.Tag(GameTag.ZONE) != 1
++                        || target is not Minion recipient || recipient.Zone != recipient.Controller.BoardZone
++                        || row.Tag(GameTag.TAG_ONE_TURN_EFFECT) != 0 || card?.Power?.Enchant == null
++                        || (saddle ? card.Power.DeathrattleTask == null : card.Power.Trigger == null)) return false;
++                    // Use the card's own listener; the subsequent native totals pass handles the stat component.
++                    Generic.AddEnchantmentBlock(g, card, grant, recipient);
++                    Done(saddle ? "threshrider_saddle" : "soulrest_turn_end",
++                        recipient.AppliedEnchantments.Last(x => x.Card.Id == row.CardId));
++                    return true;
++                }
++                case "END_018e": {
++                    if (source is not Minion acolyte || acolyte.Card.Id != "END_018"
++                        || acolyte.Zone != acolyte.Controller.BoardZone || row.Tag(GameTag.CREATOR) != acolyte.Id
++                        || row.Tag(GameTag.CREATOR_DBID) != acolyte.Card.AssetId || row.Tag(GameTag.ZONE) != 1
++                        || row.Tag(GameTag.CONTROLLER) != acolyte.Controller.PlayerId || card?.AssetId != 121163
++                        || target is not Playable handCard || handCard.Zone != acolyte.Controller.HandZone
++                        || !rows.TryGetValue(handCard.Id, out var held) || held.Hidden
++                        || held.Tag(GameTag.COST) != InfinityRules.Value || row.Tag(GameTag.TAG_ONE_TURN_EFFECT) != 0
++                        || rows.Values.Any(other => other.Id != row.Id && other.Tag(GameTag.ZONE) == 1
++                            && other.Tag(GameTag.ATTACHED) == handCard.Id)) return false;
++                    Done("acolyte_infinite_cost_link", InfinityRules.MarkObservedTarget(acolyte, handCard));
++                    return true;
++                }
++                case "JAIL_876e": {
++                    // Restore the granted deathrattle itself. The two random minions
++                    // must be picked at death, never when reconstructing the board.
++                    if (target is not Minion prisoner || prisoner.Zone != prisoner.Controller.BoardZone
++                        || source is not Spell dig || dig.Card.Id != "JAIL_876" || dig.Id != row.Tag(GameTag.CREATOR)
++                        || dig.Controller != prisoner.Controller || row.Tag(GameTag.ZONE) != 1
++                        || row.Tag(GameTag.CONTROLLER) != prisoner.Controller.PlayerId
++                        || row.Tag(GameTag.CREATOR_DBID) != dig.Card.AssetId
++                        || row.Tag(GameTag.TAG_ONE_TURN_EFFECT) != 0 || card?.Power?.DeathrattleTask == null)
++                        return false;
++                    Generic.AddEnchantmentBlock(g, card, dig, prisoner);
++                    Done("dig_for_freedom_deathrattle", prisoner.AppliedEnchantments.Last(e => e.Card.Id == row.CardId));
++                    return true;
++                }
+                 case "TIME_871e": {
+                     int stacks = row.Tag((GameTag)1556);
+                     if (target is not Minion heir || source != heir || heir.Card.Id != "TIME_871"
+@@ -161,6 +214,25 @@
+                     for (int index = 0; index < stacks; index++)
+                         Generic.AddEnchantmentBlock(g, card, source, heir);
+                     Done($"heir_battlecry_affix_layers:{stacks}", heir.AppliedEnchantments.Last(e => e.Card.Id == row.CardId));
++                    return true;
++                }
++                case "ICC_314t1e": {
++                    // CORE Frostmourne already summons its ordered KillKey payload.
++                    // Installing the legacy enchantment would trigger the summon twice.
++                    if (target is not Weapon blade || blade.Card.Id != "CORE_RLK_086"
++                        || blade.Controller.Hero.Weapon != blade || source != blade
++                        || blade.Id != row.Tag(GameTag.CREATOR) || blade.Card.AssetId != row.Tag(GameTag.CREATOR_DBID)
++                        || row.Tag(GameTag.CONTROLLER) != blade.Controller.PlayerId || row.Tag(GameTag.ZONE) != 1
++                        || row.Tag(GameTag.TAG_ONE_TURN_EFFECT) != 0 || row.Hidden
++                        || !rows.TryGetValue(n, out var soul) || soul.Hidden || string.IsNullOrEmpty(soul.CardId)
++                        || soul.Tag(GameTag.ZONE) != 4 || soul.Tag(GameTag.CARDTYPE) != (int)CardType.MINION
++                        || !entities.TryGetValue(n, out var slain) || slain is not Minion corpse
++                        || corpse.Card.Id != soul.CardId || corpse.Zone != corpse.Controller.GraveyardZone
++                        || rows.Values.Count(x => x.CardId == row.CardId && x.Tag(GameTag.ATTACHED) == blade.Id
++                            && x.Tag(GameTag.ZONE) == 1 && x.Tag(GameTag.TAG_SCRIPT_DATA_NUM_1) == n) != 1)
++                        return false;
++                    PayloadRules.StoreCard(blade, DeathContextRules.KillKey, corpse.Card);
++                    Done("frostmourne_recorded_combat_kill");
+                     return true;
+                 }
+                 case "TLC_465e": {
+@@ -201,6 +273,24 @@
+                     card.Power.Aura.Activate(discount);
+                     card.Power.Trigger.Activate(discount);
+                     Done("foxy_fraud_next_combo_this_turn", discount);
++                    return true;
++                }
++                case "EDR_895e": {
++                    // The expiring cycle created the persistent aura, then immediately
++                    // removed itself. Only the completed cycle is a valid witness.
++                    if (target is not Controller owner || row.Tag(GameTag.CONTROLLER) != owner.PlayerId
++                        || row.Tag(GameTag.ZONE) != 1 || row.Tag(GameTag.CREATOR_DBID) != 115265
++                        || !rows.TryGetValue(row.Tag(GameTag.CREATOR), out var spentCycle)
++                        || spentCycle.CardId != "EDR_895t" || spentCycle.Tag(GameTag.ZONE) != 4
++                        || spentCycle.Tag(GameTag.ATTACHED) != owner.Id || spentCycle.Tag(GameTag.CONTROLLER) != owner.PlayerId
++                        || !spentCycle.Tags.TryGetValue(GameTag.TAG_SCRIPT_DATA_NUM_1, out var remaining) || remaining != 0
++                        || spentCycle.Tag(GameTag.CREATOR_DBID) != 115264 || card?.Power?.Aura == null
++                        || !entities.TryGetValue(spentCycle.Tag(GameTag.CREATOR), out var origin)
++                        || origin is not Minion aviana || aviana.Card.Id != "EDR_895" || aviana.Controller != owner) return false;
++                    var moon = Enchantment.GetInstance(owner, aviana, owner, card);
++                    moon[GameTag.CREATOR_DBID] = 115265;
++                    card.Power.Aura.Activate(moon);
++                    Done("aviana_completed_owner_cycle", moon);
+                     return true;
+                 }
+                 case "EDR_895t": {
+@@ -600,6 +690,31 @@
+                     var gemstone=Actor();
+                     gemstone.CapturedCard=item.Card;
+                     Done("gemstone_discarded_payload",gemstone);return true;
++                case "CATA_591e": {
++                    // This is a replacement for the normal start-of-turn draw, not a minion trigger.
++                    if (target is not Controller owner || source is not Minion geddon
++                        || geddon.Card.Id != "CATA_591" || geddon.Id != row.Tag(GameTag.CREATOR)
++                        || row.Tag(GameTag.CREATOR_DBID) != 123321 || geddon.Controller != owner
++                        || row.Tag(GameTag.ZONE) != 1 || row.Tag(GameTag.CONTROLLER) != owner.PlayerId
++                        || row.Tag(GameTag.TAG_ONE_TURN_EFFECT) != 0 || card?.Power?.PowerTask == null
++                        || owner.AppliedEnchantments?.Any(e=>e.Card.Id=="CATA_591e")==true)
++                        return false;
++                    var replacement = Actor();
++                    Done("geddon_normal_draw_replacement",replacement);
++                    return true;
++                }
++                case "FIR_928e3": {
++                    // Only the visible holder and its current countdown are restored, never a new +3/+3.
++                    if (target is not Minion held || held.Zone != held.Controller.HandZone
++                        || source is not Minion keeper || keeper.Card.Id != "FIR_928"
++                        || row.Tag(GameTag.CREATOR) != keeper.Id || row.Tag(GameTag.CREATOR_DBID) != 115653
++                        || row.Tag(GameTag.ZONE) != 1 || row.Tag(GameTag.CONTROLLER) != held.Controller.PlayerId
++                        || held.Controller != keeper.Controller || card?.Power?.Trigger == null
++                        || row.Tag(GameTag.TAG_ONE_TURN_EFFECT) != 0 || n2 is < 1 or > 3) return false;
++                    var timer = CardSets.Client.Sets.KeeperOfFlame.AttachTimer(held,keeper,n2);
++                    Done("keeper_of_flame_owner_end_countdown",timer);
++                    return true;
++                }
+                 case "JAIL_860e": {
+                     if(target is not Entities.Controller owner||source?.Card.Id!="JAIL_860"||n<1||n>5)return false;
+                     if(n==5&&owner.BaseMana>=10) {
+@@ -974,6 +1089,56 @@
+                     var restriction=Actor();restriction.ExpireAtEndOfTurn();
+                     Done("arrival_current_turn_restriction",restriction);return true;
+                 }
++                case "GBL_001e" when target.Zone?.Type == Enums.Zone.SETASIDE:
++                case "VAN_GBL_001e" when target.Zone?.Type == Enums.Zone.SETASIDE: {
++                    // Retained/copied entities preserve two independent links, one for the card
++                    // and one for its price. The copied card's creator need not be the discount source.
++                    var copiedFrom = (GameTag)1565;
++                    bool alakir = row.CardId == "VAN_GBL_001e";
++                    if (target is not Minion held || source == null || held.Controller != source.Controller
++                        || source.Card.Id != (alakir ? "CATA_153" : "CATA_190h")
++                        || row.Tag(GameTag.CREATOR_DBID) != (alakir ? 125442 : 125467)
++                        || row.Tag(GameTag.CREATOR) != source.Id || row.Tag(GameTag.ZONE) != 1
++                        || row.Tag(GameTag.CONTROLLER) != source.Controller.PlayerId || row.Tag(GameTag.TAG_ONE_TURN_EFFECT) != 0
++                        || !rows.TryGetValue(held.Id, out var saved) || saved.Tag(GameTag.COST) != 1
++                        || saved.Tag(GameTag.LAST_AFFECTED_BY) != source.Id
++                        || !rows.TryGetValue(saved.Tag(GameTag.CREATOR), out var keeper)
++                        || keeper.Tag(GameTag.CONTROLLER) != held.Controller.PlayerId
++                        || (keeper.CardId, saved.Tag(GameTag.CREATOR_DBID)) is not
++                            (("JAIL_509e", 126701) or ("TLC_515", 117697) or ("JAIL_890", 127155))
++                        || !rows.TryGetValue(saved.Tag(copiedFrom), out var prior)
++                        || !rows.TryGetValue(row.Tag(copiedFrom), out var priorPrice)
++                        || prior.Id == held.Id || priorPrice.Id == row.Id
++                        || prior.Tag(GameTag.CONTROLLER) != held.Controller.PlayerId
++                        || priorPrice.Tag(GameTag.CONTROLLER) != held.Controller.PlayerId) return false;
++                    // A deck copy can have two intentionally opaque parents. They are not
++                    // proof of identity and are never populated from the held copy.
++                    bool opaqueDeckPair = keeper.CardId == "TLC_515" && string.IsNullOrEmpty(prior.CardId)
++                        && string.IsNullOrEmpty(priorPrice.CardId) && prior.Tag(GameTag.ZONE) == 2
++                        && prior.Tag(GameTag.DISPLAYED_CREATOR) == source.Id && priorPrice.Tag(GameTag.ZONE) == 1;
++                    // The retained card and its own price are both public. Its parent price
++                    // can still be masked while both cards are in SETASIDE. Never infer the
++                    // parent's identity or modifier from that child.
++                    bool opaqueRetainedPrice = !alakir && keeper.CardId == "JAIL_509e"
++                        && keeper.Tag(GameTag.ATTACHED) == held.Controller.Id && keeper.Tag(GameTag.ZONE) == 1
++                        && saved.Tag(GameTag.ZONE) == 6 && !saved.Hidden && !row.Hidden
++                        && (prior.Tag(GameTag.ZONE) == 6 || prior.Tag(GameTag.ZONE) == 3
++                            && prior.Tag(GameTag.ZONE_POSITION) is >= 1 and <= 10)
++                        && prior.CardId == saved.CardId
++                        && prior.Tag(GameTag.COST) == 1 && prior.Tag(GameTag.CARDTYPE) == (int)CardType.MINION
++                        && priorPrice.Hidden && string.IsNullOrEmpty(priorPrice.CardId)
++                        && priorPrice.Tag(GameTag.ZONE) == 1 && priorPrice.Tag(GameTag.ATTACHED) == 0
++                        && priorPrice.Tag(GameTag.CREATOR) == 0 && priorPrice.Tag(GameTag.CREATOR_DBID) == 0
++                        && prior.Id != priorPrice.Id && prior.Id != row.Id && priorPrice.Id != held.Id;
++                    if (!opaqueDeckPair && !opaqueRetainedPrice && (prior.CardId != saved.CardId || priorPrice.CardId != row.CardId
++                        || priorPrice.Tag(GameTag.ATTACHED) != prior.Id || priorPrice.Tag(GameTag.CREATOR) != source.Id
++                        || priorPrice.Tag(GameTag.CREATOR_DBID) != row.Tag(GameTag.CREATOR_DBID))) return false;
++                    var price = Actor(Cards.FromId("GBL_001e"));
++                    price[GameTag.CREATOR_DBID] = row.Tag(GameTag.CREATOR_DBID);
++                    CostRules.AddModifier(held, Enchants.EffectOperator.SET, 1, enchantmentId: price.Id);
++                    Done("copied_setaside_generated_price", price);
++                    return true;
++                }
+                 case "VAN_GBL_001e": {
+                     const int alakirRecipe = 125442;
+                     if (target is not Minion generated || generated.Zone != generated.Controller.HandZone
+@@ -989,8 +1154,41 @@
+                     Done("recorded_alakir_generated_price", price);
+                     return true;
+                 }
++                case "GBL_006e": {
++                    if (source is Minion shokk && shokk.Card.Id == "TLC_830t" && shokk.Id == row.Tag(GameTag.CREATOR)
++                        && row.Tag(GameTag.CREATOR_DBID) == 117673 && row.Tag(GameTag.ZONE) == 1
++                        && row.Tag(GameTag.CONTROLLER) == shokk.Controller.PlayerId && row.Tag(GameTag.TAG_ONE_TURN_EFFECT) == 0
++                        && target is Minion beastChoice && beastChoice.Controller == shokk.Controller
++                        && beastChoice.Zone == shokk.Controller.HandZone && beastChoice.Card.IsRace(Race.BEAST)
++                        && beastChoice.Card.ATK is 8 or 6 or 4 && rows.TryGetValue(beastChoice.Id, out var picked)
++                        && picked.Tag(GameTag.CREATOR) == shokk.Id && picked.Tag(GameTag.CREATOR_DBID) == 117673
++                        && !picked.Hidden && picked.CardId == beastChoice.Card.Id && card?.AssetId == 53195)
++                    {
++                        Done("shokk_discovered_beast_cost_two", CardSets.Client.Sets.ShokkJungleTyrant.AttachPrice(beastChoice, shokk));
++                        return true;
++                    }
++                    if (source is not Spell nab || nab.Card.Id != "JAIL_225" || row.Tag(GameTag.CREATOR) != nab.Id
++                        || row.Tag(GameTag.CREATOR_DBID) != nab.Card.AssetId || row.Tag(GameTag.ZONE) != 1
++                        || row.Tag(GameTag.CONTROLLER) != nab.Controller.PlayerId || row.Tag(GameTag.TAG_ONE_TURN_EFFECT) != 0
++                        || target is not Minion copy || copy.Controller != nab.Controller
++                        || copy.Zone?.Type is not (Enums.Zone.DECK or Enums.Zone.HAND)
++                        || !rows.TryGetValue(copy.Id, out var copyRow) || copyRow.Tag(GameTag.CREATOR) != nab.Id
++                        || copyRow.Tag(GameTag.CREATOR_DBID) != nab.Card.AssetId
++                        || copyRow.CardId != copy.Card.Id || card?.AssetId != 53195) return false;
++                    Done("nab_copy_cost_two", CardSets.Client.Sets.Nab.AttachPrice(copy, nab));
++                    return true;
++                }
+                 case "GBL_001e":case "GBL_009e": {
+                     bool deathwing=row.CardId=="GBL_001e";
++                    if (deathwing && source is Spell relic && relic.Card.Id == "TLC_334"
++                        && target is Spell chosen && chosen.Zone == relic.Controller.HandZone
++                        && row.Tag(GameTag.CREATOR) == relic.Id && row.Tag(GameTag.CREATOR_DBID) == relic.Card.AssetId
++                        && row.Tag(GameTag.CONTROLLER) == relic.Controller.PlayerId && row.Tag(GameTag.ZONE) == 1
++                        && row.Tag(GameTag.TAG_ONE_TURN_EFFECT) == 0 && rows.TryGetValue(chosen.Id, out var choice)
++                        && choice.Tag(GameTag.CREATOR) == relic.Id && choice.Tag(GameTag.CREATOR_DBID) == relic.Card.AssetId) {
++                        Done("relic_of_kings_one_cost_spell", CardSets.Client.Sets.RelicOfKings.AttachPrice(chosen, relic));
++                        return true;
++                    }
+                     if (deathwing && source.Card.Id=="JAIL_448" && source.Id==row.Tag(GameTag.CREATOR)
+                         && row.Tag((GameTag)1284)==126482 && target is Minion reduce
+                         && reduce.Zone?.Type is (Enums.Zone.HAND or Enums.Zone.DECK)) {
+@@ -1056,8 +1254,30 @@
+                     Done("freezing_trap_return_cost", trapCost);
+                     return true;
+                 }
++                case "TLC_823e1": {
++                    if (target is not Controller owner || source is not Spell spell || spell.Card.Id != "TLC_823"
++                        || spell.Controller != owner || row.Tag(GameTag.CREATOR) != spell.Id
++                        || row.Tag(GameTag.CREATOR_DBID) != spell.Card.AssetId || row.Tag(GameTag.CONTROLLER) != owner.PlayerId
++                        || row.Tag(GameTag.ZONE) != 1 || row.Tag(GameTag.TAG_ONE_TURN_EFFECT) != 1
++                        || card?.Power?.Aura == null || card.Power.Trigger == null) return false;
++                    Generic.AddEnchantmentBlock(g, card, spell, owner);
++                    Done("cower_in_fear_next_beast", owner.AppliedEnchantments.Last(e => e.Card.Id == row.CardId));
++                    return true;
++                }
+                 case "GBL_002e": case "GBL_003e": {
+                     if(target is not Playable discounted||card==null||row.Tag(GameTag.TAG_ONE_TURN_EFFECT)!=0)return false;
++                    if (row.CardId == "GBL_002e" && row.Tag(GameTag.CREATOR_DBID) == 118270) {
++                        // The live parent is the only source of -2. Reinstalling its child
++                        // as a permanent scalar would keep it beyond the first Beast.
++                        if (discounted is not Minion beast || beast.Zone != beast.Controller.HandZone
++                            || !beast.IsRace(Race.BEAST) || row.Tag(GameTag.CONTROLLER) != beast.Controller.PlayerId
++                            || !rows.TryGetValue(row.Tag(GameTag.CREATOR), out var aura)
++                            || aura.CardId != "TLC_823e1" || aura.Tag(GameTag.ZONE) != 1
++                            || aura.Tag(GameTag.CREATOR_DBID) != 117580 || aura.Tag(GameTag.ATTACHED) != beast.Controller.Id
++                            || aura.Tag(GameTag.CONTROLLER) != beast.Controller.PlayerId) return false;
++                        Done("cower_in_fear_aura_owned_discount");
++                        return true;
++                    }
+                     if(row.CardId=="GBL_002e"&&source?.Card.Id=="EDR_270"
+                         &&row.Tag((GameTag)1284)==115080&&discounted.Card.Type==CardType.SPELL
+                         &&discounted.Zone==discounted.Controller.HandZone&&source.Controller==discounted.Controller) {
+--- a/solostone/engine/SabberStoneCore/src/Model/ObservedHistory.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/ObservedHistory.cs
+@@ -224,6 +224,20 @@
+                 case "EDR_810t":case "JAIL_800":case "JAIL_444":case "BE_EVENT_103":
+                 case "CORE_CATA_007":case "EDR_950":case "BE_094":case "TLC_EVENT_400":
+                 case "DINO_137":case "CATA_581":case "BE_086":return true;
++                case "EDR_421":
++                    // On board Omen restores its payload in ObservedRestore. In hand the
++                    // native printed counter of one certifies that no attack bonus is owed.
++                    return p.Zone==p.Controller.HandZone && !observed.Hidden && observed.CardId==p.Card.Id
++                        && observed.Tags.TryGetValue(GameTag.TAG_SCRIPT_DATA_NUM_1,out int heldOmenDamage)
++                        && heldOmenDamage==1
++                        && !Actions.PayloadRules.Entries(p,CardSets.Client.Sets.Omen.DbfId).Any();
++                case "TIME_048":
++                    // Match the battlecry and HistoryDisplay query, counting actual
++                    // owner turn starts (including extra turns), never global turn/2.
++                    return turns && !observed.Hidden && observed.CardId==p.Card.Id
++                        && (p.Zone==p.Controller.HandZone || p.Zone==p.Controller.BoardZone)
++                        && observed.Tags.TryGetValue(GameTag.TAG_SCRIPT_DATA_NUM_1,out int observedRagerTurns)
++                        && observedRagerTurns>0 && observedRagerTurns==p.Game.HistoryFacts.Query.TurnsTaken(p.Controller.Id);
+                 case "TIME_714":return p.Zone==p.Controller.BoardZone||turns&&coverage.Contains("plays");
+                 case "CATA_493":
+                     // A recorded fresh summon with its untouched printed body proves zero realized discard scaling.
+--- a/solostone/engine/SabberStoneCore/src/Model/ObservedRestore.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/ObservedRestore.cs
+@@ -16,10 +16,10 @@
+     public sealed class ObservedCapturedCard { public string CardId=""; public int Upper,Lower; }
+     public sealed class ObservedPrepare { public int Paid,Turn,Event; }
+     public sealed class ObservedCostEnchantment { public string CardId=""; public int Source,Event; }
+-    public sealed class ObservedTreasureFiendPair { public int FirstCard,SecondCard,FirstMarker,SecondMarker; }
++    public sealed class ObservedTreasureFiendPair { public int FirstCard,SecondCard,FirstMarker,SecondMarker,DepartedCard,DepartureEvent; }
+     public sealed class ObservedTreasureFiendSurvivor
+     {
+-        public int HeldCard,BurnedCard,Marker,FirstDrawEvent,HandEntryEvent,BurnDrawEvent,BurnExitEvent,MarkerEvent;
++        public int HeldCard,BurnedCard,Marker,FirstDrawEvent,HandEntryEvent,BurnDrawEvent,BurnExitEvent,MarkerEvent,FailedDrawEvent,FatigueEvent;
+     }
+     public sealed class ObservedEntity
+     {
+@@ -158,6 +158,19 @@
+                 string id=row.Hidden&&(observedZone==2||observedZone==3
+                     ||(observedZone==6||verificationFixture&&observedZone==7)&&!string.IsNullOrEmpty(row.ImputedCardId))
+                     ?row.ImputedCardId:row.CardId;
++                // The start-of-game reveal came before HIDE_ENTITY. The public clock
++                // links the exact same deck entity. Keep its zone, position and hidden flag.
++                if (verificationFixture && row.Hidden && observedZone == 2 && row.CardId == "JAIL_860"
++                    && row.InitialDeckOwner == owner && type == 4
++                    && rows.Any(marker => !marker.Hidden && marker.CardId == "JAIL_860e"
++                        && marker.Tag(GameTag.ZONE) == 1 && marker.Tag(GameTag.CONTROLLER) == owner
++                        && marker.Tag(GameTag.ATTACHED) == c.Id && marker.Tag(GameTag.CREATOR) == row.Id
++                        && marker.Tag(GameTag.CREATOR_DBID) == 126045
++                        && marker.Tag(GameTag.TAG_SCRIPT_DATA_NUM_1) is >=1 and <=5))
++                {
++                    id = row.CardId;
++                    report.Restored.Add($"{row.Id}:chef_opening_reveal_link");
++                }
+                 var card=Find(id);
+                 if(card==null&&id=="SCH_713") {card=Find("CORE_SCH_713");report.Restored.Add($"{row.Id}:core_definition_alias:SCH_713");}
+                 if(card==null&&(id=="BE_COIN2"||id=="TSC_COIN2")) {
+@@ -215,6 +228,22 @@
+                     tags[CardSets.Client.Sets.TimethiefRafaam.ObservedFamily]=1;
+                 IPlayable p;
+                 if(card==null) {
++                    // A mulligan may leave the original hidden entity in SETASIDE.
++                    // Its prior visits are still referenced by the rewind snapshot.
++                    // Use the native identity and the unknown face, not a fabricated card.
++                    if (verificationFixture && observedZone == (int)Enums.Zone.SETASIDE
++                        && row.Hidden && type == 0 && string.IsNullOrEmpty(id)
++                        && (row.InitialDeckOwner == 0 || row.InitialDeckOwner == owner)
++                        && history?.Facts?.Any(f => f.Entity == row.Id && f.Kind == "residence"
++                            && f.Zone == (int)Enums.Zone.HAND && !f.Entered && f.Controller == c.Id) == true)
++                    {
++                        var detached = new Unknown(c, tags, row.Id);
++                        g.IdEntityDic[row.Id] = detached;
++                        entities[row.Id] = detached;
++                        report.EntityMap[row.Id] = row.Id;
++                        report.Restored.Add($"{row.Id}:hidden_setaside_ledger_reference");
++                        continue;
++                    }
+                     if(row.Tag(GameTag.ZONE)!=2&&row.Tag(GameTag.ZONE)!=3) {
+                         if(type is 3 or 4 or 5 or 7 or 10 or 39)report.Limitations.Add($"definition_missing:{row.Id}:{row.CardId}");
+                         continue;
+@@ -359,7 +388,13 @@
+                     if(zone==1&&p is Minion sleeper&&(row.CardId is "EDR_840t" or "EDR_840t1" or "EDR_840t2" or "EDR_979" or "TIME_063" or "MEND_040" or "EDR_416t" or "TIME_046" or "TLC_253"
+                         ||row.CardId=="CORE_BT_156"&&sleeper.Card.Dormant!=null
+                         ||row.CardId=="BT_127"&&row.Tag(GameTag.DORMANT)>0))
++                    {
++                        // The minion constructor clears printed Dormant for a fresh card. Restore
++                        // an already sleeping board residence before binding its native timer.
++                        if (row.Tag(GameTag.DORMANT) == 1 && sleeper.Card.Id == "CORE_BT_156")
++                            sleeper.NativeTags[GameTag.DORMANT] = 1;
+                         DormantRules.PrepareObservedEntry(sleeper);
++                    }
+                     z.MoveTo(p,zone==1?c.BoardZone.SlotCount:z.Count);
+                 }
+             }
+@@ -449,6 +484,12 @@
+                 &&(r.ObservedTreasureFiendPairs!=null||r.ObservedTreasureFiendSurvivors!=null))) {
+                 if(!entities.TryGetValue(row.Id,out var entity)||entity is not IPlayable source)continue;
+                 foreach(var pair in row.ObservedTreasureFiendPairs??Array.Empty<ObservedTreasureFiendPair>()) {
++                    if(pair.DepartedCard!=0) {
++                        if(verificationFixture && CardSets.Client.Sets.TreasureFiend.RestoreDepartedPair(
++                                source,pair,byId,entities,treasureMarkers,report))continue;
++                        // Never let a dissolved relation fall through to AttachPair.
++                        continue;
++                    }
+                     if(!entities.TryGetValue(pair.FirstCard,out var a)||a is not IPlayable first
+                         ||!entities.TryGetValue(pair.SecondCard,out var b)||b is not IPlayable second
+                         ||first.Controller!=second.Controller||first.Zone!=first.Controller.HandZone
+@@ -461,10 +502,14 @@
+                     report.Restored.Add($"{row.Id}:treasure_fiend_pair:{first.Id}:{second.Id}");
+                 }
+                 foreach(var witness in row.ObservedTreasureFiendSurvivors??Array.Empty<ObservedTreasureFiendSurvivor>()) {
+-                    if(witness.FirstDrawEvent<=0||witness.FirstDrawEvent>=witness.HandEntryEvent
+-                        ||witness.HandEntryEvent>=witness.BurnDrawEvent||witness.BurnDrawEvent>=witness.BurnExitEvent
+-                        ||witness.BurnExitEvent>=witness.MarkerEvent||witness.HeldCard==witness.BurnedCard
+-                        ||witness.BurnedCard==row.Id||!byId.ContainsKey(witness.BurnedCard)
++                    bool fatigue=witness.BurnedCard==0 && witness.BurnDrawEvent==0 && witness.BurnExitEvent==0
++                        && witness.HandEntryEvent<witness.FailedDrawEvent && witness.FailedDrawEvent<witness.FatigueEvent
++                        && witness.FatigueEvent<witness.MarkerEvent;
++                    bool burned=witness.FatigueEvent==0 && witness.FailedDrawEvent==0 && witness.BurnedCard>0
++                        && witness.HandEntryEvent<witness.BurnDrawEvent && witness.BurnDrawEvent<witness.BurnExitEvent
++                        && witness.BurnExitEvent<witness.MarkerEvent && witness.HeldCard!=witness.BurnedCard
++                        && witness.BurnedCard!=row.Id && byId.ContainsKey(witness.BurnedCard);
++                    if(witness.FirstDrawEvent<=0||witness.FirstDrawEvent>=witness.HandEntryEvent||(!fatigue&&!burned)
+                         ||!entities.TryGetValue(witness.HeldCard,out var first)||first is not IPlayable held
+                         ||held.Controller!=source.Controller||held.Zone!=held.Controller.HandZone
+                         ||!byId.TryGetValue(witness.Marker,out var marker)||marker.Hidden||marker.CardId!="BE_EVENT_103e"
+@@ -474,7 +519,8 @@
+                     var attachment=CardSets.Client.Sets.TreasureFiend.AttachBurnSurvivor(source,held);
+                     treasureMarkers.Add(witness.Marker);
+                     report.EntityMap[witness.Marker]=attachment.Id;
+-                    report.Restored.Add($"{row.Id}:treasure_fiend_burn_survivor:{held.Id}:{witness.BurnedCard}");
++                    report.Restored.Add(fatigue ? $"{row.Id}:treasure_fiend_fatigue_survivor:{held.Id}"
++                        : $"{row.Id}:treasure_fiend_burn_survivor:{held.Id}:{witness.BurnedCard}");
+                 }
+             }
+             foreach(var choice in choices??Array.Empty<ObservedChoice>()) {
+@@ -791,8 +837,57 @@
+                         report.Restored.Add($"{row.Id}:derived_leyline_discount_marker");
+                         continue;
+                     }
++                    if (verificationFixture && row.CardId == "JAIL_303e" && source is Minion augur
++                        && target == augur && creator == augur.Id && augur.Card.Id == "JAIL_303"
++                        && augur.Zone == augur.Controller.BoardZone && row.Tag(GameTag.ZONE) == 1
++                        && row.Tag(GameTag.CREATOR_DBID) == augur.Card.AssetId
++                        && row.Tag(GameTag.CONTROLLER) == augur.Controller.PlayerId && choices != null)
++                    {
++                        // Choices point at temporary offer proxies. Only a revealed proxy with
++                        // both references and an uninterrupted hand visit proves the binding.
++                        var reveals = choices.Where(x => x.Source == creator
++                            && x.Player == augur.Controller.PlayerId).Take(2).ToArray();
++                        if (reveals.Length == 1 && reveals[0].Selected?.Length == 1
++                            && reveals[0].Offered.Contains(reveals[0].Selected[0])
++                            && byId.TryGetValue(reveals[0].Selected[0], out var offeredCard)
++                            && !offeredCard.Hidden && !string.IsNullOrEmpty(offeredCard.CardId)
++                            && offeredCard.Tag(GameTag.ZONE) == 6 && offeredCard.Tag(GameTag.CREATOR) == creator
++                            && offeredCard.Tag(GameTag.CREATOR_DBID) == augur.Card.AssetId
++                            && offeredCard.Tag(GameTag.CONTROLLER) == augur.Controller.PlayerId
++                            && offeredCard.Tag(GameTag.LINKED_ENTITY) == offeredCard.Tag((GameTag)1565)
++                            && byId.TryGetValue(offeredCard.Tag(GameTag.LINKED_ENTITY), out var realCard)
++                            && history?.Facts?.Where(f => f.Kind == "residence" && f.Entity == realCard.Id
++                                && f.Zone == (int)Enums.Zone.HAND && f.Event < reveals[0].Event)
++                                .OrderBy(f => f.Event).LastOrDefault() is { Entered: true } visit
++                            && visit.Controller == augur.Controller.Opponent.Id)
++                        {
++                            // A witnessed departure permanently invalidates this watch, including
++                            // a shuffle back into deck. Retain the actor with no card reference.
++                            if (history.Facts.Any(f => f.Kind == "residence" && f.Entity == realCard.Id
++                                && f.Zone == (int)Enums.Zone.HAND && !f.Entered && f.Controller == visit.Controller
++                                && f.Event > reveals[0].Event))
++                            {
++                                var spent = Enchantment.GetInstance(augur.Controller, augur, augur, card);
++                                report.EntityMap[row.Id] = spent.Id;
++                                report.Restored.Add($"{row.Id}:ancient_augur_observed_departure");
++                                continue;
++                            }
++                            if (entities.TryGetValue(realCard.Id, out var boundCard)
++                                && boundCard is IPlayable heldByOpponent && heldByOpponent.Controller == augur.Controller.Opponent
++                                && heldByOpponent.Zone == heldByOpponent.Controller.HandZone
++                                && (realCard.Hidden || realCard.CardId == offeredCard.CardId))
++                            {
++                                var binding = CardSets.Client.Sets.AncientAugur.Bind(augur, heldByOpponent);
++                                report.EntityMap[row.Id] = binding.Id;
++                                report.Restored.Add($"{row.Id}:ancient_augur_observed_hand_binding");
++                                continue;
++                            }
++                        }
++                    }
+                     if (row.CardId is "JAIL_851e" or "JAIL_851e1"
+                         && RestoreObservedHolmesWatch(g, row, target, source, card, byId, choices, report)) continue;
++                    if(verificationFixture && row.CardId=="BE_EVENT_103e" && target is IPlayable fiendCopy
++                        && CardSets.Client.Sets.TreasureFiend.RestoreCopiedMarker(source,fiendCopy,row,byId,report))continue;
+                     if(RestoreObservedAttachment(g,row,target,source,card,byId,entities,report))continue;
+                     if(row.CardId=="EX1_145e") {
+                         // Display child of Preparation's controller aura; do not install a second discount.
+@@ -1097,6 +1192,13 @@
+                 bool CachedGiftKeyword(GameTag tag) => maskedGift && tag is (GameTag.DIVINE_SHIELD or GameTag.WINDFURY)
+                     && row.DormantCachedTags.GetValueOrDefault(tag) == 1 && row.Tag(tag) == 0 && e[tag] > 0;
+                 var restoredGiftKeywords = row.DormantCachedTags.Keys.Where(CachedGiftKeyword).ToHashSet();
++                if (e is Minion sleepingFiend && sleepingFiend.Card.Id == "CORE_BT_156" && sleepingFiend.IsDormant
++                    && !sleepingFiend.IsSilenced && row.Tag(GameTag.RUSH) == 0 && sleepingFiend.Card[GameTag.RUSH] == 1
++                    && sleepingFiend.AppliedEnchantments?.Count(a => a.Card.Id == "BT_737e" && a.Creator == sleepingFiend) == 1)
++                {
++                    e.NativeTags[GameTag.RUSH] = 1;
++                    restoredGiftKeywords.Add(GameTag.RUSH);
++                }
+                 if (e is Minion sleepingGiftBearer && sleepingGiftBearer.IsDormant && !sleepingGiftBearer.IsSilenced
+                     && row.DormantCachedTags.GetValueOrDefault(GameTag.REBORN) == 1 && row.Tag(GameTag.REBORN) == 0
+                     && sleepingGiftBearer.AppliedEnchantments?.Count(attachment =>
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/EffectModules.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/EffectModules.cs
+@@ -134,6 +134,7 @@
+             Register(53198,"GBL_009e",c=>c.Power=new Enchants.Power());
+             Register(53190,"GBL_002e",c=>c.Power=new Enchants.Power());
+             Register(53194,"GBL_005e",c=>c.Power=new Enchants.Power());
++            Register(53195,"GBL_006e",c=>c.Power=new Enchants.Power());
+             Register(53191,"GBL_003e",c=>c.Power=new Enchants.Power());
+             Register(129389,"GBL_016e",c=>c.Power=new Enchants.Power());
+             Register(56113,"Yod_026e",c=>c.Power=new Enchants.Power {
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/BE/Shadewing.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/BE/Shadewing.cs
+@@ -5,6 +5,7 @@
+ using SabberStoneCore.Model.Entities;
+ using SabberStoneCore.Tasks.SimpleTasks;
+ 
++using SabberStoneCore.Actions;
+ namespace SabberStoneCore.CardSets.Client.Sets
+ {
+     internal static class Shadewing
+@@ -19,6 +20,7 @@
+                 if (candidates.Count == 0) return;
+                 var selection = new TaskStack { Playables = candidates };
+                 new RandomTask(1, EntityType.STACK).Process(g, c, s, null, selection);
++                CostRules.RecordHandDiscount(s, selection.Playables[0], 2);
+                 new Enchant(Effects.ReduceCost(2)).ActivateTo(selection.Playables[0]);
+             }) };
+         }
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/CATACLYSM/ArcaneFlow.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/CATACLYSM/ArcaneFlow.cs
+@@ -19,6 +19,11 @@
+                 new DamageTask(4, EntityType.TARGET, true),
+                 new CustomTask((g, c, s, t, stack) => g.DeathProcessingAndAuraUpdate()),
+                 new IncludeTask(EntityType.ENEMIES),
++                // Wave one resolves deaths before the second target range is built.
++                // A defeated hero is gone, but the remaining enemy minions still take the area hit.
++                new CustomTask((g,c,s,t,stack) => {
++                    if(c.Opponent.Hero.IsDead) stack.Playables=c.Opponent.BoardZone.GetAll();
++                }),
+                 new DamageTask(2, EntityType.STACK, true)) };
+         }
+         internal static void ConfigureFirst(Card card)
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/CATACLYSM/GemstoneHoarder.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/CATACLYSM/GemstoneHoarder.cs
+@@ -31,6 +31,10 @@
+             card.Implemented = true;
+             card.Power = new Power { DeathrattleTask = ComplexTask.Create(
+                 GetCapturedCardTask.Task,
++                new CustomTask((g, c, s, t, stack) => {
++                    foreach (var returned in stack.Playables)
++                        CostRules.RecordHandDiscount(s, returned, 1);
++                }),
+                 new ApplyEffectTask(EntityType.STACK, Effects.ReduceCost(1)),
+                 new AddStackTo(EntityType.HAND)) };
+         }
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/CATACLYSM/SpellweaversBrilliance.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/CATACLYSM/SpellweaversBrilliance.cs
+@@ -1,4 +1,7 @@
++using System.Linq;
+ using SabberStoneCore.Auras;
++using SabberStoneCore.Enums;
++using SabberStoneCore.Model.Entities;
+ using SabberStoneCore.Enchants;
+ using SabberStoneCore.Model;
+ using SabberStoneCore.Tasks.SimpleTasks;
+@@ -13,12 +16,29 @@
+             card.Implemented = true;
+             card.ExcludeFromLegacyRandomPools = true;
+             card.ConsumesHistory = true;
+-            // Rule: own direct spell damage this global turn includes every victim, armor and uncapped overkill (R5).
+             card.Power = new Power {
+-                Aura = new AdaptiveCostEffect(p => p.Game.HistoryFacts.Query.SpellDamageAmount(
+-                    p.Controller.Id, p.Game.HistoryFacts.Query.ThisTurn)),
++                Aura = new AdaptiveCostEffect(Discount, evaluatesOnRead: true),
+                 PowerTask = new SummonTask("CATA_452t")
+             };
+         }
++
++        private static int Discount(IPlayable spell)
++        {
++            var history = spell.Game.HistoryFacts.Query;
++            var owner = spell.Controller;
++            int current = history.SpellDamageAmount(owner.Id, history.ThisTurn);
++            if (current != 0 || spell.Game.CurrentPlayer != owner.Opponent || spell.Zone != owner.HandZone)
++                return current;
++
++            // Off-turn draws retain the previous owner's spell-damage quote until the
++            // next turn. Use only already recorded draw/damage facts, never an observed
++            // post-action COST. A generated or previously held spell is not such a draw.
++            var entry = history.HandEntries(history.ThisTurn).LastOrDefault(e => e.EntityId == spell.Id);
++            if (entry == null || entry.ControllerId != owner.Id || entry.EntryKind != HistoryHandEntryKind.Draw
++                || entry.FromZone != Zone.DECK || entry.ActiveControllerId != owner.Opponent.Id)
++                return current;
++            var previous = history.PreviousTurnOf(owner.Id);
++            return previous.Turn == spell.Game.Turn - 1 ? history.SpellDamageAmount(owner.Id, previous) : current;
++        }
+     }
+ }
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EMERALD_DREAM/KeeperOfFlame.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EMERALD_DREAM/KeeperOfFlame.cs
+@@ -20,8 +20,7 @@
+                 foreach (var held in c.HandZone.OfType<Minion>().ToArray())
+                 {
+                     Generic.AddEnchantmentBlock(g, Cards.FromId("FIR_928e"), (IPlayable)s, held);
+-                    Generic.AddEnchantmentBlock(g, Cards.FromId("FIR_928e3"), (IPlayable)s, held, 3);
+-                    held.AppliedEnchantments.Last(e => e.Card.Id == "FIR_928e3")[PayloadRules.Generation] = g.Turn;
++                    AttachTimer(held,(IPlayable)s,3);
+                 }
+             }) };
+         }
+@@ -29,14 +28,23 @@
+         {
+             card.Implemented = true; card.Power = new Power { Enchant = new Enchant(Effects.Attack_N(3), Effects.Health_N(3)) };
+         }
++        internal static Enchantment AttachTimer(Minion held, IPlayable source, int remaining)
++        {
++            var timer = Enchantment.GetInstance(held.Controller,source,held,Cards.FromId("FIR_928e3"));
++            timer[GameTag.TAG_SCRIPT_DATA_NUM_2] = remaining;
++            timer.Power.Trigger.Activate(timer);
++            return timer;
++        }
+         internal static void ConfigureTimer(Card card)
+         {
+             card.Implemented = true; card.CopyHandTrigger = true; card.ExpiresOnHandExit = true;
+-            card.Power = new Power { Trigger = new Trigger(TriggerType.TURN_START) {
++            card.Power = new Power { Trigger = new Trigger(TriggerType.TURN_END) {
+                 SingleTask = new CustomTask((g, c, s, t, stack) => {
+                     var actor = (Enchantment)s; var held = (IPlayable)actor.Target;
+-                    if (held.Zone != held.Controller.HandZone || actor[PayloadRules.Generation] == g.Turn
+-                        || --actor[GameTag.TAG_SCRIPT_DATA_NUM_1] > 0) return;
++                    // Native 64ebfeb4: turn 8/10/12, same owner END, SDN2 3->2->1->0.
++                    if (held.Zone != held.Controller.HandZone || g.CurrentPlayer != held.Controller
++                        || actor[GameTag.TAG_SCRIPT_DATA_NUM_2] <= 0
++                        || --actor[GameTag.TAG_SCRIPT_DATA_NUM_2] > 0) return;
+                     if (!DrawReplacementRules.DestroyOffboard(held)) held.Controller.GraveyardZone.Add(held.Controller.HandZone.Remove(held));
+                 })
+             } };
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EMERALD_DREAM/Omen.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EMERALD_DREAM/Omen.cs
+@@ -31,7 +31,7 @@
+                 },
+                 DeathrattleTask = new CustomTask((g, c, s, t, stack) =>
+                     new EffectContext(g, c.Id, s.Id, stack: stack).DamageBatch(
+-                        c.Opponent.BoardZone.Where(m => !m.Untouchable).Select(m => m.Id)
++                        c.Opponent.BoardZone.GetAll().Select(m => m.Id)
+                             .Append(c.Opponent.Hero.Id), Damage((IPlayable)s)))
+             };
+         }
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EMERALD_DREAM/OvergrownHorror.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EMERALD_DREAM/OvergrownHorror.cs
+@@ -5,6 +5,7 @@
+ using SabberStoneCore.Tasks;
+ using SabberStoneCore.Tasks.SimpleTasks;
+ 
++using SabberStoneCore.Actions;
+ namespace SabberStoneCore.CardSets.Client.Sets
+ {
+     internal static class OvergrownHorror
+@@ -16,7 +17,10 @@
+             card.ExcludeFromLegacyRandomPools = true;
+             card.Power = new Power { PowerTask = new CustomTask((g, c, s, t, stack) => {
+                 foreach (var minion in c.HandZone.Where(p => p is Minion && DarkGifts.Has(p)))
++                {
++                    CostRules.RecordHandDiscount(s, minion, 2);
+                     new ApplyEffectTask(EntityType.TARGET, Effects.ReduceCost(2)).Process(g, c, s, minion, stack);
++                }
+             }) };
+         }
+     }
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EMERALD_DREAM/ZaqaliFlamemancer.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EMERALD_DREAM/ZaqaliFlamemancer.cs
+@@ -5,6 +5,7 @@
+ using SabberStoneCore.Tasks;
+ using SabberStoneCore.Tasks.SimpleTasks;
+ 
++using SabberStoneCore.Actions;
+ namespace SabberStoneCore.CardSets.Client.Sets
+ {
+     internal static class ZaqaliFlamemancer
+@@ -19,7 +20,10 @@
+                 if (!OtherHandCostsAreUnique((IPlayable)s)) return;
+                 var hand = c.HandZone.Where(p => p.Id != s.Id).ToArray();
+                 foreach (var held in hand)
++                {
++                    CostRules.RecordHandDiscount(s, held, 2);
+                     new ApplyEffectTask(EntityType.TARGET, Effects.ReduceCost(2)).Process(g, c, s, held, stack);
++                }
+             }) };
+         }
+ 
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/ESCAPEFROM_VIOLET_HOLD/AncientAugur.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/ESCAPEFROM_VIOLET_HOLD/AncientAugur.cs
+@@ -19,18 +19,25 @@
+                 new CustomTask((g, c, s, t, stack) => {
+                     var chosen = stack.Playables?.LastOrDefault();
+                     if (chosen == null) return;
+-                    var actor = Enchantment.GetInstance(c, (IPlayable)s, s, Cards.FromId("JAIL_303e"));
+-                    actor[DiscoverRealRules.BoundEntity] = chosen.Id;
+-                    actor[DiscoverRealRules.WatchedController] = chosen.Controller.Id;
+-                    actor[DiscoverRealRules.WatchedTurn] = g.HistoryFacts.Query.Residences(chosen.Id, Zone.HAND).Count();
++                    Bind((IPlayable)s, chosen);
+                 })) };
++        }
++
++        internal static Enchantment Bind(IPlayable augur, IPlayable chosen)
++        {
++            var actor = Enchantment.GetInstance(augur.Controller, augur, augur, Cards.FromId("JAIL_303e"));
++            actor[DiscoverRealRules.BoundEntity] = chosen.Id;
++            actor[DiscoverRealRules.WatchedController] = chosen.Controller.Id;
++            actor[DiscoverRealRules.WatchedTurn] = augur.Game.HistoryFacts.Query.Residences(chosen.Id, Zone.HAND).Count();
++            return actor;
+         }
+         internal static void ConfigureDeathrattle(Card card)
+         {
+             card.Implemented = true;
+             card.Power = new Power { DeathrattleTask = new CustomTask((g, c, s, t, stack) => {
+                 var actor = t as Enchantment ?? s as Enchantment;
+-                if (actor == null || !g.IdEntityDic.TryGetValue(actor[DiscoverRealRules.BoundEntity], out var chosen)) return;
++                if (actor == null || actor[DiscoverRealRules.BoundEntity] <= 0
++                    || !g.IdEntityDic.TryGetValue(actor[DiscoverRealRules.BoundEntity], out var chosen)) return;
+                 var owner = g.ControllerById(actor[DiscoverRealRules.WatchedController]);
+                 if (chosen.Zone == owner.HandZone && g.HistoryFacts.Query.Residences(chosen.Id, Zone.HAND).Count() == actor[DiscoverRealRules.WatchedTurn])
+                     Generic.DiscardBlock(owner, chosen);
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/ESCAPEFROM_VIOLET_HOLD/EnthralledShade.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/ESCAPEFROM_VIOLET_HOLD/EnthralledShade.cs
+@@ -19,7 +19,10 @@
+             card.Implemented = true; card.ExcludeFromLegacyRandomPools = true;
+             card.Power = new Power { DeathrattleTask = new CustomTask((g,c,s,t,stack) => {
+                 foreach (var held in c.HandZone.Where(PayloadRules.CopiedFromOpponent).ToArray())
++                {
++                    CostRules.RecordHandDiscount(s, held, 1);
+                     CostRules.AddModifier((Playable)held, EffectOperator.SUB, 1);
++                }
+             }) };
+         }
+     }
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/ESCAPEFROM_VIOLET_HOLD/JadeGuardians.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/ESCAPEFROM_VIOLET_HOLD/JadeGuardians.cs
+@@ -29,6 +29,8 @@
+                     var chosen = ctx.PickRandomCard(B14K6JailPools.EightCostMinion(),recipeDbfId:DbfId);
+                     if (chosen == null) continue;
+                     var minion = (Playable)Entity.FromCard(c,chosen,new EntityData { [GameTag.DISPLAYED_CREATOR]=s.Id });
++                    for (int layer = 0; layer < discount; layer++)
++                        CostRules.RecordHandDiscount(s, minion, 1);
+                     CostRules.AddModifier(minion,EffectOperator.SUB,discount);
+                     Generic.AddHandPhase(c,minion);
+                 }
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/ESCAPEFROM_VIOLET_HOLD/Nab.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/ESCAPEFROM_VIOLET_HOLD/Nab.cs
+@@ -11,6 +11,14 @@
+     internal static class Nab
+     {
+         internal const int DbfId = 125571;
++        internal static Enchantment AttachPrice(Playable copy, IPlayable source)
++        {
++            var mark = Enchantment.GetInstance(copy.Controller, source, copy, Cards.FromId("GBL_006e"));
++            mark[GameTag.CREATOR_DBID] = DbfId;
++            Effects.SetCost(2).ApplyTo(copy);
++            return mark;
++        }
++
+         internal static void Configure(Card card)
+         {
+             card.Implemented = true;
+@@ -21,7 +29,7 @@
+                 if (!(t is Minion target)) return;
+                 new DamageTask(3, EntityType.TARGET, true).Process(g, c, s, t, stack);
+                 if (target.IsDead)
+-                    Generic.Copy(c, s, target, Zone.DECK, initialize: copy => Effects.SetCost(2).ApplyTo(copy));
++                    Generic.Copy(c, s, target, Zone.DECK, initialize: copy => AttachPrice((Playable)copy, (IPlayable)s));
+             }) };
+         }
+     }
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/ESCAPEFROM_VIOLET_HOLD/VanessatheRingleader.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/ESCAPEFROM_VIOLET_HOLD/VanessatheRingleader.cs
+@@ -24,6 +24,7 @@
+                     if (chosen == null) return;
+                     var generated = Entity.FromCard(c, chosen);
+                     generated[GameTag.DISPLAYED_CREATOR] = s.Id;
++                    CostRules.RecordHandDiscount(s, generated, 2);
+                     generated.Cost -= 2;
+                     Generic.AddHandPhase(c, generated);
+                 })
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EVENT/TreasureFiend.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EVENT/TreasureFiend.cs
+@@ -44,8 +44,17 @@
+                 var first=Generic.Draw(c);
+                 if(g.State!=State.RUNNING||c.Hero.IsDead||c.Opponent.Hero.IsDead)return;
+                 int beforeSecond=g.HistoryFacts.Count;
++                int fatigueBefore=c.Hero.Fatigue;
+                 var second=Generic.Draw(c);
+-                if(first==null||second==null||first.Zone!=c.HandZone)return;
++                if(first==null||first.Zone!=c.HandZone)return;
++                // Draw returns null on an empty deck. A nonlethal fatigue draw still
++                // leaves a visible, non-discarding marker on the first card.
++                if(second==null) {
++                    if(g.State==State.RUNNING && !c.Hero.IsDead && !c.Opponent.Hero.IsDead
++                        && c.Hero.Fatigue>fatigueBefore && c.Hero.Fatigue-fatigueBefore==1)
++                        AttachBurnSurvivor((IPlayable)s,first);
++                    return;
++                }
+                 if(second.Zone==c.HandZone) AttachPair((IPlayable)s,first,second);
+                 else if(second.Zone==c.GraveyardZone&&g.HistoryFacts.Query.Burns(
+                     new HistoryWindow(beforeSecond+1L,g.HistoryFacts.Count+1L)).Any(
+@@ -60,6 +69,55 @@
+             var marker=Enchantment.GetInstance(held.Controller,source,held,Cards.FromId(Link));
+             marker[(GameTag)1284]=source.Card.AssetId;
+             return marker;
++        }
++        static bool Marker(ObservedEntity m,IPlayable source,int host) =>
++            m.CardId==Link && source.Card.Id=="BE_EVENT_103" && m.Tag(GameTag.ATTACHED)==host
++            && m.Tag(GameTag.CREATOR)==source.Id && m.Tag((GameTag)1284)==source.Card.AssetId
++            && m.Tag(GameTag.CONTROLLER)==source.Controller.PlayerId;
++        internal static bool RestoreDepartedPair(IPlayable source,ObservedTreasureFiendPair pair,
++            IReadOnlyDictionary<int,ObservedEntity> rows,IReadOnlyDictionary<int,IEntity> entities,
++            HashSet<int> restored,ObservedRestoreResult report)
++        {
++            bool isFirst=pair.DepartedCard==pair.FirstCard;
++            int heldId=isFirst?pair.SecondCard:pair.FirstCard,markerId=isFirst?pair.SecondMarker:pair.FirstMarker;
++            int formerId=isFirst?pair.FirstMarker:pair.SecondMarker;
++            if((!isFirst && pair.DepartedCard!=pair.SecondCard) || pair.DepartureEvent<=0
++                || pair.FirstCard==pair.SecondCard || pair.FirstMarker==pair.SecondMarker
++                || !rows.TryGetValue(formerId,out var former) || !Marker(former,source,pair.DepartedCard)
++                || former.Tag(GameTag.ZONE) is not (4 or 5)
++                || !rows.TryGetValue(pair.DepartedCard,out var departed) || departed.Tag(GameTag.ZONE)==3
++                || !rows.TryGetValue(markerId,out var marker) || !Marker(marker,source,heldId)
++                || marker.Hidden || marker.Tag(GameTag.ZONE)!=1 || restored.Contains(markerId)
++                || !rows.TryGetValue(heldId,out var host) || host.Hidden || host.Tag((GameTag)401)!=1
++                || host.Tag(GameTag.ZONE) is not (3 or 6) || !entities.TryGetValue(heldId,out var p)
++                || p is not IPlayable held || held.Controller!=source.Controller
++                || (held.Zone!=held.Controller.HandZone && held.Zone!=held.Controller.SetasideZone))return false;
++            var indicator=AttachBurnSurvivor(source,held);
++            restored.Add(markerId);report.EntityMap[markerId]=indicator.Id;
++            report.Restored.Add($"{markerId}:treasure_fiend_departed_mate:{pair.DepartedCard}:{heldId}");
++            return true;
++        }
++        internal static bool RestoreCopiedMarker(IPlayable source,IPlayable target,ObservedEntity marker,
++            IReadOnlyDictionary<int,ObservedEntity> rows,ObservedRestoreResult report)
++        {
++            // The original discard pair belongs to the old hand residences. A copied
++            // set-aside entity inherits the indicator only, even across controllers.
++            if(marker.Hidden || !Marker(marker,source,target.Id) || marker.Tag(GameTag.ZONE)!=1
++                || target.Zone!=target.Controller.SetasideZone || !rows.TryGetValue(target.Id,out var host)
++                || host.Hidden || host.Tag(GameTag.ZONE)!=6 || host.Tag((GameTag)401)!=1
++                || !rows.TryGetValue(host.Tag((GameTag)1565),out var original) || original.Id==target.Id
++                || !rows.TryGetValue(marker.Tag((GameTag)1565),out var parent) || parent.Id==marker.Id
++                || original.Tag(GameTag.CONTROLLER)!=source.Controller.PlayerId
++                || parent.Tag(GameTag.CONTROLLER)!=source.Controller.PlayerId
++                || (!string.IsNullOrEmpty(original.CardId) && original.CardId!=host.CardId)
++                || (!string.IsNullOrEmpty(parent.CardId) ? !Marker(parent,source,original.Id) :
++                    !parent.Hidden || parent.Tag(GameTag.ZONE)!=1 || original.Tag(GameTag.ZONE)!=3 || original.Tag((GameTag)401)!=1))
++                return false;
++            var clone=Enchantment.GetInstance(source.Controller,source,target,Cards.FromId(Link));
++            clone[(GameTag)1284]=source.Card.AssetId;clone[(GameTag)1565]=parent.Id;
++            report.EntityMap[marker.Id]=clone.Id;
++            report.Restored.Add($"{marker.Id}:treasure_fiend_copied_marker:{target.Id}");
++            return true;
+         }
+         internal static void HandExit(IPlayable held)
+         {
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/CowerInFear.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/CowerInFear.cs
+@@ -27,7 +27,7 @@
+         {
+             card.Implemented = true;
+             card.Power = new Power {
+-                Aura = new Aura(AuraType.HAND, Effects.ReduceCost(2)) {
++                Aura = new Aura(AuraType.HAND, "GBL_002e", Effects.ReduceCost(2)) {
+                     Condition = new SelfCondition(p => p is Minion m && m.IsRace(Race.BEAST))
+                 },
+                 Trigger = new Trigger(TriggerType.PLAY_MINION) {
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/Dinositter.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/Dinositter.cs
+@@ -5,6 +5,7 @@
+ using SabberStoneCore.Tasks.SimpleTasks;
+ using SabberStoneCore.Triggers;
+ 
++using SabberStoneCore.Actions;
+ namespace SabberStoneCore.CardSets.Client.Sets
+ {
+     internal static class Dinositter
+@@ -20,7 +21,9 @@
+                     var beasts = c.HandZone.Where(p => p.Card.IsRace(Race.BEAST)).ToArray();
+                     if (beasts.Length == 0) return;
+                     g.OnRandomHappened(true);
+-                    new ApplyEffectTask(EntityType.TARGET, Effects.ReduceCost(1)).Process(g, c, s, beasts[g.Random.Next(beasts.Length)], stack);
++                    var beast = beasts[g.Random.Next(beasts.Length)];
++                    CostRules.RecordHandDiscount(s, beast, 1);
++                    new ApplyEffectTask(EntityType.TARGET, Effects.ReduceCost(1)).Process(g, c, s, beast, stack);
+                 })
+             } };
+         }
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/RelicOfKings.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/RelicOfKings.cs
+@@ -2,6 +2,8 @@
+ using SabberStoneCore.Actions;
+ using SabberStoneCore.Enchants;
+ using SabberStoneCore.Model;
++using SabberStoneCore.Model.Entities;
++using SabberStoneCore.Enums;
+ using SabberStoneCore.Tasks.SimpleTasks;
+ 
+ namespace SabberStoneCore.CardSets.Client.Sets
+@@ -9,6 +11,14 @@
+     internal static class RelicOfKings
+     {
+         internal const int DbfId = 118616;
++        internal static Enchantment AttachPrice(Playable chosen, IPlayable source)
++        {
++            var mark = Enchantment.GetInstance(chosen.Controller, source, chosen, Cards.FromId("GBL_001e"));
++            mark[GameTag.CREATOR_DBID] = DbfId;
++            new Enchant(Effects.SetCost(1)).ActivateTo(chosen);
++            return mark;
++        }
++
+         internal static void Configure(Card card)
+         {
+             card.Implemented = true;
+@@ -19,7 +29,7 @@
+                     var chosen = stack.Playables.LastOrDefault();
+                     if (chosen == null) return;
+                     c.SetasideZone.Remove(chosen);
+-                    new Enchant(Effects.SetCost(1)).ActivateTo(chosen);
++                    AttachPrice((Playable)chosen, (IPlayable)s);
+                     Generic.AddHandPhase.Invoke(c, chosen);
+                 })) };
+         }
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/ShokkJungleTyrant.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/ShokkJungleTyrant.cs
+@@ -3,6 +3,7 @@
+ using SabberStoneCore.Enchants;
+ using SabberStoneCore.Enums;
+ using SabberStoneCore.Model;
++using SabberStoneCore.Model.Entities;
+ using SabberStoneCore.Tasks;
+ using SabberStoneCore.Tasks.SimpleTasks;
+ namespace SabberStoneCore.CardSets.Client.Sets
+@@ -11,6 +12,13 @@
+     {
+         internal static OfflinePoolFilter Filter(int attack) => new OfflinePoolFilter(
+             classMode: PoolClassMode.Any, type: CardType.MINION, race: Race.BEAST, exactAttack: attack);
++        internal static Enchantment AttachPrice(Playable chosen, IPlayable source)
++        {
++            var mark = Enchantment.GetInstance(chosen.Controller, source, chosen, Cards.FromId("GBL_006e"));
++            mark[GameTag.CREATOR_DBID] = 117673;
++            Effects.SetCost(2).ApplyTo(chosen);
++            return mark;
++        }
+         [StandardCard("TLC_830t", 117673)]
+         internal static void Configure(Card card)
+         {
+@@ -23,7 +31,7 @@
+                 steps.Add(new CustomTask((g,c,s,t,stack) => {
+                     var chosen = stack.Playables.SingleOrDefault();
+                     if (chosen == null) return;
+-                    chosen.Cost = 2;
++                    AttachPrice((Playable)chosen, (IPlayable)s);
+                     Generic.AddHandPhase(c, c.SetasideZone.Remove(chosen));
+                 }));
+             }
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/Stranglevine.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/Stranglevine.cs
+@@ -17,7 +17,7 @@
+             card.Power = new Power { DeathrattleTask = Transfer() };
+         }
+         private static CustomTask Transfer() => new CustomTask((g,c,s,t,stack) => {
+-            var candidates = c.BoardZone.Where(m => !m.IsDead && !m.Untouchable && m.Id != s.Id).ToArray();
++            var candidates = c.BoardZone.GetAll().Where(m => !m.IsDead && !m.Untouchable && m.Id != s.Id).ToArray();
+             if (candidates.Length == 0) return;
+             var observed = g.AnalysisTargets?.Invoke(s, candidates, 1);
+             int sampled = g.Random.Next(candidates.Length);
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/TIME_TRAVEL/Circadiamancer.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/TIME_TRAVEL/Circadiamancer.cs
+@@ -34,7 +34,10 @@
+                 SingleTask = new CustomTask((g, c, s, t, stack) => {
+                     var generated = ((Enchantment)s).Target as Playable;
+                     if (generated?.Zone == c.HandZone)
++                    {
++                        CostRules.RecordHandDiscount(s, generated, 1);
+                         CostRules.AddModifier(generated, EffectOperator.SUB, 1);
++                    }
+                 })
+             } };
+         }

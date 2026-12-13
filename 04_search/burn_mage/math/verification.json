@@ -1,0 +1,97 @@
+{
+  "ruleset": "37.2.2-standard-260263-candidate1",
+  "cases": [
+    {
+      "case": "kalec_enchantment_and_certified_bc_override",
+      "projected": 4,
+      "engine": 4
+    },
+    {
+      "case": "seer_self_damage_then_missiles",
+      "projected": 5,
+      "engine": 5
+    },
+    {
+      "case": "generate_before_waygate",
+      "projected": 9,
+      "engine": 9,
+      "wrong_order": 0
+    },
+    {
+      "case": "missiles_remove_fallen_minion_from_later_hits",
+      "projected": [
+        2,
+        3
+      ],
+      "observed": [
+        2,
+        3
+      ]
+    },
+    {
+      "case": "barrage_excludes_target_and_selects_without_replacement",
+      "face": [
+        3,
+        3
+      ],
+      "minion": [
+        0,
+        2
+      ],
+      "observed": [
+        0,
+        2
+      ]
+    },
+    {
+      "case": "shatter_recombines_on_middle_card_leaving_hand",
+      "projected": 6,
+      "engine": 6
+    },
+    {
+      "case": "scorching_winds_requires_held_fire_spell",
+      "with_fire": 6,
+      "without_fire": 3
+    },
+    {
+      "case": "cross_turn_preserves_visible_kalec_buff_without_using_deck_order",
+      "now": 5,
+      "next_turn": 8,
+      "engine": 8
+    },
+    {
+      "case": "prepare_then_save_burn_for_next_turn",
+      "now": 6,
+      "next_turn": 8,
+      "engine": 8
+    },
+    {
+      "case": "unknown_draw_and_choice_leave_base_action",
+      "cases": 5
+    },
+    {
+      "case": "active_enemy_secret_prevents_live_override",
+      "selected": "bc"
+    },
+    {
+      "case": "hero_armor_in_effective_health",
+      "damage": 6,
+      "remaining": 1
+    },
+    {
+      "case": "chance_budget_marks_unsearched_damage",
+      "fallback": true
+    },
+    {
+      "case": "frostbolt_spellpower_face_and_shielded_minion_freeze",
+      "face": 4,
+      "shielded_minion_damage": 0
+    },
+    {
+      "case": "runed_orb_has_damage_then_discover_without_deck_draw",
+      "damage": 2,
+      "deck_unchanged": true,
+      "lethal_skips_choice": true
+    }
+  ]
+}

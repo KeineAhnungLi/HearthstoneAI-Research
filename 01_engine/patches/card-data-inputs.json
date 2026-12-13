@@ -1,0 +1,22 @@
+{
+  "solostone/global.json": {
+    "r302": "81ae2087dbfb46027fd94748351fb4b1ab24145fbb52544a2822bf128e2e48f1",
+    "37.2.2": "81ae2087dbfb46027fd94748351fb4b1ab24145fbb52544a2822bf128e2e48f1"
+  },
+  "solostone/facts/violet-hold-2026-09.json": {
+    "r302": "19422dfe2da6fde5c4ac287147220697399bc2086c79730d62835b01ef53c133",
+    "37.2.2": "6240ac41767564bce13948ab1130df6c46d90db4a3c9497575e1b79672272bd5"
+  },
+  "solostone/engine/SabberStoneCore/resources/Data/LegacyGenerationV1.xml": {
+    "r302": "8ec51666c9d001eacb40f80d7fe5567e1bc1ee92f8a6229554e46b4ee5d6023f",
+    "37.2.2": "8ec51666c9d001eacb40f80d7fe5567e1bc1ee92f8a6229554e46b4ee5d6023f"
+  },
+  "solostone/engine/SabberStoneCore/resources/Data/OfflinePoolCatalog.xml": {
+    "r302": "2b6467b44755b483eaae806e28f8ad4c17bf62e68ceb52845d2ec086e73c26bd",
+    "37.2.2": "ad6d93c8a113eb100dfa60abb4ee905da51dae4cb9d7e739b8a2a4f910b06d5e"
+  },
+  "solostone/engine/SabberStoneCore/resources/Data/PlayErrors.xml": {
+    "r302": "c1ed81007e15c138c2d991f48c9ebf6534307360f28ff335f2de27aae7271d9d",
+    "37.2.2": "c1ed81007e15c138c2d991f48c9ebf6534307360f28ff335f2de27aae7271d9d"
+  }
+}

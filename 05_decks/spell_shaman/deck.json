@@ -1,0 +1,174 @@
+{
+  "name": "法术萨",
+  "archetype": "spell_shaman",
+  "model_id": "old-shaman-29f293d8a61a",
+  "hero": "shaman",
+  "format": "standard",
+  "evaluation_snapshot": "37.2.2-standard-260263-candidate1",
+  "deck_hash": "0467b25c0449e0de38767c00611c5bff82c0ebef4997b1506b821da6bf296d6c",
+  "card_count": 30,
+  "card_ids": [
+    "BE_114",
+    "BE_114",
+    "BE_349",
+    "BE_349",
+    "CAP_407",
+    "CAP_407",
+    "CATA_561",
+    "CATA_561",
+    "CATA_567",
+    "CATA_567",
+    "CATA_568",
+    "CATA_568",
+    "CORE_GIL_836",
+    "CORE_GIL_836",
+    "DINO_406",
+    "DINO_406",
+    "JAIL_458",
+    "JAIL_800",
+    "JAIL_801",
+    "JAIL_801",
+    "JAIL_803",
+    "JAIL_803",
+    "JAIL_805",
+    "JAIL_805",
+    "JAIL_987",
+    "JAIL_987",
+    "TIME_215",
+    "TIME_215",
+    "TIME_218",
+    "TIME_218"
+  ],
+  "cards": [
+    {
+      "id": "BE_114",
+      "count": 2,
+      "dbf_id": 131061,
+      "name": "暗影塑形",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "BE_349",
+      "count": 2,
+      "dbf_id": 130871,
+      "name": "附眼战槌",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "CAP_407",
+      "count": 2,
+      "dbf_id": 129888,
+      "name": "通缉海报",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "CATA_561",
+      "count": 2,
+      "dbf_id": 122947,
+      "name": "能量仪式",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "CATA_567",
+      "count": 2,
+      "dbf_id": 122963,
+      "name": "升腾",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "CATA_568",
+      "count": 2,
+      "dbf_id": 122999,
+      "name": "穆拉丁的奋战",
+      "cost": 9,
+      "collectible": true
+    },
+    {
+      "id": "CORE_GIL_836",
+      "count": 2,
+      "dbf_id": 120572,
+      "name": "炽焰祈咒",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "DINO_406",
+      "count": 2,
+      "dbf_id": 118480,
+      "name": "喷吐火焰",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_458",
+      "count": 1,
+      "dbf_id": 127711,
+      "name": "小朋友",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_800",
+      "count": 1,
+      "dbf_id": 126416,
+      "name": "穆格·兹伊",
+      "cost": 6,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_801",
+      "count": 2,
+      "dbf_id": 126407,
+      "name": "熔炼黄金",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_803",
+      "count": 2,
+      "dbf_id": 126410,
+      "name": "寒霜冰爆",
+      "cost": 5,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_805",
+      "count": 2,
+      "dbf_id": 126413,
+      "name": "风暴怒火",
+      "cost": 7,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_987",
+      "count": 2,
+      "dbf_id": 126938,
+      "name": "安保盲区",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "TIME_215",
+      "count": 2,
+      "dbf_id": 120176,
+      "name": "雷霆动地",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "TIME_218",
+      "count": 2,
+      "dbf_id": 121020,
+      "name": "静电震击",
+      "cost": 0,
+      "collectible": true
+    }
+  ],
+  "deckstring": "AAECAaoIAtDbB9/lBw7QnQfwqgf8rQe8sQfDwAfTwAf3wAfH2wfK2wfN2wfa3wfg9ge3/gf1/wcAAA==",
+  "engine_only_components": []
+}

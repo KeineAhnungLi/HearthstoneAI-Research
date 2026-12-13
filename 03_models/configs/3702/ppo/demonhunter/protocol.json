@@ -1,0 +1,50 @@
+{
+  "rollout_batch": 32,
+  "workers": 6,
+  "minibatch": 48,
+  "max_steps": 750,
+  "device": "cuda",
+  "seed": 17301000,
+  "epochs": 2,
+  "lr": 3e-05,
+  "critic_lr": 0.0003,
+  "reference_kl": 0.02,
+  "entropy": 0.003,
+  "gae_lambda": 0.95,
+  "schema": 1,
+  "checkpoint": "d2abfe5181ceb9d2a376f3a9b7d17e99482c9f2c7a39c17b8592c7c95496e39c",
+  "bridge": "f504a225faf2c68a1e95304066bdaddb098890cb6c8ca01063c08fbca83f7cdc",
+  "opponent_order": [
+    "mage",
+    "blood",
+    "mirror",
+    "shaman"
+  ],
+  "opponents": {
+    "mage": "66a989585a057e47ada15ea5e596eed85a1a04851ea057e3afb86ea9066ee481",
+    "blood": "5fcc64ef737862ab59bc648214166cec4075afb278e5dc6f20d94618ba2f16fe",
+    "mirror": "251ef29fc21f556a90b9aa72f2d454aee695b543bc9a6324b1ae8d9856aedb3e",
+    "shaman": "93ea467654eae80adeaeb7eb52df7d66968e33ebd51a2323e2be6b5b07af99c2"
+  },
+  "tools": {
+    "lethal": true,
+    "opponent_lethal": true,
+    "turn_safety": true,
+    "opponent_turn_safety": true,
+    "auto_rank_tools": false,
+    "guard_max_probes": 16,
+    "lethal_fixed_nodes": 32,
+    "guard_fixed_nodes": 32
+  },
+  "protocol_files": {
+    "train": "00d77548c71e04379b2d1a8f7ce269d7d1485eea066b3cc4ff0f29d30438e5a8",
+    "play": "b9b5d47f4c6ab6cf89cca38ce0f8c8e183e5115dce058ed21a89babddac7c189",
+    "TurnGuard": "95963768bcafb4aaa652d2d645ee961a37be8dce4bf030d644f57a17bfd53481",
+    "PolicyRunner": "3bbf22cf9401e28122f796af80cd0627afff7cb79c2d95d1f83045ec111cc6eb"
+  },
+  "reward": {
+    "WON": 1.0,
+    "TIED": 0.0,
+    "LOST": -1.0
+  }
+}

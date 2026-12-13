@@ -1,0 +1,177 @@
+{
+  "field": {
+    "historical": {
+      "name": "demonhunter",
+      "path": "local/family-baselines-1124/random/1123/demonhunter-33b9e1385a35/best.pt",
+      "class_name": "demonhunter",
+      "guard": false
+    }
+  },
+  "blood_dk": {
+    "old": "local/family-baselines-1124/random/1123/demonhunter-33b9e1385a35/best.pt",
+    "new_imitation": "local/retrain-3702-amber-visible/imitation/demonhunter/demonhunter-33b9e1385a35/best.pt",
+    "terminal_ppo": "local/retrain-3702-amber-visible/ppo/demonhunter/policy-128.pt"
+  },
+  "checkpoints": {
+    "local/family-baselines-1124/random/1123/demonhunter-33b9e1385a35/best.pt": "251ef29fc21f556a90b9aa72f2d454aee695b543bc9a6324b1ae8d9856aedb3e",
+    "local/retrain-3702-amber-visible/imitation/demonhunter/demonhunter-33b9e1385a35/best.pt": "d2abfe5181ceb9d2a376f3a9b7d17e99482c9f2c7a39c17b8592c7c95496e39c",
+    "local/retrain-3702-amber-visible/ppo/demonhunter/policy-128.pt": "ce21921d8c8121ff0da0c8bc9031a88abe2b0423daf1fed0da23d2e5444cfdcd"
+  },
+  "bridge_sha256": "f504a225faf2c68a1e95304066bdaddb098890cb6c8ca01063c08fbca83f7cdc",
+  "tools": {
+    "lethal": true,
+    "opponent_lethal": true,
+    "turn_safety": true,
+    "opponent_turn_safety": true,
+    "guard_max_probes": 16,
+    "lethal_fixed_nodes": 32,
+    "guard_fixed_nodes": 32
+  },
+  "cases": [
+    [
+      "old",
+      "historical",
+      29370201,
+      0
+    ],
+    [
+      "old",
+      "historical",
+      29370201,
+      1
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370201,
+      0
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370201,
+      1
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370201,
+      0
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370201,
+      1
+    ],
+    [
+      "old",
+      "historical",
+      29370219,
+      0
+    ],
+    [
+      "old",
+      "historical",
+      29370219,
+      1
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370219,
+      0
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370219,
+      1
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370219,
+      0
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370219,
+      1
+    ],
+    [
+      "old",
+      "historical",
+      29370239,
+      0
+    ],
+    [
+      "old",
+      "historical",
+      29370239,
+      1
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370239,
+      0
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370239,
+      1
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370239,
+      0
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370239,
+      1
+    ],
+    [
+      "old",
+      "historical",
+      29370271,
+      0
+    ],
+    [
+      "old",
+      "historical",
+      29370271,
+      1
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370271,
+      0
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370271,
+      1
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370271,
+      0
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370271,
+      1
+    ]
+  ],
+  "internal": []
+}

@@ -1,0 +1,418 @@
+{
+  "datasets": [
+    {
+      "deck": "druid_cthun",
+      "historical_source": "druid-1213/model/recovered/specialist-pack",
+      "availability": "complete historical specialist training and internal validation shards; final independent test membership only",
+      "format": "BC1213-candidate-v1",
+      "splits": {
+        "train": {
+          "matches": 174,
+          "decisions": 5508
+        },
+        "valid": {
+          "matches": 19,
+          "decisions": 543
+        }
+      },
+      "files": {
+        "deck_policy.py": {
+          "bytes": 14309,
+          "sha256": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130"
+        },
+        "meta.json": {
+          "bytes": 3497,
+          "sha256": "c73fcf352697b53e172dc56424012c4693de57bd4f426949c07ecd07c8d1a0df"
+        },
+        "train-000.npz": {
+          "bytes": 760868,
+          "sha256": "aef5eb0a390a6ede173710e87ae6102e1ddd4b0d74b9314c85fbaad9cf2992a0"
+        },
+        "train-001.npz": {
+          "bytes": 755182,
+          "sha256": "f117220474e7968a8bef60ecd56ef95705d016167d183e818808da2e62216192"
+        },
+        "train-002.npz": {
+          "bytes": 508701,
+          "sha256": "28a2160c0113aaad9bbc4b6e328c8e79ed79a499cd91e098d9077235f4e896c1"
+        },
+        "train.py": {
+          "bytes": 9601,
+          "sha256": "e1da674e0469735f1835446f85d737d4dc7b1ca1c6a3ca024faa710e917c8515"
+        },
+        "valid-000.npz": {
+          "bytes": 196203,
+          "sha256": "f00edcbb04a14e449e134fb5f9da29bbb9f56ac1c7efb879605660d5baa1dc70"
+        },
+        "vocab.json": {
+          "bytes": 23242,
+          "sha256": "c10d5fad3233257d440a04f6f6a566bc2253a2c737b93dc11bff3a88a2d87775"
+        }
+      }
+    },
+    {
+      "deck": "burn_mage",
+      "historical_source": "burn-1213/model/specialist-pack",
+      "availability": "complete historical specialist training and internal validation shards",
+      "format": "BC1213-candidate-v1",
+      "splits": {
+        "train": {
+          "matches": 429,
+          "decisions": 8978
+        },
+        "valid": {
+          "matches": 62,
+          "decisions": 1155
+        }
+      },
+      "files": {
+        "deck_policy.py": {
+          "bytes": 14309,
+          "sha256": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130"
+        },
+        "meta.json": {
+          "bytes": 3758,
+          "sha256": "dc4a9d91e208fdb161f3a42045dc4dbe34dc05ac876a22730456b2602232600a"
+        },
+        "train-000.npz": {
+          "bytes": 619611,
+          "sha256": "f09008da25fa07beb9dc038e9ad7995697a8b363ae07498bb8db9cd0611b2481"
+        },
+        "train-001.npz": {
+          "bytes": 646028,
+          "sha256": "28f1bd91339723c35520a3d04ea81092e9d4532a6c86ba7b04d34681a0201564"
+        },
+        "train-002.npz": {
+          "bytes": 643384,
+          "sha256": "1d2f22b234802d9bfb1f49130885bce05c8f732aa2cf951734fcd7872d2c2091"
+        },
+        "train-003.npz": {
+          "bytes": 616891,
+          "sha256": "6e76233d26d0381ae715c2a698d6b20c2d75b2d225e0da0f0d435adb895584ff"
+        },
+        "train-004.npz": {
+          "bytes": 253243,
+          "sha256": "71a65fda4c6697adbcbe94eb4df1bf4134416308570c5f33bad6423bb2b30b6a"
+        },
+        "train.py": {
+          "bytes": 9601,
+          "sha256": "e1da674e0469735f1835446f85d737d4dc7b1ca1c6a3ca024faa710e917c8515"
+        },
+        "valid-000.npz": {
+          "bytes": 338782,
+          "sha256": "616d08f35bc7e8da2cfec6d341aa544e690bf750ba77a9c0a85e699b6f0f110b"
+        },
+        "vocab.json": {
+          "bytes": 20709,
+          "sha256": "fecb2e0ece9761e1f6b8f84193a9922644ea76abcf5cdf383dc4c784b9305df1"
+        }
+      }
+    },
+    {
+      "deck": "minion_shaman",
+      "historical_source": "druid-1213/model/general-pack",
+      "availability": "complete cross-class training and internal validation data of bound general policy; independent minion-only dataset unavailable",
+      "format": "BC1213-candidate-v1",
+      "splits": {
+        "train": {
+          "matches": 3317,
+          "decisions": 58798
+        },
+        "valid": {
+          "matches": 369,
+          "decisions": 5831
+        }
+      },
+      "files": {
+        "deck_policy.py": {
+          "bytes": 14309,
+          "sha256": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130"
+        },
+        "meta.json": {
+          "bytes": 7882,
+          "sha256": "e86ea721622e622854fce67a5844f8c627a0c7c1e3c5e90f68448dca3a646194"
+        },
+        "train-000.npz": {
+          "bytes": 839010,
+          "sha256": "4f49b54f301c3f699bbe35a2466b3bda42605ab72a16571960e91bbbf4892772"
+        },
+        "train-001.npz": {
+          "bytes": 818244,
+          "sha256": "f50be1653844f7a7a47ca316382767d9f16eb3e5aab3572b9986eed8efe82ef3"
+        },
+        "train-002.npz": {
+          "bytes": 863589,
+          "sha256": "2b0242870abaf55b85212f7f5733a4321c6bbea948b3754478c1f3d4cdfb2c00"
+        },
+        "train-003.npz": {
+          "bytes": 816736,
+          "sha256": "f2f56d5cca5600f2cc90a501dc3636e23e9d47a9dd6dbd1809ca65deca3749b3"
+        },
+        "train-004.npz": {
+          "bytes": 855586,
+          "sha256": "9cfc364edb235724cae65bd58b9307955803ce304662cd85002fc916dc33efb0"
+        },
+        "train-005.npz": {
+          "bytes": 803488,
+          "sha256": "61448bcbff75bc08f3724fc4f816364cb870a1bcea9001f4b8dd3ef21c1855dc"
+        },
+        "train-006.npz": {
+          "bytes": 839163,
+          "sha256": "022731a8034b5e957685c9aee3f7fc1fb4d18b5c1e31c70c155fdb696cf4a2ab"
+        },
+        "train-007.npz": {
+          "bytes": 779044,
+          "sha256": "0ce7ad621ffffdf67b4970adcad49fd3d050884f07126e453ed5a60dcad320e4"
+        },
+        "train-008.npz": {
+          "bytes": 885606,
+          "sha256": "1e15589dd6e6a6030b68d5295aa21b11294b93dd038d0c58d0881eaf5af774c8"
+        },
+        "train-009.npz": {
+          "bytes": 876510,
+          "sha256": "3415b012848864167f00f86fcc90bc9d0e910b52ba56d5f3762b77248711e99c"
+        },
+        "train-010.npz": {
+          "bytes": 905114,
+          "sha256": "79959afe30cf5dd68fc666aa8a456c1ed922e11ebfd29f0e97960b338cbf8cb8"
+        },
+        "train-011.npz": {
+          "bytes": 820863,
+          "sha256": "44dbb8d196cbb37aa3b04c3c2be918a2a439fc7b1b1adea1eff331a06444a6aa"
+        },
+        "train-012.npz": {
+          "bytes": 777659,
+          "sha256": "c1c952288f4315ac1150b4d7d2a5f9ecd57d2c4605a95c6944fe686d634f6f4a"
+        },
+        "train-013.npz": {
+          "bytes": 842942,
+          "sha256": "d74144fb071a6fa3a2db368544a579b91cd417deb03b19f5a4b4977c6eefd11a"
+        },
+        "train-014.npz": {
+          "bytes": 825557,
+          "sha256": "b93f7cf4d6bce913c3b1b4f3324b9786071361dc635391c3e54c930fa0cdf39f"
+        },
+        "train-015.npz": {
+          "bytes": 804389,
+          "sha256": "3bca1ed96c5383733d5996d5ca9c71298dd8aa971b179ded7ce1e6fdc32e0fe6"
+        },
+        "train-016.npz": {
+          "bytes": 802592,
+          "sha256": "92ee8c4d6cbdf661bd2ff83c9134a2d6fc3a7192f1bd28ed22828d3686f50ce8"
+        },
+        "train-017.npz": {
+          "bytes": 834851,
+          "sha256": "a9761a20dc5357bd1f5d2a723040fedb5f96c96293b6909440762447ba5862e4"
+        },
+        "train-018.npz": {
+          "bytes": 837314,
+          "sha256": "56e2b34d10d5ee31a8cab9b33f50132314676e327a2d7c25623ed19bc84861b5"
+        },
+        "train-019.npz": {
+          "bytes": 759514,
+          "sha256": "56e801c70079571cbe6cdc41286e78e3bfba847878e1f237a24f169394efb0fc"
+        },
+        "train-020.npz": {
+          "bytes": 795570,
+          "sha256": "157eae81020ae49f1bf2eb083fc897588e9546404050e4900712b651e9adcc3b"
+        },
+        "train-021.npz": {
+          "bytes": 883866,
+          "sha256": "08b9b5fc02a22a85f9f3b9013f128890ebeb9931287a5841af2071bdaa9e700e"
+        },
+        "train-022.npz": {
+          "bytes": 824753,
+          "sha256": "2b44862b5bc7d0d214bc1d7c6eec827b0fe00e49dec6adf1893a7629e862aeea"
+        },
+        "train-023.npz": {
+          "bytes": 805337,
+          "sha256": "90d03f0a3bc2edaee4f3a078c42512fb6ef7f80df19b20f331d290ce4c6197e3"
+        },
+        "train-024.npz": {
+          "bytes": 853862,
+          "sha256": "21809c2272886e49b8493ab13f11bc129fd724deb7616d02d3115a6b1b797a74"
+        },
+        "train-025.npz": {
+          "bytes": 829800,
+          "sha256": "7ed6f97a8e8ace9e28b2f78b21fe7e5798c9bcd9ed5fdf6a6095de8bf73a7ed2"
+        },
+        "train-026.npz": {
+          "bytes": 802935,
+          "sha256": "1389e456036d277117f76714f7f55f86f6782cb703b9a5ecb59680fd7fb200b7"
+        },
+        "train-027.npz": {
+          "bytes": 864586,
+          "sha256": "e0704b530923eaeb8367c18d20f9d9fd21c1990d1a0da217d369e05603431b34"
+        },
+        "train-028.npz": {
+          "bytes": 575536,
+          "sha256": "eb57d5999723258b1210023cde04b36feb6afba95a65793d89a91878c3991d7c"
+        },
+        "train.py": {
+          "bytes": 9601,
+          "sha256": "e1da674e0469735f1835446f85d737d4dc7b1ca1c6a3ca024faa710e917c8515"
+        },
+        "valid-000.npz": {
+          "bytes": 801923,
+          "sha256": "7f598de1d73c1f0bf4726716e5b3b6588936ba06fa2f05ac8b35c40616c9655d"
+        },
+        "valid-001.npz": {
+          "bytes": 762722,
+          "sha256": "e58ea523342a39a5dbf99641082ab2b7f8f9ec243f39ee722fbc908865be200d"
+        },
+        "valid-002.npz": {
+          "bytes": 693962,
+          "sha256": "5d25e3a329eca2db2967acaa26f8bab540741cbbfefd5c8ff1d4d3557b0ea2b8"
+        },
+        "vocab.json": {
+          "bytes": 66439,
+          "sha256": "0c5d054f46bd417c793aab31ee6375d76d341f66a6ebfda58fa3e39bba0367c6"
+        }
+      }
+    },
+    {
+      "deck": "demonhunter_cthun",
+      "historical_source": "family-baselines-1124/demonhunter.json.gz",
+      "availability": "archived prepared decisions from the 1124 family baseline; does not contain newly recomputed 3702 labels or PPO trajectories",
+      "format": "solostone-prepared-bc-public-v1",
+      "splits": {
+        "train": {
+          "archived_usable_decisions": 1169,
+          "usable_decisions": 1169,
+          "games": 92,
+          "independent_matches": 92
+        },
+        "validation": {
+          "archived_usable_decisions": 126,
+          "usable_decisions": 126,
+          "games": 10,
+          "independent_matches": 10
+        },
+        "test": {
+          "archived_usable_decisions": 160,
+          "usable_decisions": 160,
+          "games": 10,
+          "independent_matches": 10
+        }
+      },
+      "files": {
+        "membership.json": {
+          "bytes": 14766,
+          "sha256": "bf79d969fe689c624ffc00b9ed990e35a0e78f30193cea2f0c6a7bd66a79b1c6"
+        },
+        "prepared.json.gz": {
+          "bytes": 488222,
+          "sha256": "ebb4eead02a32c5c73be16347caac65e797d9f707c3f020f13d20d3b809d06b6"
+        }
+      }
+    },
+    {
+      "deck": "blood_deathknight",
+      "historical_source": "blood-dk-dev-1124/specialist.json.gz",
+      "availability": "archived prepared specialist decisions used by the 1124 neural initialization experiments",
+      "format": "solostone-prepared-bc-public-v1",
+      "splits": {
+        "train": {
+          "archived_usable_decisions": 4108,
+          "usable_decisions": 4108,
+          "games": 171,
+          "independent_matches": 171
+        },
+        "validation": {
+          "archived_usable_decisions": 721,
+          "usable_decisions": 721,
+          "games": 23,
+          "independent_matches": 23
+        },
+        "test": {
+          "archived_usable_decisions": 549,
+          "usable_decisions": 549,
+          "games": 19,
+          "independent_matches": 19
+        }
+      },
+      "files": {
+        "membership.json": {
+          "bytes": 27494,
+          "sha256": "0b09e8d41fa9722af06d0ffe5258e808908a1b0348e74d444019df22d6234d65"
+        },
+        "prepared.json.gz": {
+          "bytes": 2090493,
+          "sha256": "9b286b85f9b40c4c08566121a4b2966f8c53aee79ec41369cc3732f6ef1fc729"
+        }
+      }
+    },
+    {
+      "deck": "coin_rogue",
+      "historical_source": "coin-rogue-r2-1125/expanded.json.gz",
+      "availability": "archived prepared R2 decisions; older duplicated views and later prospective recorder extensions omitted",
+      "format": "solostone-prepared-bc-public-v1",
+      "splits": {
+        "train": {
+          "archived_usable_decisions": 5794,
+          "usable_decisions": 5794,
+          "games": 368,
+          "independent_matches": 368
+        },
+        "validation": {
+          "archived_usable_decisions": 118,
+          "usable_decisions": 118,
+          "games": 13,
+          "independent_matches": 13
+        },
+        "test": {
+          "archived_usable_decisions": 87,
+          "usable_decisions": 87,
+          "games": 13,
+          "independent_matches": 13
+        }
+      },
+      "files": {
+        "membership.json": {
+          "bytes": 50298,
+          "sha256": "4c09c9a06bfff7a0629dcbb075bbe9711dcf50b577489679e5433e08548aa12a"
+        },
+        "prepared.json.gz": {
+          "bytes": 2083703,
+          "sha256": "49bfea888370c0c533f51dcf5a8c8123f2c8826455a2c33ae6d519a5e4d3c284"
+        }
+      }
+    },
+    {
+      "deck": "spell_shaman",
+      "historical_source": "mug-shaman-1121/v1/shaman-d91dbbf81e71/split-manifest.json",
+      "availability": "reconstructed from original clean sample files and fixed historical match partitions",
+      "format": "solostone-prepared-bc-public-v1",
+      "splits": {
+        "train": {
+          "archived_usable_decisions": 6168,
+          "usable_decisions": 6168,
+          "games": 208,
+          "independent_matches": 208
+        },
+        "validation": {
+          "archived_usable_decisions": 1242,
+          "usable_decisions": 1242,
+          "games": 45,
+          "independent_matches": 45
+        },
+        "test": {
+          "archived_usable_decisions": 1634,
+          "usable_decisions": 1634,
+          "games": 44,
+          "independent_matches": 44
+        }
+      },
+      "files": {
+        "membership.json": {
+          "bytes": 55011,
+          "sha256": "9770ee3b995887370e34b7a5609357ec47132107e7d9acf74fad5fec1a71947a"
+        },
+        "prepared.json.gz": {
+          "bytes": 3979534,
+          "sha256": "e19cb2a20d46c14d48fb6b984165c710ae49749cfd886db5b44bd68fabeca475"
+        }
+      }
+    }
+  ]
+}

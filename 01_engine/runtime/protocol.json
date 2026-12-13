@@ -1,0 +1,147 @@
+{
+  "debug_path_redactions": {
+    "Bridge.dll": {
+      "offset": 1280628,
+      "original": "7c99a6d2232d0bf4d7a77f154b909c68bc3444318ea8fd74346f292ec40f1c06",
+      "redacted": "939237c82adf6d05073f9cd9dcef29d1a81c94cb73183b55cca08d182fe761b6",
+      "size": 88
+    },
+    "HsSim.dll": {
+      "offset": 181488,
+      "original": "b5da41094598be5404dbe4c4804fc003df1105881320ba07a34293d3583c1b50",
+      "redacted": "ecb586b14d6ec793ef828bf32a17d2cfa5e5d1f0f46fc64353286233d724a8c5",
+      "size": 112
+    }
+  },
+  "decks": {
+    "druid": {
+      "anchor": "6c44775c6ff0",
+      "cards": [
+        "CORE_EX1_169",
+        "CORE_EX1_169",
+        "CORE_UNG_205",
+        "CORE_UNG_205",
+        "TIME_701",
+        "TIME_701",
+        "END_011",
+        "END_011",
+        "TIME_702",
+        "TIME_702",
+        "CATA_131",
+        "CATA_131",
+        "END_007",
+        "END_007",
+        "BE_EVENT_106",
+        "BE_EVENT_106",
+        "TLC_100",
+        "EDR_856",
+        "BE_014",
+        "BE_014",
+        "FIR_907",
+        "BE_204",
+        "BE_204",
+        "CATA_139",
+        "MEND_046",
+        "EDR_844",
+        "CATA_140",
+        "EDR_000",
+        "BE_013",
+        "FIR_959"
+      ]
+    },
+    "shaman": {
+      "anchor": "817799ef3eaf",
+      "cards": [
+        "CORE_GIL_531",
+        "CORE_GIL_531",
+        "CORE_UNG_809",
+        "CORE_UNG_809",
+        "CORE_UNG_205",
+        "TLC_603",
+        "TLC_603",
+        "CORE_WC_042",
+        "CORE_WC_042",
+        "DINO_411",
+        "DINO_411",
+        "CORE_DMF_067",
+        "CORE_DMF_067",
+        "CATA_565",
+        "CATA_565",
+        "JAIL_850",
+        "BE_870",
+        "BE_870",
+        "BE_349",
+        "BE_349",
+        "JAIL_457",
+        "JAIL_457",
+        "EDR_856",
+        "CATA_722",
+        "CATA_722",
+        "CORE_KAR_061",
+        "JAIL_800",
+        "CATA_497",
+        "CATA_153",
+        "CATA_190h"
+      ]
+    }
+  },
+  "engine_accepted": 21,
+  "frozen": "8ea1cb3f791047e21429dc31eeac1002162df98f7fb321bcc0b1036b36d1793d",
+  "version": "37.2.2-standard-260263-candidate1",
+  "weights": {
+    "dh": {
+      "config": {
+        "consequences": "enabled",
+        "dim": 64,
+        "dropout": 0.15,
+        "heads": 4,
+        "layers": 1
+      },
+      "packed_sha256": "5894a19ec56db9fd90c0899a77521f1d03649eac8ad042f9317ac9c0326223b1",
+      "source_sha256": "7e2f7b119a11d007687229af75f8b358b7359535753bf5f3e2984391bbfa1aab"
+    },
+    "general": {
+      "config": {
+        "consequences": "enabled",
+        "dim": 128,
+        "dropout": 0.15,
+        "heads": 4,
+        "layers": 3
+      },
+      "packed_sha256": "1cc6fcf96c91386b102b76f8c71ad6fee9c51a964534410ff96963b8728e258d",
+      "source_sha256": "b171a153a63cc2fa6af939bd3b2f87aa09dee5e86cbb15c2e880cefb0b9967a6"
+    },
+    "joint": {
+      "config": {
+        "consequences": "enabled",
+        "dim": 128,
+        "dropout": 0.15,
+        "heads": 4,
+        "layers": 3
+      },
+      "packed_sha256": "5731e7ee7b20d3bdb4e5090bf252afbc00cbe5cb9769c0161906607796334fd0",
+      "source_sha256": "c7266fa0bfe2f5d7b3add37888446bc46f9a2ee94602c12f84344da2ca479784"
+    },
+    "old": {
+      "config": {
+        "dim": 64,
+        "dropout": 0.15,
+        "heads": 4,
+        "layers": 1
+      },
+      "packed_sha256": "9568cc54571be080d0737187e7dc1e7a07075ddf2c2c050d1ed38c1a55452581",
+      "source_sha256": "90144433f32594e01a2d2807801d00dda4f8661b9ab1ec0bec25074989870d37"
+    },
+    "specialist": {
+      "config": {
+        "consequences": "enabled",
+        "dim": 128,
+        "dropout": 0.15,
+        "heads": 4,
+        "layers": 3
+      },
+      "packed_sha256": "4c3b2501c1dddf42d4ea58ed6fa28e0681cfea557bff187127c2a9e5274f6aa6",
+      "source_sha256": "3ad4f2198051f3c3891bec7aa72525f53bff94a8ebf7e705c6d1afad42cd405b"
+    }
+  }
+}

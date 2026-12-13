@@ -1,0 +1,229 @@
+--- a/solostone/engine/SabberStoneCore/src/Actions/Balance3702.cs
++++ b/solostone/engine/SabberStoneCore/src/Actions/Balance3702.cs
+@@ -9,7 +9,7 @@
+ #else
+         public static bool Enabled => false;
+ #endif
+-        public static string Id => Enabled ? "37.0.2-standard-v3" : "37.0.0-local";
++        public static string Id => Enabled ? "37.2.2-standard-260263-candidate1" : "37.0.0-local";
+         public static int CthunWrath => Enabled ? 6 : 7;
+         public static int CthunDomainHealth => Enabled ? 2 : 3;
+         public static int CthunFanaticHealth => Enabled ? 2 : 3;
+--- a/solostone/engine/SabberStoneCore/src/Actions/CthunRules.cs
++++ b/solostone/engine/SabberStoneCore/src/Actions/CthunRules.cs
+@@ -30,7 +30,25 @@
+                 if (row.Tag((GameTag)nativeTags[slot]) > 0) progress |= 1 << slot;
+             controller[Ledger] = progress;
+         }
+-        public static int CostReduction(IPlayable card) => card.Card.Id == "BE_013" ? card.Controller[Discount] : 0;
++        public static int CostReduction(IPlayable card)
++        {
++            int lash = card.Card.Id == "BE_013" ? card.Controller[Discount] : 0;
++            if (card.Card[(GameTag)4754] == 0) return lash;
++            int whispers = card.Controller.AppliedEnchantments?.Count(e => e.Card.Id == "BE_EVENT_108e") ?? 0;
++            return lash + 2 * whispers;
++        }
++
++        internal static Enchantment AddPermanentDiscount(Controller owner, IPlayable source, string marker)
++        {
++            var layer = Enchantment.GetInstance(owner, source, owner, Cards.FromId(marker));
++            layer[GameTag.ZONE] = (int)Zone.PLAY;
++            layer[GameTag.ATTACHED] = owner.Id;
++            layer[GameTag.CREATOR] = source.Id;
++            layer[(GameTag)1284] = source.Card.AssetId;
++            layer[(GameTag)1556] = 1;
++            if (marker == "BE_771e") owner[Discount]++;
++            return layer;
++        }
+ 
+         public static SuspendableTask ExternalAbility(string key) => Ability(key,
+             new[] { "BE_013t1", "BE_013t2", "BE_013t3", "BE_013t4" });
+@@ -183,7 +201,7 @@
+             if (controller[PendingAttackSource] != 0) throw new InvalidOperationException("C'Thun attack choice was not consumed before another attack.");
+             var held = controller.HandZone.Where(c => c.Card.Id == "BE_013").ToArray();
+             var costs = held.Select(c => c.Cost).ToArray();
+-            controller[Discount]++;
++            AddPermanentDiscount(controller, (IPlayable)source, "BE_771e");
+             for (int i = 0; i < held.Length; i++)
+                 if (controller.Game.History && costs[i] != held[i].Cost)
+                     controller.Game.PowerHistory.Add(PowerHistoryBuilder.TagChange(held[i].Id,GameTag.COST,held[i].Cost));
+--- a/solostone/engine/SabberStoneCore/src/Model/ObservedHistory.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/ObservedHistory.cs
+@@ -13,6 +13,7 @@
+         public Dictionary<int,int> FriendlyHeroCombatCounts=new Dictionary<int,int>();
+         public Dictionary<int,ObservedLeylineState> LeylineUpgrades = new Dictionary<int,ObservedLeylineState>();
+         public string[] Coverage=Array.Empty<string>();
++        public Dictionary<int,int> LatestPaidPlays=new Dictionary<int,int>();
+         public ObservedRuleFact[] Facts=Array.Empty<ObservedRuleFact>();
+     }
+     public sealed class ObservedLeylineState
+@@ -32,6 +33,8 @@
+         private static Card ObservedHistoryDefinition(ObservedRuleFact fact)
+         {
+             var card = Cards.All.FirstOrDefault(c => c.Id == fact.CardId);
++            if (card == null && (fact.CardId is "BE_COIN4" or "CATA_COIN1"))
++                card = Cards.FromId("GAME_005");
+             if (card == null && fact.CardId == "SCH_713")
+                 card = Cards.FromId("CORE_SCH_713");
+             card = ObservedGolemDefinition(card, fact.Tags.GetValueOrDefault("466"),
+@@ -213,6 +216,17 @@
+                 h.SetBoard(m.Id,new HistoryBoardIdentity(h.NextIncarnation++,play?.PlayId??0,play?.Turn??0));
+             }
+             foreach(var p in IdEntityDic.Values)if(p.Card!=null)h.Enroll(p.Card);
++            // A local suffix can establish the current Gronn Giant quote, never global play history.
++            coverage.RemoveWhere(x => x.StartsWith("latest_paid_play:",StringComparison.Ordinal));
++            if (ReplayDrivesAutonomousTurns && input?.Version==1 && input.LatestPaidPlays!=null)
++                foreach (var pair in input.LatestPaidPlays) {
++                    if (pair.Key is not (2 or 3)) continue;
++                    var last = input.Facts.LastOrDefault(f => f.Kind=="play" && (f.Controller==pair.Key || f.Controller<2));
++                    if (last?.Event==pair.Value && last.Controller==pair.Key && last.Cost>0 && last.Cost==last.Mana
++                        && last.Active==pair.Key && plays.ContainsKey(last.Event)
++                        && input.Facts.Any(f => f.Kind=="play_end" && f.Start==last.Event && !f.Countered))
++                        coverage.Add($"latest_paid_play:{pair.Key}");
++                }
+             report.Restored.Add($"rule_history:records={h.Count}:coverage={string.Join(",",coverage.OrderBy(x=>x))}");
+             return coverage;
+         }
+@@ -284,12 +298,14 @@
+                         || observed.Tags.TryGetValue(GameTag.TAG_SCRIPT_DATA_NUM_1,out var heraldChoices)
+                         && heraldChoices==(1<<Actions.HeraldRules.Tier(p.Controller));
+                 case "JAIL_800hp1":return turns;
++                case "CATA_616":
++                    return coverage.Contains("plays") || coverage.Contains($"latest_paid_play:{p.Controller.Id}");
+                 case "CATA_584":
+                     return p.Controller != p.Game.CurrentPlayer
+                         || coverage.Contains("plays") || coverage.Contains("plays_this_turn:" + p.Controller.Id)
+                         || CardSets.Client.Sets.EruptingVolcano.HasFirePlay(p.Controller);
+                 case "JAIL_800hp2":case "EDR_540":
+-                case "CATA_616":case "TIME_103":case "TIME_609":case "TIME_609t1":
++                case "TIME_103":case "TIME_609":case "TIME_609t1":
+                     return coverage.Contains("plays");
+                 case "JAIL_321":case "ETC_532":return coverage.Contains("casts");
+                 case "TIME_614":return p.Zone==p.Controller.BoardZone
+--- a/solostone/engine/SabberStoneCore/src/Model/ObservedRestore.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/ObservedRestore.cs
+@@ -173,7 +173,7 @@
+                 }
+                 var card=Find(id);
+                 if(card==null&&id=="SCH_713") {card=Find("CORE_SCH_713");report.Restored.Add($"{row.Id}:core_definition_alias:SCH_713");}
+-                if(card==null&&(id=="BE_COIN2"||id=="TSC_COIN2")) {
++                if(card==null&&(id=="BE_COIN2"||id=="TSC_COIN2"||id=="BE_COIN4"||id=="CATA_COIN1")) {
+                     card=Find("GAME_005");report.Restored.Add($"{row.Id}:coin_skin_alias:GAME_005");
+                 }
+                 if(card==null&&(id=="JAIL_504tt01"||id=="JAIL_504tt04")) {
+@@ -888,6 +888,18 @@
+                         && RestoreObservedHolmesWatch(g, row, target, source, card, byId, choices, report)) continue;
+                     if(verificationFixture && row.CardId=="BE_EVENT_103e" && target is IPlayable fiendCopy
+                         && CardSets.Client.Sets.TreasureFiend.RestoreCopiedMarker(source,fiendCopy,row,byId,report))continue;
++                    if ((row.CardId == "BE_771e" && source is Weapon && source.Card.Id == "BE_771"
++                          || row.CardId == "BE_EVENT_108e" && source.Card.Id == "BE_EVENT_108")
++                        && target is Controller discountOwner && row.Tag(GameTag.ZONE) == 1
++                        && source.Id == creator && source.Controller == discountOwner
++                        && row.Tag(GameTag.CONTROLLER) == discountOwner.PlayerId
++                        && row.Tag((GameTag)1284) == source.Card.AssetId && row.Tag((GameTag)1556) == 1)
++                    {
++                        var layer = CthunRules.AddPermanentDiscount(discountOwner, source, row.CardId);
++                        report.EntityMap[row.Id] = layer.Id;
++                        report.Restored.Add($"{row.Id}:permanent_old_god_discount:{row.CardId}");
++                        continue;
++                    }
+                     if(RestoreObservedAttachment(g,row,target,source,card,byId,entities,report))continue;
+                     if(row.CardId=="EX1_145e") {
+                         // Display child of Preparation's controller aura; do not install a second discount.
+--- a/solostone/engine/SabberStoneCore/src/Model/Entities/Enchantment.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/Entities/Enchantment.cs
+@@ -1,4 +1,4 @@
+-﻿#region copyright
++#region copyright
+ // SabberStone, Hearthstone Simulator in C# .NET Core
+ // Copyright (C) 2017-2019 SabberStone Team, darkfriend77 & rnilva
+ //
+@@ -316,6 +316,11 @@
+                     {
+                         gameTags[GameTag.TAG_SCRIPT_DATA_NUM_1] = num1;
+                         if (num2 > 0) gameTags[GameTag.TAG_SCRIPT_DATA_NUM_2] = num2;
++                    }
++                    if (card.Id is "BE_771e" or "BE_EVENT_108e")
++                    {
++                        gameTags[(GameTag)1284] = creator.Card.AssetId;
++                        gameTags[(GameTag)1556] = 1;
+                     }
+ 					if (reference != 0) gameTags[Actions.PayloadRules.ReferenceEntity] = reference;
+ 					if (card[GameTag.TAG_ONE_TURN_EFFECT] == 1)
+--- /dev/null
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EVENT/BattleOfYshaarj.cs
+@@ -0,0 +1,74 @@
++using System.Linq;
++using SabberStoneCore.Actions;
++using SabberStoneCore.Conditions;
++using SabberStoneCore.EffectSystem;
++using SabberStoneCore.Enchants;
++using SabberStoneCore.Enums;
++using SabberStoneCore.Kettle;
++using SabberStoneCore.Model;
++using SabberStoneCore.Model.Entities;
++using SabberStoneCore.Tasks;
++using SabberStoneCore.Tasks.SimpleTasks;
++
++namespace SabberStoneCore.CardSets.Client.Sets
++{
++    // 37.2.0, Battle of Y'Shaarj. Only the three cards available from December 1.
++    internal static class BattleOfYshaarj
++    {
++        [StandardCard("BE_EVENT_106", 132663)]
++        internal static void ArcaneSeal(Card card)
++        {
++            card.Implemented = true;
++            card.ExcludeFromLegacyRandomPools = true;
++            card.Power = new Power { PowerTask = new DecisionSpellTask("event/BE_EVENT_106/v1",
++                new ManaCrystalEmptyTask(1),
++                new ConditionTask(EntityType.SOURCE, new SelfCondition(source =>
++                    source.Controller.DeckZone.Any(p => p.Card.Id == "BE_013"))),
++                new FlagTask(false, EffectContext.Task(_ => TaskState.STOP)),
++                CthunRules.ExternalAbility("event/BE_EVENT_106/ability")) };
++        }
++
++        private static bool HasArmor(IPlayable source) => source.Controller.Hero.Armor >= 3;
++
++        [StandardCard("BE_EVENT_107", 132533)]
++        internal static void RemnantOfTheEmpire(Card card)
++        {
++            card.Implemented = true;
++            card.ExcludeFromLegacyRandomPools = true;
++            card.PoweredUpWhen(HasArmor);
++            // Test and pay on each actual Battlecry, never when enumerating play actions.
++            card.Power = new Power { PowerTask = new DecisionBattlecryTask("event/BE_EVENT_107/v1",
++                new ConditionTask(EntityType.SOURCE, new SelfCondition(HasArmor)),
++                new FlagTask(false, EffectContext.Task(_ => TaskState.STOP)),
++                new CustomTask((g,c,s,t,stack) => c.Hero.Armor -= 3),
++                CthunRules.ExternalAbility("event/BE_EVENT_107/ability")) };
++        }
++
++        [StandardCard("BE_EVENT_108", 132536)]
++        internal static void WhispersOfTheOldGods(Card card)
++        {
++            card.Implemented = true;
++            card.ExcludeFromLegacyRandomPools = true;
++            card.Power = new Power { PowerTask = new CustomTask((g,c,s,t,stack) => {
++                var held = c.HandZone.Where(p => p.Card[(GameTag)4754] != 0).ToArray();
++                var before = held.Select(p => p.Cost).ToArray();
++                CthunRules.AddPermanentDiscount(c, (IPlayable)s, "BE_EVENT_108e");
++                for (int i=0; i<held.Length; i++)
++                    if (g.History && held[i].Cost != before[i])
++                        g.PowerHistory.Add(PowerHistoryBuilder.TagChange(held[i].Id, GameTag.COST, held[i].Cost));
++                Generic.Draw(c);
++                if (g.State == State.RUNNING && !c.Hero.IsDead && !c.Opponent.Hero.IsDead)
++                    Generic.Draw(c);
++            }) };
++        }
++
++        [StandardCard("BE_EVENT_108e", 134972)]
++        [StandardCard("BE_771e", 136883)]
++        internal static void PermanentModifier(Card card)
++        {
++            card.Implemented = true;
++            card.ExcludeFromLegacyRandomPools = true;
++            card.Power = new Power();
++        }
++    }
++}

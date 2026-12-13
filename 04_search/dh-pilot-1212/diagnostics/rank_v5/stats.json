@@ -1,0 +1,501 @@
+{
+  "n_seeds": 80,
+  "n_games": 480,
+  "n_pairs": 240,
+  "groups": {
+    "new_vs_manual": {
+      "left": "new",
+      "right": "manual",
+      "paired": {
+        "comparison": "direct",
+        "n_seeds": 80,
+        "n_games": 160,
+        "n_seat_pairs": 160,
+        "learned_rate": 0.50625,
+        "manual_rate": 0.49375,
+        "delta": 0.00625,
+        "delta_definition": "learned - 0.5",
+        "learned_ci95": [
+          0.4875,
+          0.53125
+        ],
+        "manual_ci95": [
+          0.46875,
+          0.5125
+        ],
+        "delta_ci95": [
+          -0.012500000000000011,
+          0.03125
+        ],
+        "learned_wdl": {
+          "wins": 81,
+          "draws": 0,
+          "losses": 79
+        },
+        "manual_wdl": {
+          "wins": 79,
+          "draws": 0,
+          "losses": 81
+        },
+        "seed_wdl": {
+          "wins": 2,
+          "draws": 77,
+          "losses": 1
+        },
+        "p_two_sided": 1.0,
+        "test": "exact whole-seed sign flip",
+        "ci": "whole-seed percentile bootstrap",
+        "bootstrap_seed": 12128731,
+        "bootstrap_replicates": 20000,
+        "notes": []
+      },
+      "by_policy": {
+        "new": {
+          "decisions": 5016,
+          "model_label_differs": 987,
+          "comparisons": 772,
+          "reranked": 49,
+          "threshold_rejected": 63,
+          "kept_route": 40,
+          "planned_stop": 295,
+          "stop_executed": 987,
+          "verified_stop_executed": 284,
+          "stop_review": 10,
+          "fair_projection": 336,
+          "projection_error": 1
+        },
+        "manual": {
+          "decisions": 4984,
+          "model_label_differs": 1009,
+          "comparisons": 776,
+          "reranked": 0,
+          "threshold_rejected": 68,
+          "kept_route": 43,
+          "planned_stop": 297,
+          "stop_executed": 989,
+          "verified_stop_executed": 280,
+          "stop_review": 17,
+          "fair_projection": 350,
+          "projection_error": 0
+        }
+      },
+      "categories": {
+        "same_actions": 51,
+        "diverged_no_flip": 26,
+        "double_win": 2,
+        "double_loss": 1,
+        "draw": 0
+      },
+      "any_draw_seeds": 0,
+      "first": {
+        "new": {
+          "rejected_here": 3,
+          "rejected_through_fork": 6,
+          "verified_stop_here": 0,
+          "verified_stop_suffix": 26,
+          "reasons": {
+            "plan_next": 22,
+            "tempo": 6,
+            "closing": 1
+          },
+          "selections": {
+            "选 克苏恩的凝视": 5,
+            "选 克苏恩的愤怒": 3,
+            "打出 手牌1·狡诈的郊狼（从左第1位）": 2,
+            "选 触须刺鞭": 2,
+            "打出 手牌3·姆咯啦……？（从左第1位）": 1,
+            "己方场上2·异教低阶牧师 攻击 → 对方场上1·鸦魔之种": 1,
+            "己方场上2·异种虫幼体 攻击 → 对方场上1·异种虫幼体": 1,
+            "己方英雄 攻击 → 对方场上1·无面狂热者": 1,
+            "己方场上2·贪婪的迅猛龙 攻击 → 对方场上3·异种虫幼体": 1,
+            "使用英雄技能": 1,
+            "打出 手牌2·异教低阶牧师（从左第1位）": 1,
+            "己方场上6·鸦魔之种 攻击 → 对方场上1·虫蛀缠蟒": 1,
+            "打出 手牌5·抹除存在": 1,
+            "打出 手牌2·虫害侵扰": 1,
+            "己方场上2·虫蛀缠蟒 攻击 → 对方场上1·蛙生": 1,
+            "打出 手牌6·异教低阶牧师（从左第1位）": 1,
+            "己方英雄 攻击 → 对方英雄": 1,
+            "己方场上2·纳迦畸体 攻击 → 对方英雄": 1,
+            "己方场上4·异教低阶牧师 攻击 → 对方场上1·异教低阶牧师": 1,
+            "己方场上3·异种虫幼体 攻击 → 对方场上1·异种虫幼体": 1,
+            "己方场上1·蛙生 攻击 → 对方场上2·蛙生": 1
+          },
+          "model_label_differs": 20
+        },
+        "manual": {
+          "rejected_here": 0,
+          "rejected_through_fork": 5,
+          "verified_stop_here": 2,
+          "verified_stop_suffix": 23,
+          "reasons": {
+            "plan_next": 22,
+            "tempo": 6,
+            "closing": 1
+          },
+          "selections": {
+            "选 克苏恩的仆从": 8,
+            "结束回合": 2,
+            "使用英雄技能": 2,
+            "选 克苏恩，帝国之眼": 2,
+            "打出 手牌5·异教低阶牧师（从左第1位）": 1,
+            "己方场上2·异教低阶牧师 攻击 → 对方英雄": 1,
+            "己方英雄 攻击 → 对方场上2·滑行者巨怪": 1,
+            "打出 手牌2·虫蛀缠蟒（从左第1位）": 1,
+            "己方英雄 攻击 → 对方场上1·虫蛀缠蟒": 1,
+            "己方场上1·虫蛀缠蟒 攻击 → 对方英雄": 1,
+            "己方场上6·鸦魔之种 攻击 → 对方英雄": 1,
+            "己方场上1·姆咯啦……？ 攻击 → 对方英雄": 1,
+            "打出 手牌4·幸运币": 1,
+            "己方场上2·虫蛀缠蟒 攻击 → 对方英雄": 1,
+            "打出 手牌8·燃薪咒符": 1,
+            "己方英雄 攻击 → 对方场上2·犬魔之种": 1,
+            "打出 手牌6·虫害侵扰": 1,
+            "己方场上4·异教低阶牧师 攻击 → 对方英雄": 1,
+            "己方场上1·蛙生 攻击 → 对方英雄": 1
+          },
+          "model_label_differs": 22
+        }
+      },
+      "divergent_seeds": 29,
+      "matched_prefix_actions": 4029,
+      "p_holm": 1.0
+    },
+    "new_vs_old": {
+      "left": "new",
+      "right": "old",
+      "paired": {
+        "comparison": "direct",
+        "n_seeds": 80,
+        "n_games": 160,
+        "n_seat_pairs": 160,
+        "learned_rate": 0.48125,
+        "manual_rate": 0.51875,
+        "delta": -0.01875,
+        "delta_definition": "learned - 0.5",
+        "learned_ci95": [
+          0.45,
+          0.5125
+        ],
+        "manual_ci95": [
+          0.4875,
+          0.55
+        ],
+        "delta_ci95": [
+          -0.04999999999999999,
+          0.012499999999999956
+        ],
+        "learned_wdl": {
+          "wins": 77,
+          "draws": 0,
+          "losses": 83
+        },
+        "manual_wdl": {
+          "wins": 83,
+          "draws": 0,
+          "losses": 77
+        },
+        "seed_wdl": {
+          "wins": 2,
+          "draws": 73,
+          "losses": 5
+        },
+        "p_two_sided": 0.453125,
+        "test": "exact whole-seed sign flip",
+        "ci": "whole-seed percentile bootstrap",
+        "bootstrap_seed": 12128731,
+        "bootstrap_replicates": 20000,
+        "notes": []
+      },
+      "by_policy": {
+        "new": {
+          "decisions": 4987,
+          "model_label_differs": 967,
+          "comparisons": 771,
+          "reranked": 53,
+          "threshold_rejected": 70,
+          "kept_route": 45,
+          "planned_stop": 293,
+          "stop_executed": 992,
+          "verified_stop_executed": 281,
+          "stop_review": 11,
+          "fair_projection": 344,
+          "projection_error": 1
+        },
+        "old": {
+          "decisions": 4997,
+          "model_label_differs": 981,
+          "comparisons": 773,
+          "reranked": 81,
+          "threshold_rejected": 73,
+          "kept_route": 46,
+          "planned_stop": 296,
+          "stop_executed": 990,
+          "verified_stop_executed": 284,
+          "stop_review": 11,
+          "fair_projection": 360,
+          "projection_error": 1
+        }
+      },
+      "categories": {
+        "same_actions": 53,
+        "diverged_no_flip": 20,
+        "double_win": 2,
+        "double_loss": 5,
+        "draw": 0
+      },
+      "any_draw_seeds": 0,
+      "first": {
+        "new": {
+          "rejected_here": 0,
+          "rejected_through_fork": 0,
+          "verified_stop_here": 3,
+          "verified_stop_suffix": 25,
+          "reasons": {
+            "plan_next": 23,
+            "closing": 2,
+            "tempo": 2
+          },
+          "selections": {
+            "选 克苏恩的仆从": 5,
+            "结束回合": 3,
+            "己方英雄 攻击 → 对方场上1·纳迦畸体": 2,
+            "己方英雄 攻击 → 对方场上1·无面狂热者": 2,
+            "己方场上2·异教低阶牧师 攻击 → 对方场上1·鸦魔之种": 1,
+            "选 无面狂热者": 1,
+            "己方英雄 攻击 → 对方场上2·蛙生": 1,
+            "使用英雄技能": 1,
+            "打出 手牌2·异教低阶牧师（从左第1位）": 1,
+            "己方场上1·姆咯啦……？ 攻击 → 对方场上1·虫蛀缠蟒": 1,
+            "己方场上6·鸦魔之种 攻击 → 对方场上1·虫蛀缠蟒": 1,
+            "己方英雄 攻击 → 对方场上2·凯恩·日怒": 1,
+            "己方英雄 攻击 → 对方场上1·凯恩·日怒": 1,
+            "打出 手牌2·虫蛀缠蟒（从左第1位）": 1,
+            "选 凯恩·日怒": 1,
+            "打出 手牌4·狡诈的郊狼（从左第1位）": 1,
+            "打出 手牌4·格里什毒刺虫 → 对方场上1·姆咯啦……？": 1,
+            "己方场上4·异教低阶牧师 攻击 → 对方场上1·异教低阶牧师": 1,
+            "己方场上1·蛙生 攻击 → 对方场上2·蛙生": 1
+          },
+          "model_label_differs": 23
+        },
+        "old": {
+          "rejected_here": 1,
+          "rejected_through_fork": 6,
+          "verified_stop_here": 3,
+          "verified_stop_suffix": 26,
+          "reasons": {
+            "plan_next": 23,
+            "closing": 2,
+            "tempo": 2
+          },
+          "selections": {
+            "选 克苏恩的凝视": 5,
+            "结束回合": 3,
+            "己方英雄 攻击 → 对方英雄": 3,
+            "己方场上2·异教低阶牧师 攻击 → 对方英雄": 1,
+            "选 鸦魔之种": 1,
+            "打出 手牌1·飞龙之眠（觉醒的黑暗）": 1,
+            "己方场上2·克苏恩的子嗣 攻击 → 对方场上1·无面狂热者": 1,
+            "己方场上1·虫蛀缠蟒 攻击 → 对方场上2·蛇魔之种": 1,
+            "打出 手牌1·燃薪咒符": 1,
+            "己方场上1·姆咯啦……？ 攻击 → 对方场上2·伊莉达·寻罪": 1,
+            "己方场上1·异教低阶牧师 攻击 → 对方场上1·纳迦畸体": 1,
+            "己方场上6·鸦魔之种 攻击 → 对方英雄": 1,
+            "使用英雄技能": 1,
+            "选 纳迦畸体": 1,
+            "己方场上1·狡诈的郊狼 攻击 → 对方英雄": 1,
+            "己方场上3·贪婪的迅猛龙 攻击 → 对方场上2·异种虫幼体": 1,
+            "打出 手牌4·格里什毒刺虫 → 对方英雄": 1,
+            "己方场上4·异教低阶牧师 攻击 → 对方英雄": 1,
+            "己方场上1·蛙生 攻击 → 对方英雄": 1
+          },
+          "model_label_differs": 18
+        }
+      },
+      "divergent_seeds": 27,
+      "matched_prefix_actions": 4101,
+      "p_holm": 0.90625
+    },
+    "old_vs_manual": {
+      "left": "old",
+      "right": "manual",
+      "paired": {
+        "comparison": "direct",
+        "n_seeds": 80,
+        "n_games": 160,
+        "n_seat_pairs": 160,
+        "learned_rate": 0.525,
+        "manual_rate": 0.475,
+        "delta": 0.025,
+        "delta_definition": "learned - 0.5",
+        "learned_ci95": [
+          0.5,
+          0.55625
+        ],
+        "manual_ci95": [
+          0.44375,
+          0.5
+        ],
+        "delta_ci95": [
+          0.0,
+          0.05625000000000002
+        ],
+        "learned_wdl": {
+          "wins": 84,
+          "draws": 0,
+          "losses": 76
+        },
+        "manual_wdl": {
+          "wins": 76,
+          "draws": 0,
+          "losses": 84
+        },
+        "seed_wdl": {
+          "wins": 5,
+          "draws": 74,
+          "losses": 1
+        },
+        "p_two_sided": 0.21875,
+        "test": "exact whole-seed sign flip",
+        "ci": "whole-seed percentile bootstrap",
+        "bootstrap_seed": 12128731,
+        "bootstrap_replicates": 20000,
+        "notes": []
+      },
+      "by_policy": {
+        "old": {
+          "decisions": 4995,
+          "model_label_differs": 972,
+          "comparisons": 770,
+          "reranked": 81,
+          "threshold_rejected": 69,
+          "kept_route": 45,
+          "planned_stop": 293,
+          "stop_executed": 983,
+          "verified_stop_executed": 283,
+          "stop_review": 9,
+          "fair_projection": 354,
+          "projection_error": 1
+        },
+        "manual": {
+          "decisions": 4965,
+          "model_label_differs": 992,
+          "comparisons": 772,
+          "reranked": 0,
+          "threshold_rejected": 69,
+          "kept_route": 45,
+          "planned_stop": 293,
+          "stop_executed": 987,
+          "verified_stop_executed": 277,
+          "stop_review": 16,
+          "fair_projection": 349,
+          "projection_error": 0
+        }
+      },
+      "categories": {
+        "same_actions": 44,
+        "diverged_no_flip": 30,
+        "double_win": 5,
+        "double_loss": 1,
+        "draw": 0
+      },
+      "any_draw_seeds": 0,
+      "first": {
+        "old": {
+          "rejected_here": 4,
+          "rejected_through_fork": 11,
+          "verified_stop_here": 3,
+          "verified_stop_suffix": 33,
+          "reasons": {
+            "plan_next": 29,
+            "tempo": 5,
+            "closing": 2
+          },
+          "selections": {
+            "选 克苏恩的凝视": 7,
+            "己方英雄 攻击 → 对方英雄": 4,
+            "结束回合": 3,
+            "选 克苏恩的愤怒": 2,
+            "选 触须刺鞭": 2,
+            "打出 手牌3·姆咯啦……？（从左第1位）": 1,
+            "己方场上2·异种虫幼体 攻击 → 对方场上1·异种虫幼体": 1,
+            "打出 手牌1·狡诈的郊狼（从左第1位）": 1,
+            "打出 手牌1·飞龙之眠（觉醒的黑暗）": 1,
+            "己方场上2·贪婪的迅猛龙 攻击 → 对方场上3·异种虫幼体": 1,
+            "己方场上2·克苏恩的子嗣 攻击 → 对方场上1·无面狂热者": 1,
+            "己方场上1·虫蛀缠蟒 攻击 → 对方场上2·蛇魔之种": 1,
+            "打出 手牌1·燃薪咒符": 1,
+            "己方场上1·姆咯啦……？ 攻击 → 对方场上2·伊莉达·寻罪": 1,
+            "己方场上1·异教低阶牧师 攻击 → 对方场上1·纳迦畸体": 1,
+            "打出 手牌5·抹除存在": 1,
+            "打出 手牌2·虫害侵扰": 1,
+            "己方场上2·虫蛀缠蟒 攻击 → 对方场上1·蛙生": 1,
+            "打出 手牌6·异教低阶牧师（从左第1位）": 1,
+            "己方场上3·贪婪的迅猛龙 攻击 → 对方场上2·异种虫幼体": 1,
+            "己方场上2·纳迦畸体 攻击 → 对方英雄": 1,
+            "打出 手牌4·格里什毒刺虫 → 对方英雄": 1,
+            "己方场上3·异种虫幼体 攻击 → 对方场上1·异种虫幼体": 1
+          },
+          "model_label_differs": 25
+        },
+        "manual": {
+          "rejected_here": 0,
+          "rejected_through_fork": 3,
+          "verified_stop_here": 5,
+          "verified_stop_suffix": 30,
+          "reasons": {
+            "plan_next": 29,
+            "tempo": 5,
+            "closing": 2
+          },
+          "selections": {
+            "选 克苏恩的仆从": 9,
+            "结束回合": 5,
+            "己方英雄 攻击 → 对方场上1·纳迦畸体": 2,
+            "使用英雄技能": 2,
+            "选 克苏恩，帝国之眼": 2,
+            "打出 手牌5·异教低阶牧师（从左第1位）": 1,
+            "己方英雄 攻击 → 对方场上2·滑行者巨怪": 1,
+            "打出 手牌2·虫蛀缠蟒（从左第1位）": 1,
+            "己方英雄 攻击 → 对方场上1·无面狂热者": 1,
+            "己方场上1·虫蛀缠蟒 攻击 → 对方英雄": 1,
+            "己方场上1·姆咯啦……？ 攻击 → 对方场上1·虫蛀缠蟒": 1,
+            "己方场上1·姆咯啦……？ 攻击 → 对方英雄": 1,
+            "己方英雄 攻击 → 对方场上2·凯恩·日怒": 1,
+            "打出 手牌4·幸运币": 1,
+            "己方英雄 攻击 → 对方场上1·凯恩·日怒": 1,
+            "己方场上2·虫蛀缠蟒 攻击 → 对方英雄": 1,
+            "打出 手牌8·燃薪咒符": 1,
+            "己方英雄 攻击 → 对方场上2·犬魔之种": 1,
+            "打出 手牌6·虫害侵扰": 1,
+            "打出 手牌4·格里什毒刺虫 → 对方场上1·姆咯啦……？": 1,
+            "己方英雄 攻击 → 对方场上2·异种虫幼体": 1
+          },
+          "model_label_differs": 30
+        }
+      },
+      "divergent_seeds": 36,
+      "matched_prefix_actions": 3774,
+      "p_holm": 0.65625
+    }
+  },
+  "protocol_sha256": "5aef569761b5d979eb17fdd1cc46620b1559cf741aa9d14e0399aa013659a1f8",
+  "integrity": {
+    "expected_games": 480,
+    "paired_games": 480,
+    "identical_six_game_roots": 80,
+    "public_prefixes_checked": 240,
+    "fault_sidecars": []
+  },
+  "primary": "new vs old, whole-seed paired net outcome",
+  "definitions": {
+    "paired": "learned=left, manual=right. Delta is left points/game minus 0.5.",
+    "same_actions": "Identical action sequences take priority over the draw bucket.",
+    "draw": "Diverged with at least one draw. any_draw_seeds also includes identical draws.",
+    "threshold_rejected": "Recorded gate rejected a change of first action. May keep its continuation.",
+    "verified_stop_executed": "handoff=verified and selected=结束回合 on the same decision.",
+    "first": "Same actor seat at first changed key. Suffix covers this actor through end of that turn.",
+    "checks": "Paired public digests through divergence and action keys through common prefix. No replay."
+  }
+}

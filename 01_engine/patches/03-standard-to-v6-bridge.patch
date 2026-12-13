@@ -1,0 +1,371 @@
+--- a/Bridge/EngineProtocol.cs
++++ b/Bridge/EngineProtocol.cs
+@@ -58,7 +58,7 @@
+             verificationQuotedKind=quote.Kind.ToString().ToLowerInvariant();
+         }
+         return new {
+-            entity=c.Id,id=c.Card.Id,name=c.Card.Name,text=c.Card.Text,cost=c.Cost,type=c.Card.Type.ToString(),
++            entity=c.Id,id=c.Card.Id,name=c.Card.Name,text=c.Card.Text,cost=c.Cost,type=c.Card.Type.ToString(),visibleRaces=c.Card.Races.Select(t=>t.ToString()).Order().ToArray(),
+             displayedCreator=c[GameTag.DISPLAYED_CREATOR],baseCost=c.Card.Cost,baseAtk=c.Card.ATK,baseHealth=c.Card.Health,
+             verificationQuotedAmount,verificationQuotedKind,
+             verificationGhuunBudget=verificationOnly&&c.Card.Id=="BE_287"?(int?)c[GameTag.TAG_SCRIPT_DATA_NUM_1]:null,
+@@ -183,7 +183,7 @@
+                 limitedPool=true,cards=choice.Choices.Select(id=>CardView(Find(id)))},
+             players=new[]{game.Player1,game.Player2}.Select(p=>new {entity=p.Id,name=p.Name,hero=CardView(p.Hero),
+                 power=CardView(p.Hero.HeroPower),secondaryPower=CardView(p.SecondaryHeroPower),weapon=CardView(p.Hero.Weapon),
+-                mana=p.RemainingMana,maxMana=p.BaseMana,deck=p.DeckZone.Count,handCount=p.HandZone.Count,
++                nextFatigue=p.Hero.Fatigue+1,mana=p.RemainingMana,maxMana=p.BaseMana,deck=p.DeckZone.Count,handCount=p.HandZone.Count,
+                 verificationDeck=verificationOnly?p.DeckZone.Select(c=>c.Id).ToArray():null,
+                 verificationTreasureFiendPairs=verificationOnly?p.AppliedEnchantments?.Where(e=>e.Card.Id=="BE_EVENT_103e")
+                     .Select(e=>new {source=e.Creator?.Id,first=e.ScriptTag1,second=e.ScriptTag2}).ToArray():null,
+@@ -806,7 +806,20 @@
+             try {
+                 using var doc=JsonDocument.Parse(line);var r=doc.RootElement;var command=r.GetProperty("command").GetString();
+                 object result;
+-                if(command=="catalog")result=new {cards=Cards.All.Select(c=>new {id=c.Id,dbfId=c.AssetId,name=c.Name,text=c.Text,cost=c.Cost,
++                
++                V6Allow(command);
++                if(command=="v6_mark")result=V6Mark(r);
++                else if(command=="v6_load")result=V6Load(r);
++                else if(command=="v6_restore")result=V6Restore();
++                else if(command=="v6_finish")result=V6Finish();
++                else if(command=="q04_freeze")result=FreezeDK();
++                else if(command=="q04_sample")result=SampleDK(r);
++                else if(command=="plan_preview")result=PlanGuard(r,true);
++                else if(command=="public_minions")result=new {
++                    cards=Cards.All.Where(x=>x.Collectible&&x.Type==CardType.MINION).Select(x=>new {
++                       id=x.Id,name=x.Name,cost=x.Cost,atk=x.ATK,health=x.Health,text=x.Text,
++                       races=x.Races.Select(t=>t.ToString()).Order().ToArray()})};
++                else if(command=="catalog")result=new {cards=Cards.All.Select(c=>new {id=c.Id,dbfId=c.AssetId,name=c.Name,text=c.Text,cost=c.Cost,
+                     attack=c[GameTag.ATK],health=c[GameTag.HEALTH],type=c.Type.ToString(),implemented=c.Implemented,collectible=c.Collectible,
+                     assemble=AssembleCatalog.Supports(c),assembleRegistered=AssembleMigrationManifest.Triggers.ContainsKey(c.Id),
+                     assembleManualChoiceHeader=AssembleMigrationManifest.Triggers.ContainsKey(c.Id) && AssembleSplitRecipes.SupportsManualChoiceHeader(c),
+@@ -894,4 +907,152 @@
+         }
+         eventHost?.Dispose();
+     }
++
++    static FairBotState template;
++    static List<Dictionary<string,object>> beforeReply;
++    static object FreezeDK() {
++        if(game.Turn!=20 || game.CurrentPlayer.Choice!=null || eventHost.Waiting)throw new Exception("Wrong fork");
++        template=FairBotState.Create(game,game.CurrentPlayer.PlayerId,121228,DeckStyle.Tempo,
++            new FairOptions{TrackOwnDeck=true,MaterializeOwnDeckTriggers=true});
++        beforeReply=events.ToList();
++        var player=template.FingerprintGame.CurrentPlayer;
++        var dk=player.Opponent;
++        return new {hand=dk.HandZone.Count(),masked=dk.HandZone.Count(x=>x is Unknown),
++            deck=dk.DeckZone.Count(),maskedDeck=dk.DeckZone.Count(x=>x is Unknown),
++            ownCount=player.DeckZone.Count(),omitted=player.DeckZone.Count(x=>x is Unknown)};
++    }
++    static object SampleDK(JsonElement r) {
++        int sample=r.GetProperty("sample").GetInt32();
++        string[] cards=r.GetProperty("cards").EnumerateArray().Select(x=>x.GetString()).ToArray();
++        var root=template.FingerprintGame.CurrentPlayer.Opponent;
++        if(root.HandZone.Count!=4||root.DeckZone.Count!=13||
++           root.HandZone.Any(c=>c is not Unknown)||root.DeckZone.Any(c=>c is not Unknown)||
++           cards.Length!=17)throw new Exception("Mask mismatch");
++        var fork=template.Determinize(cards.Take(4).ToArray(),sample).FingerprintGame;
++        var dk=fork.CurrentPlayer.Opponent;
++        var old=dk.DeckZone.ToArray();
++        for(int i=0;i<old.Length;i++){
++            var def=Cards.FromId(cards[4+i]);
++            if(def==null||def.ChooseOne)throw new Exception("Invalid prior");
++            var replacement=SabberStoneCore.Model.Entities.Entity.FromCard(dk,def,id:old[i].Id);
++            dk.DeckZone.Remove(old[i]);dk.DeckZone.Add(replacement,i);
++        }
++        foreach(var p in new[]{fork.CurrentPlayer,dk}){
++            var list=r.GetProperty(p==dk?"dkDeck":"dhDeck").EnumerateArray().Select(x=>Cards.FromId(x.GetString())).ToArray();
++            if(list.Length!=30 || list.Any(c=>c==null))throw new Exception("Deck size");
++            p.DeckCards.Clear();p.DeckCards.AddRange(list);
++        }
++        fork.SetRandomSeed(sample);
++        eventHost?.Dispose();game=fork;eventHost=new EventDecisionHost(game);events.Clear();events.AddRange(beforeReply);
++        faulted=false;verificationOnly=false;observedRestore=null;revision++;
++        if(game.CurrentPlayer.Id==dk.Id||game.Turn!=20)throw new Exception("Wrong sample");
++        return Snapshot();
++    }
++
++    static Game planSource,planTemplate;
++    static int planRevision=-1;
++    static Game PlanningClone() {
++        if(!Object.ReferenceEquals(planSource,game)||planRevision!=revision) {
++            var v=FairBotState.Create(game,game.CurrentPlayer.PlayerId,27191,DeckStyle.Tempo,new FairOptions());
++            var t=v.FingerprintGame;
++            // DeckCards holds the player's registered list, never the remaining draw order.
++            // Masking wipes this too and would incorrectly disable "started in deck".
++            var listed=game.CurrentPlayer.DeckCards.OrderBy(c=>c.Id).ToArray();
++            t.CurrentPlayer.DeckCards.Clear();
++            t.CurrentPlayer.DeckCards.AddRange(listed);
++            if (t.CurrentOpponent.HandZone.Any(x=>x is not Unknown)
++                ||t.CurrentOpponent.DeckZone.Any(x=>x is not Unknown)
++                ||t.CurrentPlayer.DeckZone.Any(x=>x is not Unknown))throw new InvalidOperationException("masked zones not guaranteed");
++            planTemplate=t;planSource=game;planRevision=revision;
++        }
++        return planTemplate.CloneExact(history:false);
++    }
++    static object PlanGuard(JsonElement request, bool outcomeOnly=false)
++    {
++        if(game==null||faulted||verificationOnly||game.State==State.COMPLETE
++            ||request.GetProperty("revision").GetInt32()!=revision)
++            throw new ArgumentException("Turn preview requires the current game revision");
++        if(observedRestore?.Limitations.Count>0)
++            return new {status="unknown",reason="restore_incomplete"};
++        var path=request.GetProperty("path").EnumerateArray().Select(x=>x.GetInt32()).ToArray();
++        if(path.Length>16)throw new ArgumentException("Plan preview requires 0–16 actions");
++        if(eventHost.Waiting||EventContinuationRules.HasPending(game))
++            return new {status="unknown",reason="pending_event"};
++        int[] choices=outcomeOnly&&request.TryGetProperty("randomChoices",out var tape)
++            ? tape.EnumerateArray().Select(x=>x.GetInt32()).ToArray() : Array.Empty<int>();
++        int cursor=0;
++        if(choices.Length>32)throw new ArgumentException("Chance tape must contain at most 32 entries");
++        var owner=game.CurrentPlayer.Id;
++        var history=events.TakeLast(30).ToList();
++        try {
++            var branch=PlanningClone();
++            var rootKeys=Legal().Select(Simulation.TaskKey);
++            if(!rootKeys.SequenceEqual(GuardLegal(branch).Select(Simulation.TaskKey)))
++                return new {status="unknown",reason="clone_legal_actions_changed"};
++            foreach(int index in path) {
++                var actor=branch.ControllerById(owner);var enemy=actor.Opponent;
++                if(branch.State==State.COMPLETE||branch.CurrentPlayer.Id!=owner||enemy.Choice!=null)
++                    return new {status="unknown",reason="turn_boundary"};
++                var legal=GuardLegal(branch);
++                if(index<0||index>=legal.Count||legal[index].Controller.Id!=owner
++                    ||actor.Choice?.ChoiceType==ChoiceType.MULLIGAN)
++                    return new {status="unknown",reason="action_unavailable"};
++                var action=legal[index];var view=ActionView(action);view["turn"]=branch.Turn;
++                if(action.Source is Spell secret&&secret.IsSecret)view["_secretOwner"]=owner;
++                var end=action.PlayerTaskType==PlayerTaskType.END_TURN;
++                // An unrevealed enemy secret can change a simulated attack or play.
++                if(enemy.SecretZone.Count!=0)return new {status="unknown",reason="enemy_secret"};
++                var ownDeck=actor.DeckZone.Select(c=>c.Id).Order().ToArray();
++                var enemyDeck=enemy.DeckZone.ToDictionary(c=>c.Id);
++                var enemyHand=enemy.HandZone.Select(c=>c.Id).Order().ToArray();
++                var turnBefore=branch.Turn;
++                // Never materialize opponent draws across a handoff in the scoring path.
++                if(end)return new {status="ended"};
++                branch.SetAnalysisRandomChoice(bound=> {
++                    if(bound==1)return 0;
++                    if(cursor==choices.Length)throw new GuardChance(bound);
++                    int value=choices[cursor++];
++                    return value>=0&&value<bound?value:throw new ArgumentException("Invalid chance outcome");
++                });
++                if(!Simulation.Process(branch,action))return new {status="unknown",reason="action_rejected"};
++                branch.SetAnalysisRandomChoice(null);
++                if(EventContinuationRules.HasPending(branch))
++                    return new {status="unknown",reason="pending_event"};
++                if(!actor.DeckZone.Select(c=>c.Id).Order().SequenceEqual(ownDeck)
++                    && !(actor.DeckZone.Count==ownDeck.Length+1 && ownDeck.All(k=>actor.DeckZone.Any(x=>x.Id==k))
++                        && action is ChooseTask && actor.DeckZone.Any(x=>!ownDeck.Contains(x.Id))))
++                    return new {status="unknown",reason="own_deck_changed"};
++                var afterEnemyDeck=enemy.DeckZone.Select(c=>c.Id).ToHashSet();
++                var removed=enemyDeck.Values.Where(c=>!afterEnemyDeck.Contains(c.Id)).ToArray();
++                if(afterEnemyDeck.Any(id=>!enemyDeck.ContainsKey(id))
++                    ||!end&&(enemy.HandZone.Any(x=>x is not Unknown)||enemy.DeckZone.Any(x=>x is not Unknown)
++                    ||removed.Length>1||enemyHand.Any(k=>!enemy.HandZone.Any(x=>x.Id==k))
++                    ||enemy.HandZone.Count!=enemyHand.Length+removed.Length)
++                    ||end&&(removed.Length>1||removed.Any(c=>c.Power?.TopdeckTask!=null
++                        || c.AppliedEnchantments?.Any(e=>e.Card.Id=="BE_143t2e")==true)))
++                    return new {status="unknown",reason="hidden_draw_or_zone_change"};
++                if(actor.PlayState==PlayState.LOST||branch.State==State.COMPLETE) {
++                    string status=actor.PlayState==PlayState.LOST?"self_loss":actor.PlayState==PlayState.WON?"win":"tie";
++                    return outcomeOnly ? new {status,state=Snapshot(branch,history),randomConsumed=cursor} : new {status};
++                }
++                if(end) {
++                    if(branch.CurrentPlayer.Id!=enemy.Id||branch.Turn==turnBefore||enemy.Choice!=null||actor.Choice!=null)
++                        return new {status="unknown",reason="turn_boundary"};
++                    if(outcomeOnly)return new {status="ended",state=Snapshot(branch,history),randomConsumed=cursor};
++                    // The opponent may use board, weapons and powers. Never search their private hand.
++                    using var opts=JsonDocument.Parse("""{"liveTurn":true,"maxMs":110,"maxNodes":240,"maxDepth":12,"maxChance":16}""");
++                    return new {status="ended",threat=new LethalSearch(opts.RootElement,publicThreat:true,
++                        fixedNodes:LethalSearch.ReadFixedNodes(request)).Run(branch)};
++                }
++                history.Add(view);
++            }
++            return new {status="progress",state=Snapshot(branch,history),randomConsumed=cursor};
++        }
++        catch(Exception error) {
++            var cause=error;
++            while(cause.InnerException!=null&&cause is not GuardChance)cause=cause.InnerException;
++            if(outcomeOnly&&cause is GuardChance chance)return new {status="chance",bound=chance.Count,randomConsumed=cursor};
++            return new {status="unknown",reason=cause is GuardChance?"unobserved_random":"preview_"+cause.GetType().Name};
++        }
++    }
+ }
+--- /dev/null
++++ b/Bridge/V6Bridge.cs
+@@ -0,0 +1,173 @@
++// V6 experiment transport. Only the generated copy of Bridge includes this file.
++using System.Security.Cryptography;
++using System.Text.Json;
++using HsSim;
++using SabberStoneCore.Actions;
++using SabberStoneCore.Enums;
++using SabberStoneCore.Model;
++using SabberStoneCore.Model.Entities;
++using SabberStoneCore.Model.Zones;
++
++static partial class EngineProtocol
++{
++    sealed record V6Digests(string Deck, string[] Each, string Inventory, int[] Counts);
++    sealed record V6Slot(Game Source, EventDecisionHost Host, Dictionary<string,object>[] Events,
++        V6Digests Decks, bool[][] Locked, string[] LegalKeys, long Draws);
++    static V6Slot v6;
++
++    static void V6Allow(string command)
++    {
++        if (v6 == null) return;
++        if (command is "v6_restore" or "v6_load" or "ai_state" or "state" or "public_minions" or "catalog") return;
++        if (!ReferenceEquals(v6.Source,game) &&
++            command is "v6_finish" or "act" or "plan_preview" or "ai_turn_preview" or "ai_guard" or "ai_lethal") return;
++        throw new InvalidOperationException("Restore the V6 checkpoint or load a working branch first");
++    }
++
++    static string V6Hash(object value) =>
++        Convert.ToHexString(SHA256.HashData(JsonSerializer.SerializeToUtf8Bytes(value))).ToLowerInvariant();
++
++    // Output audit commitments, never card IDs, card names, or a draw sequence.
++    static V6Digests V6Inspect(Game source)
++    {
++        var decks=new[]{source.Player1.DeckZone,source.Player2.DeckZone};
++        var rows=decks.Select(zone=>zone.Select(c=>new {
++            id=c.Id, card=c.Card.Id, asset=c.Card.AssetId,
++            attached=c.AppliedEnchantments?.Select(e=>new {id=e.Id, card=e.Card.Id}).ToArray()
++        }).ToArray()).ToArray();
++        var perDeck=rows.Select(cards=>V6Hash(cards)).ToArray();
++        return new(V6Hash(perDeck),perDeck,
++            V6Hash(rows.Select(cards=>cards.OrderBy(c=>c.id).ToArray()).ToArray()),
++            rows.Select(cards=>cards.Length).ToArray());
++    }
++
++    static object V6Reply(V6Digests data, bool[][] locked) => new {
++        state=Snapshot(), deckDigest=data.Deck, deckDigests=data.Each,
++        inventoryDigest=data.Inventory, counts=data.Counts,
++        lockedCounts=locked.Select(a=>a.Count(x=>x)).ToArray()
++    };
++
++    static object V6Mark(JsonElement request)
++    {
++        if (v6!=null || game==null || faulted || verificationOnly || observedRestore!=null || replay!=null
++            || game.State==State.COMPLETE || game.Rewind!=null || eventHost==null || eventHost.Waiting
++            || game.Player1.Choice!=null || game.Player2.Choice!=null
++            || request.GetProperty("revision").GetInt32()!=revision)
++            throw new InvalidOperationException("Expected an ordinary current action state");
++        var keys=Legal().Select(Simulation.TaskKey).ToArray();
++        if (keys.Length==0) throw new InvalidOperationException("No live actions");
++        var decks=V6Inspect(game);
++        var locks=decks.Counts.Select(n=>new bool[n]).ToArray();
++        if (request.TryGetProperty("knownPositions",out var fixedSlots)) {
++            if (fixedSlots.GetArrayLength()!=2) throw new ArgumentException("Expected two lists of known positions");
++            for (int side=0; side<2; side++) {
++                foreach (var position in fixedSlots[side].EnumerateArray()) {
++                    int p=position.GetInt32();
++                    if (p<0 || p>=locks[side].Length || locks[side][p])
++                        throw new ArgumentException("Invalid or repeated top-relative position");
++                    locks[side][p]=true;
++                }
++            }
++        }
++        var result=V6Reply(decks,locks);
++        // Keep the real object, its RNG and its host untouched. Only clones run.
++        v6=new(game,eventHost,events.ToArray(),decks,locks,keys,game.VerificationRandomDrawCount);
++        return result;
++    }
++
++    // DeckZone.Shuffle implements Fisher-Yates by swapping existing references,
++    // without a zone move, triggers, or an insert/remove. Its bound descends n..1.
++    // Restrict the swap destinations to the remaining free slots. A pinned card
++    // is never swapped, including at intermediate stages.
++    static void V6Permute(Game branch, DeckZone deck, bool[] locked, Util.DeepCloneableRandom rng)
++    {
++        var before=deck.ToArray();
++        int n=before.Length, call=0, cursor=0;
++        if (n!=locked.Length || deck.DrawWithRandom) throw new InvalidOperationException("Unsupported draw order");
++        var free=Enumerable.Range(0,n).Where(i=>!locked[n-1-i]).ToArray();
++        branch.SetAnalysisRandomChoice(bound=>{
++            int i=call++;
++            if (bound!=n-i) throw new InvalidOperationException("Unexpected shuffle algorithm");
++            if (locked[n-1-i]) return 0;
++            if (free[cursor]!=i) throw new InvalidOperationException("Bad free position");
++            int destination=free[rng.Next(cursor,free.Length)];
++            cursor++;
++            return destination-i;
++        });
++        try { deck.Shuffle(); }
++        finally { branch.SetAnalysisRandomChoice(null); }
++        if (call!=n || cursor!=free.Length) throw new InvalidOperationException("Incomplete permutation");
++        var after=deck.ToArray();
++        for (int i=0;i<n;i++)
++            if (locked[n-1-i] && !ReferenceEquals(before[i],after[i]))
++                throw new InvalidOperationException("A known deck position changed");
++    }
++
++    static void V6Switch(Game active, EventDecisionHost host)
++    {
++        if (!ReferenceEquals(v6.Host,eventHost)) eventHost?.Dispose();
++        game=active;
++        eventHost=host;
++        events.Clear();
++        events.AddRange(v6.Events);
++        planTemplate=null;
++        planSource=null;
++        planRevision=-1;
++        faulted=false;
++        revision++;
++    }
++
++    static object V6Load(JsonElement request)
++    {
++        if (v6==null) throw new InvalidOperationException("No V6 checkpoint");
++        long deckSeed=request.GetProperty("deckSeed").GetInt64();
++        long futureSeed=request.GetProperty("futureSeed").GetInt64();
++        var branch=v6.Source.CloneExact(history:false);
++        if (V6Inspect(branch).Deck!=v6.Decks.Deck)
++            throw new InvalidOperationException("Deck changed during clone");
++        var ordering=new Util.DeepCloneableRandom(deckSeed);
++        V6Permute(branch,branch.Player1.DeckZone,v6.Locked[0],ordering);
++        V6Permute(branch,branch.Player2.DeckZone,v6.Locked[1],ordering);
++        branch.SetRandomSeed(futureSeed);
++        var decks=V6Inspect(branch);
++        if (decks.Inventory!=v6.Decks.Inventory || branch.VerificationRandomDrawCount!=0
++            || !GuardLegal(branch).Select(Simulation.TaskKey).SequenceEqual(v6.LegalKeys))
++            throw new InvalidOperationException("Deck inventory, future RNG or legal actions changed");
++        V6Switch(branch,new EventDecisionHost(branch));
++        return V6Reply(decks,v6.Locked);
++    }
++
++    static object V6Restore()
++    {
++        var slot=v6 ?? throw new InvalidOperationException("No V6 checkpoint");
++        V6Switch(slot.Source,slot.Host);
++        v6=null;
++        var data=V6Inspect(game);
++        if (data.Deck!=slot.Decks.Deck || game.VerificationRandomDrawCount!=slot.Draws
++            || !Legal().Select(Simulation.TaskKey).SequenceEqual(slot.LegalKeys))
++            throw new InvalidOperationException("Source checkpoint changed");
++        return V6Reply(data,slot.Locked);
++    }
++
++    // This is intentionally NOT a neural policy or the stochastic FinishRollout.
++    static object V6Finish()
++    {
++        if (game==null || faulted || observedRestore!=null || verificationOnly || replay!=null)
++            throw new InvalidOperationException("No usable reference rollout");
++        var indices=new List<int>();
++        while (game.State!=State.COMPLETE && indices.Count<500) {
++            var choices=Legal();
++            if (choices.Count==0) break;
++            int best=0;
++            double highest=ReferenceScore(choices[0]);
++            for (int i=1;i<choices.Count;i++) {
++                double score=ReferenceScore(choices[i]);
++                if (score>highest) { best=i;highest=score; }
++            }
++            ActLegal(choices[best]);
++            indices.Add(best);
++        }
++        return new {completed=game.State==State.COMPLETE,turn=game.Turn,actions=indices.Count,
++            results=new[]{game.Player1.PlayState.ToString(),game.Player2.PlayState.ToString()},indices};
++    }
++}

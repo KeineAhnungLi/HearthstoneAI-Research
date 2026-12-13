@@ -1,0 +1,19 @@
+"""Reusable cost-duration, damage history, Kindred and fixed choice components."""
+HALVES={
+ 'BE_008':('neutral_after',''),'CORE_BT_416':('battle',''),
+ 'CORE_CATA_001':('battle_immune',''),'CORE_SCH_713':('battle',''),
+ 'CATA_458':('battle',''),'CATA_464':('death',''),
+ 'CATA_483':('battle_spell_damage','spellpower'),'CATA_487':('first_spell_damage',''),
+ 'CORE_SW_047':('friend_shield_lost','shield'),
+ 'DINO_138':('kindred',''),'DINO_404':('kindred',''),
+ 'EDR_540':('repeat_minion',''),'EDR_847':('battle_death',''),
+ 'EDR_853':('spell_after',''),'EDR_942':('end',''),
+ 'END_004':('battle_death_discount',''),
+ 'MEND_301':('battle',''),'TIME_021':('outcast',''),
+ 'TLC_226':('kindred_draw_death',''),'TLC_429':('kindred',''),
+ 'TLC_903':('kindred','rush'),'TLC_257':('battle',''),
+}
+EXISTING={'DINO_404','TLC_226','TLC_429','TLC_903','END_004'}
+NEW_CARDS=set(HALVES)-EXISTING
+TOKENS={'CATA_464t','NEW1_032','NEW1_033','NEW1_034'}
+LIVE_EFFECTS={'CATA_483','TLC_226','CATA_487'}

@@ -1,0 +1,266 @@
+[
+  {
+    "seed": 12131009,
+    "split": "train",
+    "branch": 0,
+    "forced": [
+      6
+    ],
+    "action": "选 克苏恩的仆从",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/9/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "CATA_612",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  },
+  {
+    "seed": 12131023,
+    "split": "train",
+    "branch": 0,
+    "forced": [
+      9
+    ],
+    "action": "己方场上2·蛙生 攻击 → 对方场上2·洞见之子",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/7/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "CORE_UNG_809",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  },
+  {
+    "seed": 12131046,
+    "split": "train",
+    "branch": 0,
+    "forced": [
+      10
+    ],
+    "action": "选 克苏恩的仆从",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/3/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "TIME_003",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  },
+  {
+    "seed": 12131052,
+    "split": "train",
+    "branch": 0,
+    "forced": [
+      2
+    ],
+    "action": "打出 手牌4·沼泽水蛭（从左第1位）",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/7/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "CORE_GIL_558",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  },
+  {
+    "seed": 12131053,
+    "split": "train",
+    "branch": 0,
+    "forced": [
+      12
+    ],
+    "action": "打出 手牌2·异教低阶牧师（从左第1位）",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/10/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "CORE_EX1_162",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  },
+  {
+    "seed": 12131057,
+    "split": "train",
+    "branch": 0,
+    "forced": [
+      10
+    ],
+    "action": "打出 手牌5·格里什毒刺虫 → 对方场上1·纳迦畸体",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/2/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "BE_169",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  },
+  {
+    "seed": 12131061,
+    "split": "train",
+    "branch": 0,
+    "forced": [
+      6
+    ],
+    "action": "使用英雄技能",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/8/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "TLC_840",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  },
+  {
+    "seed": 12131062,
+    "split": "train",
+    "branch": 0,
+    "forced": [
+      2
+    ],
+    "action": "选 克苏恩的仆从",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/8/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "CATA_209",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  },
+  {
+    "seed": 12131063,
+    "split": "train",
+    "branch": 0,
+    "forced": [
+      3
+    ],
+    "action": "使用英雄技能",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/5/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "JAIL_719",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  },
+  {
+    "seed": 12131093,
+    "split": "validation",
+    "branch": 0,
+    "forced": [
+      9
+    ],
+    "action": "己方场上1·异种虫幼体 攻击 → 对方场上2·纳迦畸体",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/8/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "CORE_EX1_110",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  },
+  {
+    "seed": 12131102,
+    "split": "test",
+    "branch": 0,
+    "forced": [
+      2
+    ],
+    "action": "己方场上1·凯恩·日怒 攻击 → 对方场上3·饱胀水蛭",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/8/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "CORE_CS2_179",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  },
+  {
+    "seed": 12131103,
+    "split": "test",
+    "branch": 0,
+    "forced": [
+      6
+    ],
+    "action": "打出 手牌7·格里什毒刺虫 → 对方场上1·饱胀水蛭",
+    "preview_reproduced": true,
+    "legal_same": true,
+    "different": [
+      "/context/entities/7/id"
+    ],
+    "count": 1,
+    "ids": [
+      [
+        "TLC_250",
+        "JAIL_EVENT_100t"
+      ]
+    ],
+    "only_watfin_id": true
+  }
+]

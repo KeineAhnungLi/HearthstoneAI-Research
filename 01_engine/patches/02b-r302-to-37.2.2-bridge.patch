@@ -1,0 +1,15 @@
+--- a/Bridge/EngineProtocol.cs
++++ b/Bridge/EngineProtocol.cs
+@@ -199,6 +199,12 @@
+                     &&e.ActivatedTrigger!=null).Select(e=>new {source=e.Creator?.Id, remaining=e[(GameTag)32801]}).ToArray():null,
+                 verificationSeteshTimers=verificationOnly?p.AppliedEnchantments?.Where(e=>e.Card.Id=="BE_557e2")
+                     .Select(e=>new {source=e.Creator?.Id,remaining=e.ScriptTag1}).ToArray():null,
++                verificationLashDiscounts=verificationOnly?p.AppliedEnchantments?.Where(e=>e.Card.Id=="BE_771e")
++                    .Select(e=>new {entity=e.Id,creator=e.Creator?.Id,target=e.Target?.Id,
++                        creatorDbf=e[(GameTag)1284],amount=e[(GameTag)1556]}).ToArray():null,
++                verificationWhisperDiscounts=verificationOnly?p.AppliedEnchantments?.Where(e=>e.Card.Id=="BE_EVENT_108e")
++                    .Select(e=>new {entity=e.Id,creator=e.Creator?.Id,target=e.Target?.Id,
++                        creatorDbf=e[(GameTag)1284],amount=e[(GameTag)1556]}).ToArray():null,
+                 verificationDomainCount=verificationOnly?p.AppliedEnchantments?.Count(e=>e.Card.Id=="BE_784t4e")??0:0,
+                 verificationChronikarTimers=verificationOnly?p.AppliedEnchantments?.Where(e=>e.Card.Id=="END_006e")
+                     .Select(e=>new {source=e.Creator?.Id??0,remaining=e.ScriptTag1}).ToArray():null,

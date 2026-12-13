@@ -1,0 +1,62 @@
+{
+  "all": {
+    "n": 27,
+    "new_better": 5,
+    "old_better": 5,
+    "equal": 17,
+    "new_points": 97,
+    "old_points": 92
+  },
+  "adaptive_vs_refit": {
+    "n": 8,
+    "new_better": 0,
+    "old_better": 0,
+    "equal": 8,
+    "new_points": 24,
+    "old_points": 24
+  },
+  "counters": {
+    "n": 29944,
+    "cache_hits": 215111,
+    "probes": 287471,
+    "sec": 2651.3169999999964
+  },
+  "projection_errors": [
+    {
+      "file": "12210049_new_manual_2.json",
+      "step": 42,
+      "turn": 10,
+      "key": "1038b52439c23a17feca06c67db907cbede06b6daf12624d2573b4593122aac3",
+      "reason": "Unverified empty projection: clone_legal_actions_changed",
+      "selected": "选 回溯时间线"
+    },
+    {
+      "file": "12210049_new_old_1.json",
+      "step": 42,
+      "turn": 10,
+      "key": "1038b52439c23a17feca06c67db907cbede06b6daf12624d2573b4593122aac3",
+      "reason": "Unverified empty projection: clone_legal_actions_changed",
+      "selected": "选 回溯时间线"
+    },
+    {
+      "file": "12210049_new_old_2.json",
+      "step": 42,
+      "turn": 10,
+      "key": "1038b52439c23a17feca06c67db907cbede06b6daf12624d2573b4593122aac3",
+      "reason": "Unverified empty projection: clone_legal_actions_changed",
+      "selected": "选 回溯时间线"
+    },
+    {
+      "file": "12210049_old_manual_2.json",
+      "step": 42,
+      "turn": 10,
+      "key": "1038b52439c23a17feca06c67db907cbede06b6daf12624d2573b4593122aac3",
+      "reason": "Unverified empty projection: clone_legal_actions_changed",
+      "selected": "选 回溯时间线"
+    }
+  ],
+  "early_face_coefficients": {
+    "-1.0": 0.4998298080711052,
+    "1.0": 0.6359074265873788
+  }
+}

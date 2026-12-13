@@ -1,0 +1,642 @@
+{
+  "n_seeds": 80,
+  "n_games": 480,
+  "n_pairs": 240,
+  "groups": {
+    "adaptive_vs_old": {
+      "left": "adaptive",
+      "right": "old",
+      "paired": {
+        "comparison": "direct",
+        "n_seeds": 80,
+        "n_games": 160,
+        "n_seat_pairs": 160,
+        "learned_rate": 0.5,
+        "manual_rate": 0.5,
+        "delta": 0.0,
+        "delta_definition": "learned - 0.5",
+        "learned_ci95": [
+          0.46875,
+          0.53125
+        ],
+        "manual_ci95": [
+          0.46875,
+          0.53125
+        ],
+        "delta_ci95": [
+          -0.03125,
+          0.03125
+        ],
+        "learned_wdl": {
+          "wins": 80,
+          "draws": 0,
+          "losses": 80
+        },
+        "manual_wdl": {
+          "wins": 80,
+          "draws": 0,
+          "losses": 80
+        },
+        "seed_wdl": {
+          "wins": 3,
+          "draws": 74,
+          "losses": 3
+        },
+        "p_two_sided": 1.0,
+        "test": "exact whole-seed sign flip",
+        "ci": "whole-seed percentile bootstrap",
+        "bootstrap_seed": 12128731,
+        "bootstrap_replicates": 20000,
+        "notes": []
+      },
+      "by_policy": {
+        "adaptive": {
+          "decisions": 5406,
+          "model_label_differs": 1172,
+          "comparisons": 804,
+          "reranked": 146,
+          "threshold_rejected": 69,
+          "kept_route": 40,
+          "planned_stop": 304,
+          "stop_executed": 1035,
+          "verified_stop_executed": 291,
+          "stop_review": 13,
+          "fair_projection": 529,
+          "projection_error": 0
+        },
+        "old": {
+          "decisions": 5313,
+          "model_label_differs": 1057,
+          "comparisons": 802,
+          "reranked": 75,
+          "threshold_rejected": 81,
+          "kept_route": 50,
+          "planned_stop": 300,
+          "stop_executed": 1037,
+          "verified_stop_executed": 286,
+          "stop_review": 14,
+          "fair_projection": 512,
+          "projection_error": 0
+        }
+      },
+      "categories": {
+        "same_actions": 30,
+        "diverged_no_flip": 44,
+        "double_win": 3,
+        "double_loss": 3,
+        "draw": 0
+      },
+      "any_draw_seeds": 0,
+      "first": {
+        "adaptive": {
+          "rejected_here": 0,
+          "rejected_through_fork": 4,
+          "verified_stop_here": 0,
+          "verified_stop_suffix": 49,
+          "reasons": {
+            "plan_next": 29,
+            "tempo": 11,
+            "closing": 10
+          },
+          "selections": {
+            "选 克苏恩的凝视": 8,
+            "打出 手牌3·异教低阶牧师（从左第1位）": 2,
+            "选 克苏恩的仆从": 2,
+            "己方英雄 攻击 → 对方英雄": 2,
+            "己方场上3·纳迦畸体 攻击 → 对方场上2·蛙生": 1,
+            "己方场上2·姆咯啦……？ 攻击 → 对方英雄": 1,
+            "打出 手牌2·凯恩·日怒（从左第1位）": 1,
+            "己方场上5·异教低阶牧师 攻击 → 对方场上2·鸦魔之种": 1,
+            "己方场上1·伊莉达·寻罪 攻击 → 对方场上1·伊莉达·寻罪": 1,
+            "己方场上4·蛙生 攻击 → 对方英雄": 1,
+            "打出 手牌3·格里什毒刺虫 → 对方场上1·虫蛀缠蟒": 1,
+            "打出 手牌5·狡诈的郊狼（从左第1位）": 1,
+            "己方场上5·鸦魔之种 攻击 → 对方场上2·克苏恩的子嗣": 1,
+            "打出 手牌1·飞龙之眠（觉醒的黑暗）": 1,
+            "打出 手牌3·黏弹": 1,
+            "己方场上4·蛙生 攻击 → 对方场上2·蛙生": 1,
+            "打出 手牌2·幸运币": 1,
+            "己方场上1·蛙生 攻击 → 对方英雄": 1,
+            "己方场上2·犬魔之种 攻击 → 对方场上1·狡诈的郊狼": 1,
+            "己方场上1·伊莉达·寻罪 攻击 → 对方场上3·纳迦畸体": 1,
+            "使用英雄技能": 1,
+            "己方场上2·虫蛀缠蟒 攻击 → 对方英雄": 1,
+            "打出 手牌2·格里什毒刺虫 → 对方场上1·伊莉达·寻罪": 1,
+            "打出 手牌5·异教低阶牧师（从左第1位）": 1,
+            "己方场上1·异种虫幼体 攻击 → 对方英雄": 1,
+            "打出 手牌5·幸运币": 1,
+            "打出 手牌3·格里什毒刺虫 → 对方场上2·纳迦畸体": 1,
+            "己方场上1·伊莉达·寻罪 攻击 → 对方场上2·无面狂热者": 1,
+            "己方场上1·纳迦畸体 攻击 → 对方场上2·纳迦畸体": 1,
+            "己方场上4·克苏恩的子嗣 攻击 → 对方英雄": 1,
+            "己方场上2·犬魔之种 攻击 → 对方场上2·无面狂热者": 1,
+            "打出 手牌5·燃薪咒符": 1,
+            "己方场上1·狡诈的郊狼 攻击 → 对方英雄": 1,
+            "己方场上4·克苏恩的子嗣 攻击 → 对方场上1·异教低阶牧师": 1,
+            "己方场上3·无面狂热者 攻击 → 对方场上2·狡诈的郊狼": 1,
+            "打出 手牌1·克苏恩的子嗣（从左第1位）": 1,
+            "打出 手牌1·异教低阶牧师（从左第1位）": 1,
+            "打出 手牌5·姆咯啦……？（从左第1位）": 1,
+            "打出 手牌5·姆咯啦……？ → 对方场上1·伊莉达·寻罪（从左第1位）": 1,
+            "己方场上2·贪婪的迅猛龙 攻击 → 对方场上1·凯恩·日怒": 1
+          },
+          "model_label_differs": 46
+        },
+        "old": {
+          "rejected_here": 10,
+          "rejected_through_fork": 14,
+          "verified_stop_here": 1,
+          "verified_stop_suffix": 42,
+          "reasons": {
+            "plan_next": 28,
+            "tempo": 10,
+            "closing": 9,
+            "model": 3
+          },
+          "selections": {
+            "选 克苏恩的仆从": 8,
+            "打出 手牌3·克苏恩的子嗣（从左第1位）": 3,
+            "己方场上1·蛙生 攻击 → 对方英雄": 2,
+            "选 克苏恩的愤怒": 2,
+            "打出 手牌3·格里什毒刺虫 → 对方英雄": 2,
+            "己方场上1·虫蛀缠蟒 攻击 → 对方英雄": 2,
+            "己方场上5·鸦魔之种 攻击 → 对方英雄": 2,
+            "使用英雄技能": 2,
+            "己方场上1·凯恩·日怒 攻击 → 对方英雄": 2,
+            "己方场上3·纳迦畸体 攻击 → 对方英雄": 1,
+            "己方场上3·蛙生 攻击 → 对方英雄": 1,
+            "己方场上5·异教低阶牧师 攻击 → 对方英雄": 1,
+            "己方场上1·伊莉达·寻罪 攻击 → 对方英雄": 1,
+            "己方场上2·伊莉达·寻罪 攻击 → 对方英雄": 1,
+            "打出 手牌3·异教低阶牧师（从左第1位）": 1,
+            "己方场上4·蛙生 攻击 → 对方英雄": 1,
+            "打出 手牌6·虫害侵扰": 1,
+            "打出 手牌4·滑行者巨怪（从左第1位）": 1,
+            "己方场上2·犬魔之种 攻击 → 对方英雄": 1,
+            "打出 手牌8·克苏恩的子嗣（从左第1位）": 1,
+            "己方场上3·克苏恩的子嗣 攻击 → 对方英雄": 1,
+            "打出 手牌2·格里什毒刺虫 → 对方英雄": 1,
+            "打出 手牌6·格里什毒刺虫 → 对方英雄": 1,
+            "己方场上2·异种虫幼体 攻击 → 对方英雄": 1,
+            "打出 手牌8·海洋咒符": 1,
+            "打出 手牌2·凯恩·日怒（从左第1位）": 1,
+            "打出 手牌1·虫害侵扰": 1,
+            "己方场上2·犬魔之种 攻击 → 对方场上3·无面狂热者": 1,
+            "打出 手牌2·滑行者巨怪（从左第1位）": 1,
+            "打出 手牌2·海洋咒符": 1,
+            "己方场上4·克苏恩的子嗣 攻击 → 对方英雄": 1,
+            "己方场上3·无面狂热者 攻击 → 对方英雄": 1,
+            "打出 手牌5·姆咯啦……？ → 对方英雄（从左第1位）": 1,
+            "结束回合": 1
+          },
+          "model_label_differs": 23
+        }
+      },
+      "divergent_seeds": 50,
+      "matched_prefix_actions": 3549,
+      "p_holm": 1.0
+    },
+    "fixed_vs_old": {
+      "left": "fixed",
+      "right": "old",
+      "paired": {
+        "comparison": "direct",
+        "n_seeds": 80,
+        "n_games": 160,
+        "n_seat_pairs": 160,
+        "learned_rate": 0.5,
+        "manual_rate": 0.5,
+        "delta": 0.0,
+        "delta_definition": "learned - 0.5",
+        "learned_ci95": [
+          0.46875,
+          0.53125
+        ],
+        "manual_ci95": [
+          0.46875,
+          0.53125
+        ],
+        "delta_ci95": [
+          -0.03125,
+          0.03125
+        ],
+        "learned_wdl": {
+          "wins": 80,
+          "draws": 0,
+          "losses": 80
+        },
+        "manual_wdl": {
+          "wins": 80,
+          "draws": 0,
+          "losses": 80
+        },
+        "seed_wdl": {
+          "wins": 3,
+          "draws": 74,
+          "losses": 3
+        },
+        "p_two_sided": 1.0,
+        "test": "exact whole-seed sign flip",
+        "ci": "whole-seed percentile bootstrap",
+        "bootstrap_seed": 12128731,
+        "bootstrap_replicates": 20000,
+        "notes": []
+      },
+      "by_policy": {
+        "fixed": {
+          "decisions": 5399,
+          "model_label_differs": 1143,
+          "comparisons": 801,
+          "reranked": 147,
+          "threshold_rejected": 69,
+          "kept_route": 41,
+          "planned_stop": 299,
+          "stop_executed": 1034,
+          "verified_stop_executed": 287,
+          "stop_review": 12,
+          "fair_projection": 525,
+          "projection_error": 0
+        },
+        "old": {
+          "decisions": 5327,
+          "model_label_differs": 1079,
+          "comparisons": 798,
+          "reranked": 74,
+          "threshold_rejected": 79,
+          "kept_route": 47,
+          "planned_stop": 302,
+          "stop_executed": 1038,
+          "verified_stop_executed": 286,
+          "stop_review": 16,
+          "fair_projection": 500,
+          "projection_error": 0
+        }
+      },
+      "categories": {
+        "same_actions": 29,
+        "diverged_no_flip": 45,
+        "double_win": 3,
+        "double_loss": 3,
+        "draw": 0
+      },
+      "any_draw_seeds": 0,
+      "first": {
+        "fixed": {
+          "rejected_here": 1,
+          "rejected_through_fork": 4,
+          "verified_stop_here": 0,
+          "verified_stop_suffix": 51,
+          "reasons": {
+            "plan_next": 29,
+            "tempo": 12,
+            "closing": 10
+          },
+          "selections": {
+            "选 克苏恩的凝视": 8,
+            "打出 手牌3·异教低阶牧师（从左第1位）": 2,
+            "己方场上2·虫蛀缠蟒 攻击 → 对方英雄": 2,
+            "己方英雄 攻击 → 对方英雄": 2,
+            "己方场上3·纳迦畸体 攻击 → 对方场上2·蛙生": 1,
+            "打出 手牌5·姆咯啦……？（从左第1位）": 1,
+            "己方场上2·姆咯啦……？ 攻击 → 对方英雄": 1,
+            "己方场上5·蛙生 攻击 → 对方场上1·虫蛀缠蟒": 1,
+            "己方场上5·异教低阶牧师 攻击 → 对方场上2·鸦魔之种": 1,
+            "选 克苏恩的仆从": 1,
+            "使用英雄技能": 1,
+            "打出 手牌1·滑行者巨怪（从左第1位）": 1,
+            "己方场上3·纳迦畸体 攻击 → 对方场上1·鸦魔之种": 1,
+            "打出 手牌3·格里什毒刺虫 → 对方场上1·虫蛀缠蟒": 1,
+            "打出 手牌5·狡诈的郊狼（从左第1位）": 1,
+            "己方场上2·蛙生 攻击 → 对方场上1·虫蛀缠蟒": 1,
+            "打出 手牌5·飞龙之眠（觉醒的黑暗）": 1,
+            "打出 手牌1·飞龙之眠（觉醒的黑暗）": 1,
+            "打出 手牌3·黏弹": 1,
+            "己方场上4·蛙生 攻击 → 对方场上2·蛙生": 1,
+            "打出 手牌4·虫害侵扰": 1,
+            "己方场上1·蛙生 攻击 → 对方英雄": 1,
+            "己方场上1·伊莉达·寻罪 攻击 → 对方场上3·纳迦畸体": 1,
+            "己方场上1·蛙生 攻击 → 对方场上1·鸦魔之种": 1,
+            "打出 手牌2·格里什毒刺虫 → 对方场上1·伊莉达·寻罪": 1,
+            "己方场上3·犬魔之种 攻击 → 对方场上5·纳迦畸体": 1,
+            "己方场上1·异种虫幼体 攻击 → 对方英雄": 1,
+            "打出 手牌5·幸运币": 1,
+            "打出 手牌3·格里什毒刺虫 → 对方场上2·纳迦畸体": 1,
+            "己方场上2·纳迦畸体 攻击 → 对方英雄": 1,
+            "己方场上1·伊莉达·寻罪 攻击 → 对方场上2·无面狂热者": 1,
+            "己方场上1·纳迦畸体 攻击 → 对方场上2·纳迦畸体": 1,
+            "己方场上4·克苏恩的子嗣 攻击 → 对方英雄": 1,
+            "己方场上2·犬魔之种 攻击 → 对方场上2·无面狂热者": 1,
+            "打出 手牌5·燃薪咒符": 1,
+            "己方场上1·狡诈的郊狼 攻击 → 对方英雄": 1,
+            "己方场上3·无面狂热者 攻击 → 对方场上2·狡诈的郊狼": 1,
+            "打出 手牌5·虫害侵扰": 1,
+            "打出 手牌1·异教低阶牧师（从左第1位）": 1,
+            "打出 手牌5·姆咯啦……？ → 对方场上1·伊莉达·寻罪（从左第1位）": 1,
+            "己方场上2·贪婪的迅猛龙 攻击 → 对方场上1·凯恩·日怒": 1
+          },
+          "model_label_differs": 47
+        },
+        "old": {
+          "rejected_here": 11,
+          "rejected_through_fork": 17,
+          "verified_stop_here": 1,
+          "verified_stop_suffix": 41,
+          "reasons": {
+            "plan_next": 27,
+            "tempo": 10,
+            "closing": 9,
+            "model": 5
+          },
+          "selections": {
+            "选 克苏恩的仆从": 8,
+            "己方场上1·蛙生 攻击 → 对方英雄": 3,
+            "己方场上3·纳迦畸体 攻击 → 对方英雄": 2,
+            "打出 手牌3·格里什毒刺虫 → 对方英雄": 2,
+            "己方场上1·虫蛀缠蟒 攻击 → 对方英雄": 2,
+            "己方场上1·凯恩·日怒 攻击 → 对方英雄": 2,
+            "己方场上1·异教低阶牧师 攻击 → 对方英雄": 1,
+            "己方场上3·蛙生 攻击 → 对方英雄": 1,
+            "己方场上5·蛙生 攻击 → 对方英雄": 1,
+            "己方场上5·异教低阶牧师 攻击 → 对方英雄": 1,
+            "选 克苏恩的愤怒": 1,
+            "打出 手牌2·异教低阶牧师（从左第1位）": 1,
+            "己方场上1·伊莉达·寻罪 攻击 → 对方英雄": 1,
+            "己方场上2·蛙生 攻击 → 对方英雄": 1,
+            "打出 手牌4·伊利达雷研习": 1,
+            "打出 手牌3·异教低阶牧师（从左第1位）": 1,
+            "使用英雄技能": 1,
+            "己方场上4·蛙生 攻击 → 对方英雄": 1,
+            "打出 手牌2·克苏恩的子嗣（从左第1位）": 1,
+            "打出 手牌4·滑行者巨怪（从左第1位）": 1,
+            "打出 手牌8·克苏恩的子嗣（从左第1位）": 1,
+            "己方场上3·克苏恩的子嗣 攻击 → 对方英雄": 1,
+            "打出 手牌2·格里什毒刺虫 → 对方英雄": 1,
+            "打出 手牌7·滑行者巨怪（从左第1位）": 1,
+            "己方场上2·异种虫幼体 攻击 → 对方英雄": 1,
+            "打出 手牌8·海洋咒符": 1,
+            "打出 手牌2·凯恩·日怒（从左第1位）": 1,
+            "打出 手牌1·虫害侵扰": 1,
+            "己方场上5·鸦魔之种 攻击 → 对方英雄": 1,
+            "己方场上2·犬魔之种 攻击 → 对方场上3·无面狂热者": 1,
+            "打出 手牌2·滑行者巨怪（从左第1位）": 1,
+            "打出 手牌2·海洋咒符": 1,
+            "打出 手牌3·克苏恩的子嗣（从左第1位）": 1,
+            "打出 手牌5·滑行者巨怪（从左第1位）": 1,
+            "己方场上3·无面狂热者 攻击 → 对方英雄": 1,
+            "打出 手牌6·恐怖收割": 1,
+            "打出 手牌5·姆咯啦……？ → 对方英雄（从左第1位）": 1,
+            "结束回合": 1
+          },
+          "model_label_differs": 23
+        }
+      },
+      "divergent_seeds": 51,
+      "matched_prefix_actions": 3424,
+      "p_holm": 1.0
+    },
+    "adaptive_vs_fixed": {
+      "left": "adaptive",
+      "right": "fixed",
+      "paired": {
+        "comparison": "direct",
+        "n_seeds": 80,
+        "n_games": 160,
+        "n_seat_pairs": 160,
+        "learned_rate": 0.49375,
+        "manual_rate": 0.50625,
+        "delta": -0.00625,
+        "delta_definition": "learned - 0.5",
+        "learned_ci95": [
+          0.46875,
+          0.5125
+        ],
+        "manual_ci95": [
+          0.4875,
+          0.53125
+        ],
+        "delta_ci95": [
+          -0.03125,
+          0.012499999999999956
+        ],
+        "learned_wdl": {
+          "wins": 79,
+          "draws": 0,
+          "losses": 81
+        },
+        "manual_wdl": {
+          "wins": 81,
+          "draws": 0,
+          "losses": 79
+        },
+        "seed_wdl": {
+          "wins": 1,
+          "draws": 77,
+          "losses": 2
+        },
+        "p_two_sided": 1.0,
+        "test": "exact whole-seed sign flip",
+        "ci": "whole-seed percentile bootstrap",
+        "bootstrap_seed": 12128731,
+        "bootstrap_replicates": 20000,
+        "notes": []
+      },
+      "by_policy": {
+        "adaptive": {
+          "decisions": 5399,
+          "model_label_differs": 1136,
+          "comparisons": 799,
+          "reranked": 137,
+          "threshold_rejected": 74,
+          "kept_route": 45,
+          "planned_stop": 303,
+          "stop_executed": 1046,
+          "verified_stop_executed": 294,
+          "stop_review": 9,
+          "fair_projection": 503,
+          "projection_error": 0
+        },
+        "fixed": {
+          "decisions": 5369,
+          "model_label_differs": 1101,
+          "comparisons": 798,
+          "reranked": 145,
+          "threshold_rejected": 72,
+          "kept_route": 43,
+          "planned_stop": 302,
+          "stop_executed": 1043,
+          "verified_stop_executed": 293,
+          "stop_review": 9,
+          "fair_projection": 511,
+          "projection_error": 0
+        }
+      },
+      "categories": {
+        "same_actions": 51,
+        "diverged_no_flip": 26,
+        "double_win": 1,
+        "double_loss": 2,
+        "draw": 0
+      },
+      "any_draw_seeds": 0,
+      "first": {
+        "adaptive": {
+          "rejected_here": 4,
+          "rejected_through_fork": 10,
+          "verified_stop_here": 1,
+          "verified_stop_suffix": 27,
+          "reasons": {
+            "plan_next": 18,
+            "closing": 6,
+            "tempo": 3,
+            "model": 2
+          },
+          "selections": {
+            "己方场上5·蛙生 攻击 → 对方英雄": 2,
+            "使用英雄技能": 2,
+            "结束回合": 1,
+            "己方场上1·异教低阶牧师 攻击 → 对方英雄": 1,
+            "打出 手牌4·格里什毒刺虫 → 对方场上3·沙赫柯特工兵": 1,
+            "选 克苏恩的仆从": 1,
+            "打出 手牌2·异教低阶牧师（从左第1位）": 1,
+            "己方场上1·伊莉达·寻罪 攻击 → 对方场上1·伊莉达·寻罪": 1,
+            "己方场上3·纳迦畸体 攻击 → 对方英雄": 1,
+            "打出 手牌3·格里什毒刺虫 → 对方场上1·姆咯啦……？": 1,
+            "打出 手牌9·格里什毒刺虫 → 对方场上1·克苏恩的子嗣": 1,
+            "己方场上2·蛙生 攻击 → 对方英雄": 1,
+            "打出 手牌4·伊利达雷研习": 1,
+            "打出 手牌2·幸运币": 1,
+            "己方场上2·犬魔之种 攻击 → 对方场上1·狡诈的郊狼": 1,
+            "己方场上3·克苏恩的子嗣 攻击 → 对方英雄": 1,
+            "己方场上1·蛙生 攻击 → 对方英雄": 1,
+            "打出 手牌7·滑行者巨怪（从左第1位）": 1,
+            "打出 手牌5·异教低阶牧师（从左第1位）": 1,
+            "己方场上4·蛙生 攻击 → 对方场上1·异种虫幼体": 1,
+            "己方场上2·虫蛀缠蟒 攻击 → 对方英雄": 1,
+            "己方场上1·虫蛀缠蟒 攻击 → 对方英雄": 1,
+            "打出 手牌4·滑行者巨怪（从左第1位）": 1,
+            "打出 手牌5·滑行者巨怪（从左第1位）": 1,
+            "打出 手牌6·恐怖收割": 1,
+            "打出 手牌5·姆咯啦……？（从左第1位）": 1,
+            "打出 手牌8·触须刺鞭": 1
+          },
+          "model_label_differs": 15
+        },
+        "fixed": {
+          "rejected_here": 3,
+          "rejected_through_fork": 7,
+          "verified_stop_here": 0,
+          "verified_stop_suffix": 29,
+          "reasons": {
+            "plan_next": 19,
+            "closing": 6,
+            "tempo": 4
+          },
+          "selections": {
+            "使用英雄技能": 3,
+            "打出 手牌3·克苏恩的子嗣（从左第1位）": 2,
+            "打出 手牌3·幸运币": 1,
+            "己方场上4·异教低阶牧师 攻击 → 对方场上2·姆咯啦……？": 1,
+            "打出 手牌5·姆咯啦……？（从左第1位）": 1,
+            "打出 手牌4·格里什毒刺虫 → 对方英雄": 1,
+            "己方场上5·蛙生 攻击 → 对方场上1·虫蛀缠蟒": 1,
+            "选 克苏恩的凝视": 1,
+            "打出 手牌1·滑行者巨怪（从左第1位）": 1,
+            "己方场上3·纳迦畸体 攻击 → 对方场上1·鸦魔之种": 1,
+            "打出 手牌3·格里什毒刺虫 → 对方英雄": 1,
+            "打出 手牌9·格里什毒刺虫 → 对方英雄": 1,
+            "己方场上2·蛙生 攻击 → 对方场上1·虫蛀缠蟒": 1,
+            "打出 手牌5·飞龙之眠（觉醒的黑暗）": 1,
+            "打出 手牌6·虫害侵扰": 1,
+            "己方场上2·犬魔之种 攻击 → 对方英雄": 1,
+            "己方场上3·克苏恩的子嗣 攻击 → 对方场上1·时空艇长": 1,
+            "己方场上1·蛙生 攻击 → 对方场上1·鸦魔之种": 1,
+            "己方场上3·犬魔之种 攻击 → 对方场上5·纳迦畸体": 1,
+            "打出 手牌6·格里什毒刺虫 → 对方英雄": 1,
+            "己方场上2·虫蛀缠蟒 攻击 → 对方场上2·犬魔之种": 1,
+            "己方场上2·纳迦畸体 攻击 → 对方英雄": 1,
+            "己方场上2·虫蛀缠蟒 攻击 → 对方英雄": 1,
+            "打出 手牌5·虫害侵扰": 1,
+            "打出 手牌3·飞龙之眠（觉醒的黑暗）": 1,
+            "打出 手牌1·触须刺鞭": 1
+          },
+          "model_label_differs": 20
+        }
+      },
+      "divergent_seeds": 29,
+      "matched_prefix_actions": 4405,
+      "p_holm": 1.0
+    }
+  },
+  "primary": [
+    "adaptive_vs_old",
+    "fixed_vs_old"
+  ],
+  "secondary": "adaptive_vs_fixed",
+  "protocol_sha256": "33c983f545ba61cb3d50922a706bac761c3def144c5dbea23c0166ef007af38d",
+  "common_old_diagnostic": {
+    "comparison": "common_opponent",
+    "n_seeds": 80,
+    "n_games": 320,
+    "n_seat_pairs": 160,
+    "learned_rate": 0.5,
+    "manual_rate": 0.5,
+    "delta": 0.0,
+    "delta_definition": "learned - manual",
+    "learned_ci95": [
+      0.46875,
+      0.53125
+    ],
+    "manual_ci95": [
+      0.46875,
+      0.53125
+    ],
+    "delta_ci95": [
+      -0.03125,
+      0.03125
+    ],
+    "learned_wdl": {
+      "wins": 80,
+      "draws": 0,
+      "losses": 80
+    },
+    "manual_wdl": {
+      "wins": 80,
+      "draws": 0,
+      "losses": 80
+    },
+    "seed_wdl": {
+      "wins": 3,
+      "draws": 74,
+      "losses": 3
+    },
+    "p_two_sided": 1.0,
+    "test": "exact whole-seed sign flip",
+    "ci": "whole-seed percentile bootstrap",
+    "bootstrap_seed": 12128731,
+    "bootstrap_replicates": 20000,
+    "notes": []
+  },
+  "counters": {
+    "steps": 32213,
+    "probes": 302011,
+    "cache_hits": 204985,
+    "sec": 3650.5349999999967,
+    "cache_fraction": 0.6787335560625275
+  },
+  "integrity": {
+    "expected_games": 480,
+    "paired_games": 480,
+    "identical_six_game_roots": 80,
+    "public_prefixes_checked": 240,
+    "fault_sidecars": []
+  },
+  "definitions": {
+    "paired": "learned=left, manual=right, draws count half. Delta = left rate - .5.",
+    "common_old_diagnostic": "learned=adaptive; manual=fixed. Exploratory matched delta vs old, outside Holm family.",
+    "p_holm": "Holm adjustment over three direct comparisons with shared seeds.",
+    "same_actions": "Equal action histories take precedence over the draw bucket.",
+    "first": "Compare the same actor seat through the first different action. first_step is zero-based.",
+    "checks": "Public input digests and action keys through first divergence; no simulator rerun.",
+    "sec": "Sum of per-game times, not wall-clock time."
+  }
+}

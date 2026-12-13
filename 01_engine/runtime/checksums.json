@@ -1,0 +1,8 @@
+{
+  "Bridge.deps.json": "7d540c79fade1b638a55c337b8adf7dac876d7705edcf04c88c045b3bfd27dcb",
+  "Bridge.dll": "141d972d234043cd937d2b7f0ba4cfb7b5bccf2357af701a1d227f15eb51909d",
+  "Bridge.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+  "HsSim.dll": "ecb586b14d6ec793ef828bf32a17d2cfa5e5d1f0f46fc64353286233d724a8c5",
+  "SabberStoneCore.dll": "7fc7ec27a614b76961fa7027e2b349a4caab15f0418631f50370b545e278509f",
+  "protocol.json": "4a1a5b05d907e6e9e89f5c55d9cf4545bb8141a92ec52e2bd42fb0f3a0c61b88"
+}

@@ -1,0 +1,10 @@
+# Checkpoint hashes, upstream diffs and recorded draws are byte sensitive.
+* -text
+*.pt binary
+*.dll binary
+*.gz binary
+*.npz binary
+*.sqlite binary
+*.zip binary
+*.py diff=python
+*.cs diff=csharp

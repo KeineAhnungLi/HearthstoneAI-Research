@@ -1,0 +1,90 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SoloStone · 瑞士轮战报</title>
+<style>
+:root{--ink:#192d34;--sea:#076856;--line:#d8dfdd;--hot:#a34a2e;--pale:#f0f5f3}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f4f5f1;font:14px/1.6 'Segoe UI','Microsoft Yahei',sans-serif;font-variant-numeric:tabular-nums}button,input,select{color:inherit;font:inherit;padding:7px 12px;border:1px solid var(--line);background:white;border-radius:6px}button{cursor:pointer}button:hover,button:focus-visible{border-color:#0b7e63;outline:none}button:focus-visible{box-shadow:0 0 0 2px #5dc8ae}button:disabled{opacity:.4}header{background:#122f38;color:white;padding:24px 0 26px}main,.inner{width:min(1520px,95%);margin:auto}h1{font-size:30px;line-height:1.35;margin:4px 0 8px}h2{font-size:19px;margin:4px 0;line-height:1.35}p{margin:6px 0}header p{color:#c9dfdb}small,.quiet{color:#5e7275;font-size:12px}.stamp{color:#a4d1bf;letter-spacing:2px;font-size:12px}.spread,nav,.pair,.meters,.tools{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.spread{justify-content:space-between}.meters{gap:30px}.meters strong{display:block;font-size:26px;font-weight:650;color:#feefce}.meters div{font-size:12px;color:#accac4}nav{margin:22px 0 12px}nav button.on,.tools button.on{background:var(--sea);color:white;border-color:var(--sea)}nav button{white-space:nowrap}#q{width:200px}.layout{display:grid;grid-template-columns:minmax(620px,1.25fr) minmax(425px,1fr);gap:14px;align-items:start}.sheet,section{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}.pad{padding:14px 16px}.league{max-height:72vh;overflow:auto}table{border-collapse:separate;border-spacing:0;width:100%;font-size:13px}th,td{padding:9px 8px;border-bottom:1px solid #edf0ed;text-align:right;white-space:nowrap}th{background:#eef3f1;color:#4d6466;position:sticky;top:0;z-index:2;font-weight:550}td:nth-child(2),th:nth-child(2){text-align:left}td:nth-child(2){max-width:232px;overflow:hidden;text-overflow:ellipsis}th:first-child,td:first-child{padding-left:15px;text-align:left}td:last-child,th:last-child{padding-right:14px}tbody tr{cursor:pointer}tbody tr:hover,tbody tr:focus{background:#f3f8f6}tbody tr[aria-current=true]{background:#e2f1ea;color:#094f41}tbody tr[aria-current=true] td:first-child{border-left:3px solid var(--sea);padding-left:12px}.good{color:var(--sea)}.bad{color:var(--hot)}.pts{font-weight:bold}.bar{width:80px;display:inline-block;position:relative;text-align:left;border-bottom:3px solid #e8edec;margin-left:2px}.bar:after{content:'';position:absolute;height:3px;bottom:-3px;left:0;width:var(--w);background:var(--sea)}.tag{color:var(--sea);font-size:11px;font-weight:600}.bhead{padding:16px;background:#e6eeea}.herohead{display:flex;gap:6px;align-items:center;justify-content:space-between}.metrics{display:grid;grid-template-columns:repeat(4,1fr);padding:14px 16px;gap:10px}.metrics b{display:block;font-size:18px;font-weight:650}.score{color:var(--sea)}.extras{padding:0 16px 12px;font-size:13px}.extra{background:#eef5f1;border-radius:7px;padding:11px 13px;margin-bottom:8px}.cards{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}.cards span{background:var(--pale);font-size:12px;padding:2px 6px;border-radius:4px}summary{cursor:pointer}.games{border-top:1px solid var(--line)}.slot{padding:8px 12px;display:grid;grid-template-columns:28px minmax(90px,1fr) 85px 85px;align-items:center;gap:4px;border-bottom:1px solid #e6ebe9}.slot>div{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.slot button{font-size:12px;padding:5px 3px}.slot .flip{background:#fff1d3;border-color:#dbba73}.opponent{cursor:pointer;font-size:13px}.opponent:hover{text-decoration:underline}.hint{background:#f2f6f4;padding:10px 14px;font-size:12px}.note{margin:12px 0 26px;padding:8px 2px;color:#52686b;font-size:13px}dialog{color:var(--ink);width:min(960px,96vw);padding:0;border:1px solid var(--line);border-radius:12px;box-shadow:0 15px 80px #142b3840}dialog::backdrop{background:#0f2029a6}.tape{height:54vh;overflow:auto}.step,.headings{display:grid;grid-template-columns:42px 1fr;align-items:start;gap:10px;border-bottom:1px solid #e5ebe8;padding:9px 14px}.dual .step,.dual .headings{grid-template-columns:42px 1fr 1fr}.step.mark{background:#fff2ce;border-left:4px solid #cf942e}.step span{min-width:0}.step b{font-size:12px;margin-right:6px}.step em{display:block;color:#8e5427;font-size:12px;font-style:normal}.step small{display:block}.headings{background:#edf3f1;font-weight:600;font-size:13px}.tools{gap:6px;padding:10px 14px}.tools button{font-size:12px}.intro{padding:12px 16px;background:#18353c;color:white}.intro small{color:#bcddd5}#wait{text-align:center;padding:22px}.hidden{display:none}a{color:var(--sea)}
+@media(max-width:1120px){.layout{grid-template-columns:1fr}.league{max-height:47vh}.slot{grid-template-columns:26px 1fr 106px 106px}.meters{gap:18px}header{padding:16px 0}h1{font-size:25px}.meters strong{font-size:21px}}
+@media(max-width:560px){.metrics{grid-template-columns:repeat(2,1fr)}.slot{grid-template-columns:23px 1fr 68px 68px;padding:8px}.step,.headings{padding:8px;line-height:1.55;font-size:12px}.dual .step,.dual .headings{grid-template-columns:22px 1fr 1fr}#q{width:150px}.meters{gap:11px}.meters strong{font-size:18px}.pad{padding:12px}.tools{padding:8px}dialog{max-width:97vw}.intro h2{font-size:15px}.meters div{font-size:11px}}
+</style>
+<header><div class="inner spread"><div><div class=stamp>SOLOSTONE　/　37.2.2　 ·　2026.12.14</div><h1>模型瑞士轮战报</h1><p>同种子换座 · 每轮两局 · 仅使用出牌方可见信息</p></div><div id=meters class=meters></div></div></header>
+<main><div id=wait>正在本地载入全部对局…</div>
+<nav><button id=all class=on>总榜</button><button id=dh>瞎子 PPO 与搜索</button><button id=sn>搜索对照</button>
+<select id=hero aria-label="职业"><option value="">所有职业</option></select><input id=q placeholder="搜索选手或版本" aria-label="搜索选手或版本"><span class=quiet id=count></span></nav>
+<div class=layout><div class=sheet><div class="pad spread"><div><b id=caption>总排名</b><div class=quiet id=rule></div></div></div><div class=league><table><thead id=hdr></thead><tbody id=ranks></tbody></table></div><div class=hint id=hint></div></div><section id=detail></section></div>
+<p class=note>每轮按两局总战绩计分，胜 1 分、平 0.5 分、负 0 分。同分先看对手总积分，再看小局净胜数及赛前固定抽签顺序。硬币贼携带艾雅，遇到不带艾雅的套牌时始终后手。每个选手只有 10 名对手，名次同时受牌表、对阵和种子影响。本站展示的是离线模拟对局，不对应天梯胜率。</p>
+</main><dialog id=modal><div id=replay></div></dialog>
+<script>
+const $=id=>document.getElementById(id),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let data,R,selected,mode='all',items;
+const delta=x=>x>0?'+'+x:String(x),pos=x=>x>0?'good':x<0?'bad':'',pct=(w,n)=>n? (100*w/n).toFixed(1)+'%':'—',sum=x=>x.reduce((a,b)=>a+b,0),wl=x=>x[0]+'胜 '+x[1]+'负'+(x[2]?' '+x[2]+'平':''),name=k=>R[k].name,mark=k=>k.replace('dh-v','V');
+const result=(x,k)=>x.win?(x.win==k?'胜':'负'):'平',markres=r=>r=='胜'?'good':r=='负'?'bad':'',outcome=x=>x==1?'胜':x==0?'负':'平';
+function showList(reset=false){
+ let text=$('q').value.trim().toLowerCase(),hero=$('hero').value;
+ items=data.table.filter(r=>(mode=='all'||mode=='dh'&&r.hero=='demonhunter'&&['PPO','瞎子搜索'].includes(r.group)||mode=='sn'&&r.group=='瞎子搜索')&&(!hero||r.hero==hero)&&(!text||(r.id+' '+r.group+' '+r.name).toLowerCase().includes(text)));
+ if(mode=='sn')items.sort((a,b)=>data.stats.bysearch[b.id].delta-data.stats.bysearch[a.id].delta);
+ $('count').textContent=items.length+' 名选手';
+ $('caption').textContent=mode=='sn'?'同一场比赛，改用纯 PPO B':mode=='dh'?'恶魔猎手 · PPO 与搜索版':'瑞士轮积分榜';
+ $('rule').textContent=mode=='sn'?'同对手、同种子、同座位，按多赢局数排序':'点击选手看赛程和操作。胜负平为小局战绩。';
+ let cols=mode=='sn'?['排名','配置','纯 PPO','搜索','翻胜','翻负','净增']:['排名','选手','积分','对手分','胜负平','胜率','跨职业'];
+ $('hdr').innerHTML='<tr>'+cols.map(x=>'<th>'+x+'</th>').join('')+'</tr>';
+ $('ranks').innerHTML=items.map(r=>{
+ const u=data.stats.bysearch[r.id],acc=mode=='sn'?'<td>'+u.base+'</td><td>'+u.policy+'</td><td>'+u.up+'</td><td>'+u.down+'</td><td class="'+pos(u.delta)+' pts">'+delta(u.delta)+'</td>':'<td class=pts>'+r.points+'</td><td>'+r.bh+'</td><td>'+r.w+' / '+r.l+' / '+r.t+'</td><td><span class=bar style="--w:'+r.rate+'%">'+r.rate.toFixed(0)+'%</span></td><td>'+r.cross[0]+'/'+sum(r.cross)+'</td>';
+ return '<tr tabindex=0 data-k="'+r.id+'"><td>'+r.rank+'</td><td title="'+esc(r.name)+'">'+esc(r.name)+'</td>'+acc+'</tr>'}).join('');
+ const z=data.stats.search;
+ $('hint').textContent=mode=='sn'?'共 '+z.n+' 个对照。纯 PPO B '+z.base+' 胜，搜索 '+z.policy+' 胜。对手由原瑞士轮赛程确定，每个版本的对手不同。':'跨职业列为胜场 / 对局数。同职业不同牌组也划入同职业。右侧可以逐局回看。';
+ if(!items.length){$('detail').innerHTML='<p class=pad>没有符合筛选的选手。</p>';return}
+ pick(reset||!items.some(r=>r.id==selected)?items[0].id:selected);
+}
+function pick(k){
+ selected=k;let r=R[k],u=data.stats.bysearch[k];
+ document.querySelectorAll('#ranks tr').forEach(x=>x.setAttribute('aria-current',String(x.dataset.k==k)));
+ const m=(x,v)=>'<div><small>'+x+'</small><b>'+v+'</b></div>';
+ let html='<div class=bhead><div class=herohead><span class=tag>第 '+r.rank+' 名　/　'+r.hero_name+'　/　'+r.group+'</span><span>'+r.points+' 分</span></div><h2>'+esc(r.name)+'</h2><small>'+r.mw+' 轮胜　'+r.mt+' 轮平　'+r.ml+' 轮负　·　对手分 '+r.bh+'　·　改选 '+r.changes+' 手</small></div>';
+ html+='<div class=metrics>'+m('小局胜率',r.rate+'%')+m('跨职业',r.cross[0]+' / '+sum(r.cross))+m('先手胜场',r.start[0]+' / '+sum(r.start))+m('后手胜场',r.coin[0]+' / '+sum(r.coin))+'</div>';
+ html+='<div class=extras>'+(u&&u.n?'<div class=extra><b>同局对照　纯 PPO B '+u.base+' → 搜索 '+u.policy+' 胜</b><br>'+u.changed+' 局有分歧　'+u.up+' 负转胜　'+u.down+' 胜转负　<span class='+pos(u.delta)+'>'+delta(u.delta)+' 胜</span></div>':'')+'<details><summary>查看牌表和权重标识</summary><div class=cards>'+r.cards.map(([n,c])=>'<span>'+esc(n)+' ×'+c+'</span>').join('')+'</div><small>'+esc(k)+' · 网络参数 '+r.params.toLocaleString()+' · 权重 '+r.weights+' · 牌表 '+r.deck+'</small></details></div>';
+ const my=Object.entries(data.games).filter(([f,g])=>g.players.includes(k));
+ html+='<div class=hint>点击结果看对局，点击对手名字查看其战绩。'+(u?'浅黄标出开关搜索后胜负改变的局。':'')+'</div><div class=games>';
+ for(let i=0;i<my.length;i+=2){
+ const [[f,g],[f2,g2]]=my.slice(i,i+2);let op=g.players.find(x=>x!=k);
+ const btn=(file,game)=>{let w=result(game,k),c=data.ctrl[k+'/'+file],flip=c&&c.delta;
+ return '<button class="'+markres(w)+(flip?' flip':'')+'" data-f="'+file+'">'+(game.first==k?'先手':'后手')+' '+w+(flip?flip>0?' ↑':' ↓':'')+'</button>'};
+ html+='<div class=slot><small>R'+g.round+'</small><div class=opponent data-op="'+op+'" title="'+esc(name(op))+'">#'+R[op].rank+'　'+esc(name(op))+'</div>'+btn(f,g)+btn(f2,g2)+'</div>'}
+ $('detail').innerHTML=html+'</div>'
+}
+const reasons={proof:'斩杀搜索',tempo:'前期节奏',closing:'终局评分',plan_next:'续接路线',proof_next:'续接斩杀',defend:'防守',follow_plan:'续接规划',save_resource:'节约资源',lethal:'斩杀',refresh_draw:'启动地标',deny_drain:'处理吸血',instant_lethal:'搜索斩杀',visible_finish:'直接斩杀',modeled_finish:'预估斩杀',reduce_pressure:'减轻压力',spare_ping:'补火冲',merge_wave:'合并清场',merge_gap:'打出中间牌',merge_buff:'合并前加法伤'};
+function replay(file){
+ const k=selected,g=data.games[file],op=g.players.find(x=>x!=k),ctrl=data.ctrl[k+'/'+file],p=g.players.indexOf(k);
+ const line=t=>{
+ if(!t)return '<span>—</span>';
+ const [turn,actor,a,base,why,life,foe,mana]=t;
+ return '<span><b class="'+(actor==p?'good':'bad')+'">T'+Math.ceil(turn/2)+' '+(actor==p?'本方':'对方')+'</b>'+esc(a)+(base?'<em>'+esc(reasons[why]||why)+'　原建议 '+esc(base)+'</em>':'')+'<small>操作前血甲 '+(actor==p?life:foe)+' / '+(actor==p?foe:life)+'　行动方 '+mana+' 费</small></span>'};
+ let html='<div class="intro spread"><div><small>第 '+g.round+' 轮　种子 '+g.seed+'　'+(k==g.first?'先手':'后手')+'　'+result(g,k)+'</small><h2>'+esc(name(k))+' 对 '+esc(name(op))+'</h2></div><button id=close>关闭</button></div>';
+ html+='<div class=tools><button id=begin>开局</button><button id=jump>首次'+(ctrl?'分歧':'改选')+'</button><button id=end>终局</button><small>'+(ctrl?'两列在首处分歧前同局面，其后按动作序号排列。':'标黄位置为搜索或规则改变模型建议的动作。')+' 双方隐藏手牌不展示。</small></div>';
+ html+='<div class="'+(ctrl?'dual':'')+'"><div class=headings><span>序号</span>'+(ctrl?'<span>纯 PPO B · '+outcome(ctrl.base)+'</span><span>搜索 · '+outcome(ctrl.actual)+'</span>':'<span>逐手记录</span>')+'</div><div class=tape>';
+ for(let i=0;i<Math.max(g.trace.length,ctrl?.trace.length||0);i++)html+='<div class="step '+((ctrl?i+1===ctrl.step:g.trace[i]?.[3])?'mark':'')+'"><small>'+(i+1)+'</small>'+(ctrl?line(ctrl.trace[i]):'')+line(g.trace[i])+'</div>';
+ $('replay').innerHTML=html+'</div></div>';if(!$('modal').open)$('modal').showModal();
+ const tape=document.querySelector('.tape');
+ $('close').onclick=()=>$('modal').close();$('begin').onclick=()=>tape.scrollTop=0;$('end').onclick=()=>tape.scrollTop=tape.scrollHeight;
+ $('jump').onclick=()=>{let el=tape.querySelector('.mark');if(el)tape.scrollTop=el.offsetTop-tape.children[0].offsetTop-tape.clientHeight*.3};
+ if(!tape.querySelector('.mark'))$('jump').disabled=true;else $('jump').click()
+}
+function swap(m){mode=m;for(let id of ['all','dh','sn'])$(id).classList.toggle('on',m==id);
+ $('hero').value='';$('hero').disabled=mode!='all';$('q').value='';showList(true);document.querySelector('.league').scrollTop=0}
+async function init(){
+ const arr=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
+ data=await new Response(new Blob([arr]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+ R=Object.fromEntries(data.table.map(r=>[r.id,r]));
+ let s=data.stats;
+ $('meters').innerHTML=[[s.registered,'参赛配置'],[s.weights,'独立权重'],[s.rounds,'轮次'],[s.n.toLocaleString(),'正式对局'],[s.search.n,'搜索对照']].map(([v,w])=>'<div><strong>'+v+'</strong>'+w+'</div>').join('');
+ for(let [id,n] of new Map(data.table.map(x=>[x.hero,x.hero_name])))$('hero').add(new Option(n,id));
+ for(let id of ['all','dh','sn'])$(id).onclick=()=>swap(id);
+ $('q').oninput=$('hero').onchange=()=>showList(true);
+ $('ranks').onclick=e=>{let r=e.target.closest('tr');if(r)pick(r.dataset.k)};
+ $('ranks').onkeydown=e=>{if(e.key=='Enter')pick(e.target.dataset.k)};
+ $('detail').onclick=e=>{let op=e.target.dataset.op;if(op){swap('all');pick(op);document.querySelector('tr[aria-current=true]')?.scrollIntoView({block:'nearest'})}if(e.target.dataset.f)replay(e.target.dataset.f)};
+ let params=new URLSearchParams(location.search);swap(['dh','sn'].includes(params.get('view'))?params.get('view'):'all');
+ if(R[params.get('id')])pick(params.get('id'));
+ if(data.games[params.get('game')]?.players.includes(selected))replay(params.get('game'));
+ $('wait').remove()
+}
+init().catch(e=>{$('wait').textContent=String(e)})
+</script></html>

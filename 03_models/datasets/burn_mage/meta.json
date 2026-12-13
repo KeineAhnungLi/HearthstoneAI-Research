@@ -1,0 +1,169 @@
+{
+  "schema": "BC1213-candidate-v1",
+  "scope": "specialist",
+  "smoke": false,
+  "excluded_views": {},
+  "parts": {
+    "train": {
+      "games": 429,
+      "mulligan_games": 428,
+      "classes": {
+        "mage": 8978
+      },
+      "phases": {
+        "mulligan": 428,
+        "action": 8405,
+        "choice": 145
+      },
+      "clients": {
+        "255790": 8810,
+        "258741": 168
+      },
+      "filters": {
+        "forced_action": 1381,
+        "rejected_turn_rows": 66
+      },
+      "chunks": [
+        {
+          "file": "train-000.npz",
+          "sha256": "f09008da25fa07beb9dc038e9ad7995697a8b363ae07498bb8db9cd0611b2481",
+          "rows": 2048
+        },
+        {
+          "file": "train-001.npz",
+          "sha256": "28f1bd91339723c35520a3d04ea81092e9d4532a6c86ba7b04d34681a0201564",
+          "rows": 2048
+        },
+        {
+          "file": "train-002.npz",
+          "sha256": "1d2f22b234802d9bfb1f49130885bce05c8f732aa2cf951734fcd7872d2c2091",
+          "rows": 2048
+        },
+        {
+          "file": "train-003.npz",
+          "sha256": "6e76233d26d0381ae715c2a698d6b20c2d75b2d225e0da0f0d435adb895584ff",
+          "rows": 2048
+        },
+        {
+          "file": "train-004.npz",
+          "sha256": "71a65fda4c6697adbcbe94eb4df1bf4134416308570c5f33bad6423bb2b30b6a",
+          "rows": 786
+        }
+      ]
+    },
+    "valid": {
+      "games": 62,
+      "mulligan_games": 62,
+      "classes": {
+        "mage": 1155
+      },
+      "phases": {
+        "mulligan": 62,
+        "action": 1083,
+        "choice": 10
+      },
+      "clients": {
+        "255790": 1003,
+        "258741": 152
+      },
+      "filters": {
+        "forced_action": 157,
+        "rejected_turn_rows": 18
+      },
+      "chunks": [
+        {
+          "file": "valid-000.npz",
+          "sha256": "616d08f35bc7e8da2cfec6d341aa544e690bf750ba77a9c0a85e699b6f0f110b",
+          "rows": 1155
+        }
+      ]
+    }
+  },
+  "components": [
+    "shown_cost",
+    "mana_paid",
+    "life_paid",
+    "corpses_paid",
+    "mana_after_payment",
+    "base_hit",
+    "base_retaliation",
+    "defender_lethal_on_base_hit"
+  ],
+  "split_method": "burn1213-recorder-block-about12pct",
+  "deck": {
+    "class_name": "mage",
+    "fingerprint": "burn-mage-1213",
+    "cards": [
+      {
+        "cardId": "BE_251",
+        "count": 2
+      },
+      {
+        "cardId": "BE_270",
+        "count": 1
+      },
+      {
+        "cardId": "BE_EVENT_101",
+        "count": 2
+      },
+      {
+        "cardId": "CATA_452",
+        "count": 2
+      },
+      {
+        "cardId": "CATA_458",
+        "count": 1
+      },
+      {
+        "cardId": "CATA_485",
+        "count": 2
+      },
+      {
+        "cardId": "CATA_489",
+        "count": 2
+      },
+      {
+        "cardId": "CATA_EVENT_401",
+        "count": 2
+      },
+      {
+        "cardId": "CORE_DRG_107",
+        "count": 2
+      },
+      {
+        "cardId": "CORE_SW_108",
+        "count": 2
+      },
+      {
+        "cardId": "END_022",
+        "count": 2
+      },
+      {
+        "cardId": "FIR_910",
+        "count": 1
+      },
+      {
+        "cardId": "FIR_911",
+        "count": 2
+      },
+      {
+        "cardId": "JAIL_312",
+        "count": 2
+      },
+      {
+        "cardId": "JAIL_321",
+        "count": 1
+      },
+      {
+        "cardId": "TIME_855",
+        "count": 2
+      },
+      {
+        "cardId": "TLC_364",
+        "count": 2
+      }
+    ]
+  },
+  "vocab_sha256": "fecb2e0ece9761e1f6b8f84193a9922644ea76abcf5cdf383dc4c784b9305df1",
+  "policy_sha256": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130"
+}

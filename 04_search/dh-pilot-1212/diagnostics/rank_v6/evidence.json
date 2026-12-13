@@ -1,0 +1,64 @@
+{
+  "receipts": 3105,
+  "unique_active": 4208,
+  "new_nonzero_source_games": 785,
+  "counts": {
+    "nonzero": 1000,
+    "full_top_differs": 214
+  },
+  "nonzero_stages": {
+    "tempo": 864,
+    "closing": 136
+  },
+  "consistency": {
+    "paired_worlds": 16832,
+    "same_terminal_score": 15075,
+    "steps": 1100623
+  },
+  "held_changes": {
+    "fixed_vs_old": {
+      "n": 87,
+      "wins": 20,
+      "losses": 16,
+      "ties": 51
+    },
+    "adaptive_vs_old": {
+      "n": 73,
+      "wins": 19,
+      "losses": 15,
+      "ties": 39
+    },
+    "adaptive_vs_fixed": {
+      "n": 32,
+      "wins": 5,
+      "losses": 5,
+      "ties": 22
+    }
+  },
+  "sensitivity": {
+    "redraw_weak": {
+      "n": 48,
+      "same": 20,
+      "opposite": 7,
+      "tied": 21
+    },
+    "redraw_strong": {
+      "n": 16,
+      "same": 14,
+      "opposite": 1,
+      "tied": 1
+    },
+    "greedy_weak": {
+      "n": 48,
+      "same": 17,
+      "opposite": 7,
+      "tied": 24
+    },
+    "greedy_strong": {
+      "n": 16,
+      "same": 7,
+      "opposite": 2,
+      "tied": 7
+    }
+  }
+}

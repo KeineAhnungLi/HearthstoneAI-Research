@@ -1,0 +1,173 @@
+{
+  "all": {
+    "manual": {
+      "n": 395,
+      "informative": 118,
+      "hits": 38,
+      "changed": 0,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.2582278481012658,
+      "regret": 0.060126582278481014,
+      "mse": 0.033635566843050316,
+      "pair_order_hits": 38
+    },
+    "old": {
+      "n": 395,
+      "informative": 118,
+      "hits": 76,
+      "changed": 372,
+      "changed_nonzero": 108,
+      "chosen_rate": 0.28607594936708863,
+      "regret": 0.032278481012658226,
+      "mse": 0.03231402440648973,
+      "pair_order_hits": 76
+    },
+    "v5": {
+      "n": 395,
+      "informative": 118,
+      "hits": 61,
+      "changed": 111,
+      "changed_nonzero": 47,
+      "chosen_rate": 0.27531645569620256,
+      "regret": 0.043037974683544304,
+      "mse": 0.032864373484318414,
+      "pair_order_hits": 61
+    },
+    "fixed": {
+      "n": 395,
+      "informative": 118,
+      "hits": 80,
+      "changed": 329,
+      "changed_nonzero": 92,
+      "chosen_rate": 0.28860759493670884,
+      "regret": 0.029746835443037974,
+      "mse": 0.032680387312096874,
+      "pair_order_hits": 80
+    },
+    "adaptive": {
+      "n": 395,
+      "informative": 118,
+      "hits": 80,
+      "changed": 343,
+      "changed_nonzero": 94,
+      "chosen_rate": 0.2892405063291139,
+      "regret": 0.02911392405063291,
+      "mse": 0.03277082389546645,
+      "pair_order_hits": 80
+    }
+  },
+  "top": {
+    "manual": {
+      "n": 90,
+      "informative": 21,
+      "hits": 3,
+      "changed": 0,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.3055555555555556,
+      "regret": 0.06111111111111111,
+      "mse": 0.024866383996618748,
+      "pair_order_hits": 3
+    },
+    "old": {
+      "n": 90,
+      "informative": 21,
+      "hits": 18,
+      "changed": 87,
+      "changed_nonzero": 21,
+      "chosen_rate": 0.35833333333333334,
+      "regret": 0.008333333333333333,
+      "mse": 0.021627072781826965,
+      "pair_order_hits": 18
+    },
+    "v5": {
+      "n": 90,
+      "informative": 21,
+      "hits": 9,
+      "changed": 29,
+      "changed_nonzero": 8,
+      "chosen_rate": 0.33055555555555555,
+      "regret": 0.03611111111111111,
+      "mse": 0.02296694180676568,
+      "pair_order_hits": 9
+    },
+    "fixed": {
+      "n": 90,
+      "informative": 21,
+      "hits": 20,
+      "changed": 86,
+      "changed_nonzero": 19,
+      "chosen_rate": 0.3638888888888889,
+      "regret": 0.002777777777777778,
+      "mse": 0.018032718956465285,
+      "pair_order_hits": 20
+    },
+    "adaptive": {
+      "n": 90,
+      "informative": 21,
+      "hits": 20,
+      "changed": 86,
+      "changed_nonzero": 19,
+      "chosen_rate": 0.3638888888888889,
+      "regret": 0.002777777777777778,
+      "mse": 0.01835198667178602,
+      "pair_order_hits": 20
+    }
+  },
+  "nonzero": {
+    "manual": {
+      "n": 118,
+      "informative": 118,
+      "hits": 38,
+      "changed": 0,
+      "changed_nonzero": 0,
+      "chosen_rate": 0.3601694915254237,
+      "regret": 0.20127118644067796,
+      "mse": 0.11183068125640731,
+      "pair_order_hits": 38
+    },
+    "old": {
+      "n": 118,
+      "informative": 118,
+      "hits": 76,
+      "changed": 108,
+      "changed_nonzero": 108,
+      "chosen_rate": 0.4533898305084746,
+      "regret": 0.10805084745762712,
+      "mse": 0.10758758222886279,
+      "pair_order_hits": 76
+    },
+    "v5": {
+      "n": 118,
+      "informative": 118,
+      "hits": 61,
+      "changed": 47,
+      "changed_nonzero": 47,
+      "chosen_rate": 0.4173728813559322,
+      "regret": 0.1440677966101695,
+      "mse": 0.10976609997590914,
+      "pair_order_hits": 61
+    },
+    "fixed": {
+      "n": 118,
+      "informative": 118,
+      "hits": 80,
+      "changed": 92,
+      "changed_nonzero": 92,
+      "chosen_rate": 0.461864406779661,
+      "regret": 0.09957627118644068,
+      "mse": 0.09919792653002459,
+      "pair_order_hits": 80
+    },
+    "adaptive": {
+      "n": 118,
+      "informative": 118,
+      "hits": 80,
+      "changed": 94,
+      "changed_nonzero": 94,
+      "chosen_rate": 0.4639830508474576,
+      "regret": 0.09745762711864407,
+      "mse": 0.09889882842124949,
+      "pair_order_hits": 80
+    }
+  }
+}

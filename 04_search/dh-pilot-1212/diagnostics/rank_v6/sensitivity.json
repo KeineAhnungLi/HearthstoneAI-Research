@@ -1,0 +1,36 @@
+{
+  "complete": 64,
+  "missing": [],
+  "greedy": {
+    "all": {
+      "n": 64,
+      "same": 24,
+      "tie": 31,
+      "opposite": 9,
+      "mean_signed_delta": 0.10546875
+    },
+    "strong": {
+      "n": 16,
+      "same": 7,
+      "tie": 7,
+      "opposite": 2,
+      "mean_signed_delta": 0.203125
+    }
+  },
+  "redraw": {
+    "all": {
+      "n": 64,
+      "same": 34,
+      "tie": 22,
+      "opposite": 8,
+      "mean_signed_delta": 0.130859375
+    },
+    "strong": {
+      "n": 16,
+      "same": 14,
+      "tie": 1,
+      "opposite": 1,
+      "mean_signed_delta": 0.2890625
+    }
+  }
+}

@@ -1,0 +1,745 @@
+{
+  "files": [
+    {
+      "source": "solostone/evaluate_general_policy.py",
+      "release_file": "03_models/code/evaluate_general_policy.py",
+      "original_sha256": "00bf3093c469a5d32611222f692a7763a945d680b4e261b182c2a724ae0442b9",
+      "release_sha256": "c9114d5bd43659a4f4ad8c1079709888b8691644bbb1b5ea69984735b5c96a7a"
+    },
+    {
+      "source": "solostone/expanded_turn_study.py",
+      "release_file": "03_models/code/expanded_turn_study.py",
+      "original_sha256": "3bc6382b1d87bdbe9d73ce83258e93d4cde4b543a9c8b9068500bf2b7531d31e",
+      "release_sha256": "8410b02e62c15bbdc37da0cf9a69f6040d8f26ab7123d8b3a2f78cf371eeb44d"
+    },
+    {
+      "source": "solostone/ppo_preview_bridge.py",
+      "release_file": "03_models/code/ppo_preview_bridge.py",
+      "original_sha256": "98ee0d08dcd437826e5202a4f2530b7b3a3a3d933a0ef185f343889483c5d9e6",
+      "release_sha256": "98ee0d08dcd437826e5202a4f2530b7b3a3a3d933a0ef185f343889483c5d9e6"
+    },
+    {
+      "source": "solostone/dh_turn_head.py",
+      "release_file": "03_models/code/dh_turn_head.py",
+      "original_sha256": "be33849463d479a21e851f1726d2ef3dd185cb5eb93265983c025e144113c1a5",
+      "release_sha256": "be33849463d479a21e851f1726d2ef3dd185cb5eb93265983c025e144113c1a5"
+    },
+    {
+      "source": "solostone/run_burn_mage_transfer.py",
+      "release_file": "03_models/code/run_burn_mage_transfer.py",
+      "original_sha256": "6ba2d1ea39d83376a72c8b4619fb23c18f66ad522154a32b2fdecdeaf39c9815",
+      "release_sha256": "6ba2d1ea39d83376a72c8b4619fb23c18f66ad522154a32b2fdecdeaf39c9815"
+    },
+    {
+      "source": "solostone/train_deck_policy.py",
+      "release_file": "03_models/code/train_deck_policy.py",
+      "original_sha256": "3df101b33984f06d33950d39825f3a45975545e1cd29639051ecafd04df2bfc0",
+      "release_sha256": "3df101b33984f06d33950d39825f3a45975545e1cd29639051ecafd04df2bfc0"
+    },
+    {
+      "source": "solostone/dh_scale_flip_review.py",
+      "release_file": "03_models/code/dh_scale_flip_review.py",
+      "original_sha256": "d179183ca1265040c64706e08f51481c9d37384c5c493f961e6730654667faa6",
+      "release_sha256": "d179183ca1265040c64706e08f51481c9d37384c5c493f961e6730654667faa6"
+    },
+    {
+      "source": "solostone/play_burn_mage.py",
+      "release_file": "03_models/code/play_burn_mage.py",
+      "original_sha256": "b9b5d47f4c6ab6cf89cca38ce0f8c8e183e5115dce058ed21a89babddac7c189",
+      "release_sha256": "6897b98602ab96ce7fa691263018ffb8ab6f6ee3f59a1172274ea1457696f915"
+    },
+    {
+      "source": "solostone/train_mug_shaman.py",
+      "release_file": "03_models/code/train_mug_shaman.py",
+      "original_sha256": "b1f266b651c87ecdbb80fdccc5f416fbbcd317ae73e6e092b59dd0b8038432b7",
+      "release_sha256": "b1f266b651c87ecdbb80fdccc5f416fbbcd317ae73e6e092b59dd0b8038432b7"
+    },
+    {
+      "source": "solostone/train_general_policy.py",
+      "release_file": "03_models/code/train_general_policy.py",
+      "original_sha256": "035552717c683b8c3dfa9781f6656ebdc9c102e36cacec9df39146451d7dcf9d",
+      "release_sha256": "2fd3077377d49daa35356092a30665d80a1856063e5ad8a3802802c8471195bc"
+    },
+    {
+      "source": "solostone/train_match_value.py",
+      "release_file": "03_models/code/train_match_value.py",
+      "original_sha256": "1f335e61d7048fc332bfee9b140817e3142d9f2bbde183c03df1c94bea332df4",
+      "release_sha256": "468706eb7b716f6a5c69b8cbb18b7eb495f0a180bc1bcf9de6e370f00deaf57b"
+    },
+    {
+      "source": "solostone/burn_mage_transfer_ppo.py",
+      "release_file": "03_models/code/burn_mage_transfer_ppo.py",
+      "original_sha256": "d6c27d9f5df22f7662aea6fea4bc833e13b885263d5757d121b4212252d76d84",
+      "release_sha256": "d6c27d9f5df22f7662aea6fea4bc833e13b885263d5757d121b4212252d76d84"
+    },
+    {
+      "source": "solostone/lethal_replay.py",
+      "release_file": "03_models/code/lethal_replay.py",
+      "original_sha256": "c70df952d01228cecd678bbca0b0ffa8ef0487d4445ef7b6f3c8699cc1a10049",
+      "release_sha256": "c70df952d01228cecd678bbca0b0ffa8ef0487d4445ef7b6f3c8699cc1a10049"
+    },
+    {
+      "source": "solostone/train_route_ranking.py",
+      "release_file": "03_models/code/train_route_ranking.py",
+      "original_sha256": "35ae93668e6b44b6a00ba96221a56910a00fbed3cea6b55b067287582f8f415c",
+      "release_sha256": "d364d87788c27aee131e2f07b9fc4b877dc2d7f6d64f712cedd94b6f04ceac5f"
+    },
+    {
+      "source": "solostone/ppo_lethal_experiment.py",
+      "release_file": "03_models/code/ppo_lethal_experiment.py",
+      "original_sha256": "d8629d87dbdca49f726af827b954f6ad8718acf399ad8faff834e9c171c230c3",
+      "release_sha256": "86b8417e24f7f1ec2f025ae953716b4ed7162f45ea50d90949dadb1fabb979b5"
+    },
+    {
+      "source": "solostone/evaluate_rogue_activation.py",
+      "release_file": "03_models/code/evaluate_rogue_activation.py",
+      "original_sha256": "40a1752d0a68808e2e57c0cd12179eccc890671951b61470b36bf67f60d4f3e7",
+      "release_sha256": "40a1752d0a68808e2e57c0cd12179eccc890671951b61470b36bf67f60d4f3e7"
+    },
+    {
+      "source": "solostone/run_3702_retrain.py",
+      "release_file": "03_models/code/run_3702_retrain.py",
+      "original_sha256": "a9fa7513715b4b2dd538c588997a5cd363de3f3f1bdfd3ebeeac16267e1f32a4",
+      "release_sha256": "f74b27abf4d128a66b1208f05d324024b91b7d68250d2fabc1f3b4361536c7c5"
+    },
+    {
+      "source": "solostone/ranked_duels.py",
+      "release_file": "03_models/code/ranked_duels.py",
+      "original_sha256": "b3a3a2564e449111e5f1aa98f7056fa9bf99e6f7a04239f740fe24e97f7680fa",
+      "release_sha256": "6ffd22591eef7c041b678de07aa5cfeb0daec1701297e94b0415a3c8a4655040"
+    },
+    {
+      "source": "solostone/dh_tempo_pairs.py",
+      "release_file": "03_models/code/dh_tempo_pairs.py",
+      "original_sha256": "f7f2dd9f144ae0cfc83799240ecc828f4ab73405f8c23c45abffeadf0ab0f5db",
+      "release_sha256": "f7f2dd9f144ae0cfc83799240ecc828f4ab73405f8c23c45abffeadf0ab0f5db"
+    },
+    {
+      "source": "solostone/blood_dk_dev.py",
+      "release_file": "03_models/code/blood_dk_dev.py",
+      "original_sha256": "048c7bfaecffb04e206a9801c139311d05f0e06c15421ca480db11d784ab04fd",
+      "release_sha256": "048c7bfaecffb04e206a9801c139311d05f0e06c15421ca480db11d784ab04fd"
+    },
+    {
+      "source": "solostone/run_policy_only_ppo.py",
+      "release_file": "03_models/code/run_policy_only_ppo.py",
+      "original_sha256": "764123bfc7eaa3b5225e395240c27ca260af4d72400ac93794f44c4355f55650",
+      "release_sha256": "764123bfc7eaa3b5225e395240c27ca260af4d72400ac93794f44c4355f55650"
+    },
+    {
+      "source": "solostone/run_deck_training.py",
+      "release_file": "03_models/code/run_deck_training.py",
+      "original_sha256": "185d7333333ef74ce753f80834730a0140ee5ed784877157680af5676a1f1099",
+      "release_sha256": "185d7333333ef74ce753f80834730a0140ee5ed784877157680af5676a1f1099"
+    },
+    {
+      "source": "solostone/blood_dk_dev_train.py",
+      "release_file": "03_models/code/blood_dk_dev_train.py",
+      "original_sha256": "38e4a1f0739ac2b33f87883caacd13de9c872ce9369c25acf67bdbdaf3a06122",
+      "release_sha256": "38e4a1f0739ac2b33f87883caacd13de9c872ce9369c25acf67bdbdaf3a06122"
+    },
+    {
+      "source": "solostone/evaluate_mage_end_guard.py",
+      "release_file": "03_models/code/evaluate_mage_end_guard.py",
+      "original_sha256": "6f43a189b1b89a09972ae68d280aff8539b4ef8f4f5bb02464493358a8257822",
+      "release_sha256": "6f43a189b1b89a09972ae68d280aff8539b4ef8f4f5bb02464493358a8257822"
+    },
+    {
+      "source": "solostone/turn_outcome_experiment.py",
+      "release_file": "03_models/code/turn_outcome_experiment.py",
+      "original_sha256": "8e591d5699bfbf7cb80b7f26f770cd9d21e0086f4f251ff0c153c044dfe4c93a",
+      "release_sha256": "148176aa5d01229d0095298ae231f2b777ff8f45cee2c7787079a6625ecb8f2f"
+    },
+    {
+      "source": "solostone/dh_scale_student.py",
+      "release_file": "03_models/code/dh_scale_student.py",
+      "original_sha256": "cc0d73250205cd57269b7fabeabc5e3dc1c86b268239e01d73874da7e505a598",
+      "release_sha256": "cc0d73250205cd57269b7fabeabc5e3dc1c86b268239e01d73874da7e505a598"
+    },
+    {
+      "source": "solostone/dh_tempo.py",
+      "release_file": "03_models/code/dh_tempo.py",
+      "original_sha256": "0078b7f136a8bf19bc741bc06d3fb21cc6525aca69eefe25bf7ab3d111957893",
+      "release_sha256": "0078b7f136a8bf19bc741bc06d3fb21cc6525aca69eefe25bf7ab3d111957893"
+    },
+    {
+      "source": "solostone/prepare_rogue_road.py",
+      "release_file": "03_models/code/prepare_rogue_road.py",
+      "original_sha256": "1edd3c9d037c760e2b5c31a84428533e79cf0811e57c01f114274d9492aec82f",
+      "release_sha256": "1edd3c9d037c760e2b5c31a84428533e79cf0811e57c01f114274d9492aec82f"
+    },
+    {
+      "source": "solostone/summarize_ranked_swiss.py",
+      "release_file": "03_models/code/summarize_ranked_swiss.py",
+      "original_sha256": "4e83870a9f89165f73424246386dabd247fd0c5346b680085f65cc2996d5c8cf",
+      "release_sha256": "013d1349b788c5cd6739c266e9ca1d1de6e324ba69f30c6f9d77453f3bf991f7"
+    },
+    {
+      "source": "solostone/train_burn_mage_expansion.py",
+      "release_file": "03_models/code/train_burn_mage_expansion.py",
+      "original_sha256": "33f2353f1c4ee41fead5640d002fb4f5ab81cbf221e637f7df5b35f7b52b77e5",
+      "release_sha256": "33f2353f1c4ee41fead5640d002fb4f5ab81cbf221e637f7df5b35f7b52b77e5"
+    },
+    {
+      "source": "solostone/rogue_r2_frozen_eval.py",
+      "release_file": "03_models/code/rogue_r2_frozen_eval.py",
+      "original_sha256": "4c763ff2008b306c5f5f55777a0b19f8b48babc04f184a05560f9aff78e59b80",
+      "release_sha256": "4c763ff2008b306c5f5f55777a0b19f8b48babc04f184a05560f9aff78e59b80"
+    },
+    {
+      "source": "solostone/blood_dk_initialization.py",
+      "release_file": "03_models/code/blood_dk_initialization.py",
+      "original_sha256": "290a3ef3fc0399275356a77175cd98ea5ee788d7523d8aef0cb89fd8e9fc55df",
+      "release_sha256": "290a3ef3fc0399275356a77175cd98ea5ee788d7523d8aef0cb89fd8e9fc55df"
+    },
+    {
+      "source": "solostone/train_family_baselines.py",
+      "release_file": "03_models/code/train_family_baselines.py",
+      "original_sha256": "2f653bb39b382783cda03921788cc3183387a501133dea6b2e2a1c15f575e710",
+      "release_sha256": "2f653bb39b382783cda03921788cc3183387a501133dea6b2e2a1c15f575e710"
+    },
+    {
+      "source": "solostone/dh_scale_results.py",
+      "release_file": "03_models/code/dh_scale_results.py",
+      "original_sha256": "e74f3b2fef2644620efc2df8fb4a11282afad42d1d0ac5a7fee104479ec16852",
+      "release_sha256": "e74f3b2fef2644620efc2df8fb4a11282afad42d1d0ac5a7fee104479ec16852"
+    },
+    {
+      "source": "solostone/dh_scale_trial.py",
+      "release_file": "03_models/code/dh_scale_trial.py",
+      "original_sha256": "23c138b8d6aab931d90aab83650a79fd4b9a3d5d0bf433003fe3f66383401a6d",
+      "release_sha256": "23c138b8d6aab931d90aab83650a79fd4b9a3d5d0bf433003fe3f66383401a6d"
+    },
+    {
+      "source": "solostone/swiss_league.py",
+      "release_file": "03_models/code/swiss_league.py",
+      "original_sha256": "0b8e92485ea6a8da4ac2bb5807225e8e7cde2cb556a3b65a4c8c99060d59cfcb",
+      "release_sha256": "43863bf12757547056cb4253bf6afe2af37f198ecc0c93dd32342cf7e23acef2"
+    },
+    {
+      "source": "solostone/dh_scale_ppo.py",
+      "release_file": "03_models/code/dh_scale_ppo.py",
+      "original_sha256": "3ca9304262fd265b6d95241f28bd64b19282a2c64324588376758b35cfa15408",
+      "release_sha256": "3ca9304262fd265b6d95241f28bd64b19282a2c64324588376758b35cfa15408"
+    },
+    {
+      "source": "solostone/burn_mage_turn.py",
+      "release_file": "03_models/code/burn_mage_turn.py",
+      "original_sha256": "d7ebcb64642aba383042fb5eeb63f4ed7f4d760447fac04a39680ba24bdfbb21",
+      "release_sha256": "d7ebcb64642aba383042fb5eeb63f4ed7f4d760447fac04a39680ba24bdfbb21"
+    },
+    {
+      "source": "solostone/dh_turn_trial.py",
+      "release_file": "03_models/code/dh_turn_trial.py",
+      "original_sha256": "565fe3b95e6d037629fc28a6e77e1717c29a9a284cc7923a8b1d4c69df890c60",
+      "release_sha256": "565fe3b95e6d037629fc28a6e77e1717c29a9a284cc7923a8b1d4c69df890c60"
+    },
+    {
+      "source": "solostone/dh_scale_continue.py",
+      "release_file": "03_models/code/dh_scale_continue.py",
+      "original_sha256": "71de259a7816f7212720dfe757de25da1ed9b1d26792c215c53d6cad70ba967c",
+      "release_sha256": "71de259a7816f7212720dfe757de25da1ed9b1d26792c215c53d6cad70ba967c"
+    },
+    {
+      "source": "solostone/blood_dk_consequence_pilot.py",
+      "release_file": "03_models/code/blood_dk_consequence_pilot.py",
+      "original_sha256": "ee0b38558dd43125c9768b5761345b9571364d79310cacb1ee71417d6d2b5a72",
+      "release_sha256": "ee0b38558dd43125c9768b5761345b9571364d79310cacb1ee71417d6d2b5a72"
+    },
+    {
+      "source": "solostone/blood_dk_dev_data.py",
+      "release_file": "03_models/code/blood_dk_dev_data.py",
+      "original_sha256": "89c5dd282dba50f330eb85f55c17e614c9946ee354ea745c63adc21778b1dc40",
+      "release_sha256": "89c5dd282dba50f330eb85f55c17e614c9946ee354ea745c63adc21778b1dc40"
+    },
+    {
+      "source": "solostone/family_policy.py",
+      "release_file": "03_models/code/family_policy.py",
+      "original_sha256": "e0da52d6cbdad2b8f2eb8ef361b7af121f8c8dce6c7dff72662c7a8eb7fb5d3e",
+      "release_sha256": "e0da52d6cbdad2b8f2eb8ef361b7af121f8c8dce6c7dff72662c7a8eb7fb5d3e"
+    },
+    {
+      "source": "solostone/evaluate_blood_dk_field.py",
+      "release_file": "03_models/code/evaluate_blood_dk_field.py",
+      "original_sha256": "e1bd727bd49e2f5adfe8337fd02983769e95617e5cf5e29ea0c63607d9e31e5d",
+      "release_sha256": "e1bd727bd49e2f5adfe8337fd02983769e95617e5cf5e29ea0c63607d9e31e5d"
+    },
+    {
+      "source": "solostone/train_ranked_policies.py",
+      "release_file": "03_models/code/train_ranked_policies.py",
+      "original_sha256": "6ec3dea32ea76612bed9caa07f533af29120544ab2874eb12fdb7a16b6e35f8f",
+      "release_sha256": "2bf2fbe9a18746306a0b5f8c048dcbf02046eb6148bb84468ea8d594ffb727eb"
+    },
+    {
+      "source": "solostone/dh_search_pilot.py",
+      "release_file": "03_models/code/dh_search_pilot.py",
+      "original_sha256": "9475c70699c26474dfec2ef758bad4a3d018723423eb0a923c7466217481809d",
+      "release_sha256": "9475c70699c26474dfec2ef758bad4a3d018723423eb0a923c7466217481809d"
+    },
+    {
+      "source": "solostone/turn_guard.py",
+      "release_file": "03_models/code/turn_guard.py",
+      "original_sha256": "95963768bcafb4aaa652d2d645ee961a37be8dce4bf030d644f57a17bfd53481",
+      "release_sha256": "e76e271aa2ac5bf5ddf0bcf2233375f9b418a7080c9b04c76a41ea174f83011f"
+    },
+    {
+      "source": "solostone/deck_policy.py",
+      "release_file": "03_models/code/deck_policy.py",
+      "original_sha256": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130",
+      "release_sha256": "5e79f9c9f52e5295f15bbcc516733cb5bebc36aebea6f23d6f8363acf26d7235"
+    },
+    {
+      "source": "solostone/replay_amitut.py",
+      "release_file": "03_models/code/replay_amitut.py",
+      "original_sha256": "808733994fab2167274831df778f4445f6afa299d22c5e58ecb79901b81f8750",
+      "release_sha256": "808733994fab2167274831df778f4445f6afa299d22c5e58ecb79901b81f8750"
+    },
+    {
+      "source": "solostone/burn_mage_route_review.py",
+      "release_file": "03_models/code/burn_mage_route_review.py",
+      "original_sha256": "b46eddf8b9e41c771fd30bd96e2d12e9e5de1fb5d9cd35884a3c9d6adc0bbceb",
+      "release_sha256": "b46eddf8b9e41c771fd30bd96e2d12e9e5de1fb5d9cd35884a3c9d6adc0bbceb"
+    },
+    {
+      "source": "solostone/replay_primordial_overseer.py",
+      "release_file": "03_models/code/replay_primordial_overseer.py",
+      "original_sha256": "9b144eeae76480e4f8d552b5307856aefe172a2e2b2d9e33b6d80f6f4c78ae07",
+      "release_sha256": "9b144eeae76480e4f8d552b5307856aefe172a2e2b2d9e33b6d80f6f4c78ae07"
+    },
+    {
+      "source": "solostone/coin_rogue_activation_search.py",
+      "release_file": "03_models/code/coin_rogue_activation_search.py",
+      "original_sha256": "bc82d3e6e434e9eaee56fa6e27bf5d59da7a67615bffe44a819e8e2f33213b3f",
+      "release_sha256": "bc82d3e6e434e9eaee56fa6e27bf5d59da7a67615bffe44a819e8e2f33213b3f"
+    },
+    {
+      "source": "solostone/coin_rogue_road.py",
+      "release_file": "03_models/code/coin_rogue_road.py",
+      "original_sha256": "49b617b96a6590a6279154330fc342c01c76ce76d283ed1e5f9b1e0eb094f98f",
+      "release_sha256": "49b617b96a6590a6279154330fc342c01c76ce76d283ed1e5f9b1e0eb094f98f"
+    },
+    {
+      "source": "solostone/replay_vyranoth_cohort.py",
+      "release_file": "03_models/code/replay_vyranoth_cohort.py",
+      "original_sha256": "65b64285a722de1c3ec1ff04f2570f17fbc016cf2f4b42f3c4870d3de9bc44c8",
+      "release_sha256": "65b64285a722de1c3ec1ff04f2570f17fbc016cf2f4b42f3c4870d3de9bc44c8"
+    },
+    {
+      "source": "solostone/AI_ARCHITECTURE.md",
+      "release_file": "03_models/docs/AI_ARCHITECTURE.md",
+      "original_sha256": "1ae6e9f150b1a227d481f9a44577f1be37cd113d47f96f9ebec5fd106e4ed90f",
+      "release_sha256": "1ae6e9f150b1a227d481f9a44577f1be37cd113d47f96f9ebec5fd106e4ed90f"
+    },
+    {
+      "source": "solostone/POLICY_DIAGNOSIS_1119.md",
+      "release_file": "03_models/docs/POLICY_DIAGNOSIS_1119.md",
+      "original_sha256": "97b2b670ce360baaa55db6e98c0feb19e25e9824ce8e9026d37d141089e010c7",
+      "release_sha256": "97b2b670ce360baaa55db6e98c0feb19e25e9824ce8e9026d37d141089e010c7"
+    },
+    {
+      "source": "solostone/DH_SCALED_PPO_1124.md",
+      "release_file": "03_models/docs/DH_SCALED_PPO_1124.md",
+      "original_sha256": "9d1c4a9b1d61588696177faa5a6f8759625e15e833cd2dbee195094f508f239f",
+      "release_sha256": "9d1c4a9b1d61588696177faa5a6f8759625e15e833cd2dbee195094f508f239f"
+    },
+    {
+      "source": "solostone/DH_PPO_RUN_1130.md",
+      "release_file": "03_models/docs/DH_PPO_RUN_1130.md",
+      "original_sha256": "7e5501fd673129d871b3641135ef906c7c666fe2306db9b9603f9dc3d6df8293",
+      "release_sha256": "7e5501fd673129d871b3641135ef906c7c666fe2306db9b9603f9dc3d6df8293"
+    },
+    {
+      "source": "solostone/DH_PARALLEL_NEXT_1202.md",
+      "release_file": "03_models/docs/DH_PARALLEL_NEXT_1202.md",
+      "original_sha256": "e8feaf9f4a3c49ae9a2138a7b0cdc073d53f2dc1100aa22440404391e7dad74c",
+      "release_sha256": "e8feaf9f4a3c49ae9a2138a7b0cdc073d53f2dc1100aa22440404391e7dad74c"
+    },
+    {
+      "source": "solostone/DECK_IMPORT.md",
+      "release_file": "03_models/docs/DECK_IMPORT.md",
+      "original_sha256": "52af5ad2ec61941e78265d0a7d0a6b44cb35c9889b9d572c597921c1f02c1268",
+      "release_sha256": "e6ecd202f73ac5ad9a752dd6fa78f6067d7dab952312db85e1ae684f64ea81ba"
+    },
+    {
+      "source": "solostone/OPEN_LIMITATIONS.md",
+      "release_file": "03_models/docs/OPEN_LIMITATIONS.md",
+      "original_sha256": "373038208725bc66318924ba7bb6c1aee082415e44cc399441cdf2b881386c75",
+      "release_sha256": "98553ec926aa26481afcfbbfed0ac3865e428d619c84576efeefba1cbdd319b2"
+    },
+    {
+      "source": "burn-1213/model/deck_policy.py",
+      "release_file": "03_models/code/experiments/burn-1213/model/deck_policy.py",
+      "original_sha256": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130",
+      "release_sha256": "5e79f9c9f52e5295f15bbcc516733cb5bebc36aebea6f23d6f8363acf26d7235"
+    },
+    {
+      "source": "burn-1213/model/export_bc.py",
+      "release_file": "03_models/code/experiments/burn-1213/model/export_bc.py",
+      "original_sha256": "708665ba42516a93258e4e89ab5f9bdd3d0dbc259dff802f0ac18d3de03c3655",
+      "release_sha256": "3124f5287baa37b616027430dba92dbf1f405411364e6e26a22ae02318dca2b9"
+    },
+    {
+      "source": "burn-1213/model/train.py",
+      "release_file": "03_models/code/experiments/burn-1213/model/train.py",
+      "original_sha256": "e1da674e0469735f1835446f85d737d4dc7b1ca1c6a3ca024faa710e917c8515",
+      "release_sha256": "e1da674e0469735f1835446f85d737d4dc7b1ca1c6a3ca024faa710e917c8515"
+    },
+    {
+      "source": "burn-1213/model/verify_pack.py",
+      "release_file": "03_models/code/experiments/burn-1213/model/verify_pack.py",
+      "original_sha256": "19876eec8491334bbc14c70e7521555843e5a79d7c3c22b0d5e39fccdfd638ab",
+      "release_sha256": "19876eec8491334bbc14c70e7521555843e5a79d7c3c22b0d5e39fccdfd638ab"
+    },
+    {
+      "source": "burn-1213/duels.py",
+      "release_file": "03_models/code/experiments/burn-1213/duels.py",
+      "original_sha256": "5615ff08418a7f7a0f65d72c4a2f27f3fcb1bf442856f4056f7d600890bf859d",
+      "release_sha256": "5615ff08418a7f7a0f65d72c4a2f27f3fcb1bf442856f4056f7d600890bf859d"
+    },
+    {
+      "source": "burn-1213/mage_turn.py",
+      "release_file": "03_models/code/experiments/burn-1213/mage_turn.py",
+      "original_sha256": "8d01f04944cf3b173197d801e3e03043c53b30b0b289b813775d3e7f404e8fd4",
+      "release_sha256": "8d01f04944cf3b173197d801e3e03043c53b30b0b289b813775d3e7f404e8fd4"
+    },
+    {
+      "source": "burn-1213/opportunities.py",
+      "release_file": "03_models/code/experiments/burn-1213/opportunities.py",
+      "original_sha256": "09381c9ebfcb3e8d48c711da16afa4846b481546a2089f564e8c5bd33373ef4e",
+      "release_sha256": "aa9696decea56be438f90e11ffa20ba9799440c415b043029a7c427197018c71"
+    },
+    {
+      "source": "burn-1213/report.py",
+      "release_file": "03_models/code/experiments/burn-1213/report.py",
+      "original_sha256": "6292b0ec7b2870fd4b80dc7676b1eef39ecac5becb8f5085cee5a88573eb35b6",
+      "release_sha256": "ef05874dade1fae31ddc7464024f39564a342eb34ae23cb7656ec7273c5f6637"
+    },
+    {
+      "source": "burn-1213/strict/enhance.py",
+      "release_file": "03_models/code/experiments/burn-1213/strict/enhance.py",
+      "original_sha256": "794be9766a42cf49fc7b1cbe31ada5ec9c2761ae7913048bd567a67c989430e8",
+      "release_sha256": "1389f5fdcc894b30c00b80c533de5a2e23d5392c771d5a5d860c87c270fb67d2"
+    },
+    {
+      "source": "burn-1213/strict/fetch_hsguru.py",
+      "release_file": "03_models/code/experiments/burn-1213/strict/fetch_hsguru.py",
+      "original_sha256": "be282a66db930a19c602812cf6d1ba9aa116623de45ee5aed97e283cef49345d",
+      "release_sha256": "7e13d3845eb560bbcce6902fdbe0449af584f120e37b7061d28662f462b63517"
+    },
+    {
+      "source": "burn-1213/strict/legacy.py",
+      "release_file": "03_models/code/experiments/burn-1213/strict/legacy.py",
+      "original_sha256": "ca2322d42501795e8df6d799846d74ab9de61de95e6f63058ba6eebb4ca67db2",
+      "release_sha256": "ca2322d42501795e8df6d799846d74ab9de61de95e6f63058ba6eebb4ca67db2"
+    },
+    {
+      "source": "burn-1213/strict/strict_mage.py",
+      "release_file": "03_models/code/experiments/burn-1213/strict/strict_mage.py",
+      "original_sha256": "45f63bb151777c79e5f414e9d549e685834715ef8eeba57fd1d29a8219761d44",
+      "release_sha256": "7a9f1f081f9ab60812db0541ffbb6589c37ea127bbef7ea36de15d8309e89b88"
+    },
+    {
+      "source": "burn-1213/source/intake.py",
+      "release_file": "03_models/code/experiments/burn-1213/source/intake.py",
+      "original_sha256": "9da33548722e273d17fccd730cf2cd2fbacbb78255f4db1ece09d45ec5530242",
+      "release_sha256": "340bd044345f9adc0cda92f4cb6c5263fb39c235f0632e7aa358437fb3ec60f2"
+    },
+    {
+      "source": "druid-1213/model/audit_recovered.py",
+      "release_file": "03_models/code/experiments/druid-1213/model/audit_recovered.py",
+      "original_sha256": "54f089ab5db4867774f66cc82714a0d6f838c90f99edf6966b0fc8c893f25a6f",
+      "release_sha256": "54f089ab5db4867774f66cc82714a0d6f838c90f99edf6966b0fc8c893f25a6f"
+    },
+    {
+      "source": "druid-1213/model/build_joint.py",
+      "release_file": "03_models/code/experiments/druid-1213/model/build_joint.py",
+      "original_sha256": "26f745c1dd596e73209fb03a7f142c28d83628d323a87d0306eee98084c88bf6",
+      "release_sha256": "1879db21bde2b417b91c00c6b944a33fb0f9efc27d9bdf798886537f48c74bb2"
+    },
+    {
+      "source": "druid-1213/model/deck_policy.py",
+      "release_file": "03_models/code/experiments/druid-1213/model/deck_policy.py",
+      "original_sha256": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130",
+      "release_sha256": "5e79f9c9f52e5295f15bbcc516733cb5bebc36aebea6f23d6f8363acf26d7235"
+    },
+    {
+      "source": "druid-1213/model/export_bc.py",
+      "release_file": "03_models/code/experiments/druid-1213/model/export_bc.py",
+      "original_sha256": "82358e1feb4b68d1e7c1d30bb2957707609ccf66cafa85fc8fb3d423396277b7",
+      "release_sha256": "82358e1feb4b68d1e7c1d30bb2957707609ccf66cafa85fc8fb3d423396277b7"
+    },
+    {
+      "source": "druid-1213/model/paired_actions.py",
+      "release_file": "03_models/code/experiments/druid-1213/model/paired_actions.py",
+      "original_sha256": "62b6622ce3c6bf3e42ccc24187171bf692b43a0f9be5ca84fffab98d11ffa885",
+      "release_sha256": "62b6622ce3c6bf3e42ccc24187171bf692b43a0f9be5ca84fffab98d11ffa885"
+    },
+    {
+      "source": "druid-1213/model/prepare_specialist.py",
+      "release_file": "03_models/code/experiments/druid-1213/model/prepare_specialist.py",
+      "original_sha256": "3cdd608b5dc79f4e8b696a1f943ede8cf58b2327fd1a3509ab9be232d76782f3",
+      "release_sha256": "3cdd608b5dc79f4e8b696a1f943ede8cf58b2327fd1a3509ab9be232d76782f3"
+    },
+    {
+      "source": "druid-1213/model/style.py",
+      "release_file": "03_models/code/experiments/druid-1213/model/style.py",
+      "original_sha256": "960d0211ce1a4fabe288ccbb3ec4f99e9495b5bd540f643ba07f2ebdef0a95fd",
+      "release_sha256": "960d0211ce1a4fabe288ccbb3ec4f99e9495b5bd540f643ba07f2ebdef0a95fd"
+    },
+    {
+      "source": "druid-1213/model/train.py",
+      "release_file": "03_models/code/experiments/druid-1213/model/train.py",
+      "original_sha256": "e1da674e0469735f1835446f85d737d4dc7b1ca1c6a3ca024faa710e917c8515",
+      "release_sha256": "e1da674e0469735f1835446f85d737d4dc7b1ca1c6a3ca024faa710e917c8515"
+    },
+    {
+      "source": "druid-1213/model/verify_pack.py",
+      "release_file": "03_models/code/experiments/druid-1213/model/verify_pack.py",
+      "original_sha256": "19876eec8491334bbc14c70e7521555843e5a79d7c3c22b0d5e39fccdfd638ab",
+      "release_sha256": "19876eec8491334bbc14c70e7521555843e5a79d7c3c22b0d5e39fccdfd638ab"
+    },
+    {
+      "source": "druid-1213/arena/arena.py",
+      "release_file": "03_models/code/experiments/druid-1213/arena/arena.py",
+      "original_sha256": "bc4ee26b33df76b611df6a5dea9b31c357ceccbb58dedbc671b958abb61e85d9",
+      "release_sha256": "e8b828fc603cafd4634e5ac8ca6846ae80074f53ecb75e80d11c4a4a3aa7a5f8"
+    },
+    {
+      "source": "druid-1213/arena/check_results.py",
+      "release_file": "03_models/code/experiments/druid-1213/arena/check_results.py",
+      "original_sha256": "22de9da2a32ffb888c13cf2dccd3a0d9a676a8bd23b7fd066b4c14c51124a4d9",
+      "release_sha256": "22de9da2a32ffb888c13cf2dccd3a0d9a676a8bd23b7fd066b4c14c51124a4d9"
+    },
+    {
+      "source": "druid-1213/arena/compare_page.py",
+      "release_file": "03_models/code/experiments/druid-1213/arena/compare_page.py",
+      "original_sha256": "fdaf63c7da973de67fc734c611d89c36bae3ea792c5817ced4f35cd27ec836ba",
+      "release_sha256": "fdaf63c7da973de67fc734c611d89c36bae3ea792c5817ced4f35cd27ec836ba"
+    },
+    {
+      "source": "druid-1213/arena/paired_review.py",
+      "release_file": "03_models/code/experiments/druid-1213/arena/paired_review.py",
+      "original_sha256": "71b30620082f0bf98bff88007766f534d2a338ad7316b32d49d556787e5a4520",
+      "release_sha256": "71b30620082f0bf98bff88007766f534d2a338ad7316b32d49d556787e5a4520"
+    },
+    {
+      "source": "druid-1213/arena/profile_play.py",
+      "release_file": "03_models/code/experiments/druid-1213/arena/profile_play.py",
+      "original_sha256": "8312573aad40c9f5fcb34f0db8ebb400878ef3abcafe29250418ab4d86618a66",
+      "release_sha256": "8312573aad40c9f5fcb34f0db8ebb400878ef3abcafe29250418ab4d86618a66"
+    },
+    {
+      "source": "druid-1213/arena/repro_faults.py",
+      "release_file": "03_models/code/experiments/druid-1213/arena/repro_faults.py",
+      "original_sha256": "74bb04fb6731c239469c7fc58ec248e2c8049c0d46eb53eb2b9d6b245a77f84d",
+      "release_sha256": "74bb04fb6731c239469c7fc58ec248e2c8049c0d46eb53eb2b9d6b245a77f84d"
+    },
+    {
+      "source": "druid-1213/arena/run_kaggle.py",
+      "release_file": "03_models/code/experiments/druid-1213/arena/run_kaggle.py",
+      "original_sha256": "10cd1e49374cd3d5829d649e2e9ba50be9bb43ef03912778c8d58c02e1d0142a",
+      "release_sha256": "10cd1e49374cd3d5829d649e2e9ba50be9bb43ef03912778c8d58c02e1d0142a"
+    },
+    {
+      "source": "druid-1213/arena/shards.py",
+      "release_file": "03_models/code/experiments/druid-1213/arena/shards.py",
+      "original_sha256": "480313b4b455ffbf9e7557a08c8948d3203784fb17f4d97094cc8b11b38f1c99",
+      "release_sha256": "480313b4b455ffbf9e7557a08c8948d3203784fb17f4d97094cc8b11b38f1c99"
+    },
+    {
+      "source": "druid-1213/strict/audit_targets.py",
+      "release_file": "03_models/code/experiments/druid-1213/strict/audit_targets.py",
+      "original_sha256": "948db5fb531dd0d73a6294a5f130db6e85efc997f4c05c0f43c873f1efe311df",
+      "release_sha256": "948db5fb531dd0d73a6294a5f130db6e85efc997f4c05c0f43c873f1efe311df"
+    },
+    {
+      "source": "druid-1213/strict/enhance.py",
+      "release_file": "03_models/code/experiments/druid-1213/strict/enhance.py",
+      "original_sha256": "29179a50413dcd03997decd7e447ce56202554e7bfb0d3e9de130b7792dd454f",
+      "release_sha256": "29179a50413dcd03997decd7e447ce56202554e7bfb0d3e9de130b7792dd454f"
+    },
+    {
+      "source": "druid-1213/strict/fetch_hsguru.py",
+      "release_file": "03_models/code/experiments/druid-1213/strict/fetch_hsguru.py",
+      "original_sha256": "e548e4155216eb989a6af9fb5ef62389c7b2f3ca6d241f89533d1e99967254f2",
+      "release_sha256": "e548e4155216eb989a6af9fb5ef62389c7b2f3ca6d241f89533d1e99967254f2"
+    },
+    {
+      "source": "druid-1213/strict/strict_druid.py",
+      "release_file": "03_models/code/experiments/druid-1213/strict/strict_druid.py",
+      "original_sha256": "99a0a95ea65d696fde6b784811422a8ad8eb5a553674609726e41746ab4ae6c8",
+      "release_sha256": "82c24f8b9a45206eb4d805c1104ff5908fac5d3df3418d989e89727349cc3a76"
+    },
+    {
+      "source": "druid-1213/source/intake.py",
+      "release_file": "03_models/code/experiments/druid-1213/source/intake.py",
+      "original_sha256": "bcd1db890d2f41b70ccf54d73e3c52fbb2714841d8c3d5768538832ddcdc2c4c",
+      "release_sha256": "bcd1db890d2f41b70ccf54d73e3c52fbb2714841d8c3d5768538832ddcdc2c4c"
+    },
+    {
+      "source": "druid-1213/general_cpu.py",
+      "release_file": "03_models/code/experiments/druid-1213/general_cpu.py",
+      "original_sha256": "f0d6b9bbcd22f19950c2522980a8e1d5a7175e2235a21e4f608a0cde0550edb0",
+      "release_sha256": "f0d6b9bbcd22f19950c2522980a8e1d5a7175e2235a21e4f608a0cde0550edb0"
+    },
+    {
+      "source": "druid-1213/pair_train.py",
+      "release_file": "03_models/code/experiments/druid-1213/pair_train.py",
+      "original_sha256": "8b922f7dc831ebafadcd3e7d741914e0f33e0946dca9930af0d2dfee3abe79d6",
+      "release_sha256": "8b922f7dc831ebafadcd3e7d741914e0f33e0946dca9930af0d2dfee3abe79d6"
+    },
+    {
+      "source": "druid-1213/finish_run.py",
+      "release_file": "03_models/code/experiments/druid-1213/finish_run.py",
+      "original_sha256": "5ec4fc990ddf05e6fe78c8a4917fa20a4a23dd5a13d1f98ed17ada428c5396a3",
+      "release_sha256": "9a179a6288aee5f765659f360bf28354f1be5bf9d7b0ac6e9bf349191ad0a9a2"
+    },
+    {
+      "source": "druid-1213/read_epoch.py",
+      "release_file": "03_models/code/experiments/druid-1213/read_epoch.py",
+      "original_sha256": "701decead1812f9543d6ed49a76d7ea97de372bbef6d3cfb41b5413163121f23",
+      "release_sha256": "a8751932420ee95d365ac8547153e398c9e69b4f04c40fcd318bd36162d3cb6a"
+    },
+    {
+      "source": "swiss-1214/analysis_league.py",
+      "release_file": "03_models/code/experiments/swiss-1214/analysis_league.py",
+      "original_sha256": "fd29fa5cc7f38b97a3cdb12ef776417e5868c216b0dd90b8deedd8c4908e938c",
+      "release_sha256": "fd29fa5cc7f38b97a3cdb12ef776417e5868c216b0dd90b8deedd8c4908e938c"
+    },
+    {
+      "source": "swiss-1214/legacy.py",
+      "release_file": "03_models/code/experiments/swiss-1214/legacy.py",
+      "original_sha256": "af99a4454f183b8c760962fcbde9e8b85bfbe709b0d30ff4f92ce2797e9dd886",
+      "release_sha256": "2521791df8332f6794a137d1d9ceac8da8e76e6f0c9c86c5e620990687469d5a"
+    },
+    {
+      "source": "swiss-1214/match.py",
+      "release_file": "03_models/code/experiments/swiss-1214/match.py",
+      "original_sha256": "044192451f661c65b250d625ca182b16e8556e66f08adb93277e25414fc202fd",
+      "release_sha256": "044192451f661c65b250d625ca182b16e8556e66f08adb93277e25414fc202fd"
+    },
+    {
+      "source": "swiss-1214/swiss.py",
+      "release_file": "03_models/code/experiments/swiss-1214/swiss.py",
+      "original_sha256": "67853b5abeab6b4a3d396281e5bb4a26fdb45059861d30f73518f3b0aeddcc7a",
+      "release_sha256": "67853b5abeab6b4a3d396281e5bb4a26fdb45059861d30f73518f3b0aeddcc7a"
+    },
+    {
+      "source": "swiss-1214/resume.py",
+      "release_file": "03_models/code/experiments/swiss-1214/resume.py",
+      "original_sha256": "8a25729f11250a2fb4c75b585d3760b23a2c67508fd9dd9111225177d052e8dc",
+      "release_sha256": "8a25729f11250a2fb4c75b585d3760b23a2c67508fd9dd9111225177d052e8dc"
+    },
+    {
+      "source": "swiss-1214/dh_adapter.py",
+      "release_file": "03_models/code/experiments/swiss-1214/dh_adapter.py",
+      "original_sha256": "708bb734c1f5ee1698f752f5aa2a0e5bafe29b9a997497677d51f81bf52b4255",
+      "release_sha256": "780df3fcc7a3f8a205b7bf0a73295c0be2d3514f484fd15db20f5da2d5572df8"
+    },
+    {
+      "source": "swiss-1214/dh_search_adapter.py",
+      "release_file": "03_models/code/experiments/swiss-1214/dh_search_adapter.py",
+      "original_sha256": "da5df6998dfaecb23150c47183f9a91d58561f5575526cb412653bf202402831",
+      "release_sha256": "e79432f07d0edbfd2b5bae8dc2ffce9f02433f32f159864d10013813c1de3b5a"
+    },
+    {
+      "source": "swiss-1214/druid_adapter.py",
+      "release_file": "03_models/code/experiments/swiss-1214/druid_adapter.py",
+      "original_sha256": "49acb98f57fe3cfde5dc468cae31478af0c074f138158ecd3ca48c7da6f669e0",
+      "release_sha256": "2328eba4f775f1e642235070eb9df185c8c910a9f133f56ce00abe0bac3705f5"
+    },
+    {
+      "source": "swiss-1214/paired_dh.py",
+      "release_file": "03_models/code/experiments/swiss-1214/paired_dh.py",
+      "original_sha256": "acddd03b1fbba3a510ad5458b3ada57dbc13fa13fb3ff16ef59708829ae62245",
+      "release_sha256": "acddd03b1fbba3a510ad5458b3ada57dbc13fa13fb3ff16ef59708829ae62245"
+    },
+    {
+      "source": "dh-next-1130/run_5080.py",
+      "release_file": "03_models/code/experiments/dh-next-1130/run_5080.py",
+      "original_sha256": "58df356404fb94823a2a925abfdb7ff7b9d55121907b4d7243a6869375658696",
+      "release_sha256": "58df356404fb94823a2a925abfdb7ff7b9d55121907b4d7243a6869375658696"
+    },
+    {
+      "source": "dh-next-1130/package_run.py",
+      "release_file": "03_models/code/experiments/dh-next-1130/package_run.py",
+      "original_sha256": "e485321c92be777f455ca998470f2f74f453cc9b5d479721f15ada414893b5fd",
+      "release_sha256": "e485321c92be777f455ca998470f2f74f453cc9b5d479721f15ada414893b5fd"
+    },
+    {
+      "source": "replay-repair-1203/check_focused_import.py",
+      "release_file": "03_models/code/experiments/replay-repair-1203/check_focused_import.py",
+      "original_sha256": "bdc4d106543363b7c786ed8b175326e92fb14ffe9e31914aed3556730a42a5a0",
+      "release_sha256": "bdc4d106543363b7c786ed8b175326e92fb14ffe9e31914aed3556730a42a5a0"
+    },
+    {
+      "source": "replay-repair-1203/replay_completion.py",
+      "release_file": "03_models/code/experiments/replay-repair-1203/replay_completion.py",
+      "original_sha256": "e8d9572788b1c636165cbd4d8742cfd7bb29b4a10cc8b8855015580169fa6a74",
+      "release_sha256": "82f3ad4771f883bc443ba2cd7147e01a7f335f67da8033ea9cc33a22ddf24f84"
+    },
+    {
+      "source": "replay-repair-1203/trace_deck_allocation.py",
+      "release_file": "03_models/code/experiments/replay-repair-1203/trace_deck_allocation.py",
+      "original_sha256": "7d1a17d8e33bdfe60b68a49235eaae4ec09bf62596e213a666365548113835c4",
+      "release_sha256": "7d1a17d8e33bdfe60b68a49235eaae4ec09bf62596e213a666365548113835c4"
+    },
+    {
+      "source": "replay-repair-1203/pack_worker_batch.py",
+      "release_file": "03_models/code/experiments/replay-repair-1203/pack_worker_batch.py",
+      "original_sha256": "84017b7671a2e6b2423840d9a4d0c81ac44babfbeba90ab85ea7fed95176706d",
+      "release_sha256": "84017b7671a2e6b2423840d9a4d0c81ac44babfbeba90ab85ea7fed95176706d"
+    },
+    {
+      "source": "replay-repair-1203/worker_5080.py",
+      "release_file": "03_models/code/experiments/replay-repair-1203/worker_5080.py",
+      "original_sha256": "b171b588fda6454ab42e5bb729a4266dc63cb42efd14fb5ce92d7676a2eda477",
+      "release_sha256": "0139bd1cae6397d5749bdcf6eba2b0e585cbd11e1a1c89a7fd293e676d42c80b"
+    },
+    {
+      "source": "replay-repair-1203/compare_worker_receipts.py",
+      "release_file": "03_models/code/experiments/replay-repair-1203/compare_worker_receipts.py",
+      "original_sha256": "08ac2ad963cd35d5a1fe2e69f45a566f17cee92b1167c52f52f184c7dccf5cc1",
+      "release_sha256": "08ac2ad963cd35d5a1fe2e69f45a566f17cee92b1167c52f52f184c7dccf5cc1"
+    },
+    {
+      "source": "burn-1213/RESULTS.md",
+      "release_file": "03_models/docs/burn-1213/RESULTS.md",
+      "original_sha256": "b3ab0d3537d914cbebb637132945111560a331af3c04b1126c085cc627affa25",
+      "release_sha256": "4c427fb100bb8b186a83df0641d1e4be44d6db0e19f9f73ccc8edf5ba03cfdd4"
+    },
+    {
+      "source": "druid-1213/RESULTS_1213.md",
+      "release_file": "03_models/docs/druid-1213/RESULTS_1213.md",
+      "original_sha256": "7cd12f1dabe09ba8a32f3c3855287def17df10cec18f4f75e63fec47f4ff9026",
+      "release_sha256": "b6d0eccd1c02799c00117fff5dee9414c2ddcf3cc7d52d139b7b755f03ca449f"
+    },
+    {
+      "source": "druid-1213/model/MODEL_PACKS_1213.md",
+      "release_file": "03_models/docs/druid-1213/MODEL_PACKS_1213.md",
+      "original_sha256": "c24d020751a3927ade1940e831d165cb3bec4fb00949673015fcdff5e724b99b",
+      "release_sha256": "bbfb1edeb8184c76c624a32a6b8ee469290ed00d2749c20c436bec0d15a89e6c"
+    },
+    {
+      "source": "swiss-1214/README.md",
+      "release_file": "03_models/docs/swiss-1214/README.md",
+      "original_sha256": "fd7a9c9cc8dadf4d74f2bcd0e7912432ee48decdcc3860c81cf52ea6a89d2a3d",
+      "release_sha256": "7a65ed49c016dbca255ed8fbed2a7bac29030aea64e3aad0cb9e7053e1d59a78"
+    },
+    {
+      "source": "swiss-1214/法师败局与Astra实验.md",
+      "release_file": "03_models/docs/swiss-1214/法师败局与Astra实验.md",
+      "original_sha256": "578ab175c1621cf02d0f6af89bb61aa2cde308ef04c676d669d098a5c32d3462",
+      "release_sha256": "89ff77d0b0cb94ddc2eb9c30def40a9bc43d4d934c94f84736d64ec81583c84e"
+    }
+  ],
+  "omitted_absolute_paths_or_credential_pattern": [
+    "dh-next-1130/verify-live-promotion.py",
+    "druid-1213/arena/assemble.py",
+    "four-lanes-1202/ppo/dispatch.py",
+    "solostone/AI_TRAINING_PLAN_1124.md",
+    "solostone/DECK_POLICY_1119.md",
+    "solostone/HSBOX_REPLAY.md",
+    "solostone/PUBLIC_REPLAYS_1119.md"
+  ]
+}

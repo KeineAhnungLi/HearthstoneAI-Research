@@ -1,0 +1,181 @@
+轮次,搜索版本,对手,种子,座位,实际先手,纯 PPO 得分,搜索得分,首次改选步,改选来源,搜索记录,纯 PPO 记录
+1,寻罪克瞎 V4 · 人工评分,血 DK 1129 BC B,64131481,1,0,0,1,20,plan_next,league/r01/64131481-0.json,ablation/dh-v4-manual/64131481-0.json
+1,寻罪克瞎 V4 · 人工评分,血 DK 1129 BC B,64131481,2,1,1,1,11,plan_next,league/r01/64131481-1.json,ablation/dh-v4-manual/64131481-1.json
+1,寻罪克瞎 V5 · 动态评分,血 DK 1124 实验 · 机制 1125,64131611,2,1,1,1,16,plan_next,league/r01/64131611-0.json,ablation/dh-v5-adaptive/64131611-0.json
+1,寻罪克瞎 V5 · 动态评分,血 DK 1124 实验 · 机制 1125,64131611,1,0,1,1,38,proof,league/r01/64131611-1.json,ablation/dh-v5-adaptive/64131611-1.json
+1,寻罪克瞎 V1 · 斩杀搜索,直伤法 m09 双灼烧双宝珠血法,64131691,2,0,1,1,53,proof,league/r01/64131691-0.json,ablation/dh-v1-proof/64131691-0.json
+1,寻罪克瞎 V1 · 斩杀搜索,直伤法 m09 双灼烧双宝珠血法,64131691,1,1,1,1,31,proof,league/r01/64131691-1.json,ablation/dh-v1-proof/64131691-1.json
+1,寻罪克瞎 V6 · 重训动态,硬币贼 R1,64131731,2,1,1,1,13,plan_next,league/r01/64131731-0.json,ablation/dh-v6-refit-adaptive/64131731-0.json
+1,寻罪克瞎 V6 · 重训动态,硬币贼 R1,64131731,1,1,1,1,9,plan_next,league/r01/64131731-1.json,ablation/dh-v6-refit-adaptive/64131731-1.json
+1,寻罪克瞎 V3 · 节制版,直伤法 前1000,64131781,2,0,1,1,9,tempo,league/r01/64131781-0.json,ablation/dh-v3-selective/64131781-0.json
+1,寻罪克瞎 V3 · 节制版,直伤法 前1000,64131781,1,1,1,1,27,plan_next,league/r01/64131781-1.json,ablation/dh-v3-selective/64131781-1.json
+1,寻罪克瞎 V6 · 原固定评分,直伤法 m26 圆盘寒冰箭,64131831,2,1,1,1,10,tempo,league/r01/64131831-0.json,ablation/dh-v6-original-fixed/64131831-0.json
+1,寻罪克瞎 V6 · 原固定评分,直伤法 m26 圆盘寒冰箭,64131831,1,0,1,1,9,tempo,league/r01/64131831-1.json,ablation/dh-v6-original-fixed/64131831-1.json
+1,寻罪克瞎 V5 · 重训固定,直伤法 m20 双宝珠魔翼鸦,64131851,1,1,1,0,8,tempo,league/r01/64131851-0.json,ablation/dh-v5-refit-fixed/64131851-0.json
+1,寻罪克瞎 V5 · 重训固定,直伤法 m20 双宝珠魔翼鸦,64131851,2,0,1,1,21,tempo,league/r01/64131851-1.json,ablation/dh-v5-refit-fixed/64131851-1.json
+1,寻罪克瞎 V2 · 混合搜索,血 DK 1124 实验 · 模仿 1123,64131991,1,1,1,1,9,tempo,league/r01/64131991-0.json,ablation/dh-v2-hybrid/64131991-0.json
+1,寻罪克瞎 V2 · 混合搜索,血 DK 1124 实验 · 模仿 1123,64131991,2,0,0,1,12,plan_next,league/r01/64131991-1.json,ablation/dh-v2-hybrid/64131991-1.json
+1,寻罪克瞎 V6 · 重训固定,血 DK 1124 实验 · 站位 1123,64132011,2,1,1,1,8,tempo,league/r01/64132011-0.json,ablation/dh-v6-refit-fixed/64132011-0.json
+1,寻罪克瞎 V6 · 重训固定,血 DK 1124 实验 · 站位 1123,64132011,1,0,1,1,15,plan_next,league/r01/64132011-1.json,ablation/dh-v6-refit-fixed/64132011-1.json
+2,寻罪克瞎 V4 · 人工评分,直伤法 m07 活体烈焰图书管理员,64141441,1,0,0,0,9,tempo,league/r02/64141441-0.json,ablation/dh-v4-manual/64141441-0.json
+2,寻罪克瞎 V4 · 人工评分,直伤法 m07 活体烈焰图书管理员,64141441,2,1,1,1,,,league/r02/64141441-1.json,ablation/dh-v4-manual/64141441-1.json
+2,寻罪克瞎 V5 · 动态评分,克苏恩德·搜索二版＋固定留牌,64141461,2,0,0,1,18,tempo,league/r02/64141461-0.json,ablation/dh-v5-adaptive/64141461-0.json
+2,寻罪克瞎 V5 · 动态评分,克苏恩德·搜索二版＋固定留牌,64141461,1,1,1,1,44,closing,league/r02/64141461-1.json,ablation/dh-v5-adaptive/64141461-1.json
+2,寻罪克瞎 V1 · 斩杀搜索,血 DK 1124 实验 · 机制 1124,64141491,1,1,0,0,,,league/r02/64141491-0.json,ablation/dh-v1-proof/64141491-0.json
+2,寻罪克瞎 V1 · 斩杀搜索,血 DK 1124 实验 · 机制 1124,64141491,2,0,1,1,126,proof,league/r02/64141491-1.json,ablation/dh-v1-proof/64141491-1.json
+2,寻罪克瞎 V6 · 重训动态,克苏恩德·搜索二版,64141521,2,0,0,1,9,tempo,league/r02/64141521-0.json,ablation/dh-v6-refit-adaptive/64141521-0.json
+2,寻罪克瞎 V6 · 重训动态,克苏恩德·搜索二版,64141521,1,1,1,1,7,tempo,league/r02/64141521-1.json,ablation/dh-v6-refit-adaptive/64141521-1.json
+2,寻罪克瞎 V3 · 节制版,血 DK v1,64141551,1,1,0,1,19,plan_next,league/r02/64141551-0.json,ablation/dh-v3-selective/64141551-0.json
+2,寻罪克瞎 V3 · 节制版,血 DK v1,64141551,2,0,1,1,12,tempo,league/r02/64141551-1.json,ablation/dh-v3-selective/64141551-1.json
+2,寻罪克瞎 V6 · 原固定评分,血 DK 迁移 · 终局 PPO,64141561,1,1,1,0,12,tempo,league/r02/64141561-0.json,ablation/dh-v6-original-fixed/64141561-0.json
+2,寻罪克瞎 V6 · 原固定评分,血 DK 迁移 · 终局 PPO,64141561,2,0,0,0,16,tempo,league/r02/64141561-1.json,ablation/dh-v6-original-fixed/64141561-1.json
+2,寻罪克瞎 V2 · 混合搜索,直伤法 m01 单林地双舞者,64141591,1,0,0,1,14,tempo,league/r02/64141591-0.json,ablation/dh-v2-hybrid/64141591-0.json
+2,寻罪克瞎 V2 · 混合搜索,直伤法 m01 单林地双舞者,64141591,2,1,1,1,6,tempo,league/r02/64141591-1.json,ablation/dh-v2-hybrid/64141591-1.json
+2,寻罪克瞎 V6 · 重训固定,克苏恩德·混合通用,64141611,1,1,0,1,10,plan_next,league/r02/64141611-0.json,ablation/dh-v6-refit-fixed/64141611-0.json
+2,寻罪克瞎 V6 · 重训固定,克苏恩德·混合通用,64141611,2,0,1,1,12,plan_next,league/r02/64141611-1.json,ablation/dh-v6-refit-fixed/64141611-1.json
+2,寻罪克瞎 V5 · 重训固定,直伤法 m31 寒冰箭镜像无泰坦,64141811,1,1,1,1,11,tempo,league/r02/64141811-0.json,ablation/dh-v5-refit-fixed/64141811-0.json
+2,寻罪克瞎 V5 · 重训固定,直伤法 m31 寒冰箭镜像无泰坦,64141811,2,0,0,1,15,tempo,league/r02/64141811-1.json,ablation/dh-v5-refit-fixed/64141811-1.json
+3,寻罪克瞎 V3 · 节制版,寻罪克瞎 V5 · 动态评分,64151411,2,1,1,1,12,tempo,league/r03/64151411-0.json,ablation/dh-v3-selective/64151411-0.json
+3,寻罪克瞎 V3 · 节制版,寻罪克瞎 V5 · 动态评分,64151411,1,0,0,0,17,tempo,league/r03/64151411-1.json,ablation/dh-v3-selective/64151411-1.json
+3,寻罪克瞎 V5 · 动态评分,寻罪克瞎 V3 · 节制版,64151411,1,0,0,0,17,tempo,league/r03/64151411-0.json,ablation/dh-v5-adaptive/64151411-0.json
+3,寻罪克瞎 V5 · 动态评分,寻罪克瞎 V3 · 节制版,64151411,2,1,1,1,12,tempo,league/r03/64151411-1.json,ablation/dh-v5-adaptive/64151411-1.json
+3,寻罪克瞎 V2 · 混合搜索,血 DK 1124 实验 · 模仿 1125,64151421,2,1,0,1,7,tempo,league/r03/64151421-0.json,ablation/dh-v2-hybrid/64151421-0.json
+3,寻罪克瞎 V2 · 混合搜索,血 DK 1124 实验 · 模仿 1125,64151421,1,0,1,1,12,tempo,league/r03/64151421-1.json,ablation/dh-v2-hybrid/64151421-1.json
+3,寻罪克瞎 V6 · 重训固定,血 DK 迁移 · 终局 PPO,64151441,1,1,1,1,23,plan_next,league/r03/64151441-0.json,ablation/dh-v6-refit-fixed/64151441-0.json
+3,寻罪克瞎 V6 · 重训固定,血 DK 迁移 · 终局 PPO,64151441,2,0,1,1,9,tempo,league/r03/64151441-1.json,ablation/dh-v6-refit-fixed/64151441-1.json
+3,寻罪克瞎 V6 · 重训动态,血 DK 1124 实验 · 留牌 1123,64151461,2,1,1,1,43,plan_next,league/r03/64151461-0.json,ablation/dh-v6-refit-adaptive/64151461-0.json
+3,寻罪克瞎 V6 · 重训动态,血 DK 1124 实验 · 留牌 1123,64151461,1,0,1,1,9,plan_next,league/r03/64151461-1.json,ablation/dh-v6-refit-adaptive/64151461-1.json
+3,寻罪克瞎 V1 · 斩杀搜索,血 DK 预训练初始化 · 1124,64151471,2,1,1,1,77,proof,league/r03/64151471-0.json,ablation/dh-v1-proof/64151471-0.json
+3,寻罪克瞎 V1 · 斩杀搜索,血 DK 预训练初始化 · 1124,64151471,1,0,0,0,,,league/r03/64151471-1.json,ablation/dh-v1-proof/64151471-1.json
+3,寻罪克瞎 V4 · 人工评分,血 DK 迁移 · SFT,64151481,1,1,1,1,15,plan_next,league/r03/64151481-0.json,ablation/dh-v4-manual/64151481-0.json
+3,寻罪克瞎 V4 · 人工评分,血 DK 迁移 · SFT,64151481,2,0,1,1,18,plan_next,league/r03/64151481-1.json,ablation/dh-v4-manual/64151481-1.json
+3,寻罪克瞎 V5 · 重训固定,通用策略 · 血 DK,64151621,1,0,1,1,12,plan_next,league/r03/64151621-0.json,ablation/dh-v5-refit-fixed/64151621-0.json
+3,寻罪克瞎 V5 · 重训固定,通用策略 · 血 DK,64151621,2,1,1,1,38,plan_next,league/r03/64151621-1.json,ablation/dh-v5-refit-fixed/64151621-1.json
+3,寻罪克瞎 V6 · 原固定评分,直伤法 m29 双冰轮无魔翼鸦,64151771,1,1,1,1,5,tempo,league/r03/64151771-0.json,ablation/dh-v6-original-fixed/64151771-0.json
+3,寻罪克瞎 V6 · 原固定评分,直伤法 m29 双冰轮无魔翼鸦,64151771,2,0,1,1,8,tempo,league/r03/64151771-1.json,ablation/dh-v6-original-fixed/64151771-1.json
+4,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 BC · A 初始,64161401,1,0,0,0,9,tempo,league/r04/64161401-0.json,ablation/dh-v2-hybrid/64161401-0.json
+4,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 BC · A 初始,64161401,2,1,1,1,11,tempo,league/r04/64161401-1.json,ablation/dh-v2-hybrid/64161401-1.json
+4,寻罪克瞎 V6 · 重训动态,寻罪克瞎 V6 · 重训固定,64161421,2,1,1,1,11,tempo,league/r04/64161421-0.json,ablation/dh-v6-refit-adaptive/64161421-0.json
+4,寻罪克瞎 V6 · 重训动态,寻罪克瞎 V6 · 重训固定,64161421,1,0,0,0,8,tempo,league/r04/64161421-1.json,ablation/dh-v6-refit-adaptive/64161421-1.json
+4,寻罪克瞎 V6 · 重训固定,寻罪克瞎 V6 · 重训动态,64161421,1,0,0,0,8,tempo,league/r04/64161421-0.json,ablation/dh-v6-refit-fixed/64161421-0.json
+4,寻罪克瞎 V6 · 重训固定,寻罪克瞎 V6 · 重训动态,64161421,2,1,1,1,11,tempo,league/r04/64161421-1.json,ablation/dh-v6-refit-fixed/64161421-1.json
+4,寻罪克瞎 V5 · 动态评分,血 DK 预训练初始化 · 1123,64161431,1,1,1,1,18,plan_next,league/r04/64161431-0.json,ablation/dh-v5-adaptive/64161431-0.json
+4,寻罪克瞎 V5 · 动态评分,血 DK 预训练初始化 · 1123,64161431,2,0,1,1,19,tempo,league/r04/64161431-1.json,ablation/dh-v5-adaptive/64161431-1.json
+4,寻罪克瞎 V4 · 人工评分,寻罪克瞎 PPO 37.0.2 · 10016,64161441,2,1,0,0,29,plan_next,league/r04/64161441-0.json,ablation/dh-v4-manual/64161441-0.json
+4,寻罪克瞎 V4 · 人工评分,寻罪克瞎 PPO 37.0.2 · 10016,64161441,1,0,1,1,22,plan_next,league/r04/64161441-1.json,ablation/dh-v4-manual/64161441-1.json
+4,寻罪克瞎 V5 · 重训固定,寻罪克瞎 传说,64161451,2,1,1,1,22,tempo,league/r04/64161451-0.json,ablation/dh-v5-refit-fixed/64161451-0.json
+4,寻罪克瞎 V5 · 重训固定,寻罪克瞎 传说,64161451,1,0,1,0,9,tempo,league/r04/64161451-1.json,ablation/dh-v5-refit-fixed/64161451-1.json
+4,寻罪克瞎 V3 · 节制版,血 DK 37.0.2 BC · 1125,64161461,2,1,1,1,13,tempo,league/r04/64161461-0.json,ablation/dh-v3-selective/64161461-0.json
+4,寻罪克瞎 V3 · 节制版,血 DK 37.0.2 BC · 1125,64161461,1,0,1,1,23,plan_next,league/r04/64161461-1.json,ablation/dh-v3-selective/64161461-1.json
+4,寻罪克瞎 V1 · 斩杀搜索,血 DK 1124 实验 · 模仿 1123,64161551,1,0,0,0,,,league/r04/64161551-0.json,ablation/dh-v1-proof/64161551-0.json
+4,寻罪克瞎 V1 · 斩杀搜索,血 DK 1124 实验 · 模仿 1123,64161551,2,1,1,1,,,league/r04/64161551-1.json,ablation/dh-v1-proof/64161551-1.json
+4,寻罪克瞎 V6 · 原固定评分,血 DK BC 发布版,64161651,1,0,0,1,14,plan_next,league/r04/64161651-0.json,ablation/dh-v6-original-fixed/64161651-0.json
+4,寻罪克瞎 V6 · 原固定评分,血 DK BC 发布版,64161651,2,1,1,1,23,tempo,league/r04/64161651-1.json,ablation/dh-v6-original-fixed/64161651-1.json
+5,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 V5 · 动态评分,64171401,1,1,1,1,8,tempo,league/r05/64171401-0.json,ablation/dh-v2-hybrid/64171401-0.json
+5,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 V5 · 动态评分,64171401,2,0,0,0,42,closing,league/r05/64171401-1.json,ablation/dh-v2-hybrid/64171401-1.json
+5,寻罪克瞎 V5 · 动态评分,寻罪克瞎 V2 · 混合搜索,64171401,2,0,0,0,42,closing,league/r05/64171401-0.json,ablation/dh-v5-adaptive/64171401-0.json
+5,寻罪克瞎 V5 · 动态评分,寻罪克瞎 V2 · 混合搜索,64171401,1,1,1,1,8,tempo,league/r05/64171401-1.json,ablation/dh-v5-adaptive/64171401-1.json
+5,寻罪克瞎 V6 · 重训动态,血 DK 1124 实验 · 模仿 1124,64171411,2,0,0,0,16,tempo,league/r05/64171411-0.json,ablation/dh-v6-refit-adaptive/64171411-0.json
+5,寻罪克瞎 V6 · 重训动态,血 DK 1124 实验 · 模仿 1124,64171411,1,1,0,1,25,tempo,league/r05/64171411-1.json,ablation/dh-v6-refit-adaptive/64171411-1.json
+5,寻罪克瞎 V6 · 重训固定,"寻罪克瞎 PPO B · 10,016",64171421,1,1,0,1,8,tempo,league/r05/64171421-0.json,ablation/dh-v6-refit-fixed/64171421-0.json
+5,寻罪克瞎 V6 · 重训固定,"寻罪克瞎 PPO B · 10,016",64171421,2,0,0,1,49,closing,league/r05/64171421-1.json,ablation/dh-v6-refit-fixed/64171421-1.json
+5,寻罪克瞎 V3 · 节制版,寻罪克瞎 BC · A 初始,64171431,2,1,1,1,9,tempo,league/r05/64171431-0.json,ablation/dh-v3-selective/64171431-0.json
+5,寻罪克瞎 V3 · 节制版,寻罪克瞎 BC · A 初始,64171431,1,0,1,1,13,tempo,league/r05/64171431-1.json,ablation/dh-v3-selective/64171431-1.json
+5,寻罪克瞎 V4 · 人工评分,寻罪克瞎 PPO 37.0.2 · 4096,64171451,1,0,0,0,9,tempo,league/r05/64171451-0.json,ablation/dh-v4-manual/64171451-0.json
+5,寻罪克瞎 V4 · 人工评分,寻罪克瞎 PPO 37.0.2 · 4096,64171451,2,1,1,1,14,tempo,league/r05/64171451-1.json,ablation/dh-v4-manual/64171451-1.json
+5,寻罪克瞎 V5 · 重训固定,血 DK 37.0.2 · 终局 PPO,64171471,2,1,1,1,6,tempo,league/r05/64171471-0.json,ablation/dh-v5-refit-fixed/64171471-0.json
+5,寻罪克瞎 V5 · 重训固定,血 DK 37.0.2 · 终局 PPO,64171471,1,0,1,1,9,tempo,league/r05/64171471-1.json,ablation/dh-v5-refit-fixed/64171471-1.json
+5,寻罪克瞎 V6 · 原固定评分,"寻罪克瞎 PPO B · 20,032",64171481,2,0,0,1,13,tempo,league/r05/64171481-0.json,ablation/dh-v6-original-fixed/64171481-0.json
+5,寻罪克瞎 V6 · 原固定评分,"寻罪克瞎 PPO B · 20,032",64171481,1,1,1,1,33,plan_next,league/r05/64171481-1.json,ablation/dh-v6-original-fixed/64171481-1.json
+5,寻罪克瞎 V1 · 斩杀搜索,血 DK 37.0.2 · 价值初始化 PPO,64171561,1,1,1,1,61,proof_next,league/r05/64171561-0.json,ablation/dh-v1-proof/64171561-0.json
+5,寻罪克瞎 V1 · 斩杀搜索,血 DK 37.0.2 · 价值初始化 PPO,64171561,2,0,1,1,49,proof,league/r05/64171561-1.json,ablation/dh-v1-proof/64171561-1.json
+6,寻罪克瞎 V3 · 节制版,寻罪克瞎 V6 · 重训固定,64181401,2,1,0,0,10,tempo,league/r06/64181401-0.json,ablation/dh-v3-selective/64181401-0.json
+6,寻罪克瞎 V3 · 节制版,寻罪克瞎 V6 · 重训固定,64181401,1,0,0,1,38,plan_next,league/r06/64181401-1.json,ablation/dh-v3-selective/64181401-1.json
+6,寻罪克瞎 V6 · 重训固定,寻罪克瞎 V3 · 节制版,64181401,1,0,0,1,15,tempo,league/r06/64181401-0.json,ablation/dh-v6-refit-fixed/64181401-0.json
+6,寻罪克瞎 V6 · 重训固定,寻罪克瞎 V3 · 节制版,64181401,2,1,1,0,10,tempo,league/r06/64181401-1.json,ablation/dh-v6-refit-fixed/64181401-1.json
+6,寻罪克瞎 V5 · 动态评分,血 DK 1124 实验 · 模仿 1124,64181411,1,0,0,0,17,tempo,league/r06/64181411-0.json,ablation/dh-v5-adaptive/64181411-0.json
+6,寻罪克瞎 V5 · 动态评分,血 DK 1124 实验 · 模仿 1124,64181411,2,1,1,1,19,plan_next,league/r06/64181411-1.json,ablation/dh-v5-adaptive/64181411-1.json
+6,寻罪克瞎 V5 · 重训固定,寻罪克瞎 V6 · 重训动态,64181421,2,0,0,0,9,plan_next,league/r06/64181421-0.json,ablation/dh-v5-refit-fixed/64181421-0.json
+6,寻罪克瞎 V5 · 重训固定,寻罪克瞎 V6 · 重训动态,64181421,1,1,1,1,30,closing,league/r06/64181421-1.json,ablation/dh-v5-refit-fixed/64181421-1.json
+6,寻罪克瞎 V6 · 重训动态,寻罪克瞎 V5 · 重训固定,64181421,1,1,1,1,30,closing,league/r06/64181421-0.json,ablation/dh-v6-refit-adaptive/64181421-0.json
+6,寻罪克瞎 V6 · 重训动态,寻罪克瞎 V5 · 重训固定,64181421,2,0,0,0,9,plan_next,league/r06/64181421-1.json,ablation/dh-v6-refit-adaptive/64181421-1.json
+6,寻罪克瞎 V2 · 混合搜索,血 DK 1124 实验 · 旧迁移 1124,64181431,1,1,1,1,12,tempo,league/r06/64181431-0.json,ablation/dh-v2-hybrid/64181431-0.json
+6,寻罪克瞎 V2 · 混合搜索,血 DK 1124 实验 · 旧迁移 1124,64181431,2,0,1,1,10,tempo,league/r06/64181431-1.json,ablation/dh-v2-hybrid/64181431-1.json
+6,寻罪克瞎 V6 · 原固定评分,血 DK 1124 实验 · 模仿 1125,64181441,1,0,1,1,16,tempo,league/r06/64181441-0.json,ablation/dh-v6-original-fixed/64181441-0.json
+6,寻罪克瞎 V6 · 原固定评分,血 DK 1124 实验 · 模仿 1125,64181441,2,1,1,1,13,tempo,league/r06/64181441-1.json,ablation/dh-v6-original-fixed/64181441-1.json
+6,寻罪克瞎 V4 · 人工评分,血 DK 迁移 · 终局 PPO,64181461,1,1,1,1,6,tempo,league/r06/64181461-0.json,ablation/dh-v4-manual/64181461-0.json
+6,寻罪克瞎 V4 · 人工评分,血 DK 迁移 · 终局 PPO,64181461,2,0,1,1,14,tempo,league/r06/64181461-1.json,ablation/dh-v4-manual/64181461-1.json
+6,寻罪克瞎 V1 · 斩杀搜索,克苏恩德·搜索二版,64181491,1,0,1,1,,,league/r06/64181491-0.json,ablation/dh-v1-proof/64181491-0.json
+6,寻罪克瞎 V1 · 斩杀搜索,克苏恩德·搜索二版,64181491,2,1,1,1,49,proof,league/r06/64181491-1.json,ablation/dh-v1-proof/64181491-1.json
+7,寻罪克瞎 V6 · 原固定评分,寻罪克瞎 V6 · 重训固定,64191401,2,1,1,1,10,tempo,league/r07/64191401-0.json,ablation/dh-v6-original-fixed/64191401-0.json
+7,寻罪克瞎 V6 · 原固定评分,寻罪克瞎 V6 · 重训固定,64191401,1,0,0,0,39,closing,league/r07/64191401-1.json,ablation/dh-v6-original-fixed/64191401-1.json
+7,寻罪克瞎 V6 · 重训固定,寻罪克瞎 V6 · 原固定评分,64191401,1,0,0,0,40,closing,league/r07/64191401-0.json,ablation/dh-v6-refit-fixed/64191401-0.json
+7,寻罪克瞎 V6 · 重训固定,寻罪克瞎 V6 · 原固定评分,64191401,2,1,1,1,10,tempo,league/r07/64191401-1.json,ablation/dh-v6-refit-fixed/64191401-1.json
+7,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 V3 · 节制版,64191411,1,0,0,0,8,tempo,league/r07/64191411-0.json,ablation/dh-v2-hybrid/64191411-0.json
+7,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 V3 · 节制版,64191411,2,1,1,1,13,plan_next,league/r07/64191411-1.json,ablation/dh-v2-hybrid/64191411-1.json
+7,寻罪克瞎 V3 · 节制版,寻罪克瞎 V2 · 混合搜索,64191411,2,1,1,1,13,plan_next,league/r07/64191411-0.json,ablation/dh-v3-selective/64191411-0.json
+7,寻罪克瞎 V3 · 节制版,寻罪克瞎 V2 · 混合搜索,64191411,1,0,0,0,8,tempo,league/r07/64191411-1.json,ablation/dh-v3-selective/64191411-1.json
+7,寻罪克瞎 V5 · 动态评分,寻罪克瞎 PPO 37.0.2 · 10016,64191421,1,0,0,0,51,closing,league/r07/64191421-0.json,ablation/dh-v5-adaptive/64191421-0.json
+7,寻罪克瞎 V5 · 动态评分,寻罪克瞎 PPO 37.0.2 · 10016,64191421,2,1,0,0,9,tempo,league/r07/64191421-1.json,ablation/dh-v5-adaptive/64191421-1.json
+7,寻罪克瞎 V6 · 重训动态,血 DK 预训练初始化 · 1123,64191431,1,1,1,1,5,tempo,league/r07/64191431-0.json,ablation/dh-v6-refit-adaptive/64191431-0.json
+7,寻罪克瞎 V6 · 重训动态,血 DK 预训练初始化 · 1123,64191431,2,0,0,1,18,tempo,league/r07/64191431-1.json,ablation/dh-v6-refit-adaptive/64191431-1.json
+7,寻罪克瞎 V5 · 重训固定,血 DK 1124 实验 · 模仿 1124,64191441,2,1,0,1,8,tempo,league/r07/64191441-0.json,ablation/dh-v5-refit-fixed/64191441-0.json
+7,寻罪克瞎 V5 · 重训固定,血 DK 1124 实验 · 模仿 1124,64191441,1,0,0,0,15,plan_next,league/r07/64191441-1.json,ablation/dh-v5-refit-fixed/64191441-1.json
+7,寻罪克瞎 V1 · 斩杀搜索,寻罪克瞎 V4 · 人工评分,64191451,2,1,1,1,,,league/r07/64191451-0.json,ablation/dh-v1-proof/64191451-0.json
+7,寻罪克瞎 V1 · 斩杀搜索,寻罪克瞎 V4 · 人工评分,64191451,1,0,0,0,,,league/r07/64191451-1.json,ablation/dh-v1-proof/64191451-1.json
+7,寻罪克瞎 V4 · 人工评分,寻罪克瞎 V1 · 斩杀搜索,64191451,1,0,0,0,10,tempo,league/r07/64191451-0.json,ablation/dh-v4-manual/64191451-0.json
+7,寻罪克瞎 V4 · 人工评分,寻罪克瞎 V1 · 斩杀搜索,64191451,2,1,1,1,8,tempo,league/r07/64191451-1.json,ablation/dh-v4-manual/64191451-1.json
+8,寻罪克瞎 V6 · 重训固定,寻罪克瞎 PPO 37.0.2 · 10016,64201401,1,1,1,1,10,tempo,league/r08/64201401-0.json,ablation/dh-v6-refit-fixed/64201401-0.json
+8,寻罪克瞎 V6 · 重训固定,寻罪克瞎 PPO 37.0.2 · 10016,64201401,2,0,0,1,21,plan_next,league/r08/64201401-1.json,ablation/dh-v6-refit-fixed/64201401-1.json
+8,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 V6 · 重训动态,64201411,2,1,1,1,8,tempo,league/r08/64201411-0.json,ablation/dh-v2-hybrid/64201411-0.json
+8,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 V6 · 重训动态,64201411,1,0,0,0,17,tempo,league/r08/64201411-1.json,ablation/dh-v2-hybrid/64201411-1.json
+8,寻罪克瞎 V6 · 重训动态,寻罪克瞎 V2 · 混合搜索,64201411,1,0,0,0,17,tempo,league/r08/64201411-0.json,ablation/dh-v6-refit-adaptive/64201411-0.json
+8,寻罪克瞎 V6 · 重训动态,寻罪克瞎 V2 · 混合搜索,64201411,2,1,1,1,8,tempo,league/r08/64201411-1.json,ablation/dh-v6-refit-adaptive/64201411-1.json
+8,寻罪克瞎 V3 · 节制版,寻罪克瞎 V6 · 原固定评分,64201421,1,1,1,1,53,proof,league/r08/64201421-0.json,ablation/dh-v3-selective/64201421-0.json
+8,寻罪克瞎 V3 · 节制版,寻罪克瞎 V6 · 原固定评分,64201421,2,0,1,0,12,tempo,league/r08/64201421-1.json,ablation/dh-v3-selective/64201421-1.json
+8,寻罪克瞎 V6 · 原固定评分,寻罪克瞎 V3 · 节制版,64201421,2,0,1,0,12,tempo,league/r08/64201421-0.json,ablation/dh-v6-original-fixed/64201421-0.json
+8,寻罪克瞎 V6 · 原固定评分,寻罪克瞎 V3 · 节制版,64201421,1,1,1,1,27,plan_next,league/r08/64201421-1.json,ablation/dh-v6-original-fixed/64201421-1.json
+8,寻罪克瞎 V4 · 人工评分,血 DK 1124 实验 · 模仿 1124,64201431,2,0,0,0,7,tempo,league/r08/64201431-0.json,ablation/dh-v4-manual/64201431-0.json
+8,寻罪克瞎 V4 · 人工评分,血 DK 1124 实验 · 模仿 1124,64201431,1,1,1,1,20,plan_next,league/r08/64201431-1.json,ablation/dh-v4-manual/64201431-1.json
+8,寻罪克瞎 V5 · 重训固定,血 DK 1124 实验 · 旧迁移 1124,64201441,2,0,0,1,10,tempo,league/r08/64201441-0.json,ablation/dh-v5-refit-fixed/64201441-0.json
+8,寻罪克瞎 V5 · 重训固定,血 DK 1124 实验 · 旧迁移 1124,64201441,1,1,0,1,8,tempo,league/r08/64201441-1.json,ablation/dh-v5-refit-fixed/64201441-1.json
+8,寻罪克瞎 V1 · 斩杀搜索,寻罪克瞎 v1,64201461,1,1,1,1,51,proof,league/r08/64201461-0.json,ablation/dh-v1-proof/64201461-0.json
+8,寻罪克瞎 V1 · 斩杀搜索,寻罪克瞎 v1,64201461,2,0,1,1,48,proof,league/r08/64201461-1.json,ablation/dh-v1-proof/64201461-1.json
+8,寻罪克瞎 V5 · 动态评分,血 DK BC 发布版,64201481,1,1,1,1,11,tempo,league/r08/64201481-0.json,ablation/dh-v5-adaptive/64201481-0.json
+8,寻罪克瞎 V5 · 动态评分,血 DK BC 发布版,64201481,2,0,0,0,40,plan_next,league/r08/64201481-1.json,ablation/dh-v5-adaptive/64201481-1.json
+9,寻罪克瞎 V5 · 重训固定,寻罪克瞎 V6 · 重训固定,64211401,2,0,0,0,8,tempo,league/r09/64211401-0.json,ablation/dh-v5-refit-fixed/64211401-0.json
+9,寻罪克瞎 V5 · 重训固定,寻罪克瞎 V6 · 重训固定,64211401,1,1,1,1,11,tempo,league/r09/64211401-1.json,ablation/dh-v5-refit-fixed/64211401-1.json
+9,寻罪克瞎 V6 · 重训固定,寻罪克瞎 V5 · 重训固定,64211401,1,1,1,1,11,tempo,league/r09/64211401-0.json,ablation/dh-v6-refit-fixed/64211401-0.json
+9,寻罪克瞎 V6 · 重训固定,寻罪克瞎 V5 · 重训固定,64211401,2,0,0,0,8,tempo,league/r09/64211401-1.json,ablation/dh-v6-refit-fixed/64211401-1.json
+9,寻罪克瞎 V6 · 重训动态,寻罪克瞎 PPO 37.0.2 · 4096,64211411,1,0,0,1,11,tempo,league/r09/64211411-0.json,ablation/dh-v6-refit-adaptive/64211411-0.json
+9,寻罪克瞎 V6 · 重训动态,寻罪克瞎 PPO 37.0.2 · 4096,64211411,2,1,0,1,18,plan_next,league/r09/64211411-1.json,ablation/dh-v6-refit-adaptive/64211411-1.json
+9,寻罪克瞎 V3 · 节制版,血 DK 1124 实验 · 模仿 1124,64211421,1,1,1,1,16,plan_next,league/r09/64211421-0.json,ablation/dh-v3-selective/64211421-0.json
+9,寻罪克瞎 V3 · 节制版,血 DK 1124 实验 · 模仿 1124,64211421,2,0,0,1,11,tempo,league/r09/64211421-1.json,ablation/dh-v3-selective/64211421-1.json
+9,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 V6 · 原固定评分,64211431,1,1,1,1,11,tempo,league/r09/64211431-0.json,ablation/dh-v2-hybrid/64211431-0.json
+9,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 V6 · 原固定评分,64211431,2,0,0,0,15,tempo,league/r09/64211431-1.json,ablation/dh-v2-hybrid/64211431-1.json
+9,寻罪克瞎 V6 · 原固定评分,寻罪克瞎 V2 · 混合搜索,64211431,2,0,0,0,17,tempo,league/r09/64211431-0.json,ablation/dh-v6-original-fixed/64211431-0.json
+9,寻罪克瞎 V6 · 原固定评分,寻罪克瞎 V2 · 混合搜索,64211431,1,1,1,1,11,tempo,league/r09/64211431-1.json,ablation/dh-v6-original-fixed/64211431-1.json
+9,寻罪克瞎 V1 · 斩杀搜索,"寻罪克瞎 PPO B · 10,016",64211441,2,1,0,0,,,league/r09/64211441-0.json,ablation/dh-v1-proof/64211441-0.json
+9,寻罪克瞎 V1 · 斩杀搜索,"寻罪克瞎 PPO B · 10,016",64211441,1,0,0,0,,,league/r09/64211441-1.json,ablation/dh-v1-proof/64211441-1.json
+9,寻罪克瞎 V4 · 人工评分,血 DK 预训练初始化 · 1125,64211461,1,0,0,0,15,tempo,league/r09/64211461-0.json,ablation/dh-v4-manual/64211461-0.json
+9,寻罪克瞎 V4 · 人工评分,血 DK 预训练初始化 · 1125,64211461,2,1,1,0,18,plan_next,league/r09/64211461-1.json,ablation/dh-v4-manual/64211461-1.json
+9,寻罪克瞎 V5 · 动态评分,血 DK 1124 实验 · 从零 1123,64211481,1,1,1,1,16,plan_next,league/r09/64211481-0.json,ablation/dh-v5-adaptive/64211481-0.json
+9,寻罪克瞎 V5 · 动态评分,血 DK 1124 实验 · 从零 1123,64211481,2,0,1,1,17,plan_next,league/r09/64211481-1.json,ablation/dh-v5-adaptive/64211481-1.json
+10,寻罪克瞎 V6 · 重训固定,血 DK 预训练初始化 · 1125,64221401,1,1,0,1,12,plan_next,league/r10/64221401-0.json,ablation/dh-v6-refit-fixed/64221401-0.json
+10,寻罪克瞎 V6 · 重训固定,血 DK 预训练初始化 · 1125,64221401,2,0,1,1,14,plan_next,league/r10/64221401-1.json,ablation/dh-v6-refit-fixed/64221401-1.json
+10,寻罪克瞎 V3 · 节制版,寻罪克瞎 V6 · 重训动态,64221411,2,1,0,0,21,plan_next,league/r10/64221411-0.json,ablation/dh-v3-selective/64221411-0.json
+10,寻罪克瞎 V3 · 节制版,寻罪克瞎 V6 · 重训动态,64221411,1,0,1,1,8,tempo,league/r10/64221411-1.json,ablation/dh-v3-selective/64221411-1.json
+10,寻罪克瞎 V6 · 重训动态,寻罪克瞎 V3 · 节制版,64221411,1,0,1,1,8,tempo,league/r10/64221411-0.json,ablation/dh-v6-refit-adaptive/64221411-0.json
+10,寻罪克瞎 V6 · 重训动态,寻罪克瞎 V3 · 节制版,64221411,2,1,0,0,10,tempo,league/r10/64221411-1.json,ablation/dh-v6-refit-adaptive/64221411-1.json
+10,寻罪克瞎 V6 · 原固定评分,"寻罪克瞎 PPO B · 10,016",64221421,2,0,1,1,12,tempo,league/r10/64221421-0.json,ablation/dh-v6-original-fixed/64221421-0.json
+10,寻罪克瞎 V6 · 原固定评分,"寻罪克瞎 PPO B · 10,016",64221421,1,1,0,0,27,tempo,league/r10/64221421-1.json,ablation/dh-v6-original-fixed/64221421-1.json
+10,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 V5 · 重训固定,64221431,1,1,1,1,6,tempo,league/r10/64221431-0.json,ablation/dh-v2-hybrid/64221431-0.json
+10,寻罪克瞎 V2 · 混合搜索,寻罪克瞎 V5 · 重训固定,64221431,2,0,0,0,13,tempo,league/r10/64221431-1.json,ablation/dh-v2-hybrid/64221431-1.json
+10,寻罪克瞎 V5 · 重训固定,寻罪克瞎 V2 · 混合搜索,64221431,2,0,0,0,20,tempo,league/r10/64221431-0.json,ablation/dh-v5-refit-fixed/64221431-0.json
+10,寻罪克瞎 V5 · 重训固定,寻罪克瞎 V2 · 混合搜索,64221431,1,1,0,1,6,tempo,league/r10/64221431-1.json,ablation/dh-v5-refit-fixed/64221431-1.json
+10,寻罪克瞎 V5 · 动态评分,血 DK 1124 实验 · 留牌 1123,64221451,1,1,1,0,43,closing,league/r10/64221451-0.json,ablation/dh-v5-adaptive/64221451-0.json
+10,寻罪克瞎 V5 · 动态评分,血 DK 1124 实验 · 留牌 1123,64221451,2,0,1,1,20,plan_next,league/r10/64221451-1.json,ablation/dh-v5-adaptive/64221451-1.json
+10,寻罪克瞎 V1 · 斩杀搜索,血 DK BC 发布版,64221471,1,1,1,1,120,proof,league/r10/64221471-0.json,ablation/dh-v1-proof/64221471-0.json
+10,寻罪克瞎 V1 · 斩杀搜索,血 DK BC 发布版,64221471,2,0,0,0,,,league/r10/64221471-1.json,ablation/dh-v1-proof/64221471-1.json
+10,寻罪克瞎 V4 · 人工评分,血 DK 预训练初始化 · 1124,64221511,1,1,1,1,13,plan_next,league/r10/64221511-0.json,ablation/dh-v4-manual/64221511-0.json
+10,寻罪克瞎 V4 · 人工评分,血 DK 预训练初始化 · 1124,64221511,2,0,1,1,9,tempo,league/r10/64221511-1.json,ablation/dh-v4-manual/64221511-1.json

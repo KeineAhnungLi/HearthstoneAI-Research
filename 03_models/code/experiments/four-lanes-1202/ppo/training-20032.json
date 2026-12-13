@@ -1,0 +1,11 @@
+{
+  "valid": 10016,
+  "cumulative": 20032,
+  "outcomes": {
+    "LOST": 3358,
+    "WON": 6658
+  },
+  "replaced_seeds": 0,
+  "retry_errors": 0,
+  "fault_examples": []
+}

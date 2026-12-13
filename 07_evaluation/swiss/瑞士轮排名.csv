@@ -1,0 +1,141 @@
+名次,选手,职业,策略,分数,对手分,轮胜,轮平,轮负,胜,平,负,小局胜率%,跨职业胜,跨职业负,跨职业平,同职业胜,同职业负,同职业平,先手胜,先手总局,后手胜,后手总局,改选动作数,ID,权重摘要,牌表摘要,原文件
+1,寻罪克瞎 V6 · 重训固定,恶魔猎手,瞎子搜索,8.0,65.5,6,4,0,16,0,4,80.0,8,0,0,8,4,0,9,10,7,10,173,dh-v6-refit-fixed,f668def2606b,8f1a691c1197,archive/four-lanes-1202/ppo/ppo-b/policy-20032.pt
+2,寻罪克瞎 V6 · 重训动态,恶魔猎手,瞎子搜索,7.5,65.0,5,5,0,15,0,5,75.0,9,1,0,6,4,0,10,11,5,9,160,dh-v6-refit-adaptive,f668def2606b,8f1a691c1197,archive/four-lanes-1202/ppo/ppo-b/policy-20032.pt
+3,寻罪克瞎 V3 · 节制版,恶魔猎手,瞎子搜索,7.5,60.0,5,5,0,15,0,5,75.0,8,0,0,7,5,0,8,10,7,10,101,dh-v3-selective,f668def2606b,8f1a691c1197,archive/four-lanes-1202/ppo/ppo-b/policy-20032.pt
+4,"寻罪克瞎 PPO B · 10,016",恶魔猎手,PPO,7.5,58.5,6,3,1,15,0,5,75.0,8,2,0,7,3,0,7,10,8,10,0,old-dh-90b8bd5b6ab8,2a4c5438a5ec,8f1a691c1197,archive/standard-ai-release-1201/dh-ppo-b.pt
+5,寻罪克瞎 V6 · 原固定评分,恶魔猎手,瞎子搜索,7.0,62.0,5,4,1,14,0,6,70.0,8,2,0,6,4,0,8,10,6,10,125,dh-v6-original-fixed,f668def2606b,8f1a691c1197,archive/four-lanes-1202/ppo/ppo-b/policy-20032.pt
+6,寻罪克瞎 V2 · 混合搜索,恶魔猎手,瞎子搜索,7.0,62.0,4,6,0,14,0,6,70.0,8,0,0,6,6,0,10,10,4,10,173,dh-v2-hybrid,f668def2606b,8f1a691c1197,archive/four-lanes-1202/ppo/ppo-b/policy-20032.pt
+7,寻罪克瞎 V5 · 重训固定,恶魔猎手,瞎子搜索,7.0,59.5,4,6,0,14,0,6,70.0,10,2,0,4,4,0,9,10,5,10,160,dh-v5-refit-fixed,f668def2606b,8f1a691c1197,archive/four-lanes-1202/ppo/ppo-b/policy-20032.pt
+8,寻罪克瞎 PPO 37.0.2 · 4096,恶魔猎手,PPO,7.0,54.5,5,4,1,14,0,6,70.0,12,2,0,2,4,0,9,10,5,10,0,old-dh-8631e645d909,d55b4430d24e,8f1a691c1197,archive/retrain-3702-amber/deliverables/ppo/demonhunter/policy-4096.pt
+9,寻罪克瞎 PPO 37.0.2 · 10016,恶魔猎手,PPO,6.5,62.5,4,5,1,13,0,7,65.0,10,4,0,3,3,0,7,10,6,10,0,old-dh-3e9b357c74fb,22e7db644ae1,8f1a691c1197,archive/retrain-3702-amber/developer-results/demonhunter/terminal-ppo-10016.pt
+10,寻罪克瞎 V5 · 动态评分,恶魔猎手,瞎子搜索,6.5,61.0,4,5,1,13,0,7,65.0,11,3,0,2,4,0,8,10,5,10,153,dh-v5-adaptive,f668def2606b,8f1a691c1197,archive/four-lanes-1202/ppo/ppo-b/policy-20032.pt
+11,"寻罪克瞎 PPO B · 20,032",恶魔猎手,PPO,6.5,58.5,4,5,1,13,0,7,65.0,13,5,0,0,2,0,9,10,4,10,0,dh-ppo-b-20032,f668def2606b,8f1a691c1197,archive/four-lanes-1202/ppo/ppo-b/policy-20032.pt
+12,寻罪克瞎 V4 · 人工评分,恶魔猎手,瞎子搜索,6.5,58.0,4,5,1,13,0,7,65.0,10,4,0,3,3,0,8,10,5,10,145,dh-v4-manual,f668def2606b,8f1a691c1197,archive/four-lanes-1202/ppo/ppo-b/policy-20032.pt
+13,寻罪克瞎 V1 · 斩杀搜索,恶魔猎手,瞎子搜索,6.5,58.0,4,5,1,13,0,7,65.0,10,4,0,3,3,0,8,10,5,10,19,dh-v1-proof,f668def2606b,8f1a691c1197,archive/four-lanes-1202/ppo/ppo-b/policy-20032.pt
+14,血 DK 1124 实验 · 留牌 1123,死亡骑士,BC,6.5,55.5,5,3,2,13,0,7,65.0,13,7,0,0,0,0,7,10,6,10,0,old-blood-c21bc8aea3cb,bd1eb822e003,60cecbc461d9,archive/blood-dk-dev-1124/neural/mulligan/1123/deathknight-55d4ff1e9e4f/best.pt
+15,血 DK 1124 实验 · 旧迁移 1125,死亡骑士,BC,6.5,54.5,4,5,1,13,0,7,65.0,11,7,0,2,0,0,8,10,5,10,0,old-blood-c87926f0999d,631f0a4dedd1,60cecbc461d9,archive/blood-dk-dev-1124/neural/old-transfer/1125/deathknight-55d4ff1e9e4f/best.pt
+16,血 DK 1124 实验 · 旧迁移 1123,死亡骑士,BC,6.5,54.5,3,7,0,13,0,7,65.0,13,7,0,0,0,0,7,10,6,10,0,old-blood-f92a458634be,f306b4583e0f,60cecbc461d9,archive/blood-dk-dev-1124/neural/old-transfer/1123/deathknight-55d4ff1e9e4f/best.pt
+17,随从萨·历史通用,萨满,通用,6.5,54.0,5,3,2,13,0,7,65.0,13,7,0,0,0,0,7,10,6,10,0,dr-shaman-general,9f38528fd87c,cdf4aa0b8293,archive\druid-1213\arena\paired\files\general.pt
+18,血 DK 预训练初始化 · 1125,死亡骑士,BC,6.5,53.5,4,5,1,13,0,7,65.0,13,7,0,0,0,0,9,11,4,9,0,old-blood-e4b2130578d8,3606e0d7c8bf,60cecbc461d9,archive/blood-dk-initialization-1123/models/pretrained-1125/deathknight-55d4ff1e9e4f/best.pt
+19,寻罪克瞎 全样本,恶魔猎手,BC,6.5,52.5,4,5,1,13,0,7,65.0,13,7,0,0,0,0,8,10,5,10,0,old-dh-3e2dbfbcc011,541f90686e13,8f1a691c1197,archive/ranked-policies-1122/models/all/demonhunter-33b9e1385a35/best.pt
+20,血 DK BC 发布版,死亡骑士,BC,6.5,52.5,5,3,2,13,0,7,65.0,13,7,0,0,0,0,8,10,5,10,0,old-blood-7fedca6dc4c6,e7d6c9ba851e,60cecbc461d9,archive/standard-ai-release-1201/blood-dk-bc.pt
+21,血 DK 随机初始化 · 1123,死亡骑士,BC,6.5,51.0,4,5,1,13,0,7,65.0,13,7,0,0,0,0,9,10,4,10,0,old-blood-9dc550c31b17,153b85565c0f,60cecbc461d9,archive/blood-dk-initialization-1123/models/random-1123/deathknight-55d4ff1e9e4f/best.pt
+22,血 DK 1124 实验 · 模仿 1124,死亡骑士,BC,6.0,63.5,3,6,1,12,0,8,60.0,12,8,0,0,0,0,9,10,3,10,0,old-blood-c8723b10f439,45882756b601,60cecbc461d9,archive/blood-dk-dev-1124/neural/imitation/1124/deathknight-55d4ff1e9e4f/best.pt
+23,血 DK 预训练初始化 · 1123,死亡骑士,BC,6.0,59.5,4,4,2,12,0,8,60.0,12,8,0,0,0,0,7,10,5,10,0,old-blood-4c4583bb9a8c,8aa908617231,60cecbc461d9,archive/blood-dk-initialization-1123/models/pretrained-1123/deathknight-55d4ff1e9e4f/best.pt
+24,寻罪克瞎 v2,恶魔猎手,BC,6.0,57.5,4,4,2,12,0,8,60.0,11,5,0,1,3,0,8,10,4,10,0,old-dh-48c7a586dfb4,307dbef5db1a,8f1a691c1197,archive/standard-families-1121/v2-demonhunter/demonhunter-33b9e1385a35/best.pt
+25,寻罪克瞎 BC · B 初始,恶魔猎手,BC,6.0,56.5,2,8,0,12,0,8,60.0,11,7,0,1,1,0,6,10,6,10,0,old-dh-a761beb516a1,e15de9a13a3c,8f1a691c1197,archive/dh-next-1130/initial/b.pt
+26,血 DK 1124 实验 · 模仿 1123,死亡骑士,BC,6.0,56.5,4,4,2,12,0,8,60.0,11,7,0,1,1,0,7,10,5,10,0,old-blood-1a939e9d1718,9a51a9c2ffce,60cecbc461d9,archive/blood-dk-dev-1124/neural/imitation/1123/deathknight-55d4ff1e9e4f/best.pt
+27,血 DK 37.0.2 BC · 1125,死亡骑士,BC,6.0,56.0,5,2,3,12,0,8,60.0,12,8,0,0,0,0,6,10,6,10,0,old-blood-98e1324bebe5,cbd9d6513959,60cecbc461d9,archive/retrain-3702-amber/deliverables/seeds-1124-1125/1125/imitation/blood_dk/deathknight-55d4ff1e9e4f/best.pt
+28,血 DK 37.0.2 · 终局 PPO,死亡骑士,PPO,6.0,55.0,3,6,1,12,0,8,60.0,11,7,0,1,1,0,8,10,4,10,0,old-blood-2c10aa88a6ae,923a5d409ccf,60cecbc461d9,archive/retrain-3702-amber/deliverables/ppo/blood_dk/terminal_ppo/update-4.pt
+29,血 DK 1124 实验 · 模仿 1125,死亡骑士,BC,6.0,55.0,5,2,3,12,0,8,60.0,12,8,0,0,0,0,6,10,6,10,0,old-blood-a41d72c1e193,4631b946b798,60cecbc461d9,archive/blood-dk-dev-1124/neural/imitation/1125/deathknight-55d4ff1e9e4f/best.pt
+30,"血 DK 37.0.2 PPO · 10,016",死亡骑士,PPO,6.0,54.5,2,8,0,12,0,8,60.0,11,7,0,1,1,0,9,10,3,10,0,old-blood-9f39976142a1,33c4c2c3738a,60cecbc461d9,archive/retrain-3702-amber/developer-results/blood_dk/terminal-ppo-10016.pt
+31,寻罪克瞎 37.0.2 · BC,恶魔猎手,BC,6.0,54.0,3,6,1,12,0,8,60.0,11,7,0,1,1,0,7,10,5,10,0,old-dh-05d98fb1ada7,314e7b5c8bf2,8f1a691c1197,archive/retrain-3702-amber/deliverables/imitation/demonhunter/demonhunter-33b9e1385a35/best.pt
+32,血 DK 1124 实验 · 站位 1123,死亡骑士,BC,6.0,54.0,3,6,1,12,0,8,60.0,12,8,0,0,0,0,7,10,5,10,0,old-blood-3a46619b83b2,886d65269c65,60cecbc461d9,archive/blood-dk-dev-1124/neural/placement/1123/deathknight-55d4ff1e9e4f/best.pt
+33,寻罪克瞎 节奏 C,恶魔猎手,节奏,6.0,52.5,4,4,2,12,0,8,60.0,12,8,0,0,0,0,6,10,6,10,0,old-dh-a50114799a7c,2e008aaeafc3,8f1a691c1197,archive/dh-tempo-1125/C.pt
+34,血 DK 1124 实验 · 从零 1125,死亡骑士,BC,6.0,52.0,3,6,1,12,0,8,60.0,12,8,0,0,0,0,6,10,6,10,0,old-blood-5b57a60adc20,62646e290125,60cecbc461d9,archive/blood-dk-dev-1124/neural/random/1125/deathknight-55d4ff1e9e4f/best.pt
+35,克苏恩德·跨回合规划,德鲁伊,克德策略,6.0,52.0,2,8,0,12,0,8,60.0,12,8,0,0,0,0,6,10,6,10,217,dr-druid-planner,8f00067fc22b,ae64e16b42a0,archive\druid-1213\arena\paired\files\specialist.pt
+36,血 DK 37.0.2 · 价值初始化 PPO,死亡骑士,PPO,6.0,51.5,4,4,2,12,0,8,60.0,12,8,0,0,0,0,8,10,4,10,0,old-blood-46b7bb48e61b,27aa515d5ba0,60cecbc461d9,archive/retrain-3702-amber/deliverables/ppo/blood_dk/value_initialized_ppo/update-4.pt
+37,血 DK 迁移 · 价值初始化 PPO,死亡骑士,PPO,6.0,47.0,3,6,1,12,0,8,60.0,12,8,0,0,0,0,8,10,4,10,0,old-blood-9f200c9783fc,dc5ad650d184,60cecbc461d9,archive/blood-dk-transfer-1123/ppo/value_initialized_ppo/update-4.pt
+38,克苏恩德·节省空放费用,德鲁伊,克德策略,6.0,45.5,6,0,4,12,0,8,60.0,12,8,0,0,0,0,6,10,6,10,16,dr-druid-guard,8f00067fc22b,ae64e16b42a0,archive\druid-1213\arena\paired\files\specialist.pt
+39,克苏恩德·搜索二版,德鲁伊,克德策略,5.5,58.0,4,3,3,11,0,9,55.0,11,9,0,0,0,0,6,10,5,10,201,dr-druid-search-v2,8f00067fc22b,ae64e16b42a0,archive\druid-1213\arena\paired\files\specialist.pt
+40,血 DK 迁移 · 终局 PPO,死亡骑士,PPO,5.5,57.5,4,3,3,11,0,9,55.0,11,7,0,0,2,0,5,10,6,10,0,old-blood-2e4f8820b974,fe00a8fe2968,60cecbc461d9,archive/blood-dk-transfer-1123/ppo/terminal_ppo/update-4.pt
+41,血 DK 1124 实验 · 旧迁移 1124,死亡骑士,BC,5.5,56.5,5,1,4,11,0,9,55.0,10,8,0,1,1,0,6,10,5,10,0,old-blood-cec95089faeb,96f499bd234e,60cecbc461d9,archive/blood-dk-dev-1124/neural/old-transfer/1124/deathknight-55d4ff1e9e4f/best.pt
+42,寻罪克瞎 前1000,恶魔猎手,BC,5.5,56.5,3,5,2,11,0,9,55.0,11,9,0,0,0,0,6,10,5,10,0,old-dh-b440f6c821d6,a388b170425e,8f1a691c1197,archive/ranked-policies-1122/models/top1000/demonhunter-33b9e1385a35/best.pt
+43,血 DK 预训练初始化 · 1124,死亡骑士,BC,5.5,56.0,3,5,2,11,0,9,55.0,11,9,0,0,0,0,7,10,4,10,0,old-blood-4342545ea1e7,fa4e0d6865ea,60cecbc461d9,archive/blood-dk-initialization-1123/models/pretrained-1124/deathknight-55d4ff1e9e4f/best.pt
+44,寻罪克瞎 v1,恶魔猎手,BC,5.5,55.5,3,5,2,11,0,9,55.0,10,6,0,1,3,0,8,11,3,9,0,old-dh-652525f11bca,279ed0c61e95,8f1a691c1197,archive/standard-families-1121/demonhunter/demonhunter-33b9e1385a35/best.pt
+45,寻罪克瞎 从零专精 · 1124,恶魔猎手,BC,5.5,55.5,3,5,2,11,0,9,55.0,11,9,0,0,0,0,7,10,4,10,0,old-dh-1d1fd50fa47a,2fa0d7152003,8f1a691c1197,archive/family-baselines-1124/random/1124/demonhunter-33b9e1385a35/best.pt
+46,寻罪克瞎·混合通用,恶魔猎手,通用,5.5,55.5,3,5,2,11,0,9,55.0,11,9,0,0,0,0,6,10,5,10,0,dr-dh-joint,cce9324c8763,8f1a691c1197,archive\druid-1213\arena\paired\files\joint.pt
+47,寻罪克瞎 37.0.2 BC · 1125,恶魔猎手,BC,5.5,55.0,2,7,1,11,0,9,55.0,11,9,0,0,0,0,9,10,2,10,0,old-dh-e192ed83a11f,67883e1bfca0,8f1a691c1197,archive/retrain-3702-amber/deliverables/seeds-1124-1125/1125/imitation/demonhunter/demonhunter-33b9e1385a35/best.pt
+48,寻罪克瞎 传说,恶魔猎手,BC,5.5,54.5,4,3,3,11,0,9,55.0,10,8,0,1,1,0,7,10,4,10,0,old-dh-263ae68d86b9,25f7defc4eff,8f1a691c1197,archive/ranked-policies-1122/models/legend/demonhunter-33b9e1385a35/best.pt
+49,血 DK 1129 BC A,死亡骑士,BC,5.5,54.0,2,7,1,11,0,9,55.0,11,9,0,0,0,0,7,10,4,10,0,old-blood-4ebab5631791,ceb6cda70c52,60cecbc461d9,archive/blood-dk-next-1129/a.pt
+50,血 DK 1124 实验 · 机制 1124,死亡骑士,BC,5.5,54.0,4,3,3,11,0,9,55.0,11,9,0,0,0,0,5,10,6,10,0,old-blood-dd14917c80bd,751895a1b682,60cecbc461d9,archive/blood-dk-dev-1124/neural/mechanism/1124/deathknight-55d4ff1e9e4f/best.pt
+51,血 DK 1124 实验 · 从零 1123,死亡骑士,BC,5.5,52.5,3,5,2,11,0,9,55.0,11,9,0,0,0,0,6,10,5,10,0,old-blood-2da3fc31d269,1b09be5a007c,60cecbc461d9,archive/blood-dk-dev-1124/neural/random/1123/deathknight-55d4ff1e9e4f/best.pt
+52,寻罪克瞎 PPO 4096 · compact,恶魔猎手,PPO,5.5,52.0,3,5,2,11,0,9,55.0,11,9,0,0,0,0,8,10,3,10,0,old-dh-ba9c7fa39dbf,6cb6b58a7e06,8f1a691c1197,archive/dh-scale-ppo-1124/compact/policy-4096.pt
+53,血 DK 1129 BC B,死亡骑士,BC,5.5,51.5,4,3,3,11,0,9,55.0,11,9,0,0,0,0,5,10,6,10,0,old-blood-9c5bc19fbdc9,620c5d44c645,60cecbc461d9,archive/blood-dk-next-1129/b.pt
+54,随从萨·旧通用,萨满,通用,5.5,51.5,4,3,3,11,0,9,55.0,11,9,0,0,0,0,7,10,4,10,0,dr-shaman-old,a88a6b39a6a3,cdf4aa0b8293,archive\druid-1213\arena\paired\files\old.pt
+55,寻罪克瞎 节奏 A,恶魔猎手,节奏,5.5,50.0,4,3,3,11,0,9,55.0,11,9,0,0,0,0,7,10,4,10,0,old-dh-873f0209e71c,dea5230ba200,8f1a691c1197,archive/dh-tempo-1125/A.pt
+56,血 DK 37.0.2 BC · 1124,死亡骑士,BC,5.5,50.0,3,5,2,11,0,9,55.0,11,9,0,0,0,0,7,10,4,10,0,old-blood-6e71a61a8452,0a4b79ca3d0e,60cecbc461d9,archive/retrain-3702-amber/deliverables/seeds-1124-1125/1124/imitation/blood_dk/deathknight-55d4ff1e9e4f/best.pt
+57,克苏恩德·搜索一版,德鲁伊,克德策略,5.5,49.5,3,5,2,11,0,9,55.0,11,9,0,0,0,0,6,10,5,10,205,dr-druid-search-v1,8f00067fc22b,ae64e16b42a0,archive\druid-1213\arena\paired\files\specialist.pt
+58,寻罪克瞎 从零专精 · 1125,恶魔猎手,BC,5.5,49.0,3,5,2,11,0,9,55.0,11,9,0,0,0,0,6,10,5,10,0,old-dh-bda248b8a5a8,dca224f59eed,8f1a691c1197,archive/family-baselines-1124/random/1125/demonhunter-33b9e1385a35/best.pt
+59,寻罪克瞎·历史通用,恶魔猎手,通用,5.5,49.0,3,5,2,11,0,9,55.0,11,9,0,0,0,0,7,10,4,10,0,dr-dh-general,9f38528fd87c,8f1a691c1197,archive\druid-1213\arena\paired\files\general.pt
+60,血 DK v1,死亡骑士,BC,5.5,49.0,3,5,2,11,0,9,55.0,11,9,0,0,0,0,6,10,5,10,0,old-blood-549f899e4d80,02bff3b98ff3,60cecbc461d9,archive/standard-families-1121/deathknight/deathknight-55d4ff1e9e4f/best.pt
+61,血 DK 随机初始化 · 1124,死亡骑士,BC,5.5,47.0,4,3,3,11,0,9,55.0,11,9,0,0,0,0,6,10,5,10,0,old-blood-8ac2f434ac31,e1c41ab7384d,60cecbc461d9,archive/blood-dk-initialization-1123/models/random-1124/deathknight-55d4ff1e9e4f/best.pt
+62,寻罪克瞎 37.0.2 BC · 1124,恶魔猎手,BC,5.5,45.5,4,3,3,11,0,9,55.0,11,9,0,0,0,0,7,10,4,10,0,old-dh-cf0df6077b4b,01ff5d4eb758,8f1a691c1197,archive/retrain-3702-amber/deliverables/seeds-1124-1125/1124/imitation/demonhunter/demonhunter-33b9e1385a35/best.pt
+63,血 DK 随机初始化 · 1125,死亡骑士,BC,5.5,43.0,3,5,2,11,0,9,55.0,11,9,0,0,0,0,6,10,5,10,0,old-blood-958713512d8a,21efd1dd55d0,60cecbc461d9,archive/blood-dk-initialization-1123/models/random-1125/deathknight-55d4ff1e9e4f/best.pt
+64,血 DK 前1000,死亡骑士,BC,5.5,42.0,3,5,2,11,0,9,55.0,11,9,0,0,0,0,7,10,4,10,0,old-blood-345b23aaec9b,1f0b25ce8875,60cecbc461d9,archive/ranked-policies-1122/models/top1000/deathknight-55d4ff1e9e4f/best.pt
+65,寻罪克瞎 BC · A 初始,恶魔猎手,BC,5.0,60.0,3,4,3,10,0,10,50.0,9,7,0,1,3,0,6,10,4,10,0,old-dh-0c3e5b5ac6b7,6b85650959a3,8f1a691c1197,archive/dh-next-1130/initial/a.pt
+66,寻罪克瞎 从零专精 · 1123,恶魔猎手,BC,5.0,54.5,3,4,3,10,0,10,50.0,9,9,0,1,1,0,7,10,3,10,0,old-dh-6ef3b26cd855,d083c01712d0,8f1a691c1197,archive/family-baselines-1124/random/1123/demonhunter-33b9e1385a35/best.pt
+67,寻罪克瞎 深层初始模型,恶魔猎手,BC,5.0,53.5,4,2,4,10,0,10,50.0,10,8,0,0,2,0,5,10,5,10,0,old-dh-7539f1d018df,bb9a03907cba,8f1a691c1197,archive/dh-scale-ppo-1124/initial/deep.pt
+68,通用策略 · 血 DK,死亡骑士,通用,5.0,53.0,3,4,3,10,0,10,50.0,10,10,0,0,0,0,7,10,3,10,0,old-blood-bc17724090fb,a88a6b39a6a3,60cecbc461d9,archive/general-policy-1122/models/all-standard-shared/best.pt
+69,血 DK 1124 实验 · 机制 1125,死亡骑士,BC,5.0,51.5,3,4,3,10,0,10,50.0,10,10,0,0,0,0,4,10,6,10,0,old-blood-6c3da72a2385,d81d25b1c1c3,60cecbc461d9,archive/blood-dk-dev-1124/neural/mechanism/1125/deathknight-55d4ff1e9e4f/best.pt
+70,寻罪克瞎 PPO 4096 · deep,恶魔猎手,PPO,5.0,51.5,3,4,3,10,0,10,50.0,10,10,0,0,0,0,7,10,3,10,0,old-dh-9ac169068161,5c6f33bddb05,8f1a691c1197,archive/dh-scale-ppo-1124/deep/policy-4096.pt
+71,直伤法 m24 寒冰箭冰轮,法师,BC,5.0,51.5,2,6,2,10,0,10,50.0,8,10,0,2,0,0,8,10,2,10,0,m24,9c47f2c9536a,f84007293698,archive\burn-1213\variants\weights\m24\best.pt
+72,血 DK 1124 实验 · 从零 1124,死亡骑士,BC,5.0,51.0,4,2,4,10,0,10,50.0,10,10,0,0,0,0,7,11,3,9,0,old-blood-27aa18cf0f52,c84d872a0193,60cecbc461d9,archive/blood-dk-dev-1124/neural/random/1124/deathknight-55d4ff1e9e4f/best.pt
+73,寻罪克瞎 节奏 B,恶魔猎手,节奏,5.0,49.5,2,6,2,10,0,10,50.0,10,10,0,0,0,0,7,10,3,10,0,old-dh-047f4242a0dc,474c1f0a83de,8f1a691c1197,archive/dh-tempo-1125/B.pt
+74,血 DK 全样本,死亡骑士,BC,5.0,48.5,1,8,1,10,0,10,50.0,10,10,0,0,0,0,6,10,4,10,0,old-blood-91fde4032cd3,fbe0a2966e11,60cecbc461d9,archive/ranked-policies-1122/models/all/deathknight-55d4ff1e9e4f/best.pt
+75,克苏恩德·专精,德鲁伊,BC,5.0,48.0,3,4,3,10,0,10,50.0,10,10,0,0,0,0,6,10,4,10,0,dr-druid-specialist,8f00067fc22b,ae64e16b42a0,archive\druid-1213\arena\paired\files\specialist.pt
+76,直伤法 m22 双镜像寒冰箭,法师,BC,5.0,48.0,2,6,2,10,0,10,50.0,7,9,0,3,1,0,8,11,2,9,0,m22,fa976c5b3459,5e1e955288ae,archive\burn-1213\variants\weights\m22\best.pt
+77,血 DK 1124 实验 · 机制 1123,死亡骑士,BC,5.0,45.0,2,6,2,10,0,10,50.0,10,10,0,0,0,0,6,10,4,10,0,old-blood-5cde5eaba1ee,f7f188b94d12,60cecbc461d9,archive/blood-dk-dev-1124/neural/mechanism/1123/deathknight-55d4ff1e9e4f/best.pt
+78,旧版萨满,萨满,BC,4.5,56.5,3,3,4,9,0,11,45.0,9,11,0,0,0,0,6,10,3,10,0,old-shaman-4d7ea1a78a66,5aa859451ecb,a17787544c76,archive/policies/1119-family80-v3/shaman-e222a8f1c58f/best.pt
+79,克苏恩德·混合通用,德鲁伊,通用,4.5,53.5,3,3,4,9,0,11,45.0,9,11,0,0,0,0,5,10,4,10,0,dr-druid-joint,cce9324c8763,ae64e16b42a0,archive\druid-1213\arena\paired\files\joint.pt
+80,直伤法 m17 双融冰双宝珠,法师,BC,4.5,52.5,2,5,3,9,0,11,45.0,4,8,0,5,3,0,5,10,4,10,0,m17,4983d3455111,483a7c01836a,archive\burn-1213\variants\weights\m17\best.pt
+81,直伤法 m12 血法舞者,法师,BC,4.5,52.5,2,5,3,9,0,11,45.0,6,10,0,3,1,0,6,10,3,10,0,m12,5355d6bc4324,d18666873349,archive\burn-1213\variants\weights\m12\best.pt
+82,直伤法 m02 双林地双舞者,法师,BC,4.5,51.0,2,5,3,9,0,11,45.0,4,10,0,5,1,0,6,10,3,10,0,m02,7b0e73223c2c,729f03898d25,archive\burn-1213\variants\weights\m02\best.pt
+83,法术萨 v1,萨满,BC,4.5,50.5,2,5,3,9,0,11,45.0,9,11,0,0,0,0,6,10,3,10,0,old-shaman-29f293d8a61a,b07adb8f97e5,0467b25c0449,archive/mug-shaman-1121/v1/shaman-d91dbbf81e71/best.pt
+84,直伤法 m13 双融冰血法,法师,BC,4.5,50.0,2,5,3,9,0,11,45.0,6,10,0,3,1,0,5,10,4,10,0,m13,2dc2a8f57f67,6d0047307137,archive\burn-1213\variants\weights\m13\best.pt
+85,直伤法 m27 暴风雪双灼烧,法师,BC,4.5,49.5,1,7,2,9,0,11,45.0,6,8,0,3,3,0,7,10,2,10,0,m27,79a7daaaaf84,be58778d6b1b,archive\burn-1213\variants\weights\m27\best.pt
+86,直伤法 m14 暴风雪法力风暴,法师,BC,4.5,49.0,1,7,2,9,0,11,45.0,5,9,0,4,2,0,5,10,4,10,0,m14,a5c6c3847b81,60b36a684e77,archive\burn-1213\variants\weights\m14\best.pt
+87,血 DK v2,死亡骑士,BC,4.5,49.0,2,5,3,9,0,11,45.0,9,11,0,0,0,0,6,10,3,10,0,old-blood-40bdc506487d,21f86e2c89be,60cecbc461d9,archive/standard-families-1121/v2-deathknight/deathknight-55d4ff1e9e4f/best.pt
+88,直伤法 m07 活体烈焰图书管理员,法师,BC,4.5,48.0,3,3,4,9,0,11,45.0,3,7,0,6,4,0,6,10,3,10,0,m07,d5996cf29be6,d6322eca163d,archive\burn-1213\variants\weights\m07\best.pt
+89,血 DK 传说,死亡骑士,BC,4.5,48.0,2,5,3,9,0,11,45.0,9,11,0,0,0,0,5,10,4,10,0,old-blood-caccaf90da28,73292df35a5f,60cecbc461d9,archive/ranked-policies-1122/models/legend/deathknight-55d4ff1e9e4f/best.pt
+90,克苏恩德·搜索二版＋固定留牌,德鲁伊,克德策略,4.5,47.5,4,1,5,9,0,11,45.0,9,11,0,0,0,0,5,10,4,10,200,dr-druid-search-mull,8f00067fc22b,ae64e16b42a0,archive\druid-1213\arena\paired\files\specialist.pt
+91,血 DK 迁移 · SFT,死亡骑士,SFT,4.5,47.5,2,5,3,9,0,11,45.0,9,11,0,0,0,0,6,10,3,10,0,old-blood-575ea95cae65,40c49aab8b30,60cecbc461d9,archive/blood-dk-transfer-1123/sft/deathknight-55d4ff1e9e4f/best.pt
+92,直伤法 m06 双融冰,法师,BC,4.5,46.5,3,3,4,9,0,11,45.0,4,10,0,5,1,0,7,11,2,9,0,m06,d138cc75e8de,867029277cce,archive\burn-1213\variants\weights\m06\best.pt
+93,随从萨·混合通用,萨满,通用,4.5,46.5,1,7,2,9,0,11,45.0,9,11,0,0,0,0,6,10,3,10,0,dr-shaman-joint,cce9324c8763,cdf4aa0b8293,archive\druid-1213\arena\paired\files\joint.pt
+94,直伤法 m18 圆盘法力风暴,法师,BC,4.5,46.5,2,5,3,9,0,11,45.0,4,10,0,5,1,0,7,10,2,10,0,m18,22320a584aba,bcb2fb143f0d,archive\burn-1213\variants\weights\m18\best.pt
+95,克苏恩德·历史通用,德鲁伊,通用,4.5,46.0,2,5,3,9,0,11,45.0,9,11,0,0,0,0,6,10,3,10,0,dr-druid-general,9f38528fd87c,ae64e16b42a0,archive\druid-1213\arena\paired\files\general.pt
+96,克苏恩德·旧通用,德鲁伊,通用,4.5,46.0,2,5,3,9,0,11,45.0,9,11,0,0,0,0,6,10,3,10,0,dr-druid-old,a88a6b39a6a3,ae64e16b42a0,archive\druid-1213\arena\paired\files\old.pt
+97,直伤法 m20 双宝珠魔翼鸦,法师,BC,4.5,46.0,2,5,3,9,0,11,45.0,4,8,0,5,3,0,6,10,3,10,0,m20,657abcd38098,7d2dc1c56138,archive\burn-1213\variants\weights\m20\best.pt
+98,直伤法 m31 寒冰箭镜像无泰坦,法师,BC,4.5,45.5,2,5,3,9,0,11,45.0,1,7,0,8,4,0,6,10,3,10,0,m31,fd50a1398560,5124da1de058,archive\burn-1213\variants\weights\m31\best.pt
+99,直伤法 m28 寒冰箭双舞者,法师,BC,4.5,45.0,2,5,3,9,0,11,45.0,5,9,0,4,2,0,7,11,2,9,0,m28,77a10020f630,ef19f65c9329,archive\burn-1213\variants\weights\m28\best.pt
+100,寻罪克瞎·旧通用,恶魔猎手,通用,4.5,45.0,1,7,2,9,0,11,45.0,9,11,0,0,0,0,7,10,2,10,0,dr-dh-old,a88a6b39a6a3,8f1a691c1197,archive\druid-1213\arena\paired\files\old.pt
+101,法术萨 PPO,萨满,PPO,4.5,43.0,2,5,3,9,0,11,45.0,9,11,0,0,0,0,7,10,2,10,0,old-shaman-31b99edcc54f,55bbf4fc8515,0467b25c0449,archive/ppo-lethal-1121/shaman/ppo.pt
+102,直伤法 m21 圆盘舞者,法师,BC,4.5,42.5,3,3,4,9,0,11,45.0,3,7,0,6,4,0,6,11,3,9,0,m21,df7b45d8ea87,2f7006d6eaa5,archive\burn-1213\variants\weights\m21\best.pt
+103,硬币贼 R1,潜行者,BC,4.5,37.5,3,3,4,9,0,11,45.0,9,11,0,0,0,0,0,0,9,20,0,old-rogue-2f9517083c8e,345f82fcfa31,3a6edbf92530,archive/coin-rogue-road/received/model/rogue-db8af6b1ec62/best.pt
+104,直伤法 m26 圆盘寒冰箭,法师,BC,4.0,50.5,2,4,4,8,0,12,40.0,2,10,0,6,2,0,5,10,3,10,0,m26,6a2ec4a9c0f1,0651fd9ecd09,archive\burn-1213\variants\weights\m26\best.pt
+105,直伤法 迁移 · SFT,法师,SFT,4.0,50.0,1,6,3,8,0,12,40.0,6,8,0,2,4,0,5,10,3,10,0,old-mage-6bab5d1dc29a,2d5fad0345fd,e33835cc6266,archive/burn-mage-transfer-1123/sft/mage-5a9a08f21b53/best.pt
+106,直伤法 m15 双林地无灼烧,法师,BC,4.0,49.5,3,2,5,8,0,12,40.0,4,10,0,4,2,0,3,10,5,10,0,m15,95299bfd9387,02fd31a461f5,archive\burn-1213\variants\weights\m15\best.pt
+107,直伤法 m08 镜像维度,法师,BC,4.0,48.0,2,4,4,8,0,12,40.0,3,11,0,5,1,0,6,10,2,10,0,m08,89c6cd117099,dae5e8a9e5d3,archive\burn-1213\variants\weights\m08\best.pt
+108,直伤法 m01 单林地双舞者,法师,BC,4.0,47.0,2,4,4,8,0,12,40.0,4,6,0,4,6,0,6,10,2,10,0,m01,4ed68dcd24a7,e295380afa62,archive\burn-1213\variants\weights\m01\best.pt
+109,直伤法 m01 战术初版,法师,法师策略,4.0,46.5,2,4,4,8,0,12,40.0,2,10,0,6,2,0,4,10,4,10,91,m01-mage1,4ed68dcd24a7,e295380afa62,archive\burn-1213\variants\weights\m01\best.pt
+110,直伤法 121 v2,法师,BC,4.0,46.5,1,6,3,8,0,12,40.0,2,8,0,6,4,0,5,10,3,10,0,old-mage-29cb5eb361db,1a5d47513c40,e33835cc6266,archive/burn-mage-v2/training/mage-5a9a08f21b53/best.pt
+111,直伤法 m23 寒冰箭单宝珠血法,法师,BC,4.0,46.5,1,6,3,8,0,12,40.0,2,8,0,6,4,0,5,10,3,10,0,m23,8415424d0d13,a1c80b0d7d62,archive\burn-1213\variants\weights\m23\best.pt
+112,通用策略 · 直伤法,法师,通用,4.0,45.5,4,0,6,8,0,12,40.0,2,10,0,6,2,0,5,11,3,9,0,old-mage-0c9c0c59ee0a,a88a6b39a6a3,e33835cc6266,archive/general-policy-1122/models/all-standard-shared/best.pt
+113,直伤法 迁移 · 终局 PPO,法师,PPO,4.0,45.0,2,4,4,8,0,12,40.0,4,6,0,4,6,0,7,11,1,9,0,old-mage-e9de6fe620a6,4b0122075af2,e33835cc6266,archive/burn-mage-transfer-1123/ppo/terminal_ppo/update-4.pt
+114,直伤法 121 旧版,法师,BC,4.0,45.0,1,6,3,8,0,12,40.0,5,9,0,3,3,0,5,11,3,9,0,old-mage-ccadf4ccb0eb,026facbf9048,e33835cc6266,archive/policies/burn-mage-1120/mage-5a9a08f21b53/best.pt
+115,直伤法 PPO,法师,PPO,4.0,45.0,1,6,3,8,0,12,40.0,4,6,0,4,6,0,6,11,2,9,0,old-mage-8098756f847c,cc12dfd3e172,e33835cc6266,archive/ppo-lethal-1121/mage/ppo.pt
+116,直伤法 m03 双林地单舞者,法师,BC,4.0,44.0,1,6,3,8,0,12,40.0,4,4,0,4,8,0,6,11,2,9,0,m03,24bcf4756fea,e33835cc6266,archive\burn-1213\variants\weights\m03\best.pt
+117,直伤法 m25 双私运者,法师,BC,4.0,43.5,3,2,5,8,0,12,40.0,3,9,0,5,3,0,4,11,4,9,0,m25,758f105a2839,f8450d791b49,archive\burn-1213\variants\weights\m25\best.pt
+118,直伤法 迁移 · 价值初始化 PPO,法师,PPO,4.0,43.0,1,6,3,8,0,12,40.0,2,6,0,6,6,0,5,10,3,10,0,old-mage-421c881b8afd,edc72a26f41f,e33835cc6266,archive/burn-mage-transfer-1123/ppo/value_initialized_ppo/update-4.pt
+119,直伤法 m01 战术修订,法师,法师策略,4.0,42.5,2,4,4,8,0,12,40.0,2,6,0,6,6,0,6,11,2,9,97,m01-mage2,4ed68dcd24a7,e295380afa62,archive\burn-1213\variants\weights\m01\best.pt
+120,直伤法 m19 蓝龙誓言石,法师,BC,4.0,35.0,3,2,5,8,0,12,40.0,0,6,0,8,6,0,5,11,3,9,0,m19,6686b498c581,6db9b78bed4a,archive\burn-1213\variants\weights\m19\best.pt
+121,直伤法 m04 宝珠冰轮,法师,BC,3.5,51.5,0,7,3,7,0,13,35.0,4,8,0,3,5,0,5,10,2,10,0,m04,4b703fbdb334,8ad45f215537,archive\burn-1213\variants\weights\m04\best.pt
+122,直伤法 m01 裂变实验,法师,法师策略,3.5,47.5,2,3,5,7,0,13,35.0,2,10,0,5,3,0,5,10,2,10,86,m01-mage3,4ed68dcd24a7,e295380afa62,archive\burn-1213\variants\weights\m01\best.pt
+123,直伤法 m09 双灼烧双宝珠血法,法师,BC,3.5,46.5,1,5,4,7,0,13,35.0,4,6,0,3,7,0,4,11,3,9,0,m09,eb59a68e9cfd,55c415a85d94,archive\burn-1213\variants\weights\m09\best.pt
+124,直伤法 12/13 共享 BC,法师,BC,3.5,45.5,0,7,3,7,0,13,35.0,3,5,0,4,8,0,6,11,1,9,0,m00,b1bcbf4cdc5b,e33835cc6266,archive\burn-1213\kaggle\specialist\result\bc\best.pt
+125,直伤法 m30 活体烈焰单弹幕,法师,BC,3.5,45.0,1,5,4,7,0,13,35.0,3,7,0,4,6,0,5,11,2,9,0,m30,0f9d6b8ea69a,d0323625f3a7,archive\burn-1213\variants\weights\m30\best.pt
+126,直伤法 m05 寒冰箭双宝珠血法,法师,BC,3.5,45.0,0,7,3,7,0,13,35.0,2,6,0,5,7,0,3,10,4,10,0,m05,4719b40db347,61f3fe001a1c,archive\burn-1213\variants\weights\m05\best.pt
+127,直伤法 m29 双冰轮无魔翼鸦,法师,BC,3.5,41.5,2,3,5,7,0,13,35.0,2,6,0,5,7,0,6,11,1,9,0,m29,544a1964f561,0b82a37ca19d,archive\burn-1213\variants\weights\m29\best.pt
+128,直伤法 m32 活体烈焰无弹幕,法师,BC,3.5,38.0,1,5,4,7,0,13,35.0,1,7,0,6,6,0,2,11,5,9,0,m32,4cb77e9c6210,f9f62065f24a,archive\burn-1213\variants\weights\m32\best.pt
+129,直伤法 全样本,法师,BC,3.5,37.5,3,1,6,7,0,13,35.0,0,8,0,7,5,0,4,11,3,9,0,old-mage-2a6a3ead1639,6b8d99c394b0,e33835cc6266,archive/ranked-policies-1122/models/all/mage-5a9a08f21b53/best.pt
+130,旧版盗贼,潜行者,BC,3.5,37.0,3,1,6,7,0,13,35.0,7,13,0,0,0,0,0,0,7,20,0,old-rogue-9cf71519067f,4c67bdf4ec66,3a6edbf92530,archive/policies/1119-family80-v3/rogue-db8af6b1ec62/best.pt
+131,直伤法 m11 钥匙舞者,法师,BC,3.0,47.0,1,4,5,6,0,14,30.0,1,9,0,5,5,0,5,11,1,9,0,m11,4b5f191419d6,86f0aaa8f452,archive\burn-1213\variants\weights\m11\best.pt
+132,直伤法 m10 钥匙冰轮,法师,BC,3.0,42.0,0,6,4,6,0,14,30.0,3,5,0,3,9,0,3,10,3,10,0,m10,14e4f6e29d91,5d9eebeaaf05,archive\burn-1213\variants\weights\m10\best.pt
+133,直伤法 从零专精 · 1124,法师,BC,3.0,41.0,2,2,6,6,0,14,30.0,2,6,0,4,8,0,4,11,2,9,0,old-mage-54842027bdf9,d1435dfc0153,e33835cc6266,archive/family-baselines-1124/random/1124/mage-5a9a08f21b53/best.pt
+134,硬币贼 R2,潜行者,BC,3.0,41.0,2,2,6,6,0,14,30.0,6,14,0,0,0,0,0,0,6,20,0,old-rogue-2de761a0c0e2,9456079b2683,3a6edbf92530,archive/coin-rogue-r2-1125/received/model/rogue-db8af6b1ec62/best.pt
+135,直伤法 m16 血法钥匙,法师,BC,3.0,39.0,1,4,5,6,0,14,30.0,1,5,0,5,9,0,5,10,1,10,0,m16,f89d2c4c5cd0,b82448cebe08,archive\burn-1213\variants\weights\m16\best.pt
+136,直伤法 从零专精 · 1123,法师,BC,3.0,38.5,1,4,5,6,0,14,30.0,0,6,0,6,8,0,5,11,1,9,0,old-mage-2eec38012f2e,de8eee321ac9,e33835cc6266,archive/family-baselines-1124/random/1123/mage-5a9a08f21b53/best.pt
+137,直伤法 从零专精 · 1125,法师,BC,2.5,41.0,1,3,6,5,0,15,25.0,1,7,0,4,8,0,1,11,4,9,0,old-mage-c43dd637380c,795f0a6b52a5,e33835cc6266,archive/family-baselines-1124/random/1125/mage-5a9a08f21b53/best.pt
+138,直伤法 传说,法师,BC,2.5,37.5,0,5,5,5,0,15,25.0,1,5,0,4,10,0,4,11,1,9,0,old-mage-9384b65c8dc5,f2ce7736ebd0,e33835cc6266,archive/ranked-policies-1122/models/legend/mage-5a9a08f21b53/best.pt
+139,直伤法 443,法师,BC,2.5,37.0,1,3,6,5,0,15,25.0,0,8,0,5,7,0,4,11,1,9,0,old-mage-d33c98aad040,8075eacba4cf,e33835cc6266,archive/burn-mage-443-runs/training/mage-5a9a08f21b53/best.pt
+140,直伤法 前1000,法师,BC,1.5,36.0,0,3,7,3,0,17,15.0,1,5,0,2,12,0,2,12,1,8,0,old-mage-0ab1d4d8c12d,ec3a5030cf22,e33835cc6266,archive/ranked-policies-1122/models/top1000/mage-5a9a08f21b53/best.pt

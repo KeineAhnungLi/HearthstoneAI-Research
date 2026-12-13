@@ -1,0 +1,31 @@
+{
+  "model_config": {
+    "dim": 64,
+    "layers": 1,
+    "heads": 4,
+    "dropout": 0.15
+  },
+  "parameters": 254017,
+  "seed": 1125,
+  "max_epochs": 24,
+  "patience": 4,
+  "batch_size": 72,
+  "learning_rate": 0.00012,
+  "auxiliary": null,
+  "initial_checkpoint": null,
+  "initial_checkpoint_sha256": null,
+  "architecture_checkpoint_sha256": "90144433f32594e01a2d2807801d00dda4f8661b9ab1ec0bec25074989870d37",
+  "weight_decay": 0.02,
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "input_contract_version": 1,
+  "training_target": "exact recorded action index; multi-candidate decisions only",
+  "selection_metric": "validation NLL: 80% non-mulligan + 20% mulligan",
+  "test_used_for_selection": false,
+  "mulligan_sampling": "All normal training rows once per epoch; oversample training-only mulligans to about 20% of draws",
+  "code_sha256": {
+    "deck_policy.py": "3bbf22cf9401e28122f796af80cd0627afff7cb79c2d95d1f83045ec111cc6eb",
+    "train_deck_policy.py": "3df101b33984f06d33950d39825f3a45975545e1cd29639051ecafd04df2bfc0"
+  }
+}

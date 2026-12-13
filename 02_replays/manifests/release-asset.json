@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "firestone": 2619,
+    "hsreplay": 2440,
+    "hsbox": 1
+  },
+  "events": 28182627,
+  "omitted": {
+    "historyEventIndex": 1,
+    "packet": 1,
+    "timestampRaw": 1
+  },
+  "excluded": 0,
+  "file": "normalized-replays-v01.zip",
+  "sha256": "8518dc098ad121a8243a2c38ac1656a147fdba53c7a9448c925a43b3e78a57c3",
+  "bytes": 547336182
+}

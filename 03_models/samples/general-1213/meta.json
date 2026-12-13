@@ -1,0 +1,91 @@
+{
+  "schema": "BC1213-candidate-v1",
+  "scope": "general",
+  "smoke": true,
+  "excluded_views": {
+    "holdout_or_reserved": 21
+  },
+  "parts": {
+    "train": {
+      "games": 8,
+      "mulligan_games": 8,
+      "classes": {
+        "druid": 95,
+        "warrior": 31,
+        "demonhunter": 7,
+        "shaman": 10,
+        "rogue": 10
+      },
+      "phases": {
+        "mulligan": 8,
+        "action": 134,
+        "choice": 11
+      },
+      "clients": {
+        "255790": 153
+      },
+      "filters": {
+        "forced_action": 36
+      },
+      "chunks": [
+        {
+          "file": "train-000.npz",
+          "sha256": "cd927fca282aeb81532d765e14cab83faa2ecf870ca9ac266c09e8c9b3381835",
+          "rows": 153
+        }
+      ]
+    },
+    "valid": {
+      "games": 3,
+      "mulligan_games": 3,
+      "classes": {
+        "druid": 9,
+        "paladin": 2,
+        "mage": 8
+      },
+      "phases": {
+        "mulligan": 3,
+        "action": 16
+      },
+      "clients": {
+        "255790": 19
+      },
+      "filters": {
+        "forced_action": 13
+      },
+      "chunks": [
+        {
+          "file": "valid-000.npz",
+          "sha256": "146c3dfa88544c363487c2ad228a74468083462910270fb28fe365481c2daa00",
+          "rows": 19
+        }
+      ]
+    }
+  },
+  "components": [
+    "shown_cost",
+    "mana_paid",
+    "life_paid",
+    "corpses_paid",
+    "mana_after_payment",
+    "base_hit",
+    "base_retaliation",
+    "defender_lethal_on_base_hit"
+  ],
+  "split_method": "sha256-bc1213-v1-original-train-match-10pct",
+  "deck": {
+    "class_name": "all",
+    "fingerprint": "standard-shared-1213",
+    "cards": [],
+    "policy_scope": "recorded_deck_conditioned",
+    "supported_classes": [
+      "demonhunter",
+      "druid",
+      "rogue",
+      "shaman",
+      "warrior"
+    ]
+  },
+  "vocab_sha256": "f810467286a8393c381a7ba611f8d3c9e53365cfc1a30e7e8095854ecad97d86",
+  "policy_sha256": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130"
+}

@@ -1,0 +1,182 @@
+{
+  "name": "直伤法",
+  "archetype": "burn_mage",
+  "model_id": "m24",
+  "hero": "mage",
+  "format": "standard",
+  "evaluation_snapshot": "37.2.2-standard-260263-candidate1",
+  "deck_hash": "f84007293698c91c8a0afe9842432c28a5228f3b1ed5f3c627bdba5e492ce34a",
+  "card_count": 30,
+  "card_ids": [
+    "BE_251",
+    "BE_251",
+    "BE_270",
+    "BE_EVENT_101",
+    "BE_EVENT_101",
+    "CATA_452",
+    "CATA_452",
+    "CATA_458",
+    "CATA_485",
+    "CATA_485",
+    "CATA_489",
+    "CATA_489",
+    "CATA_EVENT_401",
+    "CATA_EVENT_401",
+    "CORE_CS2_024",
+    "CORE_CS2_024",
+    "CORE_DRG_107",
+    "CORE_DRG_107",
+    "CORE_SW_108",
+    "CORE_SW_108",
+    "END_022",
+    "END_022",
+    "FIR_910",
+    "FIR_911",
+    "JAIL_312",
+    "JAIL_312",
+    "TIME_855",
+    "TIME_855",
+    "TLC_364",
+    "TLC_364"
+  ],
+  "cards": [
+    {
+      "id": "BE_251",
+      "count": 2,
+      "dbf_id": 129787,
+      "name": "星界之泉",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "BE_270",
+      "count": 1,
+      "dbf_id": 129889,
+      "name": "冰轮法师",
+      "cost": 5,
+      "collectible": true
+    },
+    {
+      "id": "BE_EVENT_101",
+      "count": 2,
+      "dbf_id": 132671,
+      "name": "泰坦降临",
+      "cost": 6,
+      "collectible": true
+    },
+    {
+      "id": "CATA_452",
+      "count": 2,
+      "dbf_id": 122454,
+      "name": "织法者的光辉",
+      "cost": 10,
+      "collectible": true
+    },
+    {
+      "id": "CATA_458",
+      "count": 1,
+      "dbf_id": 122632,
+      "name": "大法师卡雷",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "CATA_485",
+      "count": 2,
+      "dbf_id": 123410,
+      "name": "激寒急流",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "CATA_489",
+      "count": 2,
+      "dbf_id": 123692,
+      "name": "奥术涌流",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "CATA_EVENT_401",
+      "count": 2,
+      "dbf_id": 124074,
+      "name": "坑道地卜师",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "CORE_CS2_024",
+      "count": 2,
+      "dbf_id": 111365,
+      "name": "寒冰箭",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "CORE_DRG_107",
+      "count": 2,
+      "dbf_id": 120971,
+      "name": "紫罗兰魔翼鸦",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "CORE_SW_108",
+      "count": 2,
+      "dbf_id": 126227,
+      "name": "初始之火",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "END_022",
+      "count": 2,
+      "dbf_id": 121174,
+      "name": "时光扭曲先知",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "FIR_910",
+      "count": 1,
+      "dbf_id": 115634,
+      "name": "灼烧之风",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "FIR_911",
+      "count": 1,
+      "dbf_id": 115635,
+      "name": "焚火林地",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_312",
+      "count": 2,
+      "dbf_id": 126109,
+      "name": "私藏魔杖",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "TIME_855",
+      "count": 2,
+      "dbf_id": 119528,
+      "name": "奥术弹幕",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "TLC_364",
+      "count": 2,
+      "dbf_id": 118265,
+      "name": "时空之门的故事",
+      "cost": 2,
+      "collectible": true
+    }
+  ],
+  "deckstring": "AAECAf0EBLKHB7OHB4i+B+H2Bw2F5gb5mwfopQeLsQfWsgfWvAeSxAesxgeqyQed2QeT2gf79Qe/jAgAAA==",
+  "engine_only_components": []
+}

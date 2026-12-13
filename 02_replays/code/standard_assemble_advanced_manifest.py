@@ -1,0 +1,33 @@
+"""Third component batch: conditions, prelude text, triggered effects and sigils."""
+HALVES={
+ 'BE_204':('battle','taunt'),'CORE_BT_321':('battle',''),
+ 'CORE_ONY_022':('battle',''),'CORE_WON_096':('battle',''),
+ 'CORE_EDR_001':('battle',''),'CORE_UNG_912':('battle',''),
+ 'CORE_REV_308':('battle',''),'CORE_BOT_256':('battle',''),
+ 'BE_151':('battle_death',''),'BE_270':('battle_draw_nonminions',''),
+ 'BE_550':('battle_copies_death',''),'BE_723':('combo_after',''),
+ 'BE_873':('start',''),'CATA_130':('last_mana',''),
+ 'CATA_469':('self_attack_on','rush'),'CATA_478':('end',''),
+ 'CATA_528':('start',''),'CORE_BAR_313':('battle_healed','taunt'),
+ 'CORE_CATA_004':('adjacent_attack',''),'CORE_GVG_059':('battle',''),
+ 'CORE_RLK_083':('spell_after',''),'CORE_RLK_121':('undead_died',''),
+ 'CORE_RLK_814':('battle_shadow',''),'CORE_SW_072':('battle','trade'),
+ 'CORE_TRL_900':('battle','rush'),'DINO_130':('death',''),
+ 'DINO_416':('friend_died','rush'),'EDR_230':('battle',''),
+ 'EDR_457':('battle_dragon',''),'END_019':('battle_hero_hurt','taunt'),
+ 'END_026':('spell_minion_after',''),'FIR_902':('start',''),
+ 'FIR_904':('fel_after',''),'FIR_953':('survived_minion_attack','rush'),
+ 'FIR_955':('own_hero_hurt',''),'FIR_960':('battle',''),
+ 'FIR_961':('battle_big_spell',''),'JAIL_380':('death',''),
+ 'JAIL_457':('battle','prepare'),'JAIL_462':('battle_draw_two_minions',''),
+ 'JAIL_718':('spell_on','prepare'),'RLK_061':('end',''),
+ 'TIME_037':('battle_draw_minion',''),'TLC_220':('elemental_summoned',''),
+ 'TLC_232':('start',''),'TLC_630':('damaged','rush'),
+}
+EXISTING={'END_019','JAIL_457','JAIL_718','CORE_SW_072','BE_204','CORE_BT_321','CORE_ONY_022','CORE_WON_096','CORE_EDR_001','CORE_UNG_912','CORE_REV_308','CORE_BOT_256'}
+NEW_CARDS=set(HALVES)-EXISTING
+TOKENS={'BE_873t','CATA_478t','CATA_528t','DINO_130t','EDR_457t','TRL_348t',
+        'RLK_061t','TLC_630t','TLC_903t','TLC_237t','CS2_033','CORE_EX1_238'}
+LIVE_EFFECTS={'CATA_130','CATA_478','CATA_469','CORE_BAR_313','CORE_RLK_814',
+              'DINO_416','END_019','FIR_904','FIR_953','FIR_961','JAIL_462'}
+SIGILS={'BE_873','CATA_528','FIR_902','TLC_232'}

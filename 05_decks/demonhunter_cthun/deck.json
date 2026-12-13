@@ -1,0 +1,190 @@
+{
+  "name": "寻罪克瞎",
+  "archetype": "demonhunter_cthun",
+  "model_id": "dh-v6-refit-fixed",
+  "hero": "demonhunter",
+  "format": "standard",
+  "evaluation_snapshot": "37.2.2-standard-260263-candidate1",
+  "deck_hash": "8f1a691c1197b60a1d5c37727be078f7d87bac96d515310e3d85051fe1e01b8f",
+  "card_count": 30,
+  "card_ids": [
+    "BE_013",
+    "BE_014",
+    "BE_014",
+    "BE_204",
+    "BE_566",
+    "BE_566",
+    "BE_771",
+    "BE_771",
+    "CATA_528",
+    "CATA_528",
+    "CORE_BT_187",
+    "CORE_SCH_713",
+    "CORE_SCH_713",
+    "CORE_YOP_001",
+    "CORE_YOP_001",
+    "EDR_820",
+    "EDR_820",
+    "EDR_840",
+    "EDR_840",
+    "EDR_856",
+    "FIR_902",
+    "FIR_902",
+    "JAIL_719",
+    "JAIL_892",
+    "JAIL_892",
+    "JAIL_EVENT_100",
+    "TIME_047",
+    "TIME_047",
+    "TLC_902",
+    "TLC_902"
+  ],
+  "cards": [
+    {
+      "id": "BE_013",
+      "count": 1,
+      "dbf_id": 132339,
+      "name": "克苏恩，帝国之眼",
+      "cost": 10,
+      "collectible": true
+    },
+    {
+      "id": "BE_014",
+      "count": 2,
+      "dbf_id": 132347,
+      "name": "克苏恩的子嗣",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "BE_204",
+      "count": 1,
+      "dbf_id": 128215,
+      "name": "滑行者巨怪",
+      "cost": 6,
+      "collectible": true
+    },
+    {
+      "id": "BE_566",
+      "count": 2,
+      "dbf_id": 130346,
+      "name": "虫蛀缠蟒",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "BE_771",
+      "count": 2,
+      "dbf_id": 131262,
+      "name": "触须刺鞭",
+      "cost": 5,
+      "collectible": true
+    },
+    {
+      "id": "CATA_528",
+      "count": 2,
+      "dbf_id": 122773,
+      "name": "海洋咒符",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "CORE_BT_187",
+      "count": 1,
+      "dbf_id": 102184,
+      "name": "凯恩·日怒",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "CORE_SCH_713",
+      "count": 2,
+      "dbf_id": 102224,
+      "name": "异教低阶牧师",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "CORE_YOP_001",
+      "count": 2,
+      "dbf_id": 97377,
+      "name": "伊利达雷研习",
+      "cost": 1,
+      "collectible": true
+    },
+    {
+      "id": "EDR_820",
+      "count": 2,
+      "dbf_id": 115198,
+      "name": "飞龙之眠",
+      "cost": 3,
+      "collectible": true
+    },
+    {
+      "id": "EDR_840",
+      "count": 2,
+      "dbf_id": 114654,
+      "name": "恐怖收割",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "EDR_856",
+      "count": 1,
+      "dbf_id": 115139,
+      "name": "梦魇之王萨维斯",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "FIR_902",
+      "count": 2,
+      "dbf_id": 115626,
+      "name": "燃薪咒符",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_719",
+      "count": 1,
+      "dbf_id": 126211,
+      "name": "伊莉达·寻罪",
+      "cost": 4,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_892",
+      "count": 2,
+      "dbf_id": 127159,
+      "name": "宇宙具象",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "JAIL_EVENT_100",
+      "count": 1,
+      "dbf_id": 129959,
+      "name": "蛙生",
+      "cost": 2,
+      "collectible": true
+    },
+    {
+      "id": "TIME_047",
+      "count": 2,
+      "dbf_id": 120859,
+      "name": "狡诈的郊狼",
+      "cost": 5,
+      "collectible": true
+    },
+    {
+      "id": "TLC_902",
+      "count": 2,
+      "dbf_id": 117686,
+      "name": "虫害侵扰",
+      "cost": 2,
+      "collectible": true
+    }
+  ],
+  "deckstring": "AAECAea5AwaongbDgweD2gfX6Qen9wfziQgM4fgF0J4G3v8G/oMHqocHtpcHm7AHlb8Ht+EHqvoHvoEI+4kIAAA=",
+  "engine_only_components": []
+}

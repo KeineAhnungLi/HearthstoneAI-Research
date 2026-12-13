@@ -1,0 +1,24 @@
+### 随从萨
+# 模式：标准 · 2026-12-14 瑞士轮冻结构筑
+# 卡名沿用本地卡表，实战以卡牌 ID 为准。
+# 2x (0) 女巫的学徒 [CORE_GIL_531]
+# 1x (1) 冰川裂片 [CORE_UNG_205]
+# 2x (1) 火羽精灵 [CORE_UNG_809]
+# 2x (1) 哀嚎蒸汽 [CORE_WC_042]
+# 2x (1) 栉龙 [TLC_603]
+# 2x (2) 天空之墙哨兵 [CATA_565]
+# 2x (2) 奖品商贩 [CORE_DMF_067]
+# 2x (2) 神圣布蛋者 [DINO_411]
+# 1x (2) 典狱官玛维 [JAIL_850]
+# 2x (3) 癫狂元素 [BE_870]
+# 2x (4) 附眼战槌 [BE_349]
+# 1x (4) 梦魇之王萨维斯 [EDR_856]
+# 2x (4) 被破解的安保机器人 [JAIL_457]
+# 2x (5) 末世特使 [CATA_722]
+# 1x (5) 馆长 [CORE_KAR_061]
+# 1x (6) 奥卓克希昂 [CATA_497]
+# 1x (6) 穆格·兹伊 [JAIL_800]
+# 1x (8) 奥拉基尔，风暴之主 [CATA_153]
+# 1x (10) 灭世者死亡之翼 [CATA_190h]
+#
+AAECAaoICNOeBsODB/SqB9C/B4LUB5vUB9DbB4jdBwvt5gbXlwfgnQftrAexsAePvgfJwAfI5Qfm/Qe3/gfA/wcAAA==

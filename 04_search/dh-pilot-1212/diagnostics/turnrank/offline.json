@@ -1,0 +1,117 @@
+{
+  "train": {
+    "n": 67,
+    "informative": 35,
+    "ties": 32,
+    "changed": 5,
+    "manual_hits": 23,
+    "learned_hits": 23,
+    "manual_rate": 0.6082089552238806,
+    "learned_rate": 0.6082089552238806,
+    "manual_regret": 0.05223880597014925,
+    "learned_regret": 0.05223880597014925,
+    "mse": 0.0916400271004935,
+    "excluded": [
+      {
+        "seed": 12131009,
+        "error": "ValueError('path mismatch 选 克苏恩的仆从')"
+      },
+      {
+        "seed": 12131023,
+        "error": "ValueError('path mismatch 己方场上2·蛙生 攻击 → 对方场上2·洞见之子')"
+      },
+      {
+        "seed": 12131046,
+        "error": "ValueError('path mismatch 选 克苏恩的仆从')"
+      },
+      {
+        "seed": 12131052,
+        "error": "ValueError('path mismatch 打出 手牌4·沼泽水蛭（从左第1位）')"
+      },
+      {
+        "seed": 12131053,
+        "error": "ValueError('path mismatch 打出 手牌2·异教低阶牧师（从左第1位）')"
+      },
+      {
+        "seed": 12131057,
+        "error": "ValueError('path mismatch 打出 手牌5·格里什毒刺虫 → 对方场上1·纳迦畸体')"
+      },
+      {
+        "seed": 12131061,
+        "error": "ValueError('path mismatch 使用英雄技能')"
+      },
+      {
+        "seed": 12131062,
+        "error": "ValueError('path mismatch 选 克苏恩的仆从')"
+      },
+      {
+        "seed": 12131063,
+        "error": "ValueError('path mismatch 使用英雄技能')"
+      }
+    ],
+    "missing": [
+      12131000,
+      12131012,
+      12131028,
+      12131068
+    ],
+    "phase": {
+      "closing": 12,
+      "tempo": 55
+    }
+  },
+  "validation": {
+    "n": 13,
+    "informative": 6,
+    "ties": 7,
+    "changed": 1,
+    "manual_hits": 4,
+    "learned_hits": 4,
+    "manual_rate": 0.36538461538461536,
+    "learned_rate": 0.36538461538461536,
+    "manual_regret": 0.057692307692307696,
+    "learned_regret": 0.057692307692307696,
+    "mse": 0.1259999770370053,
+    "excluded": [
+      {
+        "seed": 12131093,
+        "error": "ValueError('path mismatch 己方场上1·异种虫幼体 攻击 → 对方场上2·纳迦畸体')"
+      }
+    ],
+    "missing": [
+      12131085,
+      12131092
+    ],
+    "phase": {
+      "tempo": 13
+    }
+  },
+  "test": {
+    "n": 14,
+    "informative": 5,
+    "ties": 9,
+    "changed": 2,
+    "manual_hits": 5,
+    "learned_hits": 5,
+    "manual_rate": 0.75,
+    "learned_rate": 0.75,
+    "manual_regret": 0.0,
+    "learned_regret": 0.0,
+    "mse": 0.11528630822962385,
+    "excluded": [
+      {
+        "seed": 12131102,
+        "error": "ValueError('path mismatch 己方场上1·凯恩·日怒 攻击 → 对方场上3·饱胀水蛭')"
+      },
+      {
+        "seed": 12131103,
+        "error": "ValueError('path mismatch 打出 手牌7·格里什毒刺虫 → 对方场上1·饱胀水蛭')"
+      }
+    ],
+    "missing": [],
+    "phase": {
+      "tempo": 11,
+      "closing": 3
+    }
+  }
+}

@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><EngineOutput Condition="'$(EngineOutput)' == ''">../runtime</EngineOutput><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+  <ItemGroup><Reference Include="SabberStoneCore"><HintPath>$(EngineOutput)/SabberStoneCore.dll</HintPath></Reference></ItemGroup>
+</Project>

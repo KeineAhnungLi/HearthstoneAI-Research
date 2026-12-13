@@ -1,0 +1,480 @@
+{
+  "seed": 1123,
+  "splits": {
+    "train": {
+      "sources": [
+        {
+          "replay_id": "9f2dd6ce4e0a0c7441938aaa",
+          "match_key": "e2c5e81f92e9d8f0bd40680f"
+        },
+        {
+          "replay_id": "0b2fb11adc2160df28c01476",
+          "match_key": "1a511c698e7a7a8c278c5200"
+        },
+        {
+          "replay_id": "5ad710b69eb0d6f6f3f3e928",
+          "match_key": "6702580baca2545e0adb315b"
+        },
+        {
+          "replay_id": "f7066b50a0c06f50ffeb844c",
+          "match_key": "164ef3960f46820ed6416924"
+        },
+        {
+          "replay_id": "2cfc92fe500b4cc52a918f62",
+          "match_key": "05e7bdf640ece27532efbb10"
+        },
+        {
+          "replay_id": "4e0abb61d9533ac587bba483",
+          "match_key": "a274c827d2e8e3e427c0119c"
+        },
+        {
+          "replay_id": "510b47a55f3ea4cc2b7ca233",
+          "match_key": "d0b71e7c9cc1fead0ffb454b"
+        },
+        {
+          "replay_id": "f120b80a0d7d619ce4177f29",
+          "match_key": "8d1136409d827dcb173830f3"
+        },
+        {
+          "replay_id": "b4948e6d7ba09b739a9bf91d",
+          "match_key": "e2aa33b4a054cdf26006f9fd"
+        },
+        {
+          "replay_id": "1bbdfb585b15a315e0bce305",
+          "match_key": "3747ebc7d245cb1b3da9e7a1"
+        },
+        {
+          "replay_id": "ab7327480b196ae894e50adc",
+          "match_key": "cd423b7294ef9b7777c2e74a"
+        },
+        {
+          "replay_id": "af3af80d02d217147273cd0d",
+          "match_key": "84f0c17902261933102a2f42"
+        },
+        {
+          "replay_id": "c9191678051f99fc83521cda",
+          "match_key": "4af25567cf4aa0e0736c7321"
+        },
+        {
+          "replay_id": "0ee32acd979c8ef1e1622c22",
+          "match_key": "0eddf6b2ff7b1b13db69156d"
+        },
+        {
+          "replay_id": "661c64b5c4f3416544229ba0",
+          "match_key": "ae377cddfd0af4c4be86feb2"
+        },
+        {
+          "replay_id": "6e720d9030cd9f765b345f8a",
+          "match_key": "24c9e1308e33a587e3a216ac"
+        },
+        {
+          "replay_id": "84b07504aeeb4d197f5bbc96",
+          "match_key": "9dce3603b76818a96893a27f"
+        },
+        {
+          "replay_id": "cff59c35eabb8be05a4a89f3",
+          "match_key": "84882534dddf9af4c325d410"
+        },
+        {
+          "replay_id": "a48da0881c492df8a7cffcca",
+          "match_key": "814f0077d20e852387ce9cc8"
+        },
+        {
+          "replay_id": "2f4dc4a9fc66e7ab288f191b",
+          "match_key": "586770b3f0248ce1237a159b"
+        },
+        {
+          "replay_id": "c3093fe756e725d1ea196b08",
+          "match_key": "1a5e18e95999e023bd0303d7"
+        },
+        {
+          "replay_id": "1de4a0519c553a74ae362817",
+          "match_key": "d561c11a9714e8650524e3f9"
+        },
+        {
+          "replay_id": "c051abb6efddced60d0566e6",
+          "match_key": "bf20158b20dc64884cf086b3"
+        },
+        {
+          "replay_id": "b1f1cb87809835b783414213",
+          "match_key": "acc765b9742fc21c1f487367"
+        },
+        {
+          "replay_id": "cd29d38d0beccc507fd00b8f",
+          "match_key": "9b83e464b4a38734c6b7d3fa"
+        },
+        {
+          "replay_id": "4cb5a05ad511d629b85fd8fe",
+          "match_key": "0ddd3761546e95ede2ee6fcb"
+        },
+        {
+          "replay_id": "5be7b8ec570495ab9c36f483",
+          "match_key": "418b63e50a482d7a8edb32af"
+        },
+        {
+          "replay_id": "9f5467b01fa0741744fdc898",
+          "match_key": "9b12b8278a98539c6f76452a"
+        },
+        {
+          "replay_id": "4de92072d74c9fec32a1db3d",
+          "match_key": "f3a91d07970ce8589c37fe4d"
+        },
+        {
+          "replay_id": "5b2c14307b03b741a7833a47",
+          "match_key": "9a0e391b190c82b9341f74b0"
+        },
+        {
+          "replay_id": "96482448d51fee2390afb3b1",
+          "match_key": "f1a1e4e29a31699ec1506d3a"
+        },
+        {
+          "replay_id": "78460262bec41208657a72d3",
+          "match_key": "1dfbc881ad5b388887a0451e"
+        },
+        {
+          "replay_id": "e0f2a341606199dffb815fc9",
+          "match_key": "cb2a0a5a8fb5faef1471d599"
+        },
+        {
+          "replay_id": "3c129c6dfcd2dbb8c9d9b3eb",
+          "match_key": "87ddfc5dfa9b32bc162a0ae5"
+        },
+        {
+          "replay_id": "734bae165fafa3ee6e899044",
+          "match_key": "b3bb5f057679611e3d0c6700"
+        },
+        {
+          "replay_id": "21ff3ab888026c34246fa5a1",
+          "match_key": "4eb50c518666bb451602e215"
+        },
+        {
+          "replay_id": "ab3c5aba1a5702bfe0a12b93",
+          "match_key": "1dc9ef5936f5e17b71588304"
+        },
+        {
+          "replay_id": "da8235b8f377ccd7090be00c",
+          "match_key": "bfbc1e2a0b0330e485becf10"
+        },
+        {
+          "replay_id": "bfae0242e44d1b41e1927912",
+          "match_key": "6f551f444de799963621bd27"
+        },
+        {
+          "replay_id": "59d16d0d9cfc490b58113ea8",
+          "match_key": "44d33f035bdb89c928c6e67a"
+        },
+        {
+          "replay_id": "6c6477ca3feba7384132b739",
+          "match_key": "302f4bccdd195853abc42f5a"
+        },
+        {
+          "replay_id": "2d0ba7cb8253c4c07164a320",
+          "match_key": "d20b0b1721c953c65cb84b89"
+        },
+        {
+          "replay_id": "bd40fd4b37dad145bf990bdd",
+          "match_key": "fa3439f8074c71328cfecf15"
+        },
+        {
+          "replay_id": "87039f47ecd6b9c3adf160d2",
+          "match_key": "dbca286566107c81e254512d"
+        },
+        {
+          "replay_id": "f23a3c9d2d5563d393ef64ee",
+          "match_key": "d3394cec15d5c92267c12a58"
+        },
+        {
+          "replay_id": "768ba35a074ad90715a58166",
+          "match_key": "b64cd4a9c1b92d6db173400c"
+        },
+        {
+          "replay_id": "5c18fbac93136e45b726f8a0",
+          "match_key": "9c983ae460c06019b69cc63a"
+        },
+        {
+          "replay_id": "7fedaa0cbea9e9750d2e3738",
+          "match_key": "de50269775d94da467389bec"
+        },
+        {
+          "replay_id": "fde220efad0dc968f93135d0",
+          "match_key": "cd25df540aa66422470d00c3"
+        },
+        {
+          "replay_id": "8a0dffad70cd6cfb97b9b3a6",
+          "match_key": "86fff7f905d537f7eb4dfa9b"
+        },
+        {
+          "replay_id": "4019e218e879c8a83a0b9c7f",
+          "match_key": "61480cb07bc89bd97db6cb3a"
+        },
+        {
+          "replay_id": "d5682b0a7f5d304368fa988c",
+          "match_key": "0e04f076046fc9891ac1fc76"
+        },
+        {
+          "replay_id": "f4e4afc8a3393d418752db83",
+          "match_key": "8abe3d9737e8ed12129900e4"
+        },
+        {
+          "replay_id": "c542298e60beacb452de292c",
+          "match_key": "0e195fa434be2cd9930efab4"
+        },
+        {
+          "replay_id": "87f0d20448c81e29ec618455",
+          "match_key": "6e507292070b04860595c396"
+        },
+        {
+          "replay_id": "4b5a44702c7c0335ef14f05e",
+          "match_key": "ac92982d185e3cbf4fb79b2c"
+        },
+        {
+          "replay_id": "19b3f31734ce719414a6f44f",
+          "match_key": "81edd7d94d0630d894f282f1"
+        },
+        {
+          "replay_id": "3b4c00ca249a224e842e9eb1",
+          "match_key": "f33dd4796b9985dce671658c"
+        },
+        {
+          "replay_id": "eb77ee3131df768da87bb991",
+          "match_key": "2bd17c7d9a551c596a84bddc"
+        },
+        {
+          "replay_id": "eae96075b07de86beee60075",
+          "match_key": "e58074c34b26ed2c8743bb0f"
+        },
+        {
+          "replay_id": "45f2f9121364c946aaabafe4",
+          "match_key": "9919398e80232791c897bc48"
+        },
+        {
+          "replay_id": "3416373374ace61332fa758f",
+          "match_key": "f57477e7cb44c4340218339f"
+        },
+        {
+          "replay_id": "9d39e774f0cbfd671d31e2ca",
+          "match_key": "e9133782ea86e6d7d76fd318"
+        },
+        {
+          "replay_id": "2155f9d8dc2f64c699739ab9",
+          "match_key": "63eb65040496bee110dc1922"
+        },
+        {
+          "replay_id": "7560f10532595982726f77f8",
+          "match_key": "b156333874b31d2108e81482"
+        },
+        {
+          "replay_id": "f980795af4fda7dc4154f5b9",
+          "match_key": "eff19446c190e723edb4fbd1"
+        },
+        {
+          "replay_id": "1b407ff7bbd6571c26c9474b",
+          "match_key": "791b764dbd8b8ccfff452240"
+        },
+        {
+          "replay_id": "5035f2511767690e22b0192c",
+          "match_key": "676de1edf7261f535af1406d"
+        },
+        {
+          "replay_id": "c6641c2c7ed9b5ba86f0def3",
+          "match_key": "de6d8dafeec0b91ba761e0a3"
+        },
+        {
+          "replay_id": "2ca97b759157fdc7fb7bedbd",
+          "match_key": "b7c0503ebf938c775e5d94db"
+        },
+        {
+          "replay_id": "50444782639051b5f6f1fc45",
+          "match_key": "041fa413fbcf39c6045fe1fa"
+        },
+        {
+          "replay_id": "d1e541c862d4684c7a2ba8d7",
+          "match_key": "d094d11f040776ebab917ee8"
+        },
+        {
+          "replay_id": "c401f2eafea14bc04448c1fd",
+          "match_key": "a1fe9d4f6b90aa97f3ff98f5"
+        },
+        {
+          "replay_id": "3a3be135fa2fca51b5cdbf8f",
+          "match_key": "46ae78dd554aeb56cca13c1d"
+        },
+        {
+          "replay_id": "bad4b57cae5bb1dbb017de87",
+          "match_key": "220c5bbf2b9d11a1be68d7bf"
+        },
+        {
+          "replay_id": "ebc8a84978d2c02af96161ab",
+          "match_key": "c583846a52fc459bd1700c6b"
+        },
+        {
+          "replay_id": "8388167462c049495992410e",
+          "match_key": "7bbf371f2b7f5a14f3f8f7ef"
+        },
+        {
+          "replay_id": "eaa56d1cd9d5d0f3204df911",
+          "match_key": "4b069f2fa33afc695feefa87"
+        },
+        {
+          "replay_id": "0f3ae58281bf6c1940c6111a",
+          "match_key": "eedf1bb88e5496f87755fb08"
+        },
+        {
+          "replay_id": "20991c5dba53949c3fc83fdb",
+          "match_key": "921287740193c237a469fc44"
+        },
+        {
+          "replay_id": "aa1ec92d1d323105e6d40046",
+          "match_key": "7af57b2ceb455ac2f25ce04e"
+        },
+        {
+          "replay_id": "6fb8b459a1f19e6f8a82682e",
+          "match_key": "84520a1d36df31ff8e079357"
+        },
+        {
+          "replay_id": "d8718be08693f382fc70c619",
+          "match_key": "d91ba2804b0837efb86a9902"
+        },
+        {
+          "replay_id": "0d5a08f1bc413db18402006b",
+          "match_key": "54231fbb4962159ab1f3294b"
+        },
+        {
+          "replay_id": "124ddcf8f06751b5bae93cf7",
+          "match_key": "4d141020eb8fabcb03d06bd4"
+        },
+        {
+          "replay_id": "0a87508c99e9801236055b1b",
+          "match_key": "374e3a6f55f152d079137415"
+        },
+        {
+          "replay_id": "12bd0349aa6c47d71091289e",
+          "match_key": "cea79dea13c1e6d548262e25"
+        },
+        {
+          "replay_id": "84937c36474283d40f0be9ce",
+          "match_key": "80c5ac82a83eec299b3810e0"
+        },
+        {
+          "replay_id": "91c1c1b3e0e0b2a6c99015dc",
+          "match_key": "4115ff48c37f0f16a03d90d0"
+        },
+        {
+          "replay_id": "db003931ca19ef681f9161b8",
+          "match_key": "c045f35a40e4b47e2bb65b03"
+        },
+        {
+          "replay_id": "cdaa8aa1feae8a51fea8cd9e",
+          "match_key": "475def42295fbc006b66ae92"
+        },
+        {
+          "replay_id": "2e8d38ce96ceedfeda88b12e",
+          "match_key": "1b5a5e02b25de4c697ccaa60"
+        }
+      ],
+      "excluded": {},
+      "archived_usable_decisions": 1169,
+      "usable_decisions": 1169,
+      "games": 92,
+      "independent_matches": 92
+    },
+    "validation": {
+      "sources": [
+        {
+          "replay_id": "19beae436e725260ef766cf0",
+          "match_key": "ca30496ec7b29437720d9f56"
+        },
+        {
+          "replay_id": "7e83a3447e9a767092cb8ba3",
+          "match_key": "622337a2312f49ff29380356"
+        },
+        {
+          "replay_id": "ec92487871115910e83d244d",
+          "match_key": "04aa50a5a90b112529bbe619"
+        },
+        {
+          "replay_id": "6a1fbd08db0437a3f2a629cb",
+          "match_key": "e65477c6ab7de8f702098e0a"
+        },
+        {
+          "replay_id": "abd3f68fb58450fd8d2d3ee4",
+          "match_key": "f71cf4699680896d3c07172c"
+        },
+        {
+          "replay_id": "9893bd485176b3f1c77dd3c1",
+          "match_key": "5838e5ea5301a41404b395d7"
+        },
+        {
+          "replay_id": "aeb75a6fc3bd0e46303590e6",
+          "match_key": "17fa5c7639d9647a7cd465cf"
+        },
+        {
+          "replay_id": "188ce25095f1524149bcfe89",
+          "match_key": "aba36ad538d960983f47b91a"
+        },
+        {
+          "replay_id": "c493376eded80e1b59d9107d",
+          "match_key": "64a3657270e50c1273a5b240"
+        },
+        {
+          "replay_id": "c396bcbe2af935059474d0e2",
+          "match_key": "2bc923a3bcb837250ffdcbdd"
+        }
+      ],
+      "excluded": {},
+      "archived_usable_decisions": 126,
+      "usable_decisions": 126,
+      "games": 10,
+      "independent_matches": 10
+    },
+    "test": {
+      "sources": [
+        {
+          "replay_id": "ff382c7e076c3485d572f260",
+          "match_key": "72f9ad2cf654cf5622473032"
+        },
+        {
+          "replay_id": "9e0212dbea1524d5d910e20c",
+          "match_key": "feb4bd50ab3c91e55efa44f7"
+        },
+        {
+          "replay_id": "9fa6e5145ffd5e8530313a2e",
+          "match_key": "df9fa00d1d2038f8ecffbd08"
+        },
+        {
+          "replay_id": "d76a96c8aa51f28bf678ebab",
+          "match_key": "ec1ae78f1ee8ed0b5adf6ee7"
+        },
+        {
+          "replay_id": "15b14a21b7be52f47a12fc23",
+          "match_key": "d9be656c8e64845da950147c"
+        },
+        {
+          "replay_id": "2759b389050cf14dee1d6c33",
+          "match_key": "1eaf79406a5f93ce80838310"
+        },
+        {
+          "replay_id": "066daf436e293a7c34a9c161",
+          "match_key": "3136dd88380e4c805521dc96"
+        },
+        {
+          "replay_id": "982bffff3a3aabd7fc8db521",
+          "match_key": "f8fb4a4214f131cec5f6b34b"
+        },
+        {
+          "replay_id": "5020967dcc0f7002bb68943b",
+          "match_key": "10d33b6320e9313d79ffc620"
+        },
+        {
+          "replay_id": "b926a499d9ea6af3eb752380",
+          "match_key": "e257056276f315d7a0405c2a"
+        }
+      ],
+      "excluded": {},
+      "archived_usable_decisions": 160,
+      "usable_decisions": 160,
+      "games": 10,
+      "independent_matches": 10
+    }
+  }
+}

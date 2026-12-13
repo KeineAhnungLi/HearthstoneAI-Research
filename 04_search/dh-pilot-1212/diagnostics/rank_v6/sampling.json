@@ -1,0 +1,33 @@
+{
+  "sources": "13000000 + game_index",
+  "limit": 200000,
+  "paired_worlds": 4,
+  "seed_plan": "world index = ((game_index * 32 + halfturn) * 4 + world); deck = 40000000 + index; effects = 80000000 + index",
+  "strategy": "fresh DH B mirror prefixes. narrow public beam, at most one material inversion per halfturn. post-END frozen ReferenceScore on both seats",
+  "scorers": [
+    "manual",
+    "fixed_67",
+    "v5_dynamic"
+  ],
+  "target": "at least 1000 distinct nonzero fully paired roots before any fit",
+  "arena_seeds": [
+    16000000,
+    16000079
+  ],
+  "hashes": {
+    "Bridge.dll": "e0de6d20d7ff76888478976cd0eb67fea0c0da9b088d08477e4592530ec9099b",
+    "conditional.json": "3cdfb882f8620f15325d9f249fcbeabcd5aca17f7d9f068dbc38cb4d847e00b1",
+    "weights.json": "68085b38e87c4dfaf95ed7e1b673b59008af28497a8b7db4a753372e1f3a8bc9",
+    "v6_sample.py": "2160eaa4001c23b254dbb838dcc981af3aebf078b4dc79d14069bc39e54e41aa",
+    "v6_bridge.py": "abcb99612ec49a1767f47057d14a0643d431f929d411741b54e8dab68b608ee0",
+    "v6_bridge.cs": "743875b7a9b6334e96704b6b88df458980ada7a4d263049c232a31b57a310558",
+    "v5_fit.py": "f69997ad8db4b714d0370739bd9b8650779ba1a024ec6d769549dacc153c81ac",
+    "rank_data.py": "a46c9c11fdf2a53c7ab15faef64bf1b535df24d3c307ba01ba72e8668c0d616b",
+    "rank_panel.py": "49970204f2ac92b2cb36d384d8d0fed792aea5ddbe4b776803dfb300225768bb",
+    "turn_rank_features.py": "1676ebe57d22b1e838ed46546b0fae074cdb82c88d4acec843353239871f2c87",
+    "v4_view.py": "96d320b8fb00015e3501976556b07faa0c97326d11938449ebef526f92002d65",
+    "hybrid_policy.py": "8c5d619a0f2643fbd2e61d4b7f2d5d658b8e80afe13cbe2f634d0ba9dbfa78a9",
+    "early_value_v2.py": "921953792b18a90dcb34c5a2a86f2bd8ad59760f4e3e425aa294898112f7e3a6",
+    "closing_value.py": "2377a5f3d07df5a4127c567e23b264acda7817010da9f67e7f04773500618e4b"
+  }
+}

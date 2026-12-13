@@ -1,0 +1,227 @@
+{
+  "field": {
+    "historical": {
+      "name": "deathknight",
+      "path": "local/ranked-policies-1122/models/legend/deathknight-55d4ff1e9e4f/best.pt",
+      "class_name": "deathknight",
+      "guard": false
+    }
+  },
+  "blood_dk": {
+    "old": "local/ranked-policies-1122/models/legend/deathknight-55d4ff1e9e4f/best.pt",
+    "new_imitation": "local/retrain-3702-amber-visible/imitation/blood_dk/deathknight-55d4ff1e9e4f/best.pt",
+    "terminal_ppo": "local/retrain-3702-amber-visible/ppo/blood_dk/terminal_ppo/update-4.pt",
+    "value_initialized_ppo": "local/retrain-3702-amber-visible/ppo/blood_dk/value_initialized_ppo/update-4.pt"
+  },
+  "checkpoints": {
+    "local/ranked-policies-1122/models/legend/deathknight-55d4ff1e9e4f/best.pt": "89e2efdfafce779f4283a3dbe46d4616b343ae94229285b55c878b78e0b04b79",
+    "local/retrain-3702-amber-visible/imitation/blood_dk/deathknight-55d4ff1e9e4f/best.pt": "5ab7c1bf852aa9b3a77cf03b5ee375a4a6cb653d0ccbf91952dc1ebb67693753",
+    "local/retrain-3702-amber-visible/ppo/blood_dk/terminal_ppo/update-4.pt": "429391032edaa0aa4326fb7132ed07bfaaf60b9b642954efec02bd8c1a9d2789",
+    "local/retrain-3702-amber-visible/ppo/blood_dk/value_initialized_ppo/update-4.pt": "cd4d53908965dad3fee0e775a90c879cd98e4bcf3d14ddb6cd67ae742f483aeb"
+  },
+  "bridge_sha256": "f504a225faf2c68a1e95304066bdaddb098890cb6c8ca01063c08fbca83f7cdc",
+  "tools": {
+    "lethal": true,
+    "opponent_lethal": true,
+    "turn_safety": true,
+    "opponent_turn_safety": true,
+    "guard_max_probes": 16,
+    "lethal_fixed_nodes": 32,
+    "guard_fixed_nodes": 32
+  },
+  "cases": [
+    [
+      "old",
+      "historical",
+      29370201,
+      0
+    ],
+    [
+      "old",
+      "historical",
+      29370201,
+      1
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370201,
+      0
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370201,
+      1
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370201,
+      0
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370201,
+      1
+    ],
+    [
+      "value_initialized_ppo",
+      "historical",
+      29370201,
+      0
+    ],
+    [
+      "value_initialized_ppo",
+      "historical",
+      29370201,
+      1
+    ],
+    [
+      "old",
+      "historical",
+      29370219,
+      0
+    ],
+    [
+      "old",
+      "historical",
+      29370219,
+      1
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370219,
+      0
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370219,
+      1
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370219,
+      0
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370219,
+      1
+    ],
+    [
+      "value_initialized_ppo",
+      "historical",
+      29370219,
+      0
+    ],
+    [
+      "value_initialized_ppo",
+      "historical",
+      29370219,
+      1
+    ],
+    [
+      "old",
+      "historical",
+      29370239,
+      0
+    ],
+    [
+      "old",
+      "historical",
+      29370239,
+      1
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370239,
+      0
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370239,
+      1
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370239,
+      0
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370239,
+      1
+    ],
+    [
+      "value_initialized_ppo",
+      "historical",
+      29370239,
+      0
+    ],
+    [
+      "value_initialized_ppo",
+      "historical",
+      29370239,
+      1
+    ],
+    [
+      "old",
+      "historical",
+      29370271,
+      0
+    ],
+    [
+      "old",
+      "historical",
+      29370271,
+      1
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370271,
+      0
+    ],
+    [
+      "new_imitation",
+      "historical",
+      29370271,
+      1
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370271,
+      0
+    ],
+    [
+      "terminal_ppo",
+      "historical",
+      29370271,
+      1
+    ],
+    [
+      "value_initialized_ppo",
+      "historical",
+      29370271,
+      0
+    ],
+    [
+      "value_initialized_ppo",
+      "historical",
+      29370271,
+      1
+    ]
+  ],
+  "internal": []
+}

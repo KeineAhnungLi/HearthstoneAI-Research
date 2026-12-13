@@ -1,0 +1,1808 @@
+[
+  {
+    "path": "artifacts/current/demonhunter_cthun/policy.pt",
+    "sha256": "7e2f7b119a11d007687229af75f8b358b7359535753bf5f3e2984391bbfa1aab",
+    "bytes": 1098576,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "dh-v6-refit-fixed",
+      "dh-ppo-b-20032",
+      "dh-v6-original-fixed",
+      "dh-v6-refit-adaptive",
+      "dh-v5-refit-fixed",
+      "dh-v5-adaptive",
+      "dh-v1-proof",
+      "dh-v2-hybrid",
+      "dh-v3-selective",
+      "dh-v4-manual"
+    ],
+    "origin": "archive/four-lanes-1202/ppo/ppo-b/policy-20032.pt"
+  },
+  {
+    "path": "artifacts/current/blood_deathknight/policy.pt",
+    "sha256": "bbe26d4f9132df746bfb64c4b23143c998c2b91cf13f59e1f7a9c4651bbb1b77",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-c21bc8aea3cb"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/mulligan/1123/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/current/druid_cthun/policy.pt",
+    "sha256": "4c3b2501c1dddf42d4ea58ed6fa28e0681cfea557bff187127c2a9e5274f6aa6",
+    "bytes": 3187381,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "dr-druid-planner",
+      "dr-druid-specialist",
+      "dr-druid-guard",
+      "dr-druid-search-v1",
+      "dr-druid-search-v2",
+      "dr-druid-search-mull"
+    ],
+    "origin": "archive/druid-1213/arena/paired/files/specialist.pt"
+  },
+  {
+    "path": "artifacts/current/minion_shaman/policy.pt",
+    "sha256": "1cc6fcf96c91386b102b76f8c71ad6fee9c51a964534410ff96963b8728e258d",
+    "bytes": 4056784,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "dr-shaman-general",
+      "dr-druid-general",
+      "dr-dh-general"
+    ],
+    "origin": "archive/druid-1213/arena/paired/files/general.pt"
+  },
+  {
+    "path": "artifacts/current/spell_shaman/policy.pt",
+    "sha256": "93ea467654eae80adeaeb7eb52df7d66968e33ebd51a2323e2be6b5b07af99c2",
+    "bytes": 2660153,
+    "config": {
+      "dim": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-shaman-29f293d8a61a"
+    ],
+    "origin": "archive/mug-shaman-1121/v1/shaman-d91dbbf81e71/best.pt"
+  },
+  {
+    "path": "artifacts/current/burn_mage/policy.pt",
+    "sha256": "8d9d9384e51d3c05be5d132cd51ab7b0bb36ce046c2739b8749e1913fa4774d4",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m24"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m24/best.pt"
+  },
+  {
+    "path": "artifacts/current/coin_rogue/policy.pt",
+    "sha256": "937e5801928d0888327b0327902c5745e560faea7d5fedaa086a6c897dc6c97f",
+    "bytes": 2163961,
+    "config": {
+      "dim": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-rogue-2f9517083c8e"
+    ],
+    "origin": "archive/coin-rogue-road/received/model/rogue-db8af6b1ec62/best.pt"
+  },
+  {
+    "path": "artifacts/historical/44535ee803706cc3ba8a.pt",
+    "sha256": "44535ee803706cc3ba8abf80abb7e8381079b799b44a0fd9dd4a85e529d48339",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m01",
+      "m01-mage1",
+      "m01-mage2",
+      "m01-mage3"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m01/best.pt"
+  },
+  {
+    "path": "artifacts/historical/ad4d8a3c444d606a0df8.pt",
+    "sha256": "ad4d8a3c444d606a0df899b8d1415dae99f43612aaf36b88a0608de090f38ee1",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m02"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m02/best.pt"
+  },
+  {
+    "path": "artifacts/historical/3edd0a7cc0418bb8a96c.pt",
+    "sha256": "3edd0a7cc0418bb8a96c97b1ddc4995aeeed93519c5216c495e9c1d4093e1ac1",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m03"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m03/best.pt"
+  },
+  {
+    "path": "artifacts/historical/a8baa62774e76b583106.pt",
+    "sha256": "a8baa62774e76b583106254800cbbdd17f398ed4b0e51404d2c1b77f60d82fb0",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m04"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m04/best.pt"
+  },
+  {
+    "path": "artifacts/historical/8c534dbc42db6f3d37fb.pt",
+    "sha256": "8c534dbc42db6f3d37fb85ac77a331d539a554b8e1a2da2fd21d2123c66e35b9",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m05"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m05/best.pt"
+  },
+  {
+    "path": "artifacts/historical/ec5f1ec0ae5d864e6a99.pt",
+    "sha256": "ec5f1ec0ae5d864e6a99ff82b131ee0dacf28eac64bb8f6eb7b7b5c8e6efbffb",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m06"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m06/best.pt"
+  },
+  {
+    "path": "artifacts/historical/3c7c9725229e2abf100d.pt",
+    "sha256": "3c7c9725229e2abf100d27dfb5fdbbb8c8353d8fbaa1215fb25b90afb19ff3d7",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m07"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m07/best.pt"
+  },
+  {
+    "path": "artifacts/historical/301f3e5b0f16b4fb414a.pt",
+    "sha256": "301f3e5b0f16b4fb414a624f97e6a1e2d45c3c435c670f7f276d69c7a3b494b5",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m08"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m08/best.pt"
+  },
+  {
+    "path": "artifacts/historical/0e737ebbb18c6ccc957b.pt",
+    "sha256": "0e737ebbb18c6ccc957b572e9ac1da7c39c3f644c2952063deb2779a572a3bdd",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m09"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m09/best.pt"
+  },
+  {
+    "path": "artifacts/historical/cf2eff1bb30b7ccdf980.pt",
+    "sha256": "cf2eff1bb30b7ccdf980f317be4d80766da4319e7696174088d6eca1ff8e5ddd",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m10"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m10/best.pt"
+  },
+  {
+    "path": "artifacts/historical/aedc674b509e6a52fa1f.pt",
+    "sha256": "aedc674b509e6a52fa1fe2490ce2b54ad57b3adc12dee69fa773ae83754056ad",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m11"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m11/best.pt"
+  },
+  {
+    "path": "artifacts/historical/0a6bdd10e627fdde4d3c.pt",
+    "sha256": "0a6bdd10e627fdde4d3c42406f96a84017c195661507e1716083be5291947184",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m12"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m12/best.pt"
+  },
+  {
+    "path": "artifacts/historical/39cab36700c6ca47eb48.pt",
+    "sha256": "39cab36700c6ca47eb486308d47ebfeb2799753eb873935cb2c11cf7955af567",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m13"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m13/best.pt"
+  },
+  {
+    "path": "artifacts/historical/eda880fe62a23d5235a7.pt",
+    "sha256": "eda880fe62a23d5235a7dbf145948fdd2ccf86d1048fef73d779caa248d6db60",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m14"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m14/best.pt"
+  },
+  {
+    "path": "artifacts/historical/7373ac9fff87838624f0.pt",
+    "sha256": "7373ac9fff87838624f0bd7da07a40ccea03c0f0bc206ad98cde738bdf614ceb",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m15"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m15/best.pt"
+  },
+  {
+    "path": "artifacts/historical/df602b1d4f868c476e52.pt",
+    "sha256": "df602b1d4f868c476e52ac73cf15e57450c08df938e61f878c9f5ef8d32889a5",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m16"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m16/best.pt"
+  },
+  {
+    "path": "artifacts/historical/20a91e2ee067aeef7c61.pt",
+    "sha256": "20a91e2ee067aeef7c61746c264b579f23c99ca76c019da5a9168f76d811f291",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m17"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m17/best.pt"
+  },
+  {
+    "path": "artifacts/historical/1572b7ce6c41d590ca8f.pt",
+    "sha256": "1572b7ce6c41d590ca8f55b6ed702501a12e3160165b42c0764b514308eedd81",
+    "bytes": 3133547,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m18"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m18/best.pt"
+  },
+  {
+    "path": "artifacts/historical/01f1440f9e3845084cdb.pt",
+    "sha256": "01f1440f9e3845084cdbb3b5d8e183781973c3f08e3e73fa09ddeaa8f58d72ad",
+    "bytes": 3133547,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m19"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m19/best.pt"
+  },
+  {
+    "path": "artifacts/historical/c1da80416f7b67b81dcb.pt",
+    "sha256": "c1da80416f7b67b81dcb55d73f5435a69a188ad5a8c84209856a077ef0760bc9",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m20"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m20/best.pt"
+  },
+  {
+    "path": "artifacts/historical/d1f8dda405a5358d9ca9.pt",
+    "sha256": "d1f8dda405a5358d9ca9741b7b27c5c0f0bc050c3f5ac74bdaf2551793797440",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m21"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m21/best.pt"
+  },
+  {
+    "path": "artifacts/historical/71eaac33672cceb7d1fb.pt",
+    "sha256": "71eaac33672cceb7d1fb11aec343b28a01d612c3339bbd93f9129f61873881b0",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m22"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m22/best.pt"
+  },
+  {
+    "path": "artifacts/historical/e911e7269c3e6e4db028.pt",
+    "sha256": "e911e7269c3e6e4db0282eb154079e7760fa3a48969e31a31386abc429d39a78",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m23"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m23/best.pt"
+  },
+  {
+    "path": "artifacts/historical/d919a3902893e91871ae.pt",
+    "sha256": "d919a3902893e91871ae920955550b5c3cbdafd65a296051d07a0ebbbc50011c",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m25"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m25/best.pt"
+  },
+  {
+    "path": "artifacts/historical/489b03a5518391f9a9b0.pt",
+    "sha256": "489b03a5518391f9a9b05a600d8ce4d0fdd819e520aeb074665209fced0df75f",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m26"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m26/best.pt"
+  },
+  {
+    "path": "artifacts/historical/5eb0d18be26435e427b0.pt",
+    "sha256": "5eb0d18be26435e427b0bf2436d905967fbc89435a13ccad0d1dab7c0f1ce486",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m27"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m27/best.pt"
+  },
+  {
+    "path": "artifacts/historical/45a7150d048cf24a20e8.pt",
+    "sha256": "45a7150d048cf24a20e80c1b2b46b3527960601ea213b7c9252fc722607551e7",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m28"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m28/best.pt"
+  },
+  {
+    "path": "artifacts/historical/ad9b895c1cf61e13bd58.pt",
+    "sha256": "ad9b895c1cf61e13bd58b58b7a5b32339f8413442ebca700281e6b9dc13c0c99",
+    "bytes": 3133419,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m29"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m29/best.pt"
+  },
+  {
+    "path": "artifacts/historical/99d509de790d04cc8633.pt",
+    "sha256": "99d509de790d04cc86331d5b5057acaacc7e399a49bb4616c7f4ac9194928d88",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m30"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m30/best.pt"
+  },
+  {
+    "path": "artifacts/historical/987c19101d4695e294ce.pt",
+    "sha256": "987c19101d4695e294ce0d32fd7ea4059d2b5bc73153647064249883c239ee5e",
+    "bytes": 3133483,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m31"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m31/best.pt"
+  },
+  {
+    "path": "artifacts/historical/33df839ae8f6a350c5dd.pt",
+    "sha256": "33df839ae8f6a350c5dd249aa3c91f86d87bb4b465bfa3813358c33d4a485e6a",
+    "bytes": 3133547,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m32"
+    ],
+    "origin": "archive/burn-1213/variants/weights/m32/best.pt"
+  },
+  {
+    "path": "artifacts/historical/449b7d4c0f6e40a99432.pt",
+    "sha256": "449b7d4c0f6e40a99432743ad749dae514da274a029cc354fba02f5764aef189",
+    "bytes": 3138549,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "m00"
+    ],
+    "origin": "archive/burn-1213/kaggle/specialist/result/bc/best.pt"
+  },
+  {
+    "path": "artifacts/historical/9568cc54571be080d073.pt",
+    "sha256": "9568cc54571be080d0737187e7dc1e7a07075ddf2c2c050d1ed38c1a55452581",
+    "bytes": 1092899,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "dr-druid-old",
+      "dr-shaman-old",
+      "dr-dh-old"
+    ],
+    "origin": "archive/druid-1213/arena/paired/files/old.pt"
+  },
+  {
+    "path": "artifacts/historical/5731e7ee7b20d3bdb4e5.pt",
+    "sha256": "5731e7ee7b20d3bdb4e5090bf252afbc00cbe5cb9769c0161906607796334fd0",
+    "bytes": 4062818,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "dr-druid-joint",
+      "dr-shaman-joint",
+      "dr-dh-joint"
+    ],
+    "origin": "archive/druid-1213/arena/paired/files/joint.pt"
+  },
+  {
+    "path": "artifacts/historical/19f524f55c14507d89e6.pt",
+    "sha256": "19f524f55c14507d89e675137fa404730757a9d07677fc8c3773c89e9cd58d12",
+    "bytes": 1095059,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-7fedca6dc4c6"
+    ],
+    "origin": "archive/standard-ai-release-1201/blood-dk-bc.pt"
+  },
+  {
+    "path": "artifacts/historical/c2491ae67918a2faf1a1.pt",
+    "sha256": "c2491ae67918a2faf1a1f88b4959372ced1b27dc1cb720ad62c65d0269a83f1a",
+    "bytes": 1095351,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "old-dh-90b8bd5b6ab8"
+    ],
+    "origin": "archive/standard-ai-release-1201/dh-ppo-b.pt"
+  },
+  {
+    "path": "artifacts/historical/90144433f32594e01a2d.pt",
+    "sha256": "90144433f32594e01a2d2807801d00dda4f8661b9ab1ec0bec25074989870d37",
+    "bytes": 1092929,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-0c9c0c59ee0a",
+      "old-blood-bc17724090fb"
+    ],
+    "origin": "archive/general-policy-1122/models/all-standard-shared/best.pt"
+  },
+  {
+    "path": "artifacts/historical/229a9f63fdeae906ccea.pt",
+    "sha256": "229a9f63fdeae906ccea0e8e35f93a3d69850024d948f846e8fa15bdcd46f47b",
+    "bytes": 706489,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-9384b65c8dc5"
+    ],
+    "origin": "archive/ranked-policies-1122/models/legend/mage-5a9a08f21b53/best.pt"
+  },
+  {
+    "path": "artifacts/historical/89e2efdfafce779f4283.pt",
+    "sha256": "89e2efdfafce779f4283a3dbe46d4616b343ae94229285b55c878b78e0b04b79",
+    "bytes": 818425,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-caccaf90da28"
+    ],
+    "origin": "archive/ranked-policies-1122/models/legend/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/5b32254747cf03014ca9.pt",
+    "sha256": "5b32254747cf03014ca9a5106a055adc9f569ac96ecfd0e0005ab511712e630f",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-1a939e9d1718"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/imitation/1123/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/c5a9c77ac3d9993fa879.pt",
+    "sha256": "c5a9c77ac3d9993fa87973f00a2ec1a036a565ea5d5cb6b8500b12716ff45b73",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-c8723b10f439"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/imitation/1124/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/105efbd9c92d7690988b.pt",
+    "sha256": "105efbd9c92d7690988b65de54c17464485048453668c0e4ed4751c98a584b89",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-a41d72c1e193"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/imitation/1125/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/857a70d6194773b4645d.pt",
+    "sha256": "857a70d6194773b4645db532db14cd849845eb5f101bf3d9e9aeca21578f3c35",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-5cde5eaba1ee"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/mechanism/1123/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/c4b3a230243ec2956964.pt",
+    "sha256": "c4b3a230243ec29569640a8c297b48e86c357dc3b04a4a8199793cfe56b94501",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-dd14917c80bd"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/mechanism/1124/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/f2d5643b394f289468b1.pt",
+    "sha256": "f2d5643b394f289468b13d23914ef355b4ce03012fe6b026e9d9bebbb0606439",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-6c3da72a2385"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/mechanism/1125/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/eaf3062954724823ebcd.pt",
+    "sha256": "eaf3062954724823ebcd429ef867eb20ef6b79d9b88b7df35e6eb98360e96bda",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-f92a458634be"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/old-transfer/1123/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/41640349bf1165c5b26c.pt",
+    "sha256": "41640349bf1165c5b26c53cff5bf2b4e4347bf4d66774391f57ea12223a9a24c",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-cec95089faeb"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/old-transfer/1124/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/d467e79dd726da6378e8.pt",
+    "sha256": "d467e79dd726da6378e8871d374310d2165e5b8a05958129301642b258a17345",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-c87926f0999d"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/old-transfer/1125/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/190d32f7d9419fd02090.pt",
+    "sha256": "190d32f7d9419fd02090032066f7151616f2ee9aa63c9e3df8fc51393c751658",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-3a46619b83b2"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/placement/1123/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/5fcc64ef737862ab59bc.pt",
+    "sha256": "5fcc64ef737862ab59bc648214166cec4075afb278e5dc6f20d94618ba2f16fe",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-2da3fc31d269"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/random/1123/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/60cf1fe8853aabbff4be.pt",
+    "sha256": "60cf1fe8853aabbff4be914d96fee6984e2feeec51dbe57c91380f750e41a3a7",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-27aa18cf0f52"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/random/1124/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/8fce47dba5962dac18a6.pt",
+    "sha256": "8fce47dba5962dac18a655740675d0f32cc7878478394e11b39d5647573ef74a",
+    "bytes": 1094337,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-5b57a60adc20"
+    ],
+    "origin": "archive/blood-dk-dev-1124/neural/random/1125/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/017ed7acae8ae580fc4f.pt",
+    "sha256": "017ed7acae8ae580fc4f599436438197dc811d1ff55432e8c1c3af40788f588c",
+    "bytes": 1094017,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-4c4583bb9a8c"
+    ],
+    "origin": "archive/blood-dk-initialization-1123/models/pretrained-1123/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/a0801af18e74762bc0d9.pt",
+    "sha256": "a0801af18e74762bc0d9b74690229ef9fae97b2dde99506f621de13eb3a43bf7",
+    "bytes": 1094017,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-4342545ea1e7"
+    ],
+    "origin": "archive/blood-dk-initialization-1123/models/pretrained-1124/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/91ba5b2704bd09e00a03.pt",
+    "sha256": "91ba5b2704bd09e00a03142bf88bff791a7c05e2308a8bd530709d1083ac3592",
+    "bytes": 1094017,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-e4b2130578d8"
+    ],
+    "origin": "archive/blood-dk-initialization-1123/models/pretrained-1125/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/27b06283e596f6f3acc3.pt",
+    "sha256": "27b06283e596f6f3acc34ea4543c8e84510d7076df946197f72ba7f307d080d8",
+    "bytes": 1094017,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-9dc550c31b17"
+    ],
+    "origin": "archive/blood-dk-initialization-1123/models/random-1123/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/194614614ca5ac2d04d2.pt",
+    "sha256": "194614614ca5ac2d04d20598361917d00c417a2b48c6fa07f8ea87d17a1bb03d",
+    "bytes": 1094017,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-8ac2f434ac31"
+    ],
+    "origin": "archive/blood-dk-initialization-1123/models/random-1124/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/f0b69f989ee7f98ff9f6.pt",
+    "sha256": "f0b69f989ee7f98ff9f64db1690b4b21cde4dc20a2f498e46d4a4e9969906fa2",
+    "bytes": 1094017,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-958713512d8a"
+    ],
+    "origin": "archive/blood-dk-initialization-1123/models/random-1125/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/b5771e5c9cbf75a57a1a.pt",
+    "sha256": "b5771e5c9cbf75a57a1abcda3f4ec36dbd30e52b7b78544c81439ce219df171c",
+    "bytes": 1093214,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "control"
+    },
+    "used_by": [
+      "old-blood-4ebab5631791"
+    ],
+    "origin": "archive/blood-dk-next-1129/a.pt"
+  },
+  {
+    "path": "artifacts/historical/f28d327d3e804f54c893.pt",
+    "sha256": "f28d327d3e804f54c89394c213ff6bb27660f70665330e36123b24b7abfb77b4",
+    "bytes": 1093214,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "old-blood-9c5bc19fbdc9"
+    ],
+    "origin": "archive/blood-dk-next-1129/b.pt"
+  },
+  {
+    "path": "artifacts/historical/2f311e28f26f2d393d22.pt",
+    "sha256": "2f311e28f26f2d393d2287599d8a77287083d97e8a3a86f18a8cb3932b35d70f",
+    "bytes": 3247941,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-2e4f8820b974"
+    ],
+    "origin": "archive/blood-dk-transfer-1123/ppo/terminal_ppo/update-4.pt"
+  },
+  {
+    "path": "artifacts/historical/9f8dd24c62f0b8466736.pt",
+    "sha256": "9f8dd24c62f0b8466736a74862909656e994a1bccdc92a28ccebd494338485a9",
+    "bytes": 3247941,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-9f200c9783fc"
+    ],
+    "origin": "archive/blood-dk-transfer-1123/ppo/value_initialized_ppo/update-4.pt"
+  },
+  {
+    "path": "artifacts/historical/60198894bd8903fed3f4.pt",
+    "sha256": "60198894bd8903fed3f4520bcaa99d1ec2ab8802c2c028fe62d607a03e18a515",
+    "bytes": 1094017,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-575ea95cae65"
+    ],
+    "origin": "archive/blood-dk-transfer-1123/sft/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/e19714926605c0060ce3.pt",
+    "sha256": "e19714926605c0060ce3506c1de7a46ffebe9eb689796aee7e28785f8909d6dd",
+    "bytes": 2375353,
+    "config": {
+      "dim": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-d33c98aad040"
+    ],
+    "origin": "archive/burn-mage-443-runs/training/mage-5a9a08f21b53/best.pt"
+  },
+  {
+    "path": "artifacts/historical/84fe562ff3b298f2a18f.pt",
+    "sha256": "84fe562ff3b298f2a18f4424be5621538703834a4a6414a7e154c3d74be96bc3",
+    "bytes": 3247813,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-e9de6fe620a6"
+    ],
+    "origin": "archive/burn-mage-transfer-1123/ppo/terminal_ppo/update-4.pt"
+  },
+  {
+    "path": "artifacts/historical/6ffd357e7aca4290247f.pt",
+    "sha256": "6ffd357e7aca4290247f2a48f62f6cfd49fd03dcb8ad6ef6ca003d32525a40cf",
+    "bytes": 3247813,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-421c881b8afd"
+    ],
+    "origin": "archive/burn-mage-transfer-1123/ppo/value_initialized_ppo/update-4.pt"
+  },
+  {
+    "path": "artifacts/historical/7bf9463f853c93d65237.pt",
+    "sha256": "7bf9463f853c93d65237a696c3c84e3588ce69a30e88676396f9a3a6330d610b",
+    "bytes": 1093889,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-6bab5d1dc29a"
+    ],
+    "origin": "archive/burn-mage-transfer-1123/sft/mage-5a9a08f21b53/best.pt"
+  },
+  {
+    "path": "artifacts/historical/7cec67bd40113167eb9b.pt",
+    "sha256": "7cec67bd40113167eb9bb3cdc37c16f7cfdccf01c7dd3db56ec154c46de66dc6",
+    "bytes": 2250297,
+    "config": {
+      "dim": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-29cb5eb361db"
+    ],
+    "origin": "archive/burn-mage-v2/training/mage-5a9a08f21b53/best.pt"
+  },
+  {
+    "path": "artifacts/historical/a6ead1f3b0b7a81af654.pt",
+    "sha256": "a6ead1f3b0b7a81af654d740857ad5353ac2dd21987960751450903b37770a63",
+    "bytes": 2164025,
+    "config": {
+      "dim": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-rogue-2de761a0c0e2"
+    ],
+    "origin": "archive/coin-rogue-r2-1125/received/model/rogue-db8af6b1ec62/best.pt"
+  },
+  {
+    "path": "artifacts/historical/fd987dda045fce004907.pt",
+    "sha256": "fd987dda045fce0049072856349005191dca00cbaf3f443b0cf977072206ab57",
+    "bytes": 1093150,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "control"
+    },
+    "used_by": [
+      "old-dh-0c3e5b5ac6b7"
+    ],
+    "origin": "archive/dh-next-1130/initial/a.pt"
+  },
+  {
+    "path": "artifacts/historical/b0b01e39dda130c7431d.pt",
+    "sha256": "b0b01e39dda130c7431d341538a3e6b3b25e894e42e95ab0b3c48ebe36357513",
+    "bytes": 1093150,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "used_by": [
+      "old-dh-a761beb516a1"
+    ],
+    "origin": "archive/dh-next-1130/initial/b.pt"
+  },
+  {
+    "path": "artifacts/historical/7cd86f920385f92e2faa.pt",
+    "sha256": "7cd86f920385f92e2faa5ec279d14b6fc9aa067907390bcda1b81c59fe41e27c",
+    "bytes": 1097773,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-ba9c7fa39dbf"
+    ],
+    "origin": "archive/dh-scale-ppo-1124/compact/policy-4096.pt"
+  },
+  {
+    "path": "artifacts/historical/f55e52f475908b7ee110.pt",
+    "sha256": "f55e52f475908b7ee110603084955e0729d851b48be775d2ca5bffeb475a00e2",
+    "bytes": 1612029,
+    "config": {
+      "dim": 64,
+      "layers": 4,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-9ac169068161"
+    ],
+    "origin": "archive/dh-scale-ppo-1124/deep/policy-4096.pt"
+  },
+  {
+    "path": "artifacts/historical/cd9cd343b89360748751.pt",
+    "sha256": "cd9cd343b893607487516cb65d19336bcd8523850256d56f3144236ec5cbc2c8",
+    "bytes": 1608495,
+    "config": {
+      "dim": 64,
+      "layers": 4,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-7539f1d018df"
+    ],
+    "origin": "archive/dh-scale-ppo-1124/initial/deep.pt"
+  },
+  {
+    "path": "artifacts/historical/691e4cb85ff2c13430aa.pt",
+    "sha256": "691e4cb85ff2c13430aab2c1e32339d6486938ef455a6ea6f9710c27ea7b653b",
+    "bytes": 699808,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-873f0209e71c"
+    ],
+    "origin": "archive/dh-tempo-1125/A.pt"
+  },
+  {
+    "path": "artifacts/historical/f44b3e0c1a803cd17d40.pt",
+    "sha256": "f44b3e0c1a803cd17d40b5920248d93329460a438b36f86fda45bfbafb7601ff",
+    "bytes": 699808,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-047f4242a0dc"
+    ],
+    "origin": "archive/dh-tempo-1125/B.pt"
+  },
+  {
+    "path": "artifacts/historical/fdadd3294ca08bd011d3.pt",
+    "sha256": "fdadd3294ca08bd011d3e20dfd97682366122009c8d2d6f43a91a9bc81e8fd52",
+    "bytes": 699808,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-a50114799a7c"
+    ],
+    "origin": "archive/dh-tempo-1125/C.pt"
+  },
+  {
+    "path": "artifacts/historical/251ef29fc21f556a90b9.pt",
+    "sha256": "251ef29fc21f556a90b9aa72f2d454aee695b543bc9a6324b1ae8d9856aedb3e",
+    "bytes": 1094273,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-6ef3b26cd855"
+    ],
+    "origin": "archive/family-baselines-1124/random/1123/demonhunter-33b9e1385a35/best.pt"
+  },
+  {
+    "path": "artifacts/historical/66a989585a057e47ada1.pt",
+    "sha256": "66a989585a057e47ada15ea5e596eed85a1a04851ea057e3afb86ea9066ee481",
+    "bytes": 1094209,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-2eec38012f2e"
+    ],
+    "origin": "archive/family-baselines-1124/random/1123/mage-5a9a08f21b53/best.pt"
+  },
+  {
+    "path": "artifacts/historical/a6f058010a61426d13a1.pt",
+    "sha256": "a6f058010a61426d13a1150098ba235bfd9127aabbdbbe82a0d6f78d7528e1e4",
+    "bytes": 1094273,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-1d1fd50fa47a"
+    ],
+    "origin": "archive/family-baselines-1124/random/1124/demonhunter-33b9e1385a35/best.pt"
+  },
+  {
+    "path": "artifacts/historical/2630719831bac700198f.pt",
+    "sha256": "2630719831bac700198f175a125fa526512112712d2ee186356fd27f23c5368e",
+    "bytes": 1094209,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-54842027bdf9"
+    ],
+    "origin": "archive/family-baselines-1124/random/1124/mage-5a9a08f21b53/best.pt"
+  },
+  {
+    "path": "artifacts/historical/6936d0410f75e4d8cfbe.pt",
+    "sha256": "6936d0410f75e4d8cfbeb76a636df1cd7e04de1e4bc3c9e1a8482b299d56bdf6",
+    "bytes": 1094273,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-bda248b8a5a8"
+    ],
+    "origin": "archive/family-baselines-1124/random/1125/demonhunter-33b9e1385a35/best.pt"
+  },
+  {
+    "path": "artifacts/historical/316dbb10d3cde42d0ac0.pt",
+    "sha256": "316dbb10d3cde42d0ac0c0ae9dce05c19c3e88e879247aa46ccc77afb6663f2a",
+    "bytes": 1094209,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-c43dd637380c"
+    ],
+    "origin": "archive/family-baselines-1124/random/1125/mage-5a9a08f21b53/best.pt"
+  },
+  {
+    "path": "artifacts/historical/5b05652ed2984d3b8f2f.pt",
+    "sha256": "5b05652ed2984d3b8f2f84ca5614452ccd98b30daaada2192bea4a6ddd27ee7a",
+    "bytes": 2162617,
+    "config": {
+      "dim": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-rogue-9cf71519067f"
+    ],
+    "origin": "archive/policies/1119-family80-v3/rogue-db8af6b1ec62/best.pt"
+  },
+  {
+    "path": "artifacts/historical/4dfdb08a91d0e4796ec2.pt",
+    "sha256": "4dfdb08a91d0e4796ec25ccc4bc6801ffc2305c7455cbe727ef5f36593e010ca",
+    "bytes": 2497465,
+    "config": {
+      "dim": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-shaman-4d7ea1a78a66"
+    ],
+    "origin": "archive/policies/1119-family80-v3/shaman-e222a8f1c58f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/33739d07b50f754105c0.pt",
+    "sha256": "33739d07b50f754105c08bc1ca0bae1e6d71f249a0ced0581f1fcbc6cf312f74",
+    "bytes": 2248185,
+    "config": {
+      "dim": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-ccadf4ccb0eb"
+    ],
+    "origin": "archive/policies/burn-mage-1120/mage-5a9a08f21b53/best.pt"
+  },
+  {
+    "path": "artifacts/historical/065932b17f40bb639b20.pt",
+    "sha256": "065932b17f40bb639b20e02dfd9d06386400da1896f9835777cf347308be9c26",
+    "bytes": 2375311,
+    "config": {
+      "dim": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-8098756f847c"
+    ],
+    "origin": "archive/ppo-lethal-1121/mage/ppo.pt"
+  },
+  {
+    "path": "artifacts/historical/6fb8dbff4df8ea8ae467.pt",
+    "sha256": "6fb8dbff4df8ea8ae467073c3da523aab8b5a909d8c477039597b102458f08aa",
+    "bytes": 2660175,
+    "config": {
+      "dim": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-shaman-31b99edcc54f"
+    ],
+    "origin": "archive/ppo-lethal-1121/shaman/ppo.pt"
+  },
+  {
+    "path": "artifacts/historical/9efb1f6ae3dac48a04f5.pt",
+    "sha256": "9efb1f6ae3dac48a04f5b381bb5f437ad177e48b4ae8294b8e373b64a60a17db",
+    "bytes": 856889,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-91fde4032cd3"
+    ],
+    "origin": "archive/ranked-policies-1122/models/all/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/474b06611eaee147fdb6.pt",
+    "sha256": "474b06611eaee147fdb69a090695d8dd6374c0369e912f185f14b782aba2a6c2",
+    "bytes": 728953,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-3e2dbfbcc011"
+    ],
+    "origin": "archive/ranked-policies-1122/models/all/demonhunter-33b9e1385a35/best.pt"
+  },
+  {
+    "path": "artifacts/historical/3eae54fabd7ada7586cb.pt",
+    "sha256": "3eae54fabd7ada7586cba6cf31e02712f231355815f0e26a851ecc707fdd6dd1",
+    "bytes": 721465,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-2a6a3ead1639"
+    ],
+    "origin": "archive/ranked-policies-1122/models/all/mage-5a9a08f21b53/best.pt"
+  },
+  {
+    "path": "artifacts/historical/9744b7a339c7ea9ce8e4.pt",
+    "sha256": "9744b7a339c7ea9ce8e4260e1259e13d88014952c00b022698da672cbc25ce21",
+    "bytes": 662009,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-263ae68d86b9"
+    ],
+    "origin": "archive/ranked-policies-1122/models/legend/demonhunter-33b9e1385a35/best.pt"
+  },
+  {
+    "path": "artifacts/historical/7cb7dc844966ed20d2ee.pt",
+    "sha256": "7cb7dc844966ed20d2ee76e74738cf21b45f8bba19730d6854c7fd16a8227a8d",
+    "bytes": 800633,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-345b23aaec9b"
+    ],
+    "origin": "archive/ranked-policies-1122/models/top1000/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/498039fb55658cda42dc.pt",
+    "sha256": "498039fb55658cda42dc02f010eab64a9ada46763dad1b782f13cc6e9f78fa38",
+    "bytes": 659769,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-b440f6c821d6"
+    ],
+    "origin": "archive/ranked-policies-1122/models/top1000/demonhunter-33b9e1385a35/best.pt"
+  },
+  {
+    "path": "artifacts/historical/da97478c0feadd9d1fd2.pt",
+    "sha256": "da97478c0feadd9d1fd2c5541f7130d066e450719effd436d9dd565c1edcd1ca",
+    "bytes": 671993,
+    "config": {
+      "dim": 64,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-mage-0ab1d4d8c12d"
+    ],
+    "origin": "archive/ranked-policies-1122/models/top1000/mage-5a9a08f21b53/best.pt"
+  },
+  {
+    "path": "artifacts/historical/d2abfe5181ceb9d2a376.pt",
+    "sha256": "d2abfe5181ceb9d2a376f3a9b7d17e99482c9f2c7a39c17b8592c7c95496e39c",
+    "bytes": 1094273,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-05d98fb1ada7"
+    ],
+    "origin": "archive/retrain-3702-amber/deliverables/imitation/demonhunter/demonhunter-33b9e1385a35/best.pt"
+  },
+  {
+    "path": "artifacts/historical/429391032edaa0aa4326.pt",
+    "sha256": "429391032edaa0aa4326fb7132ed07bfaaf60b9b642954efec02bd8c1a9d2789",
+    "bytes": 3247941,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-2c10aa88a6ae"
+    ],
+    "origin": "archive/retrain-3702-amber/deliverables/ppo/blood_dk/terminal_ppo/update-4.pt"
+  },
+  {
+    "path": "artifacts/historical/cd4d53908965dad3fee0.pt",
+    "sha256": "cd4d53908965dad3fee0e775a90c879cd98e4bcf3d14ddb6cd67ae742f483aeb",
+    "bytes": 3247941,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-46b7bb48e61b"
+    ],
+    "origin": "archive/retrain-3702-amber/deliverables/ppo/blood_dk/value_initialized_ppo/update-4.pt"
+  },
+  {
+    "path": "artifacts/historical/fb27078f7936b982dbbe.pt",
+    "sha256": "fb27078f7936b982dbbe4b1adf6e9d25a4e2cb11f8f859b70a09122bb0e94e1c",
+    "bytes": 1097773,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-8631e645d909"
+    ],
+    "origin": "archive/retrain-3702-amber/deliverables/ppo/demonhunter/policy-4096.pt"
+  },
+  {
+    "path": "artifacts/historical/953c2c09df28f07ffc77.pt",
+    "sha256": "953c2c09df28f07ffc775df40854529637c2e5c908f9f5f7f5bb2802152d1c6b",
+    "bytes": 1094017,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-6e71a61a8452"
+    ],
+    "origin": "archive/retrain-3702-amber/deliverables/seeds-1124-1125/1124/imitation/blood_dk/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/80fd1c4ad3d581edffeb.pt",
+    "sha256": "80fd1c4ad3d581edffeb701f33d550d7a2629dae94b61cea7c074dcb368f482f",
+    "bytes": 1094273,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-cf0df6077b4b"
+    ],
+    "origin": "archive/retrain-3702-amber/deliverables/seeds-1124-1125/1124/imitation/demonhunter/demonhunter-33b9e1385a35/best.pt"
+  },
+  {
+    "path": "artifacts/historical/5877cf34469e4ee48bd6.pt",
+    "sha256": "5877cf34469e4ee48bd60d8de07acb0edf621acc3c491c7386db3ef052dab66b",
+    "bytes": 1094017,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-98e1324bebe5"
+    ],
+    "origin": "archive/retrain-3702-amber/deliverables/seeds-1124-1125/1125/imitation/blood_dk/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/1abd5fb97e8a40ec995b.pt",
+    "sha256": "1abd5fb97e8a40ec995b429dc9c6e7865f0031738e31daf7e196bd102663c494",
+    "bytes": 1094273,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-e192ed83a11f"
+    ],
+    "origin": "archive/retrain-3702-amber/deliverables/seeds-1124-1125/1125/imitation/demonhunter/demonhunter-33b9e1385a35/best.pt"
+  },
+  {
+    "path": "artifacts/historical/bef928a5538b69fe3b1c.pt",
+    "sha256": "bef928a5538b69fe3b1c17001bde286172fce783caa6d028f3f4cc4dd93e430f",
+    "bytes": 1098187,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-9f39976142a1"
+    ],
+    "origin": "archive/retrain-3702-amber/developer-results/blood_dk/terminal-ppo-10016.pt"
+  },
+  {
+    "path": "artifacts/historical/135943a9bdab2ed3458f.pt",
+    "sha256": "135943a9bdab2ed3458f247b0b21b0174af74aa3990bb0eae53d2845e6d4829d",
+    "bytes": 1098059,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-3e9b357c74fb"
+    ],
+    "origin": "archive/retrain-3702-amber/developer-results/demonhunter/terminal-ppo-10016.pt"
+  },
+  {
+    "path": "artifacts/historical/54fef3fe279068a3fe85.pt",
+    "sha256": "54fef3fe279068a3fe85b9f610e06b2e8554077fee4096214da4b0125358a082",
+    "bytes": 643969,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-549f899e4d80"
+    ],
+    "origin": "archive/standard-families-1121/deathknight/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/2356b95034f0f515807a.pt",
+    "sha256": "2356b95034f0f515807aaba9ebd75632b7e5e59a2527f134beb2453cf8035de4",
+    "bytes": 508993,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-652525f11bca"
+    ],
+    "origin": "archive/standard-families-1121/demonhunter/demonhunter-33b9e1385a35/best.pt"
+  },
+  {
+    "path": "artifacts/historical/42dc55a2359c68ae8058.pt",
+    "sha256": "42dc55a2359c68ae805836fcd75040eee5a4c9421225b150f348cd0a2d006085",
+    "bytes": 650497,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-blood-40bdc506487d"
+    ],
+    "origin": "archive/standard-families-1121/v2-deathknight/deathknight-55d4ff1e9e4f/best.pt"
+  },
+  {
+    "path": "artifacts/historical/28e761af346964679cd3.pt",
+    "sha256": "28e761af346964679cd34ae64b112f7b580fb15eb960796569f3ef5b13eaca95",
+    "bytes": 515457,
+    "config": {
+      "dim": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "used_by": [
+      "old-dh-48c7a586dfb4"
+    ],
+    "origin": "archive/standard-families-1121/v2-demonhunter/demonhunter-33b9e1385a35/best.pt"
+  }
+]

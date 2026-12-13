@@ -1,0 +1,5 @@
+game,step,turn,result,own_hp,enemy_hp,mana,board,opponents,first_diff_from_base,base_end_result,file,target,target_atk,target_hp,hero_atk,hp_after,preview,empty_preview,other_legal
+18130052-2,48,13,LOST,6,17,1,阿梅达希尔、柳牙的腿 0/2、柳牙的腿 0/2、柳牙 0/5、柳牙的腿 0/2、柳牙的腿 0/2,滑行者巨怪 6/7嘲讽,,,search-events/18130052-2.json,滑行者巨怪,6,7,1,0,preview_InvalidOperationException,preview_InvalidOperationException,
+18130077-1,60,14,LOST,6,9,2,克苏恩的子嗣 2/2,滑行者巨怪 6/3嘲讽,4,LOST,search-events/18130077-1.json,滑行者巨怪,6,3,1,0,preview_InvalidOperationException,preview_InvalidOperationException,TIME_702 → HERO_06 / TIME_702 → HERO_10 / TIME_702 → BE_014 / TIME_702 → BE_204 / MEND_046t / MEND_046t / MEND_046t / MEND_046t / MEND_046t / MEND_046t
+18130084-1,54,14,LOST,6,29,4,,滑行者巨怪 6/7嘲讽、异种虫幼体 2/1,18,LOST,search-events/18130084-1.json,滑行者巨怪,6,7,1,0,preview_InvalidOperationException,preview_InvalidOperationException,CORE_EX1_169 / CORE_UNG_205 → HERO_10 / CORE_UNG_205 → BE_204 / CORE_UNG_205 → TLC_903t
+18130105-2,39,10,LOST,4,30,2,,克苏恩的子嗣 2/2、伊莉达·寻罪 7/7,10,LOST,search-events/18130105-2.json,伊莉达·寻罪,7,7,1,-3,preview_InvalidOperationException,preview_InvalidOperationException,

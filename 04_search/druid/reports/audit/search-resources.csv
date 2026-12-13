@@ -1,0 +1,40 @@
+game,step,turn,result,own_hp,enemy_hp,mana,board,opponents,first_diff_from_base,base_end_result,file,card,cost,hand,net_mana,clock,category,why,alternatives,end_vs_keep
+18130112-1,16,6,LOST,30,30,0,费伍德树人 2/2,姆咯啦……？ 3/2、蛙生 4/3、纳迦畸体 3/3嘲讽,8,LOST,search-events/18130112-1.json,幸运币,0,5,1,,未见即时收益,预览将敌方蛙生衍生物改名,,self.mana
+18130112-1,27,8,LOST,14,30,0,,克苏恩的子嗣 2/2、姆咯啦……？ 3/2、蛙生 4/3、纳迦畸体 3/2嘲讽,8,LOST,search-events/18130112-1.json,激活,0,5,1,,未见即时收益,预览将敌方蛙生衍生物改名,,self.mana
+18130155-2,25,8,LOST,24,24,0,冰川裂片 2/1,伊莉达·寻罪 7/5冻结,45,LOST,search-events/18130155-2.json,幸运币,0,5,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130002-1,50,11,LOST,30,23,0,滑行者巨怪 6/7嘲讽、冰川裂片 2/1,伊莉达·寻罪 7/2冻结、蛇魔之种 5/1嘲讽,24,LOST,search-events/18130002-1.json,激活,0,3,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130009-1,29,8,LOST,26,23,0,,克苏恩的子嗣 2/1、鸦魔之种 3/1,4,LOST,search-events/18130009-1.json,激活,0,5,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130014-2,23,8,LOST,30,30,0,克苏恩的子嗣 2/2,姆咯啦……？ 3/8嘲讽,8,LOST,search-events/18130014-2.json,激活,0,5,1,,未见即时收益,预览将敌方蛙生衍生物改名,GAME_005,self.mana
+18130018-2,14,5,LOST,30,25,0,费伍德树人 2/2,犬魔之种 4/4休眠,25,LOST,search-events/18130018-2.json,激活,0,3,1,,未见即时收益,preview_InvalidOperationException,CORE_UNG_205 → HERO_10 / CORE_UNG_205 → HERO_10 / CORE_UNG_205 → HERO_10 / CORE_UNG_205 → HERO_10,self.mana
+18130024-1,12,5,WON,30,30,0,无面狂热者 2/2嘲讽、克苏恩的子嗣 2/2、无面狂热者 2/2嘲讽,纳迦畸体 3/3嘲讽、蛇魔之种 5/5休眠,30,LOST,search-events/18130024-1.json,激活,0,4,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130026-2,67,15,LOST,5,19,5,阿梅达希尔、空中悍匪 1/1、费伍德树人 2/2,姆咯啦……？ 3/5、狡诈的郊狼 5/3,22,LOST,search-events/18130026-2.json,激活,0,4,1,,未见即时收益,预览将敌方蛙生衍生物改名,,self.mana
+18130044-2,18,6,LOST,25,29,0,费伍德树人 2/2,狡诈的郊狼 5/3、狡诈的郊狼 5/3,19,LOST,search-events/18130044-2.json,激活,0,6,1,,未见即时收益,第二张资源被拦,GAME_005,self.mana
+18130046-1,13,5,LOST,29,30,0,,纳迦畸体 3/1嘲讽、犬魔之种 4/4休眠,35,LOST,search-events/18130046-1.json,激活,0,5,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130048-1,16,5,LOST,30,30,0,无面狂热者 2/2嘲讽、无面狂热者 2/2嘲讽,纳迦畸体 3/3嘲讽、蛇魔之种 5/5休眠,25,LOST,search-events/18130048-1.json,激活,0,4,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130049-2,28,7,LOST,28,28,0,,虫蛀缠蟒 3/1、蛙生 4/3,54,LOST,search-events/18130049-2.json,激活,0,5,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130060-1,13,5,LOST,30,30,1,费伍德树人 2/2、费伍德树人 2/2,异教低阶牧师 3/2、纳迦畸体 3/3嘲讽,44,LOST,search-events/18130060-1.json,激活,1,4,0,,未见即时收益,preview_InvalidOperationException,,
+18130061-2,17,5,LOST,25,30,1,,异教低阶牧师 3/2、虫蛀缠蟒 3/1,29,LOST,search-events/18130061-2.json,激活,1,6,0,费伍德树人5→6,未见即时收益,preview_InvalidOperationException,,
+18130065-1,11,5,LOST,30,30,1,,异教低阶牧师 3/2、纳迦畸体 3/3嘲讽,21,LOST,search-events/18130065-1.json,激活,1,4,0,费伍德树人5→6,未见即时收益,preview_InvalidOperationException,,
+18130067-2,21,6,LOST,25,29,0,费伍德树人 2/2,虫蛀缠蟒 3/1、姆咯啦……？ 5/3冻结、蛙生 4/2,11,LOST,search-events/18130067-2.json,幸运币,0,7,1,,未见即时收益,预览将敌方蛙生衍生物改名,,self.mana
+18130073-2,28,8,LOST,26,30,0,滑行者巨怪 6/7嘲讽,伊莉达·寻罪 7/2、犬魔之种 4/4、异种虫幼体 2/1,5,LOST,search-events/18130073-2.json,激活,0,3,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130083-1,65,13,WON,11,24,0,阿梅达希尔、原始熊猫人 3/2、女巫森林灰熊 3/12嘲讽,克苏恩的子嗣 2/1,44,LOST,search-events/18130083-1.json,激活,0,6,1,,未见即时收益,preview_NotSupportedException,,self.mana
+18130083-2,26,8,LOST,32,25,0,费伍德树人 2/2、阿梅达希尔、腐心树妖 1/1,伊莉达·寻罪 7/7,22,LOST,search-events/18130083-2.json,激活,0,6,1,,未见即时收益,第二张资源被拦,GAME_005,self.mana
+18130094-1,19,5,LOST,24,30,0,费伍德树人 2/2,虫蛀缠蟒 3/3、虫蛀缠蟒 3/2,53,LOST,search-events/18130094-1.json,激活,0,5,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130096-1,19,6,LOST,23,29,0,克苏恩的子嗣 2/2,姆咯啦……？ 3/3嘲讽、蛙生 4/1,5,LOST,search-events/18130096-1.json,幸运币,0,5,1,,未见即时收益,预览将敌方蛙生衍生物改名,,self.mana
+18130103-1,16,6,LOST,31,29,0,,姆咯啦……？ 2/2、蛙生 4/3、犬魔之种 4/4休眠,9,LOST,search-events/18130103-1.json,激活,0,6,1,,未见即时收益,预览将敌方蛙生衍生物改名,,self.mana
+18130108-2,14,5,LOST,29,28,0,冰川裂片 2/1,纳迦畸体 3/2冻结嘲讽,21,LOST,search-events/18130108-2.json,激活,0,5,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130128-2,13,5,WON,30,30,0,无面狂热者 2/2嘲讽、无面狂热者 2/2嘲讽,蛙生 4/3、纳迦畸体 3/3嘲讽,24,LOST,search-events/18130128-2.json,激活,0,4,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130144-2,35,9,LOST,22,30,1,,姆咯啦……？ 2/3,22,WON,search-events/18130144-2.json,激活,0,5,1,,未见即时收益,预览将敌方蛙生衍生物改名,,self.mana
+18130150-1,50,11,LOST,14,28,0,阿梅达希尔、祈雨元素 3/4、导航员伊莉斯 3/5,狡诈的郊狼 5/3、蛇魔之种 5/5休眠,65,LOST,search-events/18130150-1.json,激活,0,6,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130154-2,63,13,LOST,8,27,6,阿梅达希尔,滑行者巨怪 6/2嘲讽、伊莉达·寻罪 7/3,23,WON,search-events/18130154-2.json,激活,0,3,1,,未见即时收益,第二张资源被拦,CORE_EX1_169,self.mana
+18130156-1,81,15,LOST,19,28,0,量子反稳定机 4/9、克苏恩，帝国之眼 12/12,姆咯啦……？ 5/1、伊莉达·寻罪 7/6,27,WON,search-events/18130156-1.json,激活,0,7,1,,未见即时收益,预览将敌方蛙生衍生物改名,,self.mana
+18130158-2,16,5,LOST,30,30,0,梦魇之王萨维斯 4/4,纳迦畸体 3/3嘲讽,24,LOST,search-events/18130158-2.json,激活,0,5,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130164-2,15,5,LOST,29,29,1,,纳迦畸体 3/2嘲讽、鸦魔之种 3/3休眠,23,LOST,search-events/18130164-2.json,激活,0,6,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130167-1,17,6,LOST,24,29,1,费伍德树人 2/2,狡诈的郊狼 5/3、异教低阶牧师 3/2,14,LOST,search-events/18130167-1.json,激活,1,6,0,梦境之龙麦琳瑟拉6→7,累计付费进度，未达阈值,第二张资源被拦,GAME_005,
+18130172-1,19,6,LOST,28,30,0,,纳迦畸体 3/1嘲讽、犬魔之种 4/4休眠,10,LOST,search-events/18130172-1.json,激活,0,6,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130173-2,65,14,LOST,5,16,2,阿梅达希尔、纳拉雷克斯，龙群先锋 7/7、伊瑟拉，翡翠守护巨龙 4/12,狡诈的郊狼 5/3、纳迦畸体 3/1嘲讽,52,LOST,search-events/18130173-2.json,幸运币,0,3,1,,未见即时收益,第二张资源被拦,CORE_EX1_169,self.mana
+18130176-2,16,5,LOST,32,28,1,,犬魔之种 4/4休眠,24,LOST,search-events/18130176-2.json,激活,0,6,1,,未见即时收益,preview_InvalidOperationException,TIME_702 → HERO_10 / TIME_702 → HERO_06,self.mana
+18130178-1,25,8,LOST,17,30,0,滑行者巨怪 6/7嘲讽,姆咯啦……？ 4/2、蛙生 4/3,22,LOST,search-events/18130178-1.json,幸运币,0,6,1,,未见即时收益,预览将敌方蛙生衍生物改名,,self.mana
+18130182-2,79,15,WON,2,1,5,柳牙的腿 3/2、柳牙 12/7、柳牙的腿 3/3、柳牙的腿 3/3、恐惧小道、柳牙 3/3、柳牙的腿 0/2,克苏恩的子嗣 2/2、伊莉达·寻罪 7/7,22,LOST,search-events/18130182-2.json,激活,0,6,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130184-1,14,5,WON,28,30,0,费伍德树人 2/2、冰川裂片 2/1,纳迦畸体 3/2冻结嘲讽、犬魔之种 4/4休眠,46,WON,search-events/18130184-1.json,激活,0,3,1,,未见即时收益,preview_InvalidOperationException,,self.mana
+18130184-2,18,6,LOST,28,30,0,,鸦魔之种 3/3、异种虫幼体 2/1,10,WON,search-events/18130184-2.json,幸运币,0,6,1,,未见即时收益,preview_InvalidOperationException,,self.mana

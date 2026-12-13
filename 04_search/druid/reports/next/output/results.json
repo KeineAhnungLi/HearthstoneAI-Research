@@ -1,0 +1,924 @@
+{
+  "seeds": [
+    20130000,
+    20130001,
+    20130002,
+    20130003,
+    20130004,
+    20130005,
+    20130006,
+    20130007,
+    20130008,
+    20130009,
+    20130010,
+    20130011,
+    20130012,
+    20130013,
+    20130014,
+    20130015,
+    20130016,
+    20130017,
+    20130018,
+    20130019,
+    20130020,
+    20130021,
+    20130022,
+    20130023,
+    20130024,
+    20130025,
+    20130026,
+    20130027,
+    20130028,
+    20130029,
+    20130030,
+    20130031,
+    20130032,
+    20130033,
+    20130034,
+    20130035,
+    20130036,
+    20130037,
+    20130038,
+    20130039,
+    20130040,
+    20130041,
+    20130042,
+    20130043,
+    20130044,
+    20130045,
+    20130046,
+    20130047,
+    20130048,
+    20130049,
+    20130050,
+    20130051,
+    20130052,
+    20130053,
+    20130054,
+    20130055,
+    20130056,
+    20130057,
+    20130058,
+    20130059,
+    20130060,
+    20130061,
+    20130062,
+    20130063,
+    20130064,
+    20130065,
+    20130066,
+    20130067,
+    20130068,
+    20130069,
+    20130070,
+    20130071,
+    20130072,
+    20130073,
+    20130074,
+    20130075,
+    20130076,
+    20130077,
+    20130078,
+    20130079,
+    20130080,
+    20130081,
+    20130082,
+    20130083,
+    20130084,
+    20130085,
+    20130086,
+    20130087,
+    20130088,
+    20130089,
+    20130090,
+    20130091,
+    20130092,
+    20130093,
+    20130094,
+    20130095,
+    20130096,
+    20130097,
+    20130098,
+    20130099,
+    20130100,
+    20130101,
+    20130102,
+    20130103,
+    20130104,
+    20130105,
+    20130106,
+    20130107,
+    20130108,
+    20130109,
+    20130110,
+    20130111,
+    20130112,
+    20130113,
+    20130114,
+    20130115,
+    20130116,
+    20130117,
+    20130118,
+    20130119,
+    20130120,
+    20130121,
+    20130122,
+    20130123,
+    20130124,
+    20130125,
+    20130126,
+    20130127,
+    20130128,
+    20130129,
+    20130130,
+    20130131,
+    20130132,
+    20130133,
+    20130134,
+    20130135,
+    20130136,
+    20130137,
+    20130138,
+    20130139,
+    20130140,
+    20130141,
+    20130142,
+    20130143,
+    20130144,
+    20130145,
+    20130146,
+    20130147,
+    20130148,
+    20130149,
+    20130150,
+    20130151,
+    20130152,
+    20130153,
+    20130154,
+    20130155,
+    20130156,
+    20130157,
+    20130158,
+    20130159,
+    20130160,
+    20130161,
+    20130162,
+    20130163,
+    20130164,
+    20130165,
+    20130166,
+    20130167,
+    20130168,
+    20130169,
+    20130170,
+    20130171,
+    20130172,
+    20130173,
+    20130174,
+    20130175,
+    20130176,
+    20130177,
+    20130178,
+    20130179,
+    20130180,
+    20130181,
+    20130182,
+    20130183,
+    20130184,
+    20130185,
+    20130186,
+    20130187,
+    20130188,
+    20130189,
+    20130190,
+    20130191,
+    20130192,
+    20130193,
+    20130194,
+    20130195,
+    20130196,
+    20130197,
+    20130198,
+    20130199,
+    20130200,
+    20130201,
+    20130202,
+    20130203,
+    20130204,
+    20130205,
+    20130206,
+    20130207,
+    20130208,
+    20130209,
+    20130210,
+    20130211,
+    20130212,
+    20130213,
+    20130214,
+    20130215,
+    20130216,
+    20130217,
+    20130218,
+    20130219,
+    20130220,
+    20130221,
+    20130222,
+    20130223,
+    20130224,
+    20130225,
+    20130226,
+    20130227,
+    20130228,
+    20130229,
+    20130230,
+    20130231,
+    20130232,
+    20130233,
+    20130234,
+    20130235,
+    20130236,
+    20130237,
+    20130238,
+    20130239,
+    20130240,
+    20130241,
+    20130242,
+    20130243,
+    20130244,
+    20130245,
+    20130246,
+    20130247,
+    20130248,
+    20130249,
+    20130250,
+    20130251,
+    20130252,
+    20130253,
+    20130254,
+    20130255,
+    20130256,
+    20130257,
+    20130258,
+    20130259,
+    20130260,
+    20130261,
+    20130262,
+    20130263
+  ],
+  "completed": 1584,
+  "failed": {},
+  "excluded_seeds": [],
+  "receipts": [
+    {
+      "bridge": "141d972d234043cd937d2b7f0ba4cfb7b5bccf2357af701a1d227f15eb51909d",
+      "start": 20130000,
+      "count": 88,
+      "workers": 4,
+      "pack": "7424b5093882119e630b0cc62444360186a7152976253e5ba901c7c89d69f3a5",
+      "hashes": {
+        "duel.py": "b90c780e39a32a08b12ff3d8875cce017a60c0963a4d70bda2f87f25e68e657d",
+        "improved.py": "1b2f8a42d3dc767e1f3e39d55b995a05d43fd88c3ae5e97b3bbad526dbe25eaf",
+        "strategy.py": "eec3e6199190b9c243e1e95dc36ebbd83f7174a8c809d8e6d3b66d2d6841f652",
+        "frontier.py": "71ec65861f9b951126c57094a2aee3d81c5e3d68f4d09fcd89ae0221d0d72dee",
+        "finish.py": "5a78d138e0d493d324f0a917a03754d50f63acedb51364badb28bc60e4355911",
+        "treant.py": "51524ea85e988acf0322b73b9eacd666a3ce00359a7e4a623db9adb4389602dc"
+      },
+      "sha256": "80240eaa96bdf087a1cdb734e490a210b19ba408c084ec4b6a11576730e4145e",
+      "seconds": 647.325,
+      "completed": 528,
+      "errors": []
+    },
+    {
+      "bridge": "141d972d234043cd937d2b7f0ba4cfb7b5bccf2357af701a1d227f15eb51909d",
+      "start": 20130088,
+      "count": 88,
+      "workers": 4,
+      "pack": "7424b5093882119e630b0cc62444360186a7152976253e5ba901c7c89d69f3a5",
+      "hashes": {
+        "duel.py": "b90c780e39a32a08b12ff3d8875cce017a60c0963a4d70bda2f87f25e68e657d",
+        "improved.py": "1b2f8a42d3dc767e1f3e39d55b995a05d43fd88c3ae5e97b3bbad526dbe25eaf",
+        "strategy.py": "eec3e6199190b9c243e1e95dc36ebbd83f7174a8c809d8e6d3b66d2d6841f652",
+        "frontier.py": "71ec65861f9b951126c57094a2aee3d81c5e3d68f4d09fcd89ae0221d0d72dee",
+        "finish.py": "5a78d138e0d493d324f0a917a03754d50f63acedb51364badb28bc60e4355911",
+        "treant.py": "51524ea85e988acf0322b73b9eacd666a3ce00359a7e4a623db9adb4389602dc"
+      },
+      "sha256": "576c751791f3a38291dbb048899937888b3a1d4f606788af67154863a9a2763c",
+      "seconds": 691.446,
+      "completed": 528,
+      "errors": []
+    },
+    {
+      "bridge": "141d972d234043cd937d2b7f0ba4cfb7b5bccf2357af701a1d227f15eb51909d",
+      "start": 20130176,
+      "count": 88,
+      "workers": 4,
+      "pack": "7424b5093882119e630b0cc62444360186a7152976253e5ba901c7c89d69f3a5",
+      "hashes": {
+        "duel.py": "b90c780e39a32a08b12ff3d8875cce017a60c0963a4d70bda2f87f25e68e657d",
+        "improved.py": "1b2f8a42d3dc767e1f3e39d55b995a05d43fd88c3ae5e97b3bbad526dbe25eaf",
+        "strategy.py": "eec3e6199190b9c243e1e95dc36ebbd83f7174a8c809d8e6d3b66d2d6841f652",
+        "frontier.py": "71ec65861f9b951126c57094a2aee3d81c5e3d68f4d09fcd89ae0221d0d72dee",
+        "finish.py": "5a78d138e0d493d324f0a917a03754d50f63acedb51364badb28bc60e4355911",
+        "treant.py": "51524ea85e988acf0322b73b9eacd666a3ce00359a7e4a623db9adb4389602dc"
+      },
+      "sha256": "9f40be92fff8b041ee621be16c887f473221c480c599b0594f6a985ca5dac01e",
+      "seconds": 660.099,
+      "completed": 528,
+      "errors": []
+    }
+  ],
+  "arms": {
+    "base": {
+      "count": 528,
+      "won": 114,
+      "tied": 0,
+      "lost": 414,
+      "rate": 0.2159090909090909,
+      "first": {
+        "count": 264,
+        "won": 88,
+        "tied": 0,
+        "lost": 176,
+        "rate": 0.3333333333333333
+      },
+      "second": {
+        "count": 264,
+        "won": 26,
+        "tied": 0,
+        "lost": 238,
+        "rate": 0.09848484848484848
+      },
+      "tempo": {
+        "3": {
+          "count": 528,
+          "hand": 4.481,
+          "mana": 0.354,
+          "own_atk": 2.259,
+          "enemy_atk": 2.362,
+          "own_life": 28.061,
+          "enemy_life": 28.076
+        },
+        "4": {
+          "count": 528,
+          "hand": 4.364,
+          "mana": 0.373,
+          "own_atk": 3.585,
+          "enemy_atk": 4.809,
+          "own_life": 24.233,
+          "enemy_life": 26.424
+        },
+        "5": {
+          "count": 506,
+          "hand": 4.19,
+          "mana": 0.561,
+          "own_atk": 4.923,
+          "enemy_atk": 7.166,
+          "own_life": 19.393,
+          "enemy_life": 25.326
+        }
+      },
+      "changed_games": 520,
+      "stats": {
+        "decisions": 17104,
+        "nodes": 56899,
+        "searches": 4851,
+        "routes_defend": 1700,
+        "changed": 3936,
+        "resource": 582,
+        "predicted_empty": 175,
+        "cut_chance": 3206,
+        "kept_possible_trigger": 8,
+        "hit_limit": 1340,
+        "cut_own_deck_changed": 1538,
+        "routes_spend_resource": 135,
+        "routes_finish_line": 120,
+        "stale_plan": 22,
+        "routes_lethal": 45,
+        "routes_prevent_suicide": 9,
+        "kept_spend_counter": 7,
+        "kept_hand_space": 5,
+        "cut_hidden_draw_or_zone_change": 6,
+        "empty_chain": 2,
+        "cut_clone_legal_actions_changed": 3
+      },
+      "changes": {
+        "defend": 1700,
+        "save_resource": 171,
+        "follow_plan": 1751,
+        "prevent_suicide": 27,
+        "spend_resource": 131,
+        "finish_line": 120,
+        "lethal": 36
+      },
+      "resources": {
+        "innervate": 391,
+        "innervate_end": 4,
+        "either_end": 8,
+        "coin": 254,
+        "coin_end": 4
+      },
+      "endings": {
+        "all": 3469,
+        "can_attack": 18,
+        "non_resource_play": 6
+      },
+      "loss_end": {
+        "opp_attack": 293,
+        "opp_choose": 96,
+        "opp_play": 24,
+        "self_end_turn": 1
+      },
+      "lost_turn9_12": 183,
+      "mean_seconds": 5.03,
+      "total_steps": 34384
+    },
+    "mull": {
+      "count": 528,
+      "won": 112,
+      "tied": 0,
+      "lost": 416,
+      "rate": 0.21212121212121213,
+      "first": {
+        "count": 264,
+        "won": 85,
+        "tied": 0,
+        "lost": 179,
+        "rate": 0.32196969696969696
+      },
+      "second": {
+        "count": 264,
+        "won": 27,
+        "tied": 0,
+        "lost": 237,
+        "rate": 0.10227272727272728
+      },
+      "tempo": {
+        "3": {
+          "count": 528,
+          "hand": 4.456,
+          "mana": 0.356,
+          "own_atk": 2.282,
+          "enemy_atk": 2.358,
+          "own_life": 28.059,
+          "enemy_life": 28.023
+        },
+        "4": {
+          "count": 528,
+          "hand": 4.337,
+          "mana": 0.379,
+          "own_atk": 3.574,
+          "enemy_atk": 4.756,
+          "own_life": 24.284,
+          "enemy_life": 26.354
+        },
+        "5": {
+          "count": 508,
+          "hand": 4.173,
+          "mana": 0.547,
+          "own_atk": 4.825,
+          "enemy_atk": 7.108,
+          "own_life": 19.346,
+          "enemy_life": 25.293
+        }
+      },
+      "changed_games": 520,
+      "stats": {
+        "decisions": 17168,
+        "selected_优先保留跳费组件": 528,
+        "nodes": 56805,
+        "searches": 4879,
+        "routes_defend": 1706,
+        "changed": 4036,
+        "resource": 586,
+        "predicted_empty": 181,
+        "cut_chance": 3080,
+        "kept_possible_trigger": 8,
+        "hit_limit": 1347,
+        "cut_own_deck_changed": 1497,
+        "routes_spend_resource": 142,
+        "routes_finish_line": 129,
+        "stale_plan": 21,
+        "routes_lethal": 44,
+        "routes_prevent_suicide": 9,
+        "empty_chain": 3,
+        "kept_spend_counter": 9,
+        "cut_hidden_draw_or_zone_change": 6,
+        "kept_hand_space": 4,
+        "cut_clone_legal_actions_changed": 2,
+        "kept_unknown": 1
+      },
+      "changes": {
+        "defend": 1706,
+        "save_resource": 177,
+        "follow_plan": 1756,
+        "优先保留跳费组件": 70,
+        "prevent_suicide": 27,
+        "spend_resource": 138,
+        "finish_line": 129,
+        "lethal": 33
+      },
+      "resources": {
+        "innervate": 393,
+        "innervate_end": 4,
+        "either_end": 7,
+        "coin": 255,
+        "coin_end": 3
+      },
+      "endings": {
+        "all": 3482,
+        "can_attack": 18,
+        "non_resource_play": 6
+      },
+      "loss_end": {
+        "opp_attack": 292,
+        "opp_choose": 99,
+        "opp_play": 24,
+        "self_end_turn": 1
+      },
+      "lost_turn9_12": 174,
+      "mean_seconds": 4.75,
+      "total_steps": 34493
+    },
+    "search": {
+      "count": 528,
+      "won": 153,
+      "tied": 0,
+      "lost": 375,
+      "rate": 0.2897727272727273,
+      "first": {
+        "count": 264,
+        "won": 101,
+        "tied": 0,
+        "lost": 163,
+        "rate": 0.38257575757575757
+      },
+      "second": {
+        "count": 264,
+        "won": 52,
+        "tied": 0,
+        "lost": 212,
+        "rate": 0.19696969696969696
+      },
+      "tempo": {
+        "3": {
+          "count": 528,
+          "hand": 4.15,
+          "mana": 0.292,
+          "own_atk": 2.189,
+          "enemy_atk": 2.027,
+          "own_life": 28.229,
+          "enemy_life": 27.426
+        },
+        "4": {
+          "count": 528,
+          "hand": 4.059,
+          "mana": 0.367,
+          "own_atk": 3.466,
+          "enemy_atk": 4.195,
+          "own_life": 24.877,
+          "enemy_life": 25.343
+        },
+        "5": {
+          "count": 520,
+          "hand": 3.925,
+          "mana": 0.592,
+          "own_atk": 5.027,
+          "enemy_atk": 6.242,
+          "own_life": 20.394,
+          "enemy_life": 24.142
+        }
+      },
+      "changed_games": 526,
+      "stats": {
+        "decisions": 18015,
+        "selected_优先保留跳费组件": 528,
+        "selected_波涛形塑补曲线": 140,
+        "changed": 3733,
+        "nodes": 45695,
+        "selected_提前奥术封印": 363,
+        "cut_chance": 2112,
+        "searches": 4155,
+        "hit_limit": 925,
+        "routes_defend": 1176,
+        "selected_巨怪护脸": 320,
+        "routes_finish_line": 149,
+        "stale_plan": 14,
+        "selected_cthun_play_for_pair": 2,
+        "selected_elise_copy_cthun_first": 3,
+        "selected_cthun_rotate_body": 4,
+        "selected_cthun_complete_missing_2": 12,
+        "selected_光环规划下回合": 260,
+        "selected_子嗣稳场": 205,
+        "cut_own_deck_changed": 716,
+        "resource": 373,
+        "predicted_empty": 136,
+        "routes_spend_resource": 118,
+        "selected_树人永久跳费": 24,
+        "routes_lethal": 54,
+        "selected_elise_pick_copy": 26,
+        "selected_柳牙施压": 79,
+        "selected_cthun_complete_missing_4": 1,
+        "selected_cthun_empowered_volley": 11,
+        "routes_prevent_suicide": 16,
+        "kept_spend_counter": 6,
+        "empty_chain": 2,
+        "cut_hidden_draw_or_zone_change": 5,
+        "kept_possible_trigger": 5,
+        "selected_cthun_play_for_volley": 6,
+        "selected_cthun_glare_clear": 11,
+        "selected_dragon_discount_first": 1,
+        "selected_cthun_use_body": 2,
+        "kept_hand_space": 4,
+        "selected_dragon_refill": 1
+      },
+      "changes": {
+        "波涛形塑补曲线": 51,
+        "提前奥术封印": 80,
+        "defend": 1176,
+        "巨怪护脸": 261,
+        "follow_plan": 1175,
+        "finish_line": 149,
+        "cthun_play_for_pair": 2,
+        "elise_copy_cthun_first": 3,
+        "cthun_rotate_body": 4,
+        "cthun_complete_missing_2": 12,
+        "优先保留跳费组件": 70,
+        "光环规划下回合": 139,
+        "子嗣稳场": 159,
+        "save_resource": 131,
+        "树人永久跳费": 21,
+        "lethal": 37,
+        "elise_pick_copy": 26,
+        "spend_resource": 114,
+        "柳牙施压": 52,
+        "cthun_complete_missing_4": 1,
+        "cthun_empowered_volley": 11,
+        "prevent_suicide": 38,
+        "cthun_play_for_volley": 6,
+        "cthun_glare_clear": 11,
+        "dragon_discount_first": 1,
+        "cthun_use_body": 2,
+        "dragon_refill": 1
+      },
+      "resources": {
+        "innervate": 397,
+        "coin": 261,
+        "innervate_end": 3,
+        "either_end": 6,
+        "coin_end": 3
+      },
+      "endings": {
+        "all": 3585,
+        "can_attack": 22,
+        "non_resource_play": 7
+      },
+      "loss_end": {
+        "opp_attack": 256,
+        "opp_choose": 87,
+        "opp_play": 26,
+        "self_end_turn": 4,
+        "self_play": 2
+      },
+      "lost_turn9_12": 117,
+      "mean_seconds": 4.53,
+      "total_steps": 35965
+    }
+  },
+  "contrasts": {
+    "search_minus_base": {
+      "delta": 0.07386363636363637,
+      "ci95": [
+        0.03598484848484849,
+        0.11363636363636363
+      ],
+      "positive": 63,
+      "negative": 31,
+      "zero": 170,
+      "same_path": 56,
+      "divergences": {
+        "波涛形塑补曲线": 19,
+        "优先保留跳费组件": 70,
+        "follow_plan": 33,
+        "defend": 92,
+        "提前奥术封印": 42,
+        "光环规划下回合": 101,
+        "子嗣稳场": 33,
+        "巨怪护脸": 61,
+        "柳牙施压": 8,
+        "elise_pick_copy": 4,
+        "树人永久跳费": 7,
+        "cthun_glare_clear": 1,
+        "dragon_refill": 1
+      },
+      "wins_from_losses": 77,
+      "losses_from_wins": 38,
+      "first_changes": {
+        "波涛形塑补曲线": {
+          "n": 19,
+          "net": 4
+        },
+        "优先保留跳费组件": {
+          "n": 70,
+          "net": 4
+        },
+        "follow_plan": {
+          "n": 33,
+          "net": 2
+        },
+        "defend": {
+          "n": 92,
+          "net": 12
+        },
+        "提前奥术封印": {
+          "n": 42,
+          "net": 8
+        },
+        "光环规划下回合": {
+          "n": 101,
+          "net": 1
+        },
+        "子嗣稳场": {
+          "n": 33,
+          "net": 1
+        },
+        "巨怪护脸": {
+          "n": 61,
+          "net": 4
+        },
+        "柳牙施压": {
+          "n": 8,
+          "net": 2
+        },
+        "elise_pick_copy": {
+          "n": 4,
+          "net": -1
+        },
+        "树人永久跳费": {
+          "n": 7,
+          "net": 2
+        },
+        "cthun_glare_clear": {
+          "n": 1,
+          "net": 0
+        },
+        "dragon_refill": {
+          "n": 1,
+          "net": 0
+        }
+      }
+    },
+    "mull_minus_base": {
+      "delta": -0.003787878787878788,
+      "ci95": [
+        -0.015151515151515152,
+        0.005681818181818182
+      ],
+      "positive": 3,
+      "negative": 5,
+      "zero": 256,
+      "same_path": 458,
+      "divergences": {
+        "优先保留跳费组件": 70
+      },
+      "wins_from_losses": 3,
+      "losses_from_wins": 5,
+      "first_changes": {
+        "优先保留跳费组件": {
+          "n": 70,
+          "net": -2
+        }
+      }
+    },
+    "search_minus_mull": {
+      "delta": 0.07765151515151515,
+      "ci95": [
+        0.03977272727272727,
+        0.11742424242424243
+      ],
+      "positive": 64,
+      "negative": 30,
+      "zero": 170,
+      "same_path": 65,
+      "divergences": {
+        "波涛形塑补曲线": 20,
+        "光环规划下回合": 127,
+        "follow_plan": 38,
+        "defend": 103,
+        "提前奥术封印": 51,
+        "子嗣稳场": 35,
+        "巨怪护脸": 64,
+        "柳牙施压": 9,
+        "elise_pick_copy": 7,
+        "树人永久跳费": 7,
+        "cthun_glare_clear": 1,
+        "dragon_refill": 1
+      },
+      "wins_from_losses": 78,
+      "losses_from_wins": 37,
+      "first_changes": {
+        "波涛形塑补曲线": {
+          "n": 20,
+          "net": 4
+        },
+        "光环规划下回合": {
+          "n": 127,
+          "net": 1
+        },
+        "follow_plan": {
+          "n": 38,
+          "net": 2
+        },
+        "defend": {
+          "n": 103,
+          "net": 15
+        },
+        "提前奥术封印": {
+          "n": 51,
+          "net": 10
+        },
+        "子嗣稳场": {
+          "n": 35,
+          "net": 1
+        },
+        "巨怪护脸": {
+          "n": 64,
+          "net": 4
+        },
+        "柳牙施压": {
+          "n": 9,
+          "net": 2
+        },
+        "elise_pick_copy": {
+          "n": 7,
+          "net": 0
+        },
+        "树人永久跳费": {
+          "n": 7,
+          "net": 2
+        },
+        "cthun_glare_clear": {
+          "n": 1,
+          "net": 0
+        },
+        "dragon_refill": {
+          "n": 1,
+          "net": 0
+        }
+      }
+    },
+    "search_minus_base_first": {
+      "delta": 0.04924242424242424,
+      "ci95": [
+        -0.011363636363636364,
+        0.10984848484848485
+      ],
+      "wins_from_losses": 41,
+      "losses_from_wins": 28
+    },
+    "mull_minus_base_first": {
+      "delta": -0.011363636363636364,
+      "ci95": [
+        -0.030303030303030304,
+        0.003787878787878788
+      ],
+      "wins_from_losses": 1,
+      "losses_from_wins": 4
+    },
+    "search_minus_mull_first": {
+      "delta": 0.06060606060606061,
+      "ci95": [
+        0.0,
+        0.12121212121212122
+      ],
+      "wins_from_losses": 43,
+      "losses_from_wins": 27
+    },
+    "search_minus_base_second": {
+      "delta": 0.09848484848484848,
+      "ci95": [
+        0.04924242424242424,
+        0.14772727272727273
+      ],
+      "wins_from_losses": 36,
+      "losses_from_wins": 10
+    },
+    "mull_minus_base_second": {
+      "delta": 0.003787878787878788,
+      "ci95": [
+        -0.007575757575757576,
+        0.01893939393939394
+      ],
+      "wins_from_losses": 2,
+      "losses_from_wins": 1
+    },
+    "search_minus_mull_second": {
+      "delta": 0.0946969696969697,
+      "ci95": [
+        0.045454545454545456,
+        0.14393939393939395
+      ],
+      "wins_from_losses": 35,
+      "losses_from_wins": 10
+    }
+  }
+}

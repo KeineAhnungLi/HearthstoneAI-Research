@@ -1,0 +1,75 @@
+--- FairBotState.cs
++++ FairBotState.cs
+@@ -21,6 +21,7 @@
+ {
+     public bool RemoveOpponentSecrets;
+     public bool TrackOwnDeck;
++    internal bool StrictPlanningMask;
+     public bool MaterializeOwnDeckTriggers;
+ #if ENGINE_SOURCE
+     internal OwnDeckLedger Observations;
+@@ -535,7 +536,7 @@
+             keep = BotAction.From(ChooseTask.Pick(chooser, source.Rewind.KeepEntityId));
+         // Own Secrets are the bot's own knowledge: the golden path (TrackOwnDeck) keeps them live in the clone so they
+         // trigger in simulated replies. Opponent Secrets are always removed and only counted. Legacy views still reject.
+-        if (keep == null && (chooser.SecretZone.Any(card => card.IsSecret) && options?.TrackOwnDeck != true
++        if (keep == null && (chooser.SecretZone.Any(card => card.IsSecret) && options?.TrackOwnDeck != true && options?.StrictPlanningMask != true
+             || secretCount != 0 && options?.RemoveOpponentSecrets != true && options?.KeepOpponentSecrets != true))
+             throw new NotSupportedException("Fair search does not model secrets.");
+         // The chooser sees its own pending offers, including Dark Gift/Tracking picks that are still DECK entities.
+@@ -558,7 +559,7 @@
+                 if (recipes.TryGetValue(reward.CreatorId, out var recipe) && recipe != null)
+                     player.PendingQuestRewards.Enqueue((recipe.Reward, reward.CreatorId));
+         }
+-        var publicHand = exact || !reconstructHand ? null : PublicHandKnowledge.Read(source, opponent, copy.HistoryFacts.ProjectForFairView(copy, owner), options?.ShowPublicCaptures == true);
++        var publicHand = exact || !reconstructHand || options?.StrictPlanningMask == true ? null : PublicHandKnowledge.Read(source, opponent, copy.HistoryFacts.ProjectForFairView(copy, owner), options?.ShowPublicCaptures == true);
+         // Retain the public quest as the prior's source, not the privately crafted reward identity.
+         var opaqueRewards = publicHand?.Where(p => p.Value.OpaqueQuest != null).ToDictionary(p => p.Key, p => p.Value.OpaqueQuest)
+             ?? new Dictionary<int, string>();
+--- EngineProtocol.cs
++++ EngineProtocol.cs
+@@ -814,6 +814,7 @@
+                 else if(command=="v6_finish")result=V6Finish();
+                 else if(command=="q04_freeze")result=FreezeDK();
+                 else if(command=="q04_sample")result=SampleDK(r);
++                else if(command=="plan_strict")result=PlanGuard(r,true,true);
+                 else if(command=="plan_preview")result=PlanGuard(r,true);
+                 else if(command=="public_minions")result=new {
+                     cards=Cards.All.Where(x=>x.Collectible&&x.Type==CardType.MINION).Select(x=>new {
+@@ -951,9 +952,10 @@
+ 
+     static Game planSource,planTemplate;
+     static int planRevision=-1;
+-    static Game PlanningClone() {
+-        if(!Object.ReferenceEquals(planSource,game)||planRevision!=revision) {
+-            var v=FairBotState.Create(game,game.CurrentPlayer.PlayerId,27191,DeckStyle.Tempo,new FairOptions());
++    static bool priorMask;
++    static Game PlanningClone(bool strict) {
++        if(!Object.ReferenceEquals(planSource,game)||planRevision!=revision||strict!=priorMask) {
++            var v=FairBotState.Create(game,game.CurrentPlayer.PlayerId,27191,DeckStyle.Tempo,new FairOptions{ StrictPlanningMask=strict });
+             var t=v.FingerprintGame;
+             // DeckCards holds the player's registered list, never the remaining draw order.
+             // Masking wipes this too and would incorrectly disable "started in deck".
+@@ -963,11 +965,11 @@
+             if (t.CurrentOpponent.HandZone.Any(x=>x is not Unknown)
+                 ||t.CurrentOpponent.DeckZone.Any(x=>x is not Unknown)
+                 ||t.CurrentPlayer.DeckZone.Any(x=>x is not Unknown))throw new InvalidOperationException("masked zones not guaranteed");
+-            planTemplate=t;planSource=game;planRevision=revision;
++            planTemplate=t;planSource=game;planRevision=revision;priorMask=strict;
+         }
+         return planTemplate.CloneExact(history:false);
+     }
+-    static object PlanGuard(JsonElement request, bool outcomeOnly=false)
++    static object PlanGuard(JsonElement request, bool outcomeOnly=false, bool strict=false)
+     {
+         if(game==null||faulted||verificationOnly||game.State==State.COMPLETE
+             ||request.GetProperty("revision").GetInt32()!=revision)
+@@ -985,7 +987,7 @@
+         var owner=game.CurrentPlayer.Id;
+         var history=events.TakeLast(30).ToList();
+         try {
+-            var branch=PlanningClone();
++            var branch=PlanningClone(strict);
+             var rootKeys=Legal().Select(Simulation.TaskKey);
+             if(!rootKeys.SequenceEqual(GuardLegal(branch).Select(Simulation.TaskKey)))
+                 return new {status="unknown",reason="clone_legal_actions_changed"};

@@ -129,7 +129,12 @@ def play(args):
         try:
             g.advance();last=0
             while not g.done():
-                for e in g.out['trace'][last:]:print('  ',('对手' if e['side']=='V6' else '自己'),e['move'])
+                for e in g.out['trace'][last:]:
+                    rival=e['side']=='V6'
+                    move=e['move']
+                    if rival and (e['public']['phase']=='mulligan' or move.startswith(('choose','discover','select'))):
+                        move='已完成选择'
+                    print('  ',('对手' if rival else '自己'),move)
                 last=len(g.out['trace'])
                 x=g.pending;v=x['public']
                 print('\n回合',v['turn'],v['phase'],*v['state'],sep='\n')

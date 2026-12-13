@@ -1,0 +1,7890 @@
+{
+  "counters": {
+    "observations": 138,
+    "limits:deathrattle_unknown_draw": 12,
+    "limits:search_node_budget": 51,
+    "limits:unknown_draw_or_choice": 64,
+    "limits:unmodeled_card:END_024": 1,
+    "limits:unmodeled_damage_reaction": 93,
+    "limits:visible_unmodeled_board_effect": 106,
+    "limits:waygate_membership_unresolved": 57,
+    "lower_current_lethal": 1,
+    "conditional_next": 2,
+    "two_roots_no_limits": 4,
+    "limits:discover_choice_required": 17,
+    "limits:active_secrets_or_objectives": 29,
+    "limits:random_state_budget": 20,
+    "limits:unmodeled_card:CORE_BT_072": 2,
+    "limits:hero_weapon_or_attack": 3,
+    "limits:unmodeled_card:EDR_840": 1,
+    "limits:unmodeled_card:JAIL_315": 3,
+    "limits:unmodeled_card:CORE_CS2_032": 1,
+    "limits:unmodeled_card:BE_258": 2,
+    "limits:unmodeled_card:TIME_006": 4,
+    "limits:unmodeled_card:JAIL_735": 1,
+    "limits:unmodeled_card:TIME_857": 1,
+    "limits:cross_turn_card_modifier_unresolved": 6,
+    "limits:unmodeled_card_modifier:BE_256": 2,
+    "limits:unmodeled_card_modifier:BE_270": 1,
+    "limits:unmodeled_card:CATA_452t": 3,
+    "limits:unmodeled_card:END_025": 11,
+    "limits:unmodeled_card:TLC_226": 8,
+    "limits:unmodeled_card:BE_257": 3,
+    "limits:unmodeled_card_modifier:CORE_BOT_256": 1,
+    "limits:unmodeled_card_modifier:TIME_056": 1,
+    "limits:unmodeled_card:CORE_EX1_238": 2,
+    "limits:unmodeled_card:JAIL_319": 1,
+    "limits:fire_school_unresolved": 3,
+    "limits:unmodeled_card:MEND_500": 1,
+    "limits:unmodeled_card:FIR_929": 8,
+    "limits:visible_unmodeled_hero_effect": 3,
+    "limits:unmodeled_card:EX1_014t": 1,
+    "limits:unmodeled_card:CATA_452": 1,
+    "limits:unmodeled_card:BAR_COIN3": 1,
+    "limits:unmodeled_card:EDR_941": 2,
+    "limits:unmodeled_card:JAIL_COIN2": 1
+  },
+  "cases": [
+    {
+      "source": "enhanced",
+      "game": "10b4e2fd5cbab00999d34067b2afb622",
+      "turn": 10,
+      "cutoff": 2593,
+      "now": 4,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_EX1_012",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_SW_108",
+        "CORE_EDR_004_2026"
+      ],
+      "bc_damage": 0,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "deathrattle_unknown_draw",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_card:END_024",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 5,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e9",
+          "card": "CORE_EX1_012",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 5
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "10b4e2fd5cbab00999d34067b2afb622",
+      "turn": 12,
+      "cutoff": 3361,
+      "now": 5,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "deathrattle_unknown_draw",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "CORE_EX1_012",
+          "target": null,
+          "root_action_index": 8,
+          "mana_before": 6,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 1,
+          "face_damage": 5
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "13b5432c60131e675abc112bdc9abcca",
+      "turn": 3,
+      "cutoff": 443,
+      "now": 2,
+      "projected": 2,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_BAR_541",
+        "HERO_06"
+      ],
+      "bc_damage": 2,
+      "human_damage": 2,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e7",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "13b5432c60131e675abc112bdc9abcca",
+      "turn": 5,
+      "cutoff": 787,
+      "now": 2,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "hero_power",
+        "HERO_08fbp",
+        "HERO_06"
+      ],
+      "bc_damage": 0,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "13b5432c60131e675abc112bdc9abcca",
+      "turn": 7,
+      "cutoff": 1271,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_SW_108",
+        "CATA_131"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "random_state_budget",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "13b5432c60131e675abc112bdc9abcca",
+      "turn": 9,
+      "cutoff": 1846,
+      "now": 7,
+      "projected": 7,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_CS2_024",
+        "CATA_139"
+      ],
+      "human": [
+        "play",
+        "CATA_489t2",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 5,
+          "mana_after": 2,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e9",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 3,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "13b5432c60131e675abc112bdc9abcca",
+      "turn": 11,
+      "cutoff": 2761,
+      "now": 7,
+      "projected": 7,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "unknown_draw_or_choice",
+        "unmodeled_card:CORE_BT_072",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 6,
+          "mana_after": 3,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e6",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 3,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "13b5432c60131e675abc112bdc9abcca",
+      "turn": 15,
+      "cutoff": 4516,
+      "now": 9,
+      "projected": 9,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "random_state_budget",
+        "search_node_budget",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 8,
+          "mana_after": 9,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 9,
+          "mana_after": 5,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 2,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "2cd3ba33c6f7dace7e80e4cf42ec15b1",
+      "turn": 4,
+      "cutoff": 637,
+      "now": 1,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "human": [
+        "play",
+        "GAME_005",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 1,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "END_022",
+          "target": "@opponent",
+          "root_action_index": 9,
+          "mana_before": 2,
+          "mana_after": 2,
+          "face_damage": 1
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "GAME_005",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "2cd3ba33c6f7dace7e80e4cf42ec15b1",
+      "turn": 6,
+      "cutoff": 1309,
+      "now": 3,
+      "projected": 7,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "human": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "bc_damage": 7,
+      "human_damage": 7,
+      "fully_compared": false,
+      "limits": [
+        "random_state_budget",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e11",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": 5,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "gen:e11:0",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "2cd3ba33c6f7dace7e80e4cf42ec15b1",
+      "turn": 8,
+      "cutoff": 1742,
+      "now": 6,
+      "projected": 13,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "deathrattle_unknown_draw",
+        "random_state_budget",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "CORE_EX1_012",
+          "target": null,
+          "root_action_index": 1,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e10",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "merge:e4:e6",
+          "card": "CATA_489",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 1,
+          "face_damage": 6
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e11",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "2cd3ba33c6f7dace7e80e4cf42ec15b1",
+      "turn": 12,
+      "cutoff": 3850,
+      "now": 10,
+      "projected": 10,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_EX1_012",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "deathrattle_unknown_draw",
+        "hero_weapon_or_attack",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_card:EDR_840",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 6,
+          "mana_after": 7,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 7,
+          "mana_after": 4,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 1,
+          "face_damage": 5
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "2cd3ba33c6f7dace7e80e4cf42ec15b1",
+      "turn": 14,
+      "cutoff": 5627,
+      "now": 3,
+      "projected": 3,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e8",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": 17,
+          "mana_before": 7,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e10",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 3,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "4b798d51e841ed95c6d7a1c23bdd3dd4",
+      "turn": 4,
+      "cutoff": 564,
+      "now": 3,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "human": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 2,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "GAME_005",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 1,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e4:0",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "4b798d51e841ed95c6d7a1c23bdd3dd4",
+      "turn": 6,
+      "cutoff": 848,
+      "now": 4,
+      "projected": 3,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "play",
+        "GAME_005",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "random_state_budget",
+        "search_node_budget",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e11",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": 14,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 3,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "4b798d51e841ed95c6d7a1c23bdd3dd4",
+      "turn": 8,
+      "cutoff": 1428,
+      "now": 5,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "random_state_budget",
+        "search_node_budget",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 4,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e9",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 5,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "4b798d51e841ed95c6d7a1c23bdd3dd4",
+      "turn": 10,
+      "cutoff": 2061,
+      "now": 6,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 6,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "search_node_budget",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": 5,
+          "mana_before": 5,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 6
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "4b798d51e841ed95c6d7a1c23bdd3dd4",
+      "turn": 12,
+      "cutoff": 3385,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "enhanced",
+      "game": "4b798d51e841ed95c6d7a1c23bdd3dd4",
+      "turn": 14,
+      "cutoff": 3957,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_489",
+        "HERO_06"
+      ],
+      "human": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "enhanced",
+      "game": "5620b0cceae4ea421f103d865596cfc4",
+      "turn": 2,
+      "cutoff": 330,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "end_turn",
+        null,
+        null
+      ],
+      "human": [
+        "end_turn",
+        null,
+        null
+      ],
+      "bc_damage": 4,
+      "human_damage": 4,
+      "fully_compared": true,
+      "limits": [],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": 3,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 2,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "5620b0cceae4ea421f103d865596cfc4",
+      "turn": 4,
+      "cutoff": 597,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "hero_power",
+        "HERO_08fbp",
+        "HERO_06"
+      ],
+      "human": [
+        "play",
+        "GAME_005",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 4,
+      "fully_compared": false,
+      "limits": [],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": 3,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "5620b0cceae4ea421f103d865596cfc4",
+      "turn": 6,
+      "cutoff": 888,
+      "now": 4,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "deathrattle_unknown_draw",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "CORE_EX1_012",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "5620b0cceae4ea421f103d865596cfc4",
+      "turn": 8,
+      "cutoff": 1470,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_EX1_012",
+        null
+      ],
+      "human": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "deathrattle_unknown_draw",
+        "random_state_budget",
+        "search_node_budget",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e10",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": 16,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "5620b0cceae4ea421f103d865596cfc4",
+      "turn": 10,
+      "cutoff": 2042,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_EX1_012",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_EX1_012",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "deathrattle_unknown_draw",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e11",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": 17,
+          "mana_before": 5,
+          "mana_after": 3,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "5620b0cceae4ea421f103d865596cfc4",
+      "turn": 12,
+      "cutoff": 2867,
+      "now": 22,
+      "projected": 27,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "END_022",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unknown_draw_or_choice"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 6,
+          "mana_after": 7,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 7,
+          "mana_after": 6,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "END_022",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "SW_108t",
+          "target": "e6",
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 5,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 4,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 3,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e9",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e10",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 5,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "5620b0cceae4ea421f103d865596cfc4",
+      "turn": 14,
+      "cutoff": 4162,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TIME_855",
+        "HERO_06"
+      ],
+      "human": [
+        "play",
+        "TIME_855",
+        "HERO_06"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "enhanced",
+      "game": "5a7925c32cdb930f400693f004b4844a",
+      "turn": 2,
+      "cutoff": 352,
+      "now": 2,
+      "projected": 3,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "end_turn",
+        null,
+        null
+      ],
+      "human": [
+        "play",
+        "GAME_005",
+        null
+      ],
+      "bc_damage": 3,
+      "human_damage": 3,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "search_node_budget",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e6",
+          "card": "GAME_005",
+          "target": null,
+          "root_action_index": 1,
+          "mana_before": 1,
+          "mana_after": 2,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e7",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 2,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e7:0",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "5a7925c32cdb930f400693f004b4844a",
+      "turn": 4,
+      "cutoff": 632,
+      "now": 6,
+      "projected": 8,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "human": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "random_state_budget",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 2,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "5a7925c32cdb930f400693f004b4844a",
+      "turn": 6,
+      "cutoff": 866,
+      "now": 13,
+      "projected": 13,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_485",
+        "HERO_09a"
+      ],
+      "bc_damage": null,
+      "human_damage": 2,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 3,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 3,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 3,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 3,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e9",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "5a7925c32cdb930f400693f004b4844a",
+      "turn": 8,
+      "cutoff": 1678,
+      "now": 10,
+      "projected": 12,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_458",
+        null
+      ],
+      "human": [
+        "attack",
+        "CATA_452t",
+        "HERO_09a"
+      ],
+      "bc_damage": 0,
+      "human_damage": 6,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "discover_choice_required",
+        "search_node_budget",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CATA_452t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 6
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 3,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "5a7925c32cdb930f400693f004b4844a",
+      "turn": 10,
+      "cutoff": 2365,
+      "now": 12,
+      "projected": 8,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "attack",
+        "CATA_458",
+        "HERO_09a"
+      ],
+      "human": [
+        "play",
+        "CORE_BAR_541",
+        "HERO_09a"
+      ],
+      "bc_damage": 4,
+      "human_damage": 3,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "discover_choice_required",
+        "search_node_budget",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 5,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 2,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "6e4b5bddbf2e6e6894edabce9316f432",
+      "turn": 2,
+      "cutoff": 361,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_SW_108",
+        "CORE_WC_042"
+      ],
+      "human": [
+        "play",
+        "CORE_SW_108",
+        "CORE_WC_042"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "enhanced",
+      "game": "6e4b5bddbf2e6e6894edabce9316f432",
+      "turn": 4,
+      "cutoff": 689,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_485",
+        "DINO_411"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "enhanced",
+      "game": "6e4b5bddbf2e6e6894edabce9316f432",
+      "turn": 6,
+      "cutoff": 1087,
+      "now": 2,
+      "projected": 3,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "GAME_005",
+          "target": null,
+          "root_action_index": 1,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_458",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "6e4b5bddbf2e6e6894edabce9316f432",
+      "turn": 8,
+      "cutoff": 1643,
+      "now": 4,
+      "projected": 7,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_458",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_458",
+        null
+      ],
+      "bc_damage": 5,
+      "human_damage": 5,
+      "fully_compared": false,
+      "limits": [
+        "random_state_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_card:JAIL_315",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e9",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 3,
+          "face_damage": 3,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "6e4b5bddbf2e6e6894edabce9316f432",
+      "turn": 10,
+      "cutoff": 2378,
+      "now": 5,
+      "projected": 9,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "random_state_budget",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_card:JAIL_315",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 5,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 2,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 4,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "6e4b5bddbf2e6e6894edabce9316f432",
+      "turn": 12,
+      "cutoff": 3241,
+      "now": 5,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "END_022",
+        null
+      ],
+      "human": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "random_state_budget",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_card:JAIL_315",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 6,
+          "mana_after": 7,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 7,
+          "mana_after": 3,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e11",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "75584f7cdeb59f677e32a1ec0d6371c3",
+      "turn": 10,
+      "cutoff": 2106,
+      "now": 4,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_BAR_541",
+        "BE_850t"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "discover_choice_required",
+        "random_state_budget",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 5,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 2,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e9",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "75584f7cdeb59f677e32a1ec0d6371c3",
+      "turn": 12,
+      "cutoff": 2773,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_CS2_032",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "unknown_draw_or_choice",
+        "unmodeled_card:CORE_CS2_032",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 6,
+          "mana_after": 3,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e9",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "75584f7cdeb59f677e32a1ec0d6371c3",
+      "turn": 14,
+      "cutoff": 3549,
+      "now": 8,
+      "projected": 8,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "END_022",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 8,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 7,
+          "mana_after": 3,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 0,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 8,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 8,
+          "mana_after": 6,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "7bf949425c2098aab8d2b3f9bec00b65",
+      "turn": 7,
+      "cutoff": 1275,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 4,
+          "mana_after": 1,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "a20ad77d5b51fc197a7df0d1bee8a8bd",
+      "turn": 11,
+      "cutoff": 2979,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_485",
+        "EDR_849"
+      ],
+      "bc_damage": 4,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:BE_258",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 4,
+          "frozen_target": "@opponent"
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "a20ad77d5b51fc197a7df0d1bee8a8bd",
+      "turn": 13,
+      "cutoff": 3484,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "END_022",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_BT_072",
+        "BE_044"
+      ],
+      "bc_damage": 4,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "unmodeled_card:BE_258",
+        "unmodeled_card:CORE_BT_072",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 7,
+          "mana_after": 5,
+          "face_damage": 4,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "a2ec1b6283e2ae9dc1b2a31584425c79",
+      "turn": 1,
+      "cutoff": 254,
+      "now": 2,
+      "projected": 2,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "end_turn",
+        null,
+        null
+      ],
+      "human": [
+        "end_turn",
+        null,
+        null
+      ],
+      "bc_damage": 2,
+      "human_damage": 2,
+      "fully_compared": true,
+      "limits": [],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 2,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "a2ec1b6283e2ae9dc1b2a31584425c79",
+      "turn": 5,
+      "cutoff": 666,
+      "now": 3,
+      "projected": 15,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "end_turn",
+        null,
+        null
+      ],
+      "human": [
+        "end_turn",
+        null,
+        null
+      ],
+      "bc_damage": 15,
+      "human_damage": 15,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "deathrattle_unknown_draw",
+        "search_node_budget"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 1,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 3,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "a2ec1b6283e2ae9dc1b2a31584425c79",
+      "turn": 7,
+      "cutoff": 899,
+      "now": 7,
+      "projected": 12,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_458",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_458",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "deathrattle_unknown_draw",
+        "search_node_budget"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 4,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CORE_EX1_012",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 5
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "a2ec1b6283e2ae9dc1b2a31584425c79",
+      "turn": 9,
+      "cutoff": 1555,
+      "now": 6,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_EX1_012",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "bc_damage": 6,
+      "human_damage": 6,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "deathrattle_unknown_draw",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CORE_EX1_012",
+          "target": null,
+          "root_action_index": 1,
+          "mana_before": 5,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e10",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 6,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "a2ec1b6283e2ae9dc1b2a31584425c79",
+      "turn": 11,
+      "cutoff": 2418,
+      "now": 5,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_EX1_012",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_EX1_012",
+        null
+      ],
+      "bc_damage": 5,
+      "human_damage": 5,
+      "fully_compared": false,
+      "limits": [
+        "deathrattle_unknown_draw",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CORE_EX1_012",
+          "target": null,
+          "root_action_index": 1,
+          "mana_before": 6,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e6",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 5,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "a2ec1b6283e2ae9dc1b2a31584425c79",
+      "turn": 13,
+      "cutoff": 3321,
+      "now": 3,
+      "projected": 3,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "END_022",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 3,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": 3,
+          "mana_before": 7,
+          "mana_after": 5,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "a2ec1b6283e2ae9dc1b2a31584425c79",
+      "turn": 15,
+      "cutoff": 4151,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "enhanced",
+      "game": "a2ec1b6283e2ae9dc1b2a31584425c79",
+      "turn": 17,
+      "cutoff": 5270,
+      "now": 12,
+      "projected": 12,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "human": [
+        "play",
+        "END_022",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 9,
+          "mana_after": 10,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e9",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 10,
+          "mana_after": 10,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 10,
+          "mana_after": 6,
+          "face_damage": 6
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 2,
+          "face_damage": 6
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e10",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "ab0bcf337a1f84ec888b87e44587e78f",
+      "turn": 4,
+      "cutoff": 552,
+      "now": 2,
+      "projected": 2,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "play",
+        "GAME_005",
+        null
+      ],
+      "bc_damage": 2,
+      "human_damage": 2,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e8",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": 4,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "ab0bcf337a1f84ec888b87e44587e78f",
+      "turn": 8,
+      "cutoff": 1493,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "activate",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "TIME_855",
+        "CAP_104"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_card:TIME_006",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": []
+    },
+    {
+      "source": "enhanced",
+      "game": "ab0bcf337a1f84ec888b87e44587e78f",
+      "turn": 10,
+      "cutoff": 1910,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "activate",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "TIME_855",
+        "CAP_106"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_card:TIME_006",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": []
+    },
+    {
+      "source": "enhanced",
+      "game": "ab0bcf337a1f84ec888b87e44587e78f",
+      "turn": 12,
+      "cutoff": 2398,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_card:TIME_006",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": []
+    },
+    {
+      "source": "enhanced",
+      "game": "ab0bcf337a1f84ec888b87e44587e78f",
+      "turn": 14,
+      "cutoff": 3394,
+      "now": 2,
+      "projected": 2,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "JAIL_735",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_card:JAIL_735",
+        "unmodeled_card:TIME_006",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CATA_EVENT_401",
+          "target": "@opponent",
+          "root_action_index": 16,
+          "mana_before": 7,
+          "mana_after": 7,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "ab0bcf337a1f84ec888b87e44587e78f",
+      "turn": 16,
+      "cutoff": 4671,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "human": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "enhanced",
+      "game": "af81e58191e65c862096915aaf291ce2",
+      "turn": 5,
+      "cutoff": 605,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "unknown_draw_or_choice"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": 2,
+          "mana_before": 3,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e7",
+          "card": "TIME_855",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "af81e58191e65c862096915aaf291ce2",
+      "turn": 7,
+      "cutoff": 1054,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "enhanced",
+      "game": "af81e58191e65c862096915aaf291ce2",
+      "turn": 9,
+      "cutoff": 1874,
+      "now": 2,
+      "projected": 2,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_BAR_541",
+        "CATA_131"
+      ],
+      "bc_damage": 2,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "discover_choice_required",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": 2,
+          "mana_before": 5,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e6",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "af81e58191e65c862096915aaf291ce2",
+      "turn": 11,
+      "cutoff": 2346,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": 3,
+          "mana_before": 6,
+          "mana_after": 4,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "af81e58191e65c862096915aaf291ce2",
+      "turn": 13,
+      "cutoff": 3221,
+      "now": 7,
+      "projected": 11,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_CS2_024",
+        "BE_204"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "random_state_budget",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 7,
+          "mana_after": 3,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e7",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 8,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 8,
+          "mana_after": 4,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e12",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 3,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "be6313479b3c3ed89950de6ed7975cb5",
+      "turn": 3,
+      "cutoff": 562,
+      "now": 1,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "attack",
+        "END_022",
+        "HERO_04be"
+      ],
+      "human": [
+        "attack",
+        "END_022",
+        "HERO_04be"
+      ],
+      "bc_damage": 4,
+      "human_damage": 4,
+      "fully_compared": true,
+      "limits": [],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "END_022",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 1
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "be6313479b3c3ed89950de6ed7975cb5",
+      "turn": 5,
+      "cutoff": 804,
+      "now": 1,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "END_022",
+          "target": "@opponent",
+          "root_action_index": 13,
+          "mana_before": 3,
+          "mana_after": 3,
+          "face_damage": 1
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 5
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "be6313479b3c3ed89950de6ed7975cb5",
+      "turn": 7,
+      "cutoff": 1228,
+      "now": 7,
+      "projected": 7,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_SW_108",
+        "CORE_LOOT_413"
+      ],
+      "human": [
+        "play",
+        "TIME_855",
+        "HERO_04be"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": 6,
+          "mana_before": 4,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 6
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "END_022",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 1
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "be6313479b3c3ed89950de6ed7975cb5",
+      "turn": 9,
+      "cutoff": 1825,
+      "now": 7,
+      "projected": 11,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "activate",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_BAR_541",
+        "HERO_04be"
+      ],
+      "bc_damage": null,
+      "human_damage": 2,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "discover_choice_required",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 5,
+          "mana_after": 1,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e10",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 4,
+          "face_damage": 4,
+          "frozen_target": "@opponent"
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "be6313479b3c3ed89950de6ed7975cb5",
+      "turn": 11,
+      "cutoff": 2837,
+      "now": 0,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "activate",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_SW_108",
+        "CORE_CFM_790"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 2,
+          "mana_after": 7,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e9",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 7,
+          "mana_after": 7,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 7,
+          "mana_after": 3,
+          "face_damage": 5
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "be6313479b3c3ed89950de6ed7975cb5",
+      "turn": 13,
+      "cutoff": 3589,
+      "now": 7,
+      "projected": 11,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_card:TIME_857",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 7,
+          "mana_after": 3,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e11",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 3,
+          "frozen_target": "@opponent"
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 8,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 8,
+          "mana_after": 4,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "e5a65c82a9964b7a6827bb640ea69bdf",
+      "turn": 11,
+      "cutoff": 2652,
+      "now": 17,
+      "projected": 17,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 6,
+          "mana_after": 2,
+          "face_damage": 6
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e8",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 5,
+          "frozen_target": "@opponent"
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CATA_458",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e3",
+          "card": "CATA_EVENT_401",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "fd8a7c1756297743860888c8b37a1d29",
+      "turn": 6,
+      "cutoff": 1269,
+      "now": 5,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 5,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 5
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "fd8a7c1756297743860888c8b37a1d29",
+      "turn": 8,
+      "cutoff": 2056,
+      "now": 6,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_489t",
+          "target": "e11",
+          "root_action_index": 6,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CATA_452t",
+          "target": "e12",
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e3",
+          "card": "CATA_452t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 6
+        }
+      ]
+    },
+    {
+      "source": "enhanced",
+      "game": "fd8a7c1756297743860888c8b37a1d29",
+      "turn": 10,
+      "cutoff": 2784,
+      "now": 4,
+      "projected": 8,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "deathrattle_unknown_draw",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 5,
+          "mana_after": 1,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "CORE_EX1_012",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "CORE_CS2_024",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 4,
+          "frozen_target": "@opponent"
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "23b230c5b003969d8b5c3bd1516b9067",
+      "turn": 5,
+      "cutoff": 848,
+      "now": 0,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_DRG_107",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_DRG_107",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 5
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "23b230c5b003969d8b5c3bd1516b9067",
+      "turn": 7,
+      "cutoff": 1238,
+      "now": 5,
+      "projected": 7,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "attack",
+        "CORE_DRG_107",
+        "BE_013t5"
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 4,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 1,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 1,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e10",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "23b230c5b003969d8b5c3bd1516b9067",
+      "turn": 9,
+      "cutoff": 1847,
+      "now": 5,
+      "projected": 8,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 5,
+          "mana_after": 2,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 3,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "23b230c5b003969d8b5c3bd1516b9067",
+      "turn": 11,
+      "cutoff": 2325,
+      "now": 8,
+      "projected": 8,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 5,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 6,
+          "mana_after": 3,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "23b230c5b003969d8b5c3bd1516b9067",
+      "turn": 13,
+      "cutoff": 4060,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_256",
+        null
+      ],
+      "human": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "cross_turn_card_modifier_unresolved",
+        "unknown_draw_or_choice",
+        "unmodeled_card_modifier:BE_256",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "23b230c5b003969d8b5c3bd1516b9067",
+      "turn": 15,
+      "cutoff": 4964,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_256",
+        null
+      ],
+      "human": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "cross_turn_card_modifier_unresolved",
+        "unknown_draw_or_choice",
+        "unmodeled_card_modifier:BE_256",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "23b230c5b003969d8b5c3bd1516b9067",
+      "turn": 17,
+      "cutoff": 5830,
+      "now": 8,
+      "projected": 8,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_458",
+        null
+      ],
+      "human": [
+        "play",
+        "END_022",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "cross_turn_card_modifier_unresolved",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_card_modifier:BE_270",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 9,
+          "mana_after": 10,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_458",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 10,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e10",
+          "card": "CS2_029",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 2,
+          "face_damage": 8
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "442ae6897077532d672edaac58fda6c1",
+      "turn": 10,
+      "cutoff": 2293,
+      "now": 8,
+      "projected": 12,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "END_022",
+        null
+      ],
+      "human": [
+        "play",
+        "END_022",
+        null
+      ],
+      "bc_damage": 8,
+      "human_damage": 8,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 5,
+          "mana_after": 1,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e10",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 3,
+          "face_damage": 6
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "442ae6897077532d672edaac58fda6c1",
+      "turn": 12,
+      "cutoff": 3209,
+      "now": 5,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "unknown_draw_or_choice",
+        "unmodeled_card:CATA_452t",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": 8,
+          "mana_before": 6,
+          "mana_after": 3,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 1,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "442ae6897077532d672edaac58fda6c1",
+      "turn": 14,
+      "cutoff": 3804,
+      "now": 6,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_452t",
+        null
+      ],
+      "human": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unmodeled_card:CATA_452t",
+        "unmodeled_card:END_025",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 7,
+          "mana_after": 8,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 8,
+          "mana_after": 5,
+          "face_damage": 6
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 3,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "442ae6897077532d672edaac58fda6c1",
+      "turn": 16,
+      "cutoff": 4430,
+      "now": 6,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_452t",
+        null
+      ],
+      "human": [
+        "play",
+        "END_022",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 6,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:CATA_452t",
+        "unmodeled_card:END_025",
+        "unmodeled_card:TLC_226",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": 7,
+          "mana_before": 8,
+          "mana_after": 5,
+          "face_damage": 6
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "610b276034acb3418e6d0e6685e49b56",
+      "turn": 3,
+      "cutoff": 509,
+      "now": 3,
+      "projected": 12,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_257",
+        null
+      ],
+      "bc_damage": 12,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:BE_257",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": 2,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "TLC_364",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e3:0",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e3:1",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e3:2",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "610b276034acb3418e6d0e6685e49b56",
+      "turn": 7,
+      "cutoff": 1109,
+      "now": 7,
+      "projected": 9,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_DRG_107",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_DRG_107",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "cross_turn_card_modifier_unresolved",
+        "random_state_budget",
+        "search_node_budget",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 4,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 4,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CORE_SW_108",
+          "target": "e6",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "610b276034acb3418e6d0e6685e49b56",
+      "turn": 9,
+      "cutoff": 2119,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_BOT_256",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "cross_turn_card_modifier_unresolved",
+        "search_node_budget",
+        "unmodeled_card_modifier:CORE_BOT_256",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "610b276034acb3418e6d0e6685e49b56",
+      "turn": 11,
+      "cutoff": 3327,
+      "now": 7,
+      "projected": 7,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "EX1_277",
+        null
+      ],
+      "human": [
+        "play",
+        "TIME_056",
+        null
+      ],
+      "bc_damage": 6,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "cross_turn_card_modifier_unresolved",
+        "unmodeled_card_modifier:TIME_056",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e8",
+          "card": "CATA_458",
+          "target": null,
+          "root_action_index": 6,
+          "mana_before": 6,
+          "mana_after": 2,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 2,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CATA_EVENT_401",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 2,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "610b276034acb3418e6d0e6685e49b56",
+      "turn": 13,
+      "cutoff": 4384,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "human": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "7a974cdac35cbca1a1ea411c0de69c98",
+      "turn": 10,
+      "cutoff": 2574,
+      "now": 13,
+      "projected": 13,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_458",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_SW_108",
+        "CORE_EDR_004_2026"
+      ],
+      "bc_damage": 13,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_card:CORE_EX1_238",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 5,
+          "mana_after": 1,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CATA_EVENT_401",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 1,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e4",
+          "card": "CATA_452t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 1,
+          "face_damage": 6
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "7a974cdac35cbca1a1ea411c0de69c98",
+      "turn": 12,
+      "cutoff": 3702,
+      "now": 6,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_card:CORE_EX1_238",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 6,
+          "mana_after": 2,
+          "face_damage": 6
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "9a6ce23b5fea212bcf14a54eddd620cd",
+      "turn": 3,
+      "cutoff": 460,
+      "now": 1,
+      "projected": 1,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "attack",
+        "END_022",
+        "HERO_06an_Malfurion_hnv"
+      ],
+      "human": [
+        "attack",
+        "END_022",
+        "HERO_06an_Malfurion_hnv"
+      ],
+      "bc_damage": 1,
+      "human_damage": 1,
+      "fully_compared": false,
+      "limits": [
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "END_022",
+          "target": "@opponent",
+          "root_action_index": 6,
+          "mana_before": 2,
+          "mana_after": 2,
+          "face_damage": 1
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "9a6ce23b5fea212bcf14a54eddd620cd",
+      "turn": 5,
+      "cutoff": 889,
+      "now": 11,
+      "projected": 13,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "attack",
+        "END_022",
+        "HERO_06an_Malfurion_hnv"
+      ],
+      "human": [
+        "play",
+        "CORE_SW_108",
+        "END_022"
+      ],
+      "bc_damage": 13,
+      "human_damage": 13,
+      "fully_compared": true,
+      "limits": [],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "CORE_SW_108",
+          "target": "e2",
+          "root_action_index": 4,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 10
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "END_022",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 1
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 3,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "9a6ce23b5fea212bcf14a54eddd620cd",
+      "turn": 7,
+      "cutoff": 1411,
+      "now": 7,
+      "projected": 7,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "SW_108t",
+        "EDR_856"
+      ],
+      "human": [
+        "play",
+        "CATA_485",
+        "HERO_06an_Malfurion_hnv"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "END_022",
+          "target": "@opponent",
+          "root_action_index": 19,
+          "mana_before": 4,
+          "mana_after": 4,
+          "face_damage": 1
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e3",
+          "card": "CATA_452t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 4,
+          "face_damage": 6
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "9a6ce23b5fea212bcf14a54eddd620cd",
+      "turn": 9,
+      "cutoff": 2041,
+      "now": 1,
+      "projected": 1,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "JAIL_319",
+        null
+      ],
+      "human": [
+        "play",
+        "JAIL_319",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:JAIL_319",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "END_022",
+          "target": "@opponent",
+          "root_action_index": 8,
+          "mana_before": 5,
+          "mana_after": 5,
+          "face_damage": 1
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "9a6ce23b5fea212bcf14a54eddd620cd",
+      "turn": 15,
+      "cutoff": 4309,
+      "now": 0,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_DRG_107",
+        null
+      ],
+      "human": [
+        "hero_power",
+        "HERO_08fbp",
+        "HERO_06an_Malfurion_hnv"
+      ],
+      "bc_damage": 4,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "fire_school_unresolved",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 2,
+          "mana_after": 9,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 9,
+          "mana_after": 9,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 9,
+          "mana_after": 6,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "9a6ce23b5fea212bcf14a54eddd620cd",
+      "turn": 17,
+      "cutoff": 4882,
+      "now": 8,
+      "projected": 8,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "bc_damage": 8,
+      "human_damage": 8,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "fire_school_unresolved",
+        "unmodeled_card:MEND_500",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": 1,
+          "mana_before": 9,
+          "mana_after": 9,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 9,
+          "mana_after": 6,
+          "face_damage": 8
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "9a6ce23b5fea212bcf14a54eddd620cd",
+      "turn": 19,
+      "cutoff": 5743,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "FIR_929",
+        null
+      ],
+      "human": [
+        "hero_power",
+        "HERO_08fbp",
+        "CORE_DRG_107"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:FIR_929",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "9b82f2c8c64355d4000bc521de9b39b7",
+      "turn": 3,
+      "cutoff": 476,
+      "now": 0,
+      "projected": 9,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "human": [
+        "play",
+        "FIR_911",
+        null
+      ],
+      "bc_damage": 9,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "unknown_draw_or_choice",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": 1,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e3:0",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e3:1",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e3:2",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "9b82f2c8c64355d4000bc521de9b39b7",
+      "turn": 5,
+      "cutoff": 772,
+      "now": 3,
+      "projected": 3,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_DRG_107",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "search_node_budget",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e3:0",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "9b82f2c8c64355d4000bc521de9b39b7",
+      "turn": 7,
+      "cutoff": 1071,
+      "now": 10,
+      "projected": 11,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_226",
+        null
+      ],
+      "human": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "random_state_budget",
+        "search_node_budget",
+        "unmodeled_card:TLC_226",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 4,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e4",
+          "card": "END_022",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 3,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e9",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e10",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "9b82f2c8c64355d4000bc521de9b39b7",
+      "turn": 9,
+      "cutoff": 1625,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_226",
+        null
+      ],
+      "human": [
+        "play",
+        "END_022",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "active_secrets_or_objectives",
+        "unmodeled_card:TLC_226",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "ac6d8891e502989c55c5535b57b6ce22",
+      "turn": 3,
+      "cutoff": 452,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "hero_power",
+        "HERO_08fbp",
+        "JAIL_460"
+      ],
+      "human": [
+        "hero_power",
+        "HERO_08fbp",
+        "HERO_11a"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "ac6d8891e502989c55c5535b57b6ce22",
+      "turn": 5,
+      "cutoff": 752,
+      "now": 0,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "play",
+        "TIME_855",
+        "HERO_11a"
+      ],
+      "bc_damage": 0,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "ac6d8891e502989c55c5535b57b6ce22",
+      "turn": 7,
+      "cutoff": 1094,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "play",
+        "FIR_910",
+        "HERO_11a"
+      ],
+      "bc_damage": 0,
+      "human_damage": 3,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "ac6d8891e502989c55c5535b57b6ce22",
+      "turn": 9,
+      "cutoff": 1469,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_DRG_107",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_489t2",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "visible_unmodeled_hero_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 5,
+          "mana_after": 1,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "ac6d8891e502989c55c5535b57b6ce22",
+      "turn": 11,
+      "cutoff": 2015,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "visible_unmodeled_hero_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 6,
+          "mana_after": 2,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "ac6d8891e502989c55c5535b57b6ce22",
+      "turn": 13,
+      "cutoff": 2981,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "visible_unmodeled_hero_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "b9f456b96465d32679e183df30e09147",
+      "turn": 10,
+      "cutoff": 3366,
+      "now": 2,
+      "projected": 2,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TIME_855",
+        "HERO_06cd"
+      ],
+      "human": [
+        "play",
+        "TIME_855",
+        "HERO_06cd"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:BE_257",
+        "unmodeled_card:EX1_014t",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CATA_EVENT_401",
+          "target": "@opponent",
+          "root_action_index": 16,
+          "mana_before": 5,
+          "mana_after": 5,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "dd1590a799c09996fb5f84c4d11062c6",
+      "turn": 10,
+      "cutoff": 2425,
+      "now": 4,
+      "projected": 8,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_452",
+        null
+      ],
+      "human": [
+        "activate",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_card:CATA_452",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e4",
+          "card": "CATA_458",
+          "target": "@opponent",
+          "root_action_index": 13,
+          "mana_before": 1,
+          "mana_after": 1,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 3,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "dd1590a799c09996fb5f84c4d11062c6",
+      "turn": 12,
+      "cutoff": 3129,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "random_state_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e6",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": 7,
+          "mana_before": 6,
+          "mana_after": 3,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "dd1590a799c09996fb5f84c4d11062c6",
+      "turn": 14,
+      "cutoff": 4655,
+      "now": 3,
+      "projected": 3,
+      "conditional_lethal_turn": 0,
+      "bc": [
+        "play",
+        "FIR_910",
+        "HERO_06z"
+      ],
+      "human": [
+        "play",
+        "FIR_910",
+        "HERO_06z"
+      ],
+      "bc_damage": 3,
+      "human_damage": 3,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 7,
+          "mana_after": 4,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "dd70c647c4b30d11fb0ae603c0e9d724",
+      "turn": 6,
+      "cutoff": 901,
+      "now": 4,
+      "projected": 8,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": 8,
+      "fully_compared": false,
+      "limits": [
+        "fire_school_unresolved",
+        "random_state_budget",
+        "search_node_budget",
+        "unmodeled_card:BAR_COIN3",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e5:0",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e5:1",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "dd70c647c4b30d11fb0ae603c0e9d724",
+      "turn": 8,
+      "cutoff": 1971,
+      "now": 18,
+      "projected": 27,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_489",
+        "HERO_09bk"
+      ],
+      "human": [
+        "play",
+        "JAIL_312",
+        null
+      ],
+      "bc_damage": 27,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_489",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 4,
+          "mana_after": 2,
+          "face_damage": 8
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "merge:e3:e5",
+          "card": "CATA_489",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 8
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CATA_EVENT_401",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e7",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 3,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e7:0",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e7:1",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "gen:e7:2",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "e9ce9f5164991c383744aec78145acf9",
+      "turn": 3,
+      "cutoff": 603,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "FIR_929",
+        null
+      ],
+      "human": [
+        "play",
+        "CORE_SW_108",
+        "EDR_810t"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:FIR_929",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "e9ce9f5164991c383744aec78145acf9",
+      "turn": 5,
+      "cutoff": 979,
+      "now": 0,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "FIR_929",
+        null
+      ],
+      "human": [
+        "play",
+        "FIR_929",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:FIR_929",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 3,
+          "mana_after": 4,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "e9ce9f5164991c383744aec78145acf9",
+      "turn": 7,
+      "cutoff": 1332,
+      "now": 4,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "SW_108t",
+        "BE_285"
+      ],
+      "human": [
+        "play",
+        "END_025",
+        "BE_298"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "unmodeled_card:END_025",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e8",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 3,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "e9ce9f5164991c383744aec78145acf9",
+      "turn": 9,
+      "cutoff": 1813,
+      "now": 4,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_SW_108",
+        "CATA_780"
+      ],
+      "human": [
+        "play",
+        "TIME_855",
+        "CATA_780"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "unmodeled_card:END_025",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 5,
+          "mana_after": 1,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 4,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "e9ce9f5164991c383744aec78145acf9",
+      "turn": 11,
+      "cutoff": 2443,
+      "now": 2,
+      "projected": 2,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_489",
+        "HERO_11"
+      ],
+      "human": [
+        "play",
+        "CATA_489",
+        "HERO_11"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "unmodeled_card:END_025",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": 7,
+          "mana_before": 6,
+          "mana_after": 4,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "e9ce9f5164991c383744aec78145acf9",
+      "turn": 13,
+      "cutoff": 2960,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "SW_108t",
+        "BE_285"
+      ],
+      "human": [
+        "play",
+        "FIR_929",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:EDR_941",
+        "unmodeled_card:END_025",
+        "unmodeled_card:FIR_929",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "e9ce9f5164991c383744aec78145acf9",
+      "turn": 15,
+      "cutoff": 3514,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_226",
+        null
+      ],
+      "human": [
+        "play",
+        "TLC_226",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:EDR_941",
+        "unmodeled_card:END_025",
+        "unmodeled_card:TLC_226",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "e9ce9f5164991c383744aec78145acf9",
+      "turn": 19,
+      "cutoff": 5154,
+      "now": 13,
+      "projected": 13,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "human": [
+        "play",
+        "END_022",
+        null
+      ],
+      "bc_damage": 13,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unmodeled_card:END_025",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_EVENT_401",
+          "target": null,
+          "root_action_index": 14,
+          "mana_before": 10,
+          "mana_after": 10,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 10,
+          "mana_after": 7,
+          "face_damage": 5
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 7,
+          "mana_after": 4,
+          "face_damage": 8
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f0805741c7b5e7a1dd4a3c580d32e5d1",
+      "turn": 2,
+      "cutoff": 344,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "end_turn",
+        null,
+        null
+      ],
+      "human": [
+        "play",
+        "JAIL_COIN2",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:JAIL_COIN2",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": 0,
+          "mana_before": 1,
+          "mana_after": 2,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "JAIL_312",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 0,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f0805741c7b5e7a1dd4a3c580d32e5d1",
+      "turn": 4,
+      "cutoff": 707,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "human": [
+        "play",
+        "TLC_364",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "random_state_budget",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f0805741c7b5e7a1dd4a3c580d32e5d1",
+      "turn": 6,
+      "cutoff": 1310,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_226",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_489t2",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:FIR_929",
+        "unmodeled_card:TLC_226",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 3,
+          "mana_after": 0,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f0805741c7b5e7a1dd4a3c580d32e5d1",
+      "turn": 8,
+      "cutoff": 1858,
+      "now": 21,
+      "projected": 24,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TLC_226",
+        null
+      ],
+      "human": [
+        "play",
+        "FIR_929",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unmodeled_card:FIR_929",
+        "unmodeled_card:TLC_226"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 4,
+          "mana_after": 1,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 0,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e6",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e7",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e8",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CATA_452t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 0,
+          "face_damage": 6
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 5,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e10",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 5,
+          "mana_after": 2,
+          "face_damage": 3
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f0805741c7b5e7a1dd4a3c580d32e5d1",
+      "turn": 10,
+      "cutoff": 2749,
+      "now": 10,
+      "projected": 12,
+      "conditional_lethal_turn": 1,
+      "bc": [
+        "play",
+        "TLC_226",
+        null
+      ],
+      "human": [
+        "play",
+        "TLC_226",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "hero_weapon_or_attack",
+        "unmodeled_card:TLC_226"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 5,
+          "mana_after": 2,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 3,
+          "face_damage": 6
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f0805741c7b5e7a1dd4a3c580d32e5d1",
+      "turn": 12,
+      "cutoff": 3318,
+      "now": 10,
+      "projected": 11,
+      "conditional_lethal_turn": 1,
+      "bc": [
+        "play",
+        "CATA_485",
+        "HERO_02d"
+      ],
+      "human": [
+        "attack",
+        "TLC_226",
+        "CATA_565"
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "hero_weapon_or_attack",
+        "unmodeled_card:END_025",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 6,
+          "mana_after": 3,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e6",
+          "card": "FIR_910",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 0,
+          "face_damage": 6
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 0,
+          "mana_after": 7,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_485",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 7,
+          "mana_after": 6,
+          "face_damage": 1
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f9bf2f18d3d5d5475ef910fd5773c5e9",
+      "turn": 10,
+      "cutoff": 2619,
+      "now": 6,
+      "projected": 8,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "EX1_277",
+        null
+      ],
+      "human": [
+        "play",
+        "TLC_226",
+        null
+      ],
+      "bc_damage": 8,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "unmodeled_card:TLC_226"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "EX1_277",
+          "target": null,
+          "root_action_index": 5,
+          "mana_before": 5,
+          "mana_after": 4,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e6",
+          "card": "TIME_855",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 1,
+          "face_damage": 3
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 6,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e3",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 6,
+          "mana_after": 4,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f9bf2f18d3d5d5475ef910fd5773c5e9",
+      "turn": 12,
+      "cutoff": 3144,
+      "now": 2,
+      "projected": 2,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_BAR_541",
+        "HERO_09aa"
+      ],
+      "human": [
+        "play",
+        "FIR_929",
+        null
+      ],
+      "bc_damage": 2,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "discover_choice_required",
+        "unmodeled_card:FIR_929",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CORE_BAR_541",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 6,
+          "mana_after": 4,
+          "face_damage": 2
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f9bf2f18d3d5d5475ef910fd5773c5e9",
+      "turn": 14,
+      "cutoff": 3790,
+      "now": 6,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 2,
+          "mana_before": 7,
+          "mana_after": 3,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CORE_DRG_107",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 3,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e6",
+          "card": "CORE_SW_108",
+          "target": "e2",
+          "root_action_index": null,
+          "mana_before": 3,
+          "mana_after": 2,
+          "face_damage": 0
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f9bf2f18d3d5d5475ef910fd5773c5e9",
+      "turn": 16,
+      "cutoff": 4621,
+      "now": 14,
+      "projected": 14,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "TIME_855",
+        "HERO_09aa"
+      ],
+      "human": [
+        "play",
+        "END_022",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 14,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e7",
+          "card": "END_022",
+          "target": null,
+          "root_action_index": 17,
+          "mana_before": 8,
+          "mana_after": 7,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e6",
+          "card": "SW_108t",
+          "target": "e7",
+          "root_action_index": null,
+          "mana_before": 7,
+          "mana_after": 7,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e4",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 7,
+          "mana_after": 4,
+          "face_damage": 6
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CORE_DRG_107",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 4,
+          "face_damage": 2
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e3",
+          "card": "CATA_452t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 4,
+          "mana_after": 4,
+          "face_damage": 6
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f9bf2f18d3d5d5475ef910fd5773c5e9",
+      "turn": 18,
+      "cutoff": 5630,
+      "now": 6,
+      "projected": 6,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_EVENT_101",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "CATA_452t",
+          "target": "@opponent",
+          "root_action_index": 6,
+          "mana_before": 9,
+          "mana_after": 9,
+          "face_damage": 6
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f9bf2f18d3d5d5475ef910fd5773c5e9",
+      "turn": 20,
+      "cutoff": 6562,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "end_turn",
+        null,
+        null
+      ],
+      "human": [
+        "play",
+        "END_025",
+        "BE_013t5"
+      ],
+      "bc_damage": 0,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:END_025",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f9bf2f18d3d5d5475ef910fd5773c5e9",
+      "turn": 22,
+      "cutoff": 7499,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "FIR_929",
+        null
+      ],
+      "human": [
+        "play",
+        "FIR_929",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "unmodeled_card:END_025",
+        "unmodeled_card:FIR_929",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f9c90d9ee9a3ebc117e39f0d67a86189",
+      "turn": 5,
+      "cutoff": 889,
+      "now": 0,
+      "projected": 0,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_EVENT_401",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": 0,
+      "fully_compared": false,
+      "limits": [
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect"
+      ],
+      "route": []
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f9c90d9ee9a3ebc117e39f0d67a86189",
+      "turn": 7,
+      "cutoff": 1521,
+      "now": 7,
+      "projected": 5,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "CATA_489t2",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "random_state_budget",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e3",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 4,
+          "mana_after": 0,
+          "face_damage": 5
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f9c90d9ee9a3ebc117e39f0d67a86189",
+      "turn": 9,
+      "cutoff": 2087,
+      "now": 4,
+      "projected": 4,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "human": [
+        "play",
+        "BE_251",
+        null
+      ],
+      "bc_damage": null,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "random_state_budget",
+        "search_node_budget",
+        "unknown_draw_or_choice",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e2",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 5,
+          "mana_after": 1,
+          "face_damage": 4
+        }
+      ]
+    },
+    {
+      "source": "diamond_plus",
+      "game": "f9c90d9ee9a3ebc117e39f0d67a86189",
+      "turn": 11,
+      "cutoff": 2913,
+      "now": 6,
+      "projected": 10,
+      "conditional_lethal_turn": null,
+      "bc": [
+        "play",
+        "CORE_SW_108",
+        "END_022"
+      ],
+      "human": [
+        "play",
+        "BE_257",
+        null
+      ],
+      "bc_damage": 0,
+      "human_damage": null,
+      "fully_compared": false,
+      "limits": [
+        "search_node_budget",
+        "unmodeled_card:BE_257",
+        "unmodeled_damage_reaction",
+        "visible_unmodeled_board_effect",
+        "waygate_membership_unresolved"
+      ],
+      "route": [
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e5",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": 1,
+          "mana_before": 6,
+          "mana_after": 2,
+          "face_damage": 4
+        },
+        {
+          "turn_offset": 0,
+          "kind": "play",
+          "source": "e7",
+          "card": "CORE_SW_108",
+          "target": "e2",
+          "root_action_index": null,
+          "mana_before": 2,
+          "mana_after": 1,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e2",
+          "card": "END_022",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 1,
+          "face_damage": 1
+        },
+        {
+          "turn_offset": 0,
+          "kind": "attack",
+          "source": "e4",
+          "card": "END_022",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 1,
+          "face_damage": 1
+        },
+        {
+          "turn_offset": 0,
+          "kind": "end_turn",
+          "source": null,
+          "card": null,
+          "target": null,
+          "root_action_index": null,
+          "mana_before": 1,
+          "mana_after": 7,
+          "face_damage": 0
+        },
+        {
+          "turn_offset": 1,
+          "kind": "play",
+          "source": "e6",
+          "card": "CATA_489t",
+          "target": "@opponent",
+          "root_action_index": null,
+          "mana_before": 7,
+          "mana_after": 3,
+          "face_damage": 4
+        }
+      ]
+    }
+  ]
+}

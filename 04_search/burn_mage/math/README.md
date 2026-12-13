@@ -2,7 +2,7 @@
 
 本页描述独立模块的默认行为。[本轮对战入口](../mage_turn.py)另有条件严格的跨回合改选分支，18 个配对中提出 8 次不同建议，实际采纳 0 次。[赛后破墙试验](ward_break.json)和[飞弹分布](missile_odds.json)尚未进入对战入口，详见[实验结果](../RESULTS.md)。
 
-运行时接受 37.2.2 Standard build 260263 的 SoloStone v1 决策观察。四份牌表见 [本地牌表](../source/lists.json)，其中 c327a6fb8441 用于确定初始覆盖范围。后补的寒冰箭和符文宝珠来自当前补丁前千 16 局样本所用构筑。模块不依赖 PyTorch。
+运行时接受 37.2.2 Standard build 260263 的 SoloStone v1 决策观察。四份牌表见 本地牌表（历史路径 `../source/lists.json`），其中 c327a6fb8441 用于确定初始覆盖范围。后补的寒冰箭和符文宝珠来自当前补丁前千 16 局样本所用构筑。模块不依赖 PyTorch。
 
 ## 接入 BC
 

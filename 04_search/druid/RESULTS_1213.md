@@ -4,7 +4,7 @@
 
 **建议保留克德专精作为这套牌的实战基线，继续保留两个通用权重。** 同种子换座直接交手，专精 66 胜 34 负。对三名固定对手，专精比混合通用多赢 28 局，其中 22 局来自随从萨。面对寻罪克瞎，三版新策略最多也只赢 24 局。当前结果不能推断天梯胜率，也不能据此排除跨卡组学习的价值。
 
-[打开离线复盘页](arena/克德对照复盘.html) · [原始轨迹](arena/paired/output/paired-traces.zip) · [完整结果](arena/paired/output/results.json) · [配对差值](arena/paired/output/paired-review.json) · [逐卡留牌](model/comparison-local/留牌对照.csv)
+[打开离线复盘页](arena/克德对照复盘.html) · 原始轨迹（历史路径 `arena/paired/output/paired-traces.zip`） · [完整结果](arena/paired/output/results.json) · [配对差值](arena/paired/output/paired-review.json) · [逐卡留牌](model/comparison-local/留牌对照.csv)
 
 ## 配对结果
 
@@ -13,9 +13,9 @@
 | 克德使用的策略 | 寻罪克瞎，共 100 局 | 随从萨，共 96 局 | 旧通用克德，共 100 局 | 合计 296 局 | 先手胜场 / 148 | 后手胜场 / 148 |
 |---|---:|---:|---:|---:|---:|---:|
 | 旧通用 | 6% | 30.2% | 50% | 85 胜，28.7% | 60 | 25 |
-| [历史通用](kaggle/general/result/bc/best.pt) | **24%** | 40.6% | 67% | 130 胜，43.9% | 79 | 51 |
-| [混合通用](kaggle/joint/result/bc/best.pt) | 15% | 33.3% | 69% | 116 胜，39.2% | 68 | 48 |
-| [克德专精](kaggle/specialist/result/bc/best.pt) | 19% | **56.3%** | **71%** | **144 胜，48.6%** | 81 | 63 |
+| 历史通用（历史路径 `kaggle/general/result/bc/best.pt`） | **24%** | 40.6% | 67% | 130 胜，43.9% | 79 | 51 |
+| 混合通用（历史路径 `kaggle/joint/result/bc/best.pt`） | 15% | 33.3% | 69% | 116 胜，39.2% | 68 | 48 |
+| 克德专精（历史路径 `kaggle/specialist/result/bc/best.pt`） | 19% | **56.3%** | **71%** | **144 胜，48.6%** | 81 | 63 |
 
 - 主比较为专精减混合通用。总体领先 9.46 个百分点，95% 区间为 +3.72 到 +14.86。对随从萨领先 22.92 点，区间为 +11.46 到 +34.38。对瞎子领先 4 点、旧克德领先 2 点，两组区间都跨零。
 - 专精比只学历史局的通用版多赢 14 局，领先 4.73 点，区间为 −1.35 到 +10.81。此项为补充比较，优势仍不确定。
@@ -93,4 +93,4 @@ python -B arena/compare_page.py
 python -B arena/repro_faults.py
 ~~~
 
-[证据筛选方法](strict/README.md) · [模型与数据打包方法](model/MODEL_PACKS_1213.md) · [对战协议](arena/README.md) · [实际种子和开关](arena/paired/output/frozen.json) · [查验记录](arena/paired/output/reconciled.json)
+证据筛选方法（历史路径 `strict/README.md`） · 模型与数据打包方法（历史路径 `model/MODEL_PACKS_1213.md`） · [对战协议](arena/README.md) · [实际种子和开关](arena/paired/output/frozen.json) · [查验记录](arena/paired/output/reconciled.json)

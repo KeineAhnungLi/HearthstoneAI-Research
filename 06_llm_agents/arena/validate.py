@@ -1,3 +1,6 @@
+from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from battle import *
 def audit(g,h,name,b,legacy=True):
     order=[g['deck'],OP] if not h else [OP,g['deck']]
@@ -48,5 +51,5 @@ if __name__=='__main__':
                 out.append(row)
         for name in SUITES:
             assert {r['first'] for r in out if r['key']==name}=={True,False}
-        m.save(HERE/'verification.json',out)
+        assert json.loads(json.dumps(out))==m.load(HERE/'verification.json'), 'control replay differs'
     finally:b.close()

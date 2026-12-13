@@ -1,0 +1,740 @@
+{
+ "all": {
+  "n": 384,
+  "base": 111,
+  "new": 121,
+  "up": 30,
+  "down": 20,
+  "diff": 10,
+  "pp": 2.6,
+  "same_action": 31,
+  "draws": 0,
+  "paired_seed_95_pp": [
+   -0.78,
+   6.25
+  ]
+ },
+ "opponents": {
+  "dh": {
+   "n": 128,
+   "base": 12,
+   "new": 21,
+   "up": 13,
+   "down": 4,
+   "diff": 9,
+   "pp": 7.03,
+   "same_action": 4,
+   "draws": 0,
+   "paired_seed_95_pp": [
+    0.78,
+    13.28
+   ]
+  },
+  "druid": {
+   "n": 128,
+   "base": 35,
+   "new": 40,
+   "up": 8,
+   "down": 3,
+   "diff": 5,
+   "pp": 3.91,
+   "same_action": 12,
+   "draws": 0,
+   "paired_seed_95_pp": [
+    -1.56,
+    9.38
+   ]
+  },
+  "shaman": {
+   "n": 128,
+   "base": 64,
+   "new": 60,
+   "up": 9,
+   "down": 13,
+   "diff": -4,
+   "pp": -3.12,
+   "same_action": 15,
+   "draws": 0,
+   "paired_seed_95_pp": [
+    -9.38,
+    3.12
+   ]
+  }
+ },
+ "decks": {
+  "m01": {
+   "n": 12,
+   "base": 5,
+   "new": 5,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 2,
+   "draws": 0
+  },
+  "m02": {
+   "n": 12,
+   "base": 5,
+   "new": 3,
+   "up": 0,
+   "down": 2,
+   "diff": -2,
+   "pp": -16.67,
+   "same_action": 1,
+   "draws": 0
+  },
+  "m03": {
+   "n": 12,
+   "base": 5,
+   "new": 5,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m04": {
+   "n": 12,
+   "base": 6,
+   "new": 6,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m05": {
+   "n": 12,
+   "base": 3,
+   "new": 4,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 1,
+   "draws": 0
+  },
+  "m06": {
+   "n": 12,
+   "base": 4,
+   "new": 5,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 1,
+   "draws": 0
+  },
+  "m07": {
+   "n": 12,
+   "base": 2,
+   "new": 2,
+   "up": 1,
+   "down": 1,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 4,
+   "draws": 0
+  },
+  "m08": {
+   "n": 12,
+   "base": 4,
+   "new": 5,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 2,
+   "draws": 0
+  },
+  "m09": {
+   "n": 12,
+   "base": 5,
+   "new": 4,
+   "up": 0,
+   "down": 1,
+   "diff": -1,
+   "pp": -8.33,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m10": {
+   "n": 12,
+   "base": 1,
+   "new": 0,
+   "up": 0,
+   "down": 1,
+   "diff": -1,
+   "pp": -8.33,
+   "same_action": 3,
+   "draws": 0
+  },
+  "m11": {
+   "n": 12,
+   "base": 5,
+   "new": 3,
+   "up": 0,
+   "down": 2,
+   "diff": -2,
+   "pp": -16.67,
+   "same_action": 2,
+   "draws": 0
+  },
+  "m12": {
+   "n": 12,
+   "base": 3,
+   "new": 3,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 1,
+   "draws": 0
+  },
+  "m13": {
+   "n": 12,
+   "base": 3,
+   "new": 2,
+   "up": 0,
+   "down": 1,
+   "diff": -1,
+   "pp": -8.33,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m14": {
+   "n": 12,
+   "base": 4,
+   "new": 5,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 1,
+   "draws": 0
+  },
+  "m15": {
+   "n": 12,
+   "base": 3,
+   "new": 4,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 1,
+   "draws": 0
+  },
+  "m16": {
+   "n": 12,
+   "base": 1,
+   "new": 5,
+   "up": 4,
+   "down": 0,
+   "diff": 4,
+   "pp": 33.33,
+   "same_action": 5,
+   "draws": 0
+  },
+  "m17": {
+   "n": 12,
+   "base": 3,
+   "new": 4,
+   "up": 2,
+   "down": 1,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m18": {
+   "n": 12,
+   "base": 3,
+   "new": 5,
+   "up": 2,
+   "down": 0,
+   "diff": 2,
+   "pp": 16.67,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m19": {
+   "n": 12,
+   "base": 4,
+   "new": 3,
+   "up": 0,
+   "down": 1,
+   "diff": -1,
+   "pp": -8.33,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m20": {
+   "n": 12,
+   "base": 4,
+   "new": 5,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 1,
+   "draws": 0
+  },
+  "m21": {
+   "n": 12,
+   "base": 3,
+   "new": 4,
+   "up": 2,
+   "down": 1,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m22": {
+   "n": 12,
+   "base": 4,
+   "new": 4,
+   "up": 1,
+   "down": 1,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 1,
+   "draws": 0
+  },
+  "m23": {
+   "n": 12,
+   "base": 4,
+   "new": 6,
+   "up": 4,
+   "down": 2,
+   "diff": 2,
+   "pp": 16.67,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m24": {
+   "n": 12,
+   "base": 3,
+   "new": 4,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m25": {
+   "n": 12,
+   "base": 5,
+   "new": 5,
+   "up": 1,
+   "down": 1,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m26": {
+   "n": 12,
+   "base": 3,
+   "new": 2,
+   "up": 0,
+   "down": 1,
+   "diff": -1,
+   "pp": -8.33,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m27": {
+   "n": 12,
+   "base": 2,
+   "new": 3,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m28": {
+   "n": 12,
+   "base": 2,
+   "new": 2,
+   "up": 1,
+   "down": 1,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m29": {
+   "n": 12,
+   "base": 1,
+   "new": 3,
+   "up": 2,
+   "down": 0,
+   "diff": 2,
+   "pp": 16.67,
+   "same_action": 1,
+   "draws": 0
+  },
+  "m30": {
+   "n": 12,
+   "base": 6,
+   "new": 5,
+   "up": 0,
+   "down": 1,
+   "diff": -1,
+   "pp": -8.33,
+   "same_action": 1,
+   "draws": 0
+  },
+  "m31": {
+   "n": 12,
+   "base": 2,
+   "new": 3,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 0,
+   "draws": 0
+  },
+  "m32": {
+   "n": 12,
+   "base": 3,
+   "new": 2,
+   "up": 1,
+   "down": 2,
+   "diff": -1,
+   "pp": -8.33,
+   "same_action": 3,
+   "draws": 0
+  }
+ },
+ "first_divergence": {
+  "cheap_seer": {
+   "n": 14,
+   "base": 4,
+   "new": 7,
+   "up": 4,
+   "down": 1,
+   "diff": 3,
+   "pp": 21.43,
+   "same_action": 0,
+   "draws": 0
+  },
+  "contest_opener": {
+   "n": 2,
+   "base": 0,
+   "new": 1,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 50.0,
+   "same_action": 0,
+   "draws": 0
+  },
+  "deny_drain": {
+   "n": 18,
+   "base": 4,
+   "new": 10,
+   "up": 6,
+   "down": 0,
+   "diff": 6,
+   "pp": 33.33,
+   "same_action": 0,
+   "draws": 0
+  },
+  "early_face": {
+   "n": 7,
+   "base": 6,
+   "new": 6,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 0,
+   "draws": 0
+  },
+  "freeze_threat": {
+   "n": 8,
+   "base": 3,
+   "new": 3,
+   "up": 1,
+   "down": 1,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 0,
+   "draws": 0
+  },
+  "identical": {
+   "n": 31,
+   "base": 12,
+   "new": 12,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 31,
+   "draws": 0
+  },
+  "instant_lethal": {
+   "n": 4,
+   "base": 4,
+   "new": 4,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 0,
+   "draws": 0
+  },
+  "modeled_finish": {
+   "n": 8,
+   "base": 8,
+   "new": 8,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 0,
+   "draws": 0
+  },
+  "reduce_pressure": {
+   "n": 182,
+   "base": 33,
+   "new": 29,
+   "up": 8,
+   "down": 12,
+   "diff": -4,
+   "pp": -2.2,
+   "same_action": 0,
+   "draws": 0
+  },
+  "refresh_draw": {
+   "n": 19,
+   "base": 3,
+   "new": 6,
+   "up": 3,
+   "down": 0,
+   "diff": 3,
+   "pp": 15.79,
+   "same_action": 0,
+   "draws": 0
+  },
+  "resource_develop": {
+   "n": 4,
+   "base": 1,
+   "new": 1,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 0,
+   "draws": 0
+  },
+  "save_seer": {
+   "n": 8,
+   "base": 2,
+   "new": 5,
+   "up": 3,
+   "down": 0,
+   "diff": 3,
+   "pp": 37.5,
+   "same_action": 0,
+   "draws": 0
+  },
+  "spare_ping": {
+   "n": 69,
+   "base": 21,
+   "new": 19,
+   "up": 4,
+   "down": 6,
+   "diff": -2,
+   "pp": -2.9,
+   "same_action": 0,
+   "draws": 0
+  },
+  "visible_finish": {
+   "n": 10,
+   "base": 10,
+   "new": 10,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 0,
+   "draws": 0
+  }
+ },
+ "by_mage_first": {
+  "false": {
+   "n": 192,
+   "base": 34,
+   "new": 34,
+   "up": 10,
+   "down": 10,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 12,
+   "draws": 0
+  },
+  "true": {
+   "n": 192,
+   "base": 77,
+   "new": 87,
+   "up": 20,
+   "down": 10,
+   "diff": 10,
+   "pp": 5.21,
+   "same_action": 19,
+   "draws": 0
+  }
+ },
+ "identical_views_checked": 13053,
+ "decisions": {
+  "mulligan": 384,
+  "action": 10239,
+  "choice": 807
+ },
+ "interventions": {
+  "reduce_pressure": 1158,
+  "spare_ping": 147,
+  "modeled_finish": 104,
+  "deny_drain": 108,
+  "refresh_draw": 47,
+  "early_face": 7,
+  "cheap_seer": 25,
+  "instant_lethal": 27,
+  "visible_finish": 44,
+  "save_seer": 17,
+  "buy_time": 11,
+  "contest_opener": 2,
+  "freeze_threat": 27,
+  "resource_develop": 15,
+  "two_turn_setup": 3
+ },
+ "reasons": {
+  "bc": 9246,
+  "reduce_pressure": 1215,
+  "spare_ping": 147,
+  "modeled_finish": 118,
+  "deny_drain": 113,
+  "refresh_draw": 194,
+  "activate_seer": 137,
+  "visible_finish": 81,
+  "early_face": 7,
+  "cheap_seer": 25,
+  "instant_lethal": 57,
+  "save_seer": 17,
+  "buy_time": 22,
+  "contest_opener": 2,
+  "freeze_threat": 31,
+  "resource_develop": 15,
+  "two_turn_setup": 3
+ },
+ "forecast": {
+  "calls_recorded": 655,
+  "complete_in_scope": 295,
+  "belief_comparison": 2
+ },
+ "finish": {
+  "modeled_finish": {
+   "actions": 118,
+   "won_same_ply": 118
+  },
+  "visible_finish": {
+   "actions": 81,
+   "won_same_ply": 81
+  },
+  "instant_lethal": {
+   "actions": 57,
+   "won_same_ply": 57
+  }
+ },
+ "planner_seconds": {
+  "total": 72.27,
+  "per_game_median": 0.045,
+  "p95": 0.722
+ },
+ "pairing_seeds": 192,
+ "hashes": {
+  "arena.py": "bc4ee26b33df76b611df6a5dea9b31c357ceccbb58dedbc671b958abb61e85d9",
+  "burn_planner.py": "8bec06b5d0280846108c77c067d087fb6568c42ae4655870c01d7548bc7b3e55",
+  "deck_policy.py": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130",
+  "duel.py": "b3a61f019f5bd794b1f67adc982a3bcec6746d0735099740e03a97f788fbe3be",
+  "finish_window.py": "7cceacc736f0d8fc4ba49a875cc688acef0195a74076a3e50e6144e407773031",
+  "horizon.py": "0ff9cb64e627ed815dc1cb33650775de3d4f921ec8d7447528fea8fc09ae67f9",
+  "instant.py": "11ada31cb2d424499b5ba464bba1457e9839e7cf68de4cc3fada8931dfd7da2c",
+  "policy.py": "c03ec6e00f867e9e2e08a036ff7789fe51a1de9c029cff9f4d37ef647f05196f",
+  "precise.py": "28defb945698311f83d90dd8c567243023bf027257bfa9ffea53d0e436e053ca",
+  "rerun.py": "2c6558add2401dce36e2deebd4e1030d089ae83ee1aa2cd50d7ed9ec6c3c785f"
+ },
+ "by_opp_changes": {
+  "dh": {
+   "reduce_pressure": 350,
+   "spare_ping": 38,
+   "modeled_finish": 21,
+   "deny_drain": 96,
+   "refresh_draw": 26,
+   "cheap_seer": 6,
+   "contest_opener": 2,
+   "freeze_threat": 12,
+   "visible_finish": 8,
+   "buy_time": 2,
+   "instant_lethal": 11,
+   "save_seer": 1,
+   "resource_develop": 2
+  },
+  "druid": {
+   "reduce_pressure": 338,
+   "refresh_draw": 16,
+   "spare_ping": 75,
+   "visible_finish": 15,
+   "save_seer": 4,
+   "modeled_finish": 30,
+   "cheap_seer": 11,
+   "deny_drain": 2,
+   "resource_develop": 8,
+   "instant_lethal": 14,
+   "freeze_threat": 9,
+   "two_turn_setup": 2,
+   "buy_time": 3
+  },
+  "shaman": {
+   "early_face": 7,
+   "reduce_pressure": 470,
+   "spare_ping": 34,
+   "instant_lethal": 2,
+   "modeled_finish": 53,
+   "visible_finish": 21,
+   "buy_time": 6,
+   "cheap_seer": 8,
+   "deny_drain": 10,
+   "save_seer": 12,
+   "resource_develop": 5,
+   "refresh_draw": 5,
+   "freeze_threat": 6,
+   "two_turn_setup": 1
+  }
+ },
+ "finish_turns": {
+  "modeled_finish": {
+   "turns": 51,
+   "won": 51
+  },
+  "visible_finish": {
+   "turns": 81,
+   "won": 81
+  },
+  "instant_lethal": {
+   "turns": 13,
+   "won": 13
+  }
+ },
+ "unrealized": []
+}

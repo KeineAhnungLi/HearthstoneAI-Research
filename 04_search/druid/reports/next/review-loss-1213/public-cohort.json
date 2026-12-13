@@ -1,0 +1,2051 @@
+{
+  "groups": {
+    "lost": {
+      "games": 212,
+      "giant_seen": 121,
+      "giant_legal_once": 101,
+      "giant_first_legal_turn_played": 99,
+      "giant_first_conditional_legal": 85,
+      "scion_seen": 134,
+      "scion_legal_once": 130,
+      "scion_first_legal_turn_deferred": 58,
+      "scion_first_legal_turn_deferred_le_t6": 58,
+      "seal_seen": 162,
+      "seal_legal_once": 161,
+      "seal_first_legal_turn_played": 124,
+      "final_attack": 138,
+      "immediately_following_enemy_turn": 206,
+      "nominal_public_board_lethal": 140,
+      "scion_first_legal_turn_played": 72,
+      "willow_seen": 78,
+      "willow_legal_once": 56,
+      "willow_first_legal_turn_deferred": 34,
+      "willow_first_legal_turn_deferred_le_t6": 33,
+      "willow_legal_never_played": 21,
+      "seal_first_legal_turn_deferred": 37,
+      "seal_first_legal_turn_deferred_le_t6": 37,
+      "no_current_public_board_lethal": 66,
+      "seal_legal_never_played": 18,
+      "final_wrath": 53,
+      "willow_first_legal_turn_played": 22,
+      "scion_legal_never_played": 14,
+      "willow_first_conditional_legal": 4,
+      "willow_conditional_turn_deferred": 1,
+      "giant_first_legal_turn_deferred": 2,
+      "giant_legal_never_played": 2,
+      "giant_first_legal_turn_deferred_le_t6": 1,
+      "giant_conditional_turn_deferred": 1
+    },
+    "won": {
+      "games": 52,
+      "giant_seen": 47,
+      "giant_legal_once": 46,
+      "giant_first_legal_turn_played": 41,
+      "scion_seen": 46,
+      "scion_legal_once": 44,
+      "scion_first_legal_turn_deferred": 24,
+      "scion_first_legal_turn_deferred_le_t6": 18,
+      "seal_seen": 48,
+      "seal_legal_once": 47,
+      "seal_first_legal_turn_played": 46,
+      "final_attack": 43,
+      "willow_seen": 34,
+      "willow_legal_once": 34,
+      "willow_first_legal_turn_played": 15,
+      "willow_first_conditional_legal": 16,
+      "giant_first_legal_turn_deferred": 5,
+      "giant_first_legal_turn_deferred_le_t6": 4,
+      "giant_first_conditional_legal": 30,
+      "scion_first_legal_turn_played": 20,
+      "willow_first_legal_turn_deferred": 19,
+      "willow_first_legal_turn_deferred_le_t6": 19,
+      "final_wrath": 7,
+      "scion_legal_never_played": 6,
+      "immediately_following_enemy_turn": 4,
+      "no_current_public_board_lethal": 4,
+      "giant_legal_never_played": 1,
+      "seal_first_legal_turn_deferred": 1,
+      "seal_first_legal_turn_deferred_le_t6": 1
+    },
+    "reversal": {
+      "games": 10,
+      "giant_seen": 5,
+      "giant_legal_once": 5,
+      "giant_first_legal_turn_played": 5,
+      "seal_seen": 8,
+      "seal_legal_once": 8,
+      "seal_first_legal_turn_played": 8,
+      "willow_seen": 5,
+      "willow_legal_once": 5,
+      "willow_first_legal_turn_played": 3,
+      "giant_first_conditional_legal": 2,
+      "final_attack": 5,
+      "immediately_following_enemy_turn": 8,
+      "nominal_public_board_lethal": 6,
+      "willow_first_legal_turn_deferred": 2,
+      "willow_first_legal_turn_deferred_le_t6": 2,
+      "willow_first_conditional_legal": 1,
+      "willow_conditional_turn_deferred": 1,
+      "scion_seen": 6,
+      "scion_legal_once": 5,
+      "scion_first_legal_turn_played": 3,
+      "scion_first_legal_turn_deferred": 2,
+      "scion_first_legal_turn_deferred_le_t6": 2,
+      "final_wrath": 1,
+      "no_current_public_board_lethal": 2
+    }
+  },
+  "pace_windows": [
+    {
+      "kind": "willow",
+      "seed": 20130037,
+      "seat": 2,
+      "step": 35,
+      "turn": 5,
+      "result": "LOST",
+      "life": 8,
+      "mana": 6,
+      "theirAtk": 3,
+      "theirAtkWithWeaponAndPower": 5,
+      "otherPlays": [
+        "BE_EVENT_106",
+        "END_011",
+        "TLC_100"
+      ],
+      "chosen": "BE_EVENT_106",
+      "actual": 6
+    },
+    {
+      "kind": "giant",
+      "seed": 20130233,
+      "seat": 1,
+      "step": 36,
+      "turn": 5,
+      "result": "LOST",
+      "life": 6,
+      "mana": 6,
+      "theirAtk": 21,
+      "theirAtkWithWeaponAndPower": 22,
+      "otherPlays": [
+        "BE_014",
+        "CATA_139",
+        "FIR_907",
+        "TIME_702"
+      ],
+      "chosen": "FIR_907",
+      "actual": null
+    }
+  ],
+  "coin_aura": [
+    {
+      "seed": 20130002,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "WON",
+      "hand": [
+        "BE_204",
+        "BE_EVENT_106",
+        "CATA_131",
+        "END_011",
+        "GAME_005",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "TIME_702",
+        "end_turn"
+      ],
+      "last_turn": 12
+    },
+    {
+      "seed": 20130018,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "BE_204",
+        "BE_EVENT_106",
+        "END_011",
+        "FIR_959",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "TIME_702",
+        "end_turn"
+      ],
+      "last_turn": 15
+    },
+    {
+      "seed": 20130025,
+      "seat": 1,
+      "step": 4,
+      "base": "WON",
+      "mull": "WON",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "CORE_UNG_205",
+        "CORE_UNG_205",
+        "END_011",
+        "FIR_959",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "END_007",
+        "HERO_06",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 15
+    },
+    {
+      "seed": 20130028,
+      "seat": 2,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "EDR_000",
+        "END_011",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_702",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130036,
+      "seat": 1,
+      "step": 6,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "CORE_UNG_205",
+        "EDR_844",
+        "END_011",
+        "FIR_959",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130038,
+      "seat": 1,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "CATA_131",
+        "END_011",
+        "GAME_005",
+        "TIME_701",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130039,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "CATA_140",
+        "EDR_000",
+        "END_011",
+        "GAME_005",
+        "TIME_701",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "TIME_702",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130041,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "CATA_140",
+        "CORE_UNG_205",
+        "END_011",
+        "GAME_005",
+        "TIME_702"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 17
+    },
+    {
+      "seed": 20130049,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "CATA_131",
+        "CATA_139",
+        "EDR_856",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130052,
+      "seat": 1,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "CATA_131",
+        "EDR_844",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130058,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_013",
+        "CATA_131",
+        "EDR_844",
+        "END_007",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "END_007",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130061,
+      "seat": 2,
+      "step": 6,
+      "base": "WON",
+      "mull": "WON",
+      "search": "LOST",
+      "hand": [
+        "BE_013",
+        "BE_204",
+        "CATA_131",
+        "END_011",
+        "GAME_005",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 17
+    },
+    {
+      "seed": 20130064,
+      "seat": 2,
+      "step": 6,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "BE_EVENT_106",
+        "CATA_131",
+        "CORE_UNG_205",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "END_007",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130066,
+      "seat": 2,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "END_011",
+        "GAME_005",
+        "TIME_701",
+        "TIME_701",
+        "TLC_100"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "TIME_701",
+        "choose",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130067,
+      "seat": 1,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "CATA_131",
+        "CORE_UNG_205",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 15
+    },
+    {
+      "seed": 20130069,
+      "seat": 1,
+      "step": 6,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_013",
+        "CATA_131",
+        "END_007",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130077,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "CATA_131",
+        "EDR_844",
+        "END_007",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "END_007",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130078,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "CATA_139",
+        "END_011",
+        "END_011",
+        "FIR_959",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "END_011",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130080,
+      "seat": 1,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "CATA_139",
+        "EDR_856",
+        "END_011",
+        "GAME_005",
+        "MEND_046"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130084,
+      "seat": 1,
+      "step": 6,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "CATA_131",
+        "CATA_139",
+        "END_011",
+        "GAME_005",
+        "TIME_701",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130097,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "CATA_131",
+        "CORE_UNG_205",
+        "END_007",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130100,
+      "seat": 1,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "BE_EVENT_106",
+        "CATA_131",
+        "EDR_856",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130110,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "CATA_131",
+        "EDR_844",
+        "EDR_856",
+        "END_011",
+        "FIR_959",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130113,
+      "seat": 2,
+      "step": 5,
+      "base": "WON",
+      "mull": "WON",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "EDR_000",
+        "EDR_856",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "end_turn"
+      ],
+      "last_turn": 19
+    },
+    {
+      "seed": 20130114,
+      "seat": 2,
+      "step": 6,
+      "base": "WON",
+      "mull": "WON",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "CATA_131",
+        "END_007",
+        "END_007",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "END_007",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130115,
+      "seat": 1,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_013",
+        "BE_014",
+        "CATA_131",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130117,
+      "seat": 1,
+      "step": 5,
+      "base": "WON",
+      "mull": "WON",
+      "search": "WON",
+      "hand": [
+        "CATA_131",
+        "END_007",
+        "END_011",
+        "GAME_005",
+        "TIME_701",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "END_007",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 14
+    },
+    {
+      "seed": 20130118,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "BE_EVENT_106",
+        "CORE_UNG_205",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130122,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "CATA_131",
+        "END_007",
+        "END_011",
+        "GAME_005",
+        "TIME_701",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "TIME_701",
+        "choose",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130127,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_013",
+        "BE_EVENT_106",
+        "BE_EVENT_106",
+        "CORE_UNG_205",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "CORE_UNG_205",
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130128,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "BE_EVENT_106",
+        "CORE_UNG_205",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130130,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "BE_EVENT_106",
+        "CATA_131",
+        "END_011",
+        "GAME_005",
+        "TLC_100"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "TIME_702",
+        "end_turn"
+      ],
+      "last_turn": 15
+    },
+    {
+      "seed": 20130140,
+      "seat": 1,
+      "step": 6,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "BE_EVENT_106",
+        "CORE_UNG_205",
+        "END_011",
+        "FIR_907",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "HERO_06bp",
+        "HERO_06",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 15
+    },
+    {
+      "seed": 20130141,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "CATA_139",
+        "END_011",
+        "END_011",
+        "GAME_005",
+        "TLC_100"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "END_011",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130142,
+      "seat": 2,
+      "step": 6,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "CORE_UNG_205",
+        "END_007",
+        "END_011",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "END_011",
+        "TIME_701",
+        "choose",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130143,
+      "seat": 1,
+      "step": 6,
+      "base": "WON",
+      "mull": "WON",
+      "search": "WON",
+      "hand": [
+        "BE_EVENT_106",
+        "CATA_131",
+        "CORE_UNG_205",
+        "CORE_UNG_205",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 16
+    },
+    {
+      "seed": 20130149,
+      "seat": 1,
+      "step": 5,
+      "base": "WON",
+      "mull": "WON",
+      "search": "WON",
+      "hand": [
+        "BE_014",
+        "BE_EVENT_106",
+        "BE_EVENT_106",
+        "CATA_139",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 16
+    },
+    {
+      "seed": 20130150,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "EDR_856",
+        "END_011",
+        "FIR_959",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "CORE_EX1_169",
+        "BE_EVENT_106",
+        "choose",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130152,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "CATA_131",
+        "CATA_140",
+        "EDR_000",
+        "END_011",
+        "GAME_005",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "TIME_702",
+        "end_turn"
+      ],
+      "last_turn": 15
+    },
+    {
+      "seed": 20130153,
+      "seat": 2,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "WON",
+      "hand": [
+        "BE_204",
+        "CATA_139",
+        "END_011",
+        "FIR_907",
+        "FIR_959",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "END_011",
+        "end_turn"
+      ],
+      "last_turn": 20
+    },
+    {
+      "seed": 20130158,
+      "seat": 1,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "WON",
+      "hand": [
+        "BE_014",
+        "BE_EVENT_106",
+        "CORE_UNG_205",
+        "END_011",
+        "FIR_959",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "CORE_EX1_169",
+        "BE_EVENT_106",
+        "choose",
+        "end_turn"
+      ],
+      "last_turn": 12
+    },
+    {
+      "seed": 20130170,
+      "seat": 2,
+      "step": 6,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_013",
+        "CORE_UNG_205",
+        "EDR_000",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130172,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "BE_EVENT_106",
+        "END_007",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "END_011",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130173,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_013",
+        "BE_014",
+        "CATA_131",
+        "END_011",
+        "FIR_959",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CORE_EX1_169",
+        "BE_014",
+        "choose",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130175,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "CORE_UNG_205",
+        "EDR_000",
+        "END_011",
+        "FIR_959",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "HERO_06bp",
+        "HERO_06",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130176,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_013",
+        "CORE_UNG_205",
+        "END_011",
+        "FIR_959",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130180,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "BE_204",
+        "BE_EVENT_106",
+        "BE_EVENT_106",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 15
+    },
+    {
+      "seed": 20130190,
+      "seat": 2,
+      "step": 6,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "WON",
+      "hand": [
+        "BE_014",
+        "CATA_139",
+        "END_011",
+        "FIR_959",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 18
+    },
+    {
+      "seed": 20130194,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "BE_204",
+        "BE_204",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "END_011",
+        "TIME_701",
+        "choose",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130198,
+      "seat": 2,
+      "step": 5,
+      "base": "WON",
+      "mull": "WON",
+      "search": "WON",
+      "hand": [
+        "BE_EVENT_106",
+        "EDR_000",
+        "EDR_856",
+        "END_011",
+        "GAME_005",
+        "MEND_046"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 16
+    },
+    {
+      "seed": 20130201,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "BE_EVENT_106",
+        "CATA_131",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "TIME_701",
+        "choose",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130202,
+      "seat": 2,
+      "step": 4,
+      "base": "WON",
+      "mull": "WON",
+      "search": "WON",
+      "hand": [
+        "EDR_856",
+        "END_007",
+        "END_011",
+        "GAME_005",
+        "TIME_702",
+        "TLC_100"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "END_007",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 14
+    },
+    {
+      "seed": 20130203,
+      "seat": 2,
+      "step": 6,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "CATA_131",
+        "EDR_000",
+        "END_011",
+        "FIR_959",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 19
+    },
+    {
+      "seed": 20130204,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "CATA_131",
+        "CATA_139",
+        "CORE_UNG_205",
+        "END_011",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 15
+    },
+    {
+      "seed": 20130210,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "CATA_131",
+        "EDR_844",
+        "END_011",
+        "FIR_907",
+        "GAME_005",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "TIME_702",
+        "end_turn"
+      ],
+      "last_turn": 19
+    },
+    {
+      "seed": 20130221,
+      "seat": 2,
+      "step": 5,
+      "base": "WON",
+      "mull": "WON",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "BE_204",
+        "CORE_UNG_205",
+        "END_011",
+        "GAME_005",
+        "MEND_046"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 17
+    },
+    {
+      "seed": 20130225,
+      "seat": 1,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_014",
+        "BE_204",
+        "BE_EVENT_106",
+        "CATA_140",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "END_007",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 19
+    },
+    {
+      "seed": 20130226,
+      "seat": 2,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "EDR_844",
+        "END_007",
+        "END_011",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "END_011",
+        "end_turn"
+      ],
+      "last_turn": 17
+    },
+    {
+      "seed": 20130229,
+      "seat": 1,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "CORE_UNG_205",
+        "END_011",
+        "GAME_005",
+        "MEND_046",
+        "TIME_701"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130235,
+      "seat": 1,
+      "step": 5,
+      "base": "WON",
+      "mull": "WON",
+      "search": "WON",
+      "hand": [
+        "CATA_131",
+        "END_011",
+        "FIR_959",
+        "GAME_005",
+        "MEND_046",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "TIME_702",
+        "end_turn"
+      ],
+      "last_turn": 14
+    },
+    {
+      "seed": 20130239,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "CATA_131",
+        "CORE_UNG_205",
+        "END_011",
+        "FIR_959",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130241,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "WON",
+      "hand": [
+        "BE_EVENT_106",
+        "CATA_140",
+        "CORE_UNG_205",
+        "END_007",
+        "END_011",
+        "GAME_005"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005"
+      ],
+      "own_next": [
+        "END_007",
+        "HERO_06",
+        "CORE_UNG_205",
+        "end_turn"
+      ],
+      "last_turn": 12
+    },
+    {
+      "seed": 20130243,
+      "seat": 2,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "EDR_856",
+        "END_011",
+        "GAME_005",
+        "TIME_701",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "TIME_701",
+        "choose",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130245,
+      "seat": 2,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "BE_EVENT_106",
+        "EDR_844",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "end_turn"
+      ],
+      "last_turn": 15
+    },
+    {
+      "seed": 20130249,
+      "seat": 2,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "WON",
+      "hand": [
+        "BE_EVENT_106",
+        "BE_EVENT_106",
+        "END_011",
+        "GAME_005",
+        "TIME_701",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "CATA_131",
+        "end_turn"
+      ],
+      "last_turn": 16
+    },
+    {
+      "seed": 20130252,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_204",
+        "CATA_131",
+        "EDR_000",
+        "END_011",
+        "GAME_005",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "TIME_702",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130254,
+      "seat": 2,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "BE_013",
+        "BE_204",
+        "CATA_139",
+        "END_011",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "HERO_06bp",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130255,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "CATA_131",
+        "CATA_131",
+        "CATA_139",
+        "END_011",
+        "GAME_005",
+        "TLC_100"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "CATA_131",
+        "CATA_131",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130257,
+      "seat": 1,
+      "step": 5,
+      "base": "LOST",
+      "mull": "WON",
+      "search": "LOST",
+      "hand": [
+        "CATA_131",
+        "EDR_856",
+        "END_011",
+        "FIR_907",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "opts": [
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "TIME_701",
+        "choose",
+        "END_007",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 11
+    },
+    {
+      "seed": 20130258,
+      "seat": 2,
+      "step": 4,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "WON",
+      "hand": [
+        "CORE_UNG_205",
+        "END_011",
+        "END_011",
+        "GAME_005",
+        "TIME_701",
+        "TIME_702"
+      ],
+      "opts": [
+        "CORE_UNG_205",
+        "GAME_005",
+        "TIME_701"
+      ],
+      "own_next": [
+        "END_011",
+        "TIME_701",
+        "choose",
+        "end_turn"
+      ],
+      "last_turn": 16
+    },
+    {
+      "seed": 20130261,
+      "seat": 1,
+      "step": 4,
+      "base": "WON",
+      "mull": "WON",
+      "search": "LOST",
+      "hand": [
+        "BE_EVENT_106",
+        "END_007",
+        "END_011",
+        "FIR_907",
+        "GAME_005",
+        "MEND_046"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "END_007",
+        "TIME_701",
+        "choose",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 13
+    },
+    {
+      "seed": 20130262,
+      "seat": 2,
+      "step": 5,
+      "base": "LOST",
+      "mull": "LOST",
+      "search": "LOST",
+      "hand": [
+        "CATA_131",
+        "END_007",
+        "END_011",
+        "GAME_005",
+        "MEND_046",
+        "TIME_702"
+      ],
+      "opts": [
+        "GAME_005"
+      ],
+      "own_next": [
+        "END_007",
+        "HERO_06",
+        "end_turn"
+      ],
+      "last_turn": 13
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+ "all": {
+  "n": 384,
+  "base": 87,
+  "new": 105,
+  "up": 27,
+  "down": 9,
+  "diff": 18,
+  "pp": 4.69,
+  "same_action": 187,
+  "draws": 0,
+  "paired_seed_95_pp": [
+   1.82,
+   7.81
+  ]
+ },
+ "opponents": {
+  "dh": {
+   "n": 128,
+   "base": 15,
+   "new": 17,
+   "up": 3,
+   "down": 1,
+   "diff": 2,
+   "pp": 1.56,
+   "same_action": 112,
+   "draws": 0,
+   "paired_seed_95_pp": [
+    -1.56,
+    4.69
+   ]
+  },
+  "druid": {
+   "n": 128,
+   "base": 33,
+   "new": 36,
+   "up": 7,
+   "down": 4,
+   "diff": 3,
+   "pp": 2.34,
+   "same_action": 57,
+   "draws": 0,
+   "paired_seed_95_pp": [
+    -2.34,
+    7.03
+   ]
+  },
+  "shaman": {
+   "n": 128,
+   "base": 39,
+   "new": 52,
+   "up": 17,
+   "down": 4,
+   "diff": 13,
+   "pp": 10.16,
+   "same_action": 18,
+   "draws": 0,
+   "paired_seed_95_pp": [
+    3.91,
+    16.41
+   ]
+  }
+ },
+ "decks": {
+  "m01": {
+   "n": 12,
+   "base": 0,
+   "new": 1,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 5,
+   "draws": 0
+  },
+  "m02": {
+   "n": 12,
+   "base": 3,
+   "new": 3,
+   "up": 1,
+   "down": 1,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 5,
+   "draws": 0
+  },
+  "m03": {
+   "n": 12,
+   "base": 3,
+   "new": 4,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 7,
+   "draws": 0
+  },
+  "m04": {
+   "n": 12,
+   "base": 3,
+   "new": 4,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 4,
+   "draws": 0
+  },
+  "m05": {
+   "n": 12,
+   "base": 2,
+   "new": 2,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 6,
+   "draws": 0
+  },
+  "m06": {
+   "n": 12,
+   "base": 0,
+   "new": 1,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 4,
+   "draws": 0
+  },
+  "m07": {
+   "n": 12,
+   "base": 1,
+   "new": 1,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 10,
+   "draws": 0
+  },
+  "m08": {
+   "n": 12,
+   "base": 3,
+   "new": 2,
+   "up": 0,
+   "down": 1,
+   "diff": -1,
+   "pp": -8.33,
+   "same_action": 4,
+   "draws": 0
+  },
+  "m09": {
+   "n": 12,
+   "base": 6,
+   "new": 6,
+   "up": 1,
+   "down": 1,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 4,
+   "draws": 0
+  },
+  "m10": {
+   "n": 12,
+   "base": 2,
+   "new": 4,
+   "up": 2,
+   "down": 0,
+   "diff": 2,
+   "pp": 16.67,
+   "same_action": 6,
+   "draws": 0
+  },
+  "m11": {
+   "n": 12,
+   "base": 2,
+   "new": 2,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 7,
+   "draws": 0
+  },
+  "m12": {
+   "n": 12,
+   "base": 2,
+   "new": 3,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 7,
+   "draws": 0
+  },
+  "m13": {
+   "n": 12,
+   "base": 4,
+   "new": 3,
+   "up": 0,
+   "down": 1,
+   "diff": -1,
+   "pp": -8.33,
+   "same_action": 6,
+   "draws": 0
+  },
+  "m14": {
+   "n": 12,
+   "base": 4,
+   "new": 4,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 6,
+   "draws": 0
+  },
+  "m15": {
+   "n": 12,
+   "base": 5,
+   "new": 5,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 4,
+   "draws": 0
+  },
+  "m16": {
+   "n": 12,
+   "base": 2,
+   "new": 2,
+   "up": 1,
+   "down": 1,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 7,
+   "draws": 0
+  },
+  "m17": {
+   "n": 12,
+   "base": 3,
+   "new": 3,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 6,
+   "draws": 0
+  },
+  "m18": {
+   "n": 12,
+   "base": 2,
+   "new": 3,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 8,
+   "draws": 0
+  },
+  "m19": {
+   "n": 12,
+   "base": 1,
+   "new": 1,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 6,
+   "draws": 0
+  },
+  "m20": {
+   "n": 12,
+   "base": 2,
+   "new": 3,
+   "up": 2,
+   "down": 1,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 5,
+   "draws": 0
+  },
+  "m21": {
+   "n": 12,
+   "base": 2,
+   "new": 3,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 7,
+   "draws": 0
+  },
+  "m22": {
+   "n": 12,
+   "base": 6,
+   "new": 7,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 5,
+   "draws": 0
+  },
+  "m23": {
+   "n": 12,
+   "base": 3,
+   "new": 4,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 4,
+   "draws": 0
+  },
+  "m24": {
+   "n": 12,
+   "base": 3,
+   "new": 2,
+   "up": 0,
+   "down": 1,
+   "diff": -1,
+   "pp": -8.33,
+   "same_action": 10,
+   "draws": 0
+  },
+  "m25": {
+   "n": 12,
+   "base": 4,
+   "new": 5,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 4,
+   "draws": 0
+  },
+  "m26": {
+   "n": 12,
+   "base": 3,
+   "new": 2,
+   "up": 0,
+   "down": 1,
+   "diff": -1,
+   "pp": -8.33,
+   "same_action": 5,
+   "draws": 0
+  },
+  "m27": {
+   "n": 12,
+   "base": 7,
+   "new": 9,
+   "up": 2,
+   "down": 0,
+   "diff": 2,
+   "pp": 16.67,
+   "same_action": 6,
+   "draws": 0
+  },
+  "m28": {
+   "n": 12,
+   "base": 1,
+   "new": 5,
+   "up": 4,
+   "down": 0,
+   "diff": 4,
+   "pp": 33.33,
+   "same_action": 4,
+   "draws": 0
+  },
+  "m29": {
+   "n": 12,
+   "base": 1,
+   "new": 2,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 6,
+   "draws": 0
+  },
+  "m30": {
+   "n": 12,
+   "base": 4,
+   "new": 4,
+   "up": 1,
+   "down": 1,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 5,
+   "draws": 0
+  },
+  "m31": {
+   "n": 12,
+   "base": 1,
+   "new": 2,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 5,
+   "draws": 0
+  },
+  "m32": {
+   "n": 12,
+   "base": 2,
+   "new": 3,
+   "up": 1,
+   "down": 0,
+   "diff": 1,
+   "pp": 8.33,
+   "same_action": 9,
+   "draws": 0
+  }
+ },
+ "first_divergence": {
+  "bc": {
+   "n": 173,
+   "base": 49,
+   "new": 61,
+   "up": 21,
+   "down": 9,
+   "diff": 12,
+   "pp": 6.94,
+   "same_action": 0,
+   "draws": 0
+  },
+  "cheap_seer": {
+   "n": 17,
+   "base": 4,
+   "new": 8,
+   "up": 4,
+   "down": 0,
+   "diff": 4,
+   "pp": 23.53,
+   "same_action": 0,
+   "draws": 0
+  },
+  "identical": {
+   "n": 187,
+   "base": 29,
+   "new": 29,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 187,
+   "draws": 0
+  },
+  "instant_lethal": {
+   "n": 5,
+   "base": 3,
+   "new": 5,
+   "up": 2,
+   "down": 0,
+   "diff": 2,
+   "pp": 40.0,
+   "same_action": 0,
+   "draws": 0
+  },
+  "modeled_finish": {
+   "n": 2,
+   "base": 2,
+   "new": 2,
+   "up": 0,
+   "down": 0,
+   "diff": 0,
+   "pp": 0.0,
+   "same_action": 0,
+   "draws": 0
+  }
+ },
+ "by_mage_first": {
+  "false": {
+   "n": 192,
+   "base": 21,
+   "new": 30,
+   "up": 11,
+   "down": 2,
+   "diff": 9,
+   "pp": 4.69,
+   "same_action": 98,
+   "draws": 0
+  },
+  "true": {
+   "n": 192,
+   "base": 66,
+   "new": 75,
+   "up": 16,
+   "down": 7,
+   "diff": 9,
+   "pp": 4.69,
+   "same_action": 89,
+   "draws": 0
+  }
+ },
+ "identical_views_checked": 16941,
+ "decisions": {
+  "mulligan": 384,
+  "action": 9925,
+  "choice": 913
+ },
+ "interventions": {
+  "reduce_pressure": 1083,
+  "buy_time": 9,
+  "spare_ping": 138,
+  "early_face": 9,
+  "deny_drain": 83,
+  "refresh_draw": 38,
+  "visible_finish": 43,
+  "cheap_seer": 20,
+  "modeled_finish": 69,
+  "resource_develop": 7,
+  "instant_lethal": 41,
+  "freeze_threat": 22,
+  "save_seer": 10,
+  "two_turn_setup": 3,
+  "contest_opener": 2
+ },
+ "reasons": {
+  "bc": 9168,
+  "reduce_pressure": 1141,
+  "refresh_draw": 211,
+  "buy_time": 18,
+  "activate_seer": 132,
+  "spare_ping": 138,
+  "early_face": 9,
+  "visible_finish": 77,
+  "deny_drain": 92,
+  "cheap_seer": 20,
+  "modeled_finish": 80,
+  "resource_develop": 7,
+  "instant_lethal": 90,
+  "freeze_threat": 24,
+  "save_seer": 10,
+  "two_turn_setup": 3,
+  "contest_opener": 2
+ },
+ "forecast": {
+  "calls_recorded": 564,
+  "complete_in_scope": 210,
+  "belief_comparison": 7
+ },
+ "finish": {
+  "visible_finish": {
+   "actions": 77,
+   "won_same_ply": 77
+  },
+  "modeled_finish": {
+   "actions": 80,
+   "won_same_ply": 80
+  },
+  "instant_lethal": {
+   "actions": 90,
+   "won_same_ply": 90
+  }
+ },
+ "planner_seconds": {
+  "total": 53.02,
+  "per_game_median": 0.033,
+  "p95": 0.5275
+ },
+ "pairing_seeds": 192,
+ "hashes": {
+  "arena.py": "bc4ee26b33df76b611df6a5dea9b31c357ceccbb58dedbc671b958abb61e85d9",
+  "burn_planner.py": "8bec06b5d0280846108c77c067d087fb6568c42ae4655870c01d7548bc7b3e55",
+  "deck_policy.py": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130",
+  "duel.py": "b3a61f019f5bd794b1f67adc982a3bcec6746d0735099740e03a97f788fbe3be",
+  "finish_window.py": "7cceacc736f0d8fc4ba49a875cc688acef0195a74076a3e50e6144e407773031",
+  "horizon.py": "0ff9cb64e627ed815dc1cb33650775de3d4f921ec8d7447528fea8fc09ae67f9",
+  "instant.py": "11ada31cb2d424499b5ba464bba1457e9839e7cf68de4cc3fada8931dfd7da2c",
+  "policy.py": "c03ec6e00f867e9e2e08a036ff7789fe51a1de9c029cff9f4d37ef647f05196f",
+  "precise.py": "28defb945698311f83d90dd8c567243023bf027257bfa9ffea53d0e436e053ca",
+  "rerun.py": "2c6558add2401dce36e2deebd4e1030d089ae83ee1aa2cd50d7ed9ec6c3c785f"
+ },
+ "by_opp_changes": {
+  "dh": {
+   "reduce_pressure": 343,
+   "buy_time": 6,
+   "spare_ping": 49,
+   "deny_drain": 74,
+   "refresh_draw": 13,
+   "freeze_threat": 8,
+   "instant_lethal": 26,
+   "modeled_finish": 14,
+   "cheap_seer": 3,
+   "visible_finish": 3,
+   "save_seer": 1,
+   "contest_opener": 2,
+   "early_face": 1
+  },
+  "druid": {
+   "reduce_pressure": 300,
+   "spare_ping": 54,
+   "refresh_draw": 21,
+   "visible_finish": 16,
+   "modeled_finish": 21,
+   "resource_develop": 5,
+   "buy_time": 1,
+   "freeze_threat": 8,
+   "cheap_seer": 10,
+   "instant_lethal": 10,
+   "two_turn_setup": 1,
+   "deny_drain": 2,
+   "save_seer": 5
+  },
+  "shaman": {
+   "reduce_pressure": 440,
+   "early_face": 8,
+   "spare_ping": 35,
+   "deny_drain": 7,
+   "cheap_seer": 7,
+   "modeled_finish": 34,
+   "visible_finish": 24,
+   "refresh_draw": 4,
+   "instant_lethal": 5,
+   "save_seer": 4,
+   "resource_develop": 2,
+   "buy_time": 2,
+   "two_turn_setup": 2,
+   "freeze_threat": 6
+  }
+ },
+ "finish_turns": {
+  "visible_finish": {
+   "turns": 76,
+   "won": 76
+  },
+  "modeled_finish": {
+   "turns": 32,
+   "won": 32
+  },
+  "instant_lethal": {
+   "turns": 20,
+   "won": 20
+  }
+ },
+ "unrealized": []
+}

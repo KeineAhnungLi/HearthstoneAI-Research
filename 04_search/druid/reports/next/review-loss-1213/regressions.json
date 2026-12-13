@@ -1,0 +1,308 @@
+[
+  {
+    "seed": 20130015,
+    "seat": 1,
+    "mull_outcome": "WON",
+    "diverge_base": 33,
+    "diverge_mull": 33,
+    "base_end_turn": 22,
+    "mull_end_turn": 22,
+    "search_end_turn": 15,
+    "base_at_fork": "play END_011",
+    "search_at_base_fork": "play BE_204",
+    "global_turn_base_fork": 10,
+    "base_mulligan": [
+      "TLC_100",
+      "BE_013",
+      "TIME_702",
+      "EDR_844"
+    ],
+    "mull_at_fork": "play END_011",
+    "search_at_mull_fork": "play BE_204",
+    "global_turn_mull_fork": 10,
+    "mull_mulligan": [
+      "TLC_100",
+      "BE_013",
+      "TIME_702",
+      "EDR_844"
+    ],
+    "search_mulligan": [
+      "TLC_100",
+      "BE_013",
+      "TIME_702",
+      "EDR_844"
+    ]
+  },
+  {
+    "seed": 20130025,
+    "seat": 1,
+    "mull_outcome": "WON",
+    "diverge_base": 4,
+    "diverge_mull": 4,
+    "base_end_turn": 16,
+    "mull_end_turn": 16,
+    "search_end_turn": 15,
+    "base_at_fork": "play CORE_UNG_205 >HERO_10",
+    "search_at_base_fork": "play GAME_005",
+    "global_turn_base_fork": 2,
+    "base_mulligan": [
+      "CATA_140",
+      "TIME_702"
+    ],
+    "mull_at_fork": "play CORE_UNG_205 >HERO_10",
+    "search_at_mull_fork": "play GAME_005",
+    "global_turn_mull_fork": 2,
+    "mull_mulligan": [
+      "CATA_140",
+      "TIME_702"
+    ],
+    "search_mulligan": [
+      "CATA_140",
+      "TIME_702"
+    ]
+  },
+  {
+    "seed": 20130037,
+    "seat": 2,
+    "mull_outcome": "WON",
+    "diverge_base": 35,
+    "diverge_mull": 35,
+    "base_end_turn": 18,
+    "mull_end_turn": 18,
+    "search_end_turn": 15,
+    "base_at_fork": "play CATA_139",
+    "search_at_base_fork": "play BE_EVENT_106",
+    "global_turn_base_fork": 10,
+    "base_mulligan": [
+      "BE_204",
+      "EDR_000"
+    ],
+    "mull_at_fork": "play CATA_139",
+    "search_at_mull_fork": "play BE_EVENT_106",
+    "global_turn_mull_fork": 10,
+    "mull_mulligan": [
+      "BE_204",
+      "EDR_000"
+    ],
+    "search_mulligan": [
+      "BE_204",
+      "EDR_000"
+    ]
+  },
+  {
+    "seed": 20130061,
+    "seat": 2,
+    "mull_outcome": "WON",
+    "diverge_base": 6,
+    "diverge_mull": 6,
+    "base_end_turn": 14,
+    "mull_end_turn": 14,
+    "search_end_turn": 17,
+    "base_at_fork": "end_turn",
+    "search_at_base_fork": "play GAME_005",
+    "global_turn_base_fork": 2,
+    "base_mulligan": [
+      "FIR_907",
+      "TIME_702",
+      "BE_014"
+    ],
+    "mull_at_fork": "end_turn",
+    "search_at_mull_fork": "play GAME_005",
+    "global_turn_mull_fork": 2,
+    "mull_mulligan": [
+      "FIR_907",
+      "TIME_702",
+      "BE_014"
+    ],
+    "search_mulligan": [
+      "FIR_907",
+      "TIME_702",
+      "BE_014"
+    ]
+  },
+  {
+    "seed": 20130063,
+    "seat": 1,
+    "mull_outcome": "LOST",
+    "diverge_base": 2,
+    "diverge_mull": 7,
+    "base_end_turn": 16,
+    "mull_end_turn": 13,
+    "search_end_turn": 13,
+    "base_at_fork": "mulligan EDR_844 EDR_000",
+    "search_at_base_fork": "mulligan EDR_844 EDR_000 END_011",
+    "global_turn_base_fork": 1,
+    "base_mulligan": [
+      "EDR_844",
+      "EDR_000"
+    ],
+    "mull_at_fork": "play CATA_131",
+    "search_at_mull_fork": "play END_011",
+    "global_turn_mull_fork": 2,
+    "mull_mulligan": [
+      "EDR_844",
+      "EDR_000",
+      "END_011"
+    ],
+    "search_mulligan": [
+      "EDR_844",
+      "EDR_000",
+      "END_011"
+    ]
+  },
+  {
+    "seed": 20130065,
+    "seat": 1,
+    "mull_outcome": "WON",
+    "diverge_base": 22,
+    "diverge_mull": 22,
+    "base_end_turn": 20,
+    "mull_end_turn": 20,
+    "search_end_turn": 14,
+    "base_at_fork": "play CATA_131",
+    "search_at_base_fork": "play BE_EVENT_106",
+    "global_turn_base_fork": 8,
+    "base_mulligan": [
+      "TIME_702",
+      "BE_204"
+    ],
+    "mull_at_fork": "play CATA_131",
+    "search_at_mull_fork": "play BE_EVENT_106",
+    "global_turn_mull_fork": 8,
+    "mull_mulligan": [
+      "TIME_702",
+      "BE_204"
+    ],
+    "search_mulligan": [
+      "TIME_702",
+      "BE_204"
+    ]
+  },
+  {
+    "seed": 20130113,
+    "seat": 2,
+    "mull_outcome": "WON",
+    "diverge_base": 5,
+    "diverge_mull": 5,
+    "base_end_turn": 20,
+    "mull_end_turn": 20,
+    "search_end_turn": 19,
+    "base_at_fork": "play TIME_701",
+    "search_at_base_fork": "play GAME_005",
+    "global_turn_base_fork": 2,
+    "base_mulligan": [
+      "CORE_EX1_169",
+      "CATA_139",
+      "TIME_702",
+      "END_007"
+    ],
+    "mull_at_fork": "play TIME_701",
+    "search_at_mull_fork": "play GAME_005",
+    "global_turn_mull_fork": 2,
+    "mull_mulligan": [
+      "CORE_EX1_169",
+      "CATA_139",
+      "TIME_702",
+      "END_007"
+    ],
+    "search_mulligan": [
+      "CORE_EX1_169",
+      "CATA_139",
+      "TIME_702",
+      "END_007"
+    ]
+  },
+  {
+    "seed": 20130114,
+    "seat": 2,
+    "mull_outcome": "WON",
+    "diverge_base": 6,
+    "diverge_mull": 6,
+    "base_end_turn": 18,
+    "mull_end_turn": 18,
+    "search_end_turn": 13,
+    "base_at_fork": "end_turn",
+    "search_at_base_fork": "play GAME_005",
+    "global_turn_base_fork": 2,
+    "base_mulligan": [
+      "BE_013",
+      "CATA_140"
+    ],
+    "mull_at_fork": "end_turn",
+    "search_at_mull_fork": "play GAME_005",
+    "global_turn_mull_fork": 2,
+    "mull_mulligan": [
+      "BE_013",
+      "CATA_140"
+    ],
+    "search_mulligan": [
+      "BE_013",
+      "CATA_140"
+    ]
+  },
+  {
+    "seed": 20130221,
+    "seat": 2,
+    "mull_outcome": "WON",
+    "diverge_base": 5,
+    "diverge_mull": 5,
+    "base_end_turn": 18,
+    "mull_end_turn": 18,
+    "search_end_turn": 17,
+    "base_at_fork": "play CORE_UNG_205 >HERO_10",
+    "search_at_base_fork": "play GAME_005",
+    "global_turn_base_fork": 2,
+    "base_mulligan": [
+      "CORE_UNG_205",
+      "TLC_100",
+      "BE_013",
+      "END_007"
+    ],
+    "mull_at_fork": "play CORE_UNG_205 >HERO_10",
+    "search_at_mull_fork": "play GAME_005",
+    "global_turn_mull_fork": 2,
+    "mull_mulligan": [
+      "CORE_UNG_205",
+      "TLC_100",
+      "BE_013",
+      "END_007"
+    ],
+    "search_mulligan": [
+      "CORE_UNG_205",
+      "TLC_100",
+      "BE_013",
+      "END_007"
+    ]
+  },
+  {
+    "seed": 20130261,
+    "seat": 1,
+    "mull_outcome": "WON",
+    "diverge_base": 4,
+    "diverge_mull": 4,
+    "base_end_turn": 16,
+    "mull_end_turn": 16,
+    "search_end_turn": 13,
+    "base_at_fork": "end_turn",
+    "search_at_base_fork": "play GAME_005",
+    "global_turn_base_fork": 2,
+    "base_mulligan": [
+      "BE_014",
+      "BE_013",
+      "BE_204"
+    ],
+    "mull_at_fork": "end_turn",
+    "search_at_mull_fork": "play GAME_005",
+    "global_turn_mull_fork": 2,
+    "mull_mulligan": [
+      "BE_014",
+      "BE_013",
+      "BE_204"
+    ],
+    "search_mulligan": [
+      "BE_014",
+      "BE_013",
+      "BE_204"
+    ]
+  }
+]

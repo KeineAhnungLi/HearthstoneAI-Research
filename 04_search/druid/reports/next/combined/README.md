@@ -30,4 +30,4 @@
 
 运行 `python -B run.py` 核对两个开发种子，运行 `python -B run.py --fresh` 核对 12 个独立种子。程序发现同摘要已完成的单局会直接读取。需要从头复走时，将同一个 run.py 复制到与 combined 并列的新目录执行。需要 37.2.2 可选桥和项目内的本地 .NET 运行时。没有 PPO。
 
-[完整败局分析](../review-loss-1213/REVIEW.md) · [树人定点验证](../dream-plan/verify-output/checkpoint.json) · [全部分歧复盘](../../../../burn-1213/决策分歧复盘.html)
+[完整败局分析](../review-loss-1213/REVIEW.md) · [树人定点验证](../dream-plan/verify-output/checkpoint.json) · [全部分歧复盘](../../../../burn_mage/决策分歧复盘.html)

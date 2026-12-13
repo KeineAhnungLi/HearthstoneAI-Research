@@ -27,7 +27,7 @@
 
 ## 独立补丁与复走
 
-[可选源码差分](optional.patch) 只含战吼单格处理、正常回手、桥接层和 ai_contract 持有者投影。Python 助手只识别显式的 `treantRule='treant-lab-1'` 与 `carvedSpellId`。原版不含这些字段。实验运行文件在 `optional/transport/bin/Release/net10.0`，需搭配 `optional/transport/ai_contract.py`。原版和实验版的差异按文件哈希和规则标识区分，不能混入同一份旧实验成绩。原源码在未打补丁时重编得到的 EngineSourceIdentity 与冻结引擎均为 94047fcc…，重编 DLL 的字节哈希不同。上述所有原版结果均直接使用冻结 DLL。
+可选源码差分（历史路径 `optional.patch`） 只含战吼单格处理、正常回手、桥接层和 ai_contract 持有者投影。Python 助手只识别显式的 `treantRule='treant-lab-1'` 与 `carvedSpellId`。原版不含这些字段。实验运行文件在 `optional/transport/bin/Release/net10.0`，需搭配 `optional/transport/ai_contract.py`。原版和实验版的差异按文件哈希和规则标识区分，不能混入同一份旧实验成绩。原源码在未打补丁时重编得到的 EngineSourceIdentity 与冻结引擎均为 94047fcc…，重编 DLL 的字节哈希不同。上述所有原版结果均直接使用冻结 DLL。
 
 在本目录运行即可。只核对现有证据可单独执行最后一行。[汇总结果](comparison.json)和[实验 DLL 哈希](optional/candidate.json)已生成。重建使用原有 .NET 10 SDK 和隔离源码副本，包源为空，保留原源码 VioletPunisher.cs 的重复 using 编译警告。
 

@@ -1,5 +1,7 @@
 # 回放采集、导入与对齐
 
+[下载独立的 5,060 份标准化观察记录](发行数据.md) · [观察视角索引](manifests/observed-corpus.json) · [训练数据](../03_models/datasets/README.md)
+
 从交接包根目录执行。示例适用于 Python 3.10 以上，在 Python 3.13 实测。
 
 ~~~powershell

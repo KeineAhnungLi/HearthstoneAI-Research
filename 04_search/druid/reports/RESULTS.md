@@ -97,4 +97,4 @@ $runtime=(Resolve-Path ..\..\repair-1212\v3722r302\.research\dotnet-10.0.402\dot
 python -B mask-v2/files/duel.py --exe $runtime --start 19130029 --count 1 --workers 1 --out local-check --check
 ~~~
 
-[首轮结果](output/results.json) · [首轮轨迹](output/traces.zip) · [确认结果](mask-v2/output/results.json) · [确认轨迹](mask-v2/output/traces.zip) · [确认首个分歧](mask-v2/output/search-vs-base.json) · [确认轮冻结清单](mask-v2/freeze.json)
+[首轮结果](output/results.json) · 首轮轨迹（历史路径 `output/traces.zip`） · [确认结果](mask-v2/output/results.json) · 确认轨迹（历史路径 `mask-v2/output/traces.zip`） · [确认首个分歧](mask-v2/output/search-vs-base.json) · [确认轮冻结清单](mask-v2/freeze.json)

@@ -74,7 +74,7 @@ Kaggle 采用 3 个私有 CPU 任务。每个种子 2 个座位、3 个版本。
 
 ## 复算入口
 
-- [同种子逐局表](output/pairs.csv) · [分阶段统计](output/timeline.csv) · [主要差异](output/search-vs-base.json) · [原始记录](output/traces.zip) · [确认轮回执](output/results.json)
+- [同种子逐局表](output/pairs.csv) · [分阶段统计](output/timeline.csv) · [主要差异](output/search-vs-base.json) · 原始记录（历史路径 `output/traces.zip`） · [确认轮回执](output/results.json)
 - [路线逐局表](routes.csv) · [新策略单回合检查](selector-table.csv) · [路线汇总](route-summary.json) · [48 个存档前缀](roots.json) · [冻结配置](freeze.json)
 - [策略入口](files/strategy.py) · [后期组合](finish/README.md) · [树人独立实验](treant/README.md)
 

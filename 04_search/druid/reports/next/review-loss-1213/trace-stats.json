@@ -1,0 +1,588 @@
+{
+  "loss": {
+    "games": 212,
+    "terminal_turn": {
+      "9": 8,
+      "11": 73,
+      "13": 66,
+      "14": 1,
+      "15": 42,
+      "17": 13,
+      "18": 1,
+      "19": 6,
+      "21": 2
+    },
+    "median_terminal_turn": 13.0,
+    "first_enemy_source": {
+      "choose": 53,
+      "TIME_047": 25,
+      "BE_204": 24,
+      "BE_566": 13,
+      "JAIL_719": 13,
+      "TLC_630t": 10,
+      "HERO_10": 10,
+      "BE_014": 10,
+      "EDR_840t": 6,
+      "CORE_BT_187": 6,
+      "EDR_840t1": 5,
+      "JAIL_EVENT_100": 5,
+      "JAIL_892": 5,
+      "CORE_SCH_713": 4,
+      "end_turn": 4,
+      "EDR_840t2": 4,
+      "BE_013": 3,
+      "TLC_903t": 3,
+      "EDR_856": 3,
+      "JAIL_EVENT_100t": 3,
+      "DREAM_02": 1,
+      "FIR_959": 1,
+      "TIME_617": 1
+    },
+    "all_cards_ever_or_by_turn": {
+      "aura": {
+        "2": 108,
+        "3": 113,
+        "4": 113,
+        "5": 116,
+        "6": 132,
+        "8": 139,
+        "None": 140
+      },
+      "seal": {
+        "2": 11,
+        "3": 65,
+        "4": 117,
+        "5": 127,
+        "6": 134,
+        "8": 143,
+        "None": 143
+      },
+      "willow": {
+        "2": 0,
+        "3": 0,
+        "4": 4,
+        "5": 18,
+        "6": 29,
+        "8": 35,
+        "None": 35
+      },
+      "giant": {
+        "2": 0,
+        "3": 2,
+        "4": 40,
+        "5": 82,
+        "6": 98,
+        "8": 99,
+        "None": 99
+      },
+      "scion": {
+        "2": 3,
+        "3": 36,
+        "4": 70,
+        "5": 99,
+        "6": 111,
+        "8": 116,
+        "None": 116
+      },
+      "cthun": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "8": 1,
+        "None": 3
+      },
+      "bashana": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 1,
+        "8": 4,
+        "None": 6
+      }
+    },
+    "ending_non_resource_play": {
+      "0": 209,
+      "1": 3
+    },
+    "ending_attack": {
+      "0": 201,
+      "2": 1,
+      "1": 10
+    },
+    "endings_2mp_legal_play": 2,
+    "endings_2mp_legal_play_games": 2,
+    "endings_4mp_legal_play": 0,
+    "endings_4mp_legal_play_games": 0,
+    "ending_player_pressure": {
+      "3": {
+        "games_reached": 212,
+        "hp_le_10": 0,
+        "op_atk_ge_9": 14,
+        "empty_own_atk": 89,
+        "behind_6_atk": 20
+      },
+      "4": {
+        "games_reached": 212,
+        "hp_le_10": 5,
+        "op_atk_ge_9": 68,
+        "empty_own_atk": 62,
+        "behind_6_atk": 72
+      },
+      "5": {
+        "games_reached": 204,
+        "hp_le_10": 55,
+        "op_atk_ge_9": 82,
+        "empty_own_atk": 52,
+        "behind_6_atk": 82
+      },
+      "6": {
+        "games_reached": 131,
+        "hp_le_10": 63,
+        "op_atk_ge_9": 57,
+        "empty_own_atk": 27,
+        "behind_6_atk": 53
+      },
+      "7": {
+        "games_reached": 64,
+        "hp_le_10": 42,
+        "op_atk_ge_9": 23,
+        "empty_own_atk": 11,
+        "behind_6_atk": 16
+      },
+      "8": {
+        "games_reached": 22,
+        "hp_le_10": 15,
+        "op_atk_ge_9": 8,
+        "empty_own_atk": 1,
+        "behind_6_atk": 7
+      }
+    },
+    "res_on_turn_end": {
+      "use_turns": 315,
+      "mana_left_endings": 36,
+      "no_later_payoff_endings": 11
+    },
+    "probable_resource_unspent": [
+      {
+        "seed": 20130044,
+        "seat": 1,
+        "step": 24,
+        "mana": 1,
+        "last_resource": 22,
+        "kind": "GAME_005"
+      },
+      {
+        "seed": 20130047,
+        "seat": 1,
+        "step": 26,
+        "mana": 1,
+        "last_resource": 22,
+        "kind": "GAME_005"
+      },
+      {
+        "seed": 20130085,
+        "seat": 1,
+        "step": 12,
+        "mana": 1,
+        "last_resource": 10,
+        "kind": "GAME_005"
+      },
+      {
+        "seed": 20130122,
+        "seat": 2,
+        "step": 48,
+        "mana": 1,
+        "last_resource": 46,
+        "kind": "CORE_EX1_169"
+      },
+      {
+        "seed": 20130137,
+        "seat": 1,
+        "step": 26,
+        "mana": 1,
+        "last_resource": 24,
+        "kind": "GAME_005"
+      },
+      {
+        "seed": 20130146,
+        "seat": 1,
+        "step": 38,
+        "mana": 1,
+        "last_resource": 37,
+        "kind": "GAME_005"
+      },
+      {
+        "seed": 20130211,
+        "seat": 2,
+        "step": 64,
+        "mana": 1,
+        "last_resource": 62,
+        "kind": "CORE_EX1_169"
+      },
+      {
+        "seed": 20130214,
+        "seat": 1,
+        "step": 14,
+        "mana": 1,
+        "last_resource": 13,
+        "kind": "GAME_005"
+      },
+      {
+        "seed": 20130215,
+        "seat": 2,
+        "step": 56,
+        "mana": 4,
+        "last_resource": 55,
+        "kind": "CORE_EX1_169"
+      },
+      {
+        "seed": 20130247,
+        "seat": 1,
+        "step": 16,
+        "mana": 1,
+        "last_resource": 15,
+        "kind": "GAME_005"
+      },
+      {
+        "seed": 20130259,
+        "seat": 1,
+        "step": 33,
+        "mana": 1,
+        "last_resource": 28,
+        "kind": "GAME_005"
+      }
+    ]
+  },
+  "win": {
+    "games": 52,
+    "terminal_turn": {
+      "11": 1,
+      "12": 4,
+      "14": 15,
+      "15": 2,
+      "16": 13,
+      "17": 1,
+      "18": 10,
+      "20": 3,
+      "22": 2,
+      "23": 1
+    },
+    "median_terminal_turn": 16.0,
+    "first_enemy_source": {
+      "CATA_139": 11,
+      "choose": 7,
+      "BE_204": 5,
+      "HERO_10": 4,
+      "CATA_131": 2,
+      "CATA_139t3": 2,
+      "CATA_139t4": 2,
+      "BE_013": 2,
+      "CORE_UNG_205": 2,
+      "BE_014": 2,
+      "EDR_844": 1,
+      "MEND_046t": 1,
+      "BE_729": 1,
+      "BE_013t5": 1,
+      "CATA_139t2": 1,
+      "HERO_06": 1,
+      "JAIL_802": 1,
+      "CORE_EX1_096": 1,
+      "JAIL_880": 1,
+      "TIME_702": 1,
+      "end_turn": 1,
+      "MEND_046": 1,
+      "EDR_856": 1
+    },
+    "all_cards_ever_or_by_turn": {
+      "aura": {
+        "2": 31,
+        "3": 32,
+        "4": 32,
+        "5": 33,
+        "6": 36,
+        "8": 41,
+        "None": 42
+      },
+      "seal": {
+        "2": 14,
+        "3": 33,
+        "4": 41,
+        "5": 41,
+        "6": 44,
+        "8": 47,
+        "None": 47
+      },
+      "willow": {
+        "2": 0,
+        "3": 0,
+        "4": 7,
+        "5": 19,
+        "6": 30,
+        "8": 34,
+        "None": 34
+      },
+      "giant": {
+        "2": 0,
+        "3": 0,
+        "4": 18,
+        "5": 33,
+        "6": 42,
+        "8": 45,
+        "None": 45
+      },
+      "scion": {
+        "2": 1,
+        "3": 15,
+        "4": 20,
+        "5": 27,
+        "6": 30,
+        "8": 36,
+        "None": 38
+      },
+      "cthun": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "8": 7,
+        "None": 12
+      },
+      "bashana": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "8": 0,
+        "None": 0
+      }
+    },
+    "ending_non_resource_play": {
+      "0": 52
+    },
+    "ending_attack": {
+      "0": 52
+    },
+    "endings_2mp_legal_play": 0,
+    "endings_2mp_legal_play_games": 0,
+    "endings_4mp_legal_play": 0,
+    "endings_4mp_legal_play_games": 0,
+    "ending_player_pressure": {
+      "3": {
+        "games_reached": 52,
+        "hp_le_10": 0,
+        "op_atk_ge_9": 0,
+        "empty_own_atk": 14,
+        "behind_6_atk": 0
+      },
+      "4": {
+        "games_reached": 52,
+        "hp_le_10": 1,
+        "op_atk_ge_9": 1,
+        "empty_own_atk": 9,
+        "behind_6_atk": 3
+      },
+      "5": {
+        "games_reached": 52,
+        "hp_le_10": 3,
+        "op_atk_ge_9": 2,
+        "empty_own_atk": 8,
+        "behind_6_atk": 1
+      },
+      "6": {
+        "games_reached": 47,
+        "hp_le_10": 6,
+        "op_atk_ge_9": 1,
+        "empty_own_atk": 6,
+        "behind_6_atk": 2
+      },
+      "7": {
+        "games_reached": 32,
+        "hp_le_10": 4,
+        "op_atk_ge_9": 2,
+        "empty_own_atk": 0,
+        "behind_6_atk": 0
+      },
+      "8": {
+        "games_reached": 17,
+        "hp_le_10": 3,
+        "op_atk_ge_9": 0,
+        "empty_own_atk": 0,
+        "behind_6_atk": 0
+      }
+    },
+    "res_on_turn_end": {
+      "use_turns": 86,
+      "mana_left_endings": 4,
+      "no_later_payoff_endings": 2
+    },
+    "probable_resource_unspent": [
+      {
+        "seed": 20130034,
+        "seat": 2,
+        "step": 46,
+        "mana": 1,
+        "last_resource": 45,
+        "kind": "CORE_EX1_169"
+      },
+      {
+        "seed": 20130178,
+        "seat": 2,
+        "step": 25,
+        "mana": 1,
+        "last_resource": 23,
+        "kind": "GAME_005"
+      }
+    ]
+  },
+  "regression": {
+    "games": 10,
+    "terminal_turn": {
+      "13": 3,
+      "14": 1,
+      "15": 3,
+      "17": 2,
+      "19": 1
+    },
+    "median_terminal_turn": 15.0,
+    "first_enemy_source": {
+      "BE_204": 2,
+      "end_turn": 1,
+      "HERO_10": 1,
+      "JAIL_892": 1,
+      "FIR_959": 1,
+      "choose": 1,
+      "TLC_630t": 1,
+      "TIME_047": 1,
+      "CORE_SCH_713": 1
+    },
+    "all_cards_ever_or_by_turn": {
+      "aura": {
+        "2": 8,
+        "3": 8,
+        "4": 8,
+        "5": 9,
+        "6": 10,
+        "8": 10,
+        "None": 10
+      },
+      "seal": {
+        "2": 1,
+        "3": 5,
+        "4": 7,
+        "5": 7,
+        "6": 7,
+        "8": 8,
+        "None": 8
+      },
+      "willow": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1,
+        "6": 4,
+        "8": 5,
+        "None": 5
+      },
+      "giant": {
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 3,
+        "6": 5,
+        "8": 5,
+        "None": 5
+      },
+      "scion": {
+        "2": 0,
+        "3": 2,
+        "4": 4,
+        "5": 4,
+        "6": 4,
+        "8": 5,
+        "None": 5
+      },
+      "cthun": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "8": 0,
+        "None": 1
+      },
+      "bashana": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "8": 0,
+        "None": 0
+      }
+    },
+    "ending_non_resource_play": {
+      "0": 10
+    },
+    "ending_attack": {
+      "0": 9,
+      "1": 1
+    },
+    "endings_2mp_legal_play": 0,
+    "endings_2mp_legal_play_games": 0,
+    "endings_4mp_legal_play": 0,
+    "endings_4mp_legal_play_games": 0,
+    "ending_player_pressure": {
+      "3": {
+        "games_reached": 10,
+        "hp_le_10": 0,
+        "op_atk_ge_9": 0,
+        "empty_own_atk": 6,
+        "behind_6_atk": 0
+      },
+      "4": {
+        "games_reached": 10,
+        "hp_le_10": 0,
+        "op_atk_ge_9": 1,
+        "empty_own_atk": 2,
+        "behind_6_atk": 1
+      },
+      "5": {
+        "games_reached": 10,
+        "hp_le_10": 1,
+        "op_atk_ge_9": 3,
+        "empty_own_atk": 3,
+        "behind_6_atk": 3
+      },
+      "6": {
+        "games_reached": 10,
+        "hp_le_10": 5,
+        "op_atk_ge_9": 4,
+        "empty_own_atk": 3,
+        "behind_6_atk": 3
+      },
+      "7": {
+        "games_reached": 6,
+        "hp_le_10": 4,
+        "op_atk_ge_9": 2,
+        "empty_own_atk": 0,
+        "behind_6_atk": 0
+      },
+      "8": {
+        "games_reached": 3,
+        "hp_le_10": 2,
+        "op_atk_ge_9": 2,
+        "empty_own_atk": 1,
+        "behind_6_atk": 2
+      }
+    },
+    "res_on_turn_end": {
+      "use_turns": 16
+    },
+    "probable_resource_unspent": []
+  }
+}

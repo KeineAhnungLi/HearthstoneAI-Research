@@ -1,0 +1,682 @@
+{
+  "seeds": [
+    19130000,
+    19130001,
+    19130002,
+    19130003,
+    19130004,
+    19130005,
+    19130006,
+    19130007,
+    19130008,
+    19130009,
+    19130010,
+    19130011,
+    19130012,
+    19130013,
+    19130014,
+    19130015,
+    19130016,
+    19130017,
+    19130018,
+    19130019,
+    19130020,
+    19130021,
+    19130022,
+    19130023,
+    19130024,
+    19130025,
+    19130026,
+    19130027,
+    19130028,
+    19130029,
+    19130030,
+    19130031,
+    19130032,
+    19130033,
+    19130034,
+    19130035,
+    19130036,
+    19130037,
+    19130038,
+    19130039,
+    19130040,
+    19130041,
+    19130042,
+    19130043,
+    19130044,
+    19130045,
+    19130046,
+    19130047,
+    19130048,
+    19130049,
+    19130050,
+    19130051,
+    19130052,
+    19130053,
+    19130054,
+    19130055,
+    19130056,
+    19130057,
+    19130058,
+    19130059,
+    19130060,
+    19130061,
+    19130062,
+    19130063,
+    19130064,
+    19130065,
+    19130066,
+    19130067,
+    19130068,
+    19130069,
+    19130070,
+    19130071,
+    19130072,
+    19130073,
+    19130074,
+    19130075,
+    19130076,
+    19130077,
+    19130078,
+    19130079,
+    19130080,
+    19130081,
+    19130082,
+    19130083,
+    19130084,
+    19130085,
+    19130086,
+    19130087,
+    19130088,
+    19130089,
+    19130090,
+    19130091,
+    19130092,
+    19130093,
+    19130094,
+    19130095,
+    19130096,
+    19130097,
+    19130098,
+    19130099,
+    19130100,
+    19130101,
+    19130102,
+    19130103,
+    19130104,
+    19130105,
+    19130106,
+    19130107,
+    19130108,
+    19130109,
+    19130110,
+    19130111,
+    19130112,
+    19130113,
+    19130114,
+    19130115,
+    19130116,
+    19130117,
+    19130118,
+    19130119,
+    19130120,
+    19130121,
+    19130122,
+    19130123,
+    19130124,
+    19130125,
+    19130126,
+    19130127,
+    19130128,
+    19130129,
+    19130130,
+    19130131,
+    19130132,
+    19130133,
+    19130134,
+    19130135,
+    19130136,
+    19130137,
+    19130138,
+    19130139,
+    19130140,
+    19130141,
+    19130142,
+    19130143,
+    19130144,
+    19130145,
+    19130146,
+    19130147,
+    19130148,
+    19130149,
+    19130150,
+    19130151,
+    19130152,
+    19130153,
+    19130154,
+    19130155,
+    19130156,
+    19130157,
+    19130158,
+    19130159,
+    19130160,
+    19130161,
+    19130162,
+    19130163,
+    19130164,
+    19130165,
+    19130166,
+    19130167,
+    19130168,
+    19130169,
+    19130170,
+    19130171,
+    19130172,
+    19130173,
+    19130174,
+    19130175,
+    19130176,
+    19130177,
+    19130178,
+    19130179,
+    19130180,
+    19130181,
+    19130182,
+    19130183,
+    19130184,
+    19130185,
+    19130186,
+    19130187,
+    19130188,
+    19130189,
+    19130190,
+    19130191
+  ],
+  "completed": 1152,
+  "failed": {},
+  "excluded_seeds": [],
+  "receipts": [
+    {
+      "bridge": "141d972d234043cd937d2b7f0ba4cfb7b5bccf2357af701a1d227f15eb51909d",
+      "start": 19130000,
+      "count": 64,
+      "workers": 4,
+      "pack": "7424b5093882119e630b0cc62444360186a7152976253e5ba901c7c89d69f3a5",
+      "hashes": {
+        "limited.py": "d212593867860e52d2ee6eb77ba7cd13ba55abf12b36e95ae410ca82cd616c76",
+        "duel.py": "82a7ea387cda014bbe3ba2b1f6e2c99f1aa4954e117a6fb807368a9e1aa11123",
+        "improved.py": "1b2f8a42d3dc767e1f3e39d55b995a05d43fd88c3ae5e97b3bbad526dbe25eaf"
+      },
+      "sha256": "9d11bcfa45b54c208134fff86a0c9faddfcf7540b4d760dd77a38cf94ae98429",
+      "seconds": 414.031,
+      "completed": 384,
+      "errors": []
+    },
+    {
+      "bridge": "141d972d234043cd937d2b7f0ba4cfb7b5bccf2357af701a1d227f15eb51909d",
+      "start": 19130064,
+      "count": 64,
+      "workers": 4,
+      "pack": "7424b5093882119e630b0cc62444360186a7152976253e5ba901c7c89d69f3a5",
+      "hashes": {
+        "limited.py": "d212593867860e52d2ee6eb77ba7cd13ba55abf12b36e95ae410ca82cd616c76",
+        "duel.py": "82a7ea387cda014bbe3ba2b1f6e2c99f1aa4954e117a6fb807368a9e1aa11123",
+        "improved.py": "1b2f8a42d3dc767e1f3e39d55b995a05d43fd88c3ae5e97b3bbad526dbe25eaf"
+      },
+      "sha256": "4e713b6598c2d5a4029ad2da16d57f577383e66ec3b8a02836a8a7944631220e",
+      "seconds": 479.007,
+      "completed": 384,
+      "errors": []
+    },
+    {
+      "bridge": "141d972d234043cd937d2b7f0ba4cfb7b5bccf2357af701a1d227f15eb51909d",
+      "start": 19130128,
+      "count": 64,
+      "workers": 4,
+      "pack": "7424b5093882119e630b0cc62444360186a7152976253e5ba901c7c89d69f3a5",
+      "hashes": {
+        "limited.py": "d212593867860e52d2ee6eb77ba7cd13ba55abf12b36e95ae410ca82cd616c76",
+        "duel.py": "82a7ea387cda014bbe3ba2b1f6e2c99f1aa4954e117a6fb807368a9e1aa11123",
+        "improved.py": "1b2f8a42d3dc767e1f3e39d55b995a05d43fd88c3ae5e97b3bbad526dbe25eaf"
+      },
+      "sha256": "2c8d86d93a7da19d2336aa6db72ea277e88a148f69d17f858ba8ee93b6d87e1c",
+      "seconds": 380.735,
+      "completed": 384,
+      "errors": []
+    }
+  ],
+  "arms": {
+    "base": {
+      "count": 384,
+      "won": 75,
+      "tied": 0,
+      "lost": 309,
+      "rate": 0.1953125,
+      "first": {
+        "count": 192,
+        "won": 59,
+        "tied": 0,
+        "lost": 133,
+        "rate": 0.3072916666666667
+      },
+      "second": {
+        "count": 192,
+        "won": 16,
+        "tied": 0,
+        "lost": 176,
+        "rate": 0.08333333333333333
+      },
+      "tempo": {
+        "3": {
+          "count": 384,
+          "hand": 4.758,
+          "mana": 0.411,
+          "own_atk": 1.578,
+          "enemy_atk": 2.893,
+          "own_life": 26.901,
+          "enemy_life": 28.885
+        },
+        "4": {
+          "count": 384,
+          "hand": 4.419,
+          "mana": 0.435,
+          "own_atk": 2.125,
+          "enemy_atk": 5.352,
+          "own_life": 22.651,
+          "enemy_life": 27.68
+        },
+        "5": {
+          "count": 338,
+          "hand": 4.18,
+          "mana": 0.527,
+          "own_atk": 3.325,
+          "enemy_atk": 7.411,
+          "own_life": 17.311,
+          "enemy_life": 26.944
+        }
+      },
+      "changed_games": 0,
+      "stats": {},
+      "changes": {},
+      "resources": {
+        "innervate": 299,
+        "coin": 189,
+        "innervate_end": 68,
+        "either_end": 122,
+        "coin_end": 54
+      },
+      "endings": {
+        "all": 2329,
+        "non_resource_play": 127
+      },
+      "loss_end": {
+        "opp_play": 34,
+        "opp_attack": 198,
+        "opp_choose": 47,
+        "self_attack": 29,
+        "self_hero_attack": 28,
+        "self_end_turn": 1
+      },
+      "lost_turn9_12": 206,
+      "mean_seconds": 2.601,
+      "total_steps": 22788
+    },
+    "v1": {
+      "count": 384,
+      "won": 93,
+      "tied": 0,
+      "lost": 291,
+      "rate": 0.2421875,
+      "first": {
+        "count": 192,
+        "won": 73,
+        "tied": 0,
+        "lost": 119,
+        "rate": 0.3802083333333333
+      },
+      "second": {
+        "count": 192,
+        "won": 20,
+        "tied": 0,
+        "lost": 172,
+        "rate": 0.10416666666666667
+      },
+      "tempo": {
+        "3": {
+          "count": 384,
+          "hand": 4.617,
+          "mana": 0.391,
+          "own_atk": 1.922,
+          "enemy_atk": 2.659,
+          "own_life": 27.82,
+          "enemy_life": 28.37
+        },
+        "4": {
+          "count": 384,
+          "hand": 4.404,
+          "mana": 0.404,
+          "own_atk": 3.372,
+          "enemy_atk": 5.305,
+          "own_life": 23.943,
+          "enemy_life": 26.914
+        },
+        "5": {
+          "count": 372,
+          "hand": 4.215,
+          "mana": 0.5,
+          "own_atk": 4.645,
+          "enemy_atk": 7.371,
+          "own_life": 18.105,
+          "enemy_life": 25.989
+        }
+      },
+      "changed_games": 360,
+      "stats": {
+        "decisions": 12631,
+        "nodes": 36651,
+        "searches": 3168,
+        "routes_defend": 1051,
+        "changed": 2409,
+        "routes_finish_line": 58,
+        "hit_limit": 880,
+        "routes_lethal": 25,
+        "routes_spend_resource": 84,
+        "cut_chance": 2139,
+        "resource": 442,
+        "cut_own_deck_changed": 868,
+        "cut_preview_InvalidOperationException": 1081,
+        "kept_unknown": 61,
+        "predicted_empty": 126,
+        "cut_preview_NotSupportedException": 11,
+        "stale_plan": 85,
+        "kept_visible_change": 22,
+        "routes_prevent_suicide": 10,
+        "kept_possible_trigger": 7,
+        "kept_hand_space": 2,
+        "cut_clone_legal_actions_changed": 5,
+        "kept_possible_draw": 1
+      },
+      "changes": {
+        "defend": 1051,
+        "follow_plan": 1057,
+        "finish_line": 58,
+        "lethal": 14,
+        "spend_resource": 80,
+        "prevent_suicide": 29,
+        "save_resource": 120
+      },
+      "resources": {
+        "coin": 182,
+        "innervate": 289,
+        "coin_end": 7,
+        "either_end": 32,
+        "innervate_end": 25
+      },
+      "endings": {
+        "all": 2546,
+        "can_attack": 19,
+        "non_resource_play": 49
+      },
+      "loss_end": {
+        "opp_attack": 204,
+        "opp_choose": 54,
+        "self_attack": 4,
+        "self_hero_attack": 4,
+        "opp_play": 27,
+        "self_end_turn": 1,
+        "self_play": 1
+      },
+      "lost_turn9_12": 126,
+      "mean_seconds": 4.857,
+      "total_steps": 25449
+    },
+    "search": {
+      "count": 384,
+      "won": 95,
+      "tied": 0,
+      "lost": 289,
+      "rate": 0.24739583333333334,
+      "first": {
+        "count": 192,
+        "won": 76,
+        "tied": 0,
+        "lost": 116,
+        "rate": 0.3958333333333333
+      },
+      "second": {
+        "count": 192,
+        "won": 19,
+        "tied": 0,
+        "lost": 173,
+        "rate": 0.09895833333333333
+      },
+      "tempo": {
+        "3": {
+          "count": 384,
+          "hand": 4.529,
+          "mana": 0.367,
+          "own_atk": 2.159,
+          "enemy_atk": 2.409,
+          "own_life": 28.117,
+          "enemy_life": 28.188
+        },
+        "4": {
+          "count": 384,
+          "hand": 4.354,
+          "mana": 0.38,
+          "own_atk": 3.688,
+          "enemy_atk": 5.247,
+          "own_life": 24.253,
+          "enemy_life": 26.612
+        },
+        "5": {
+          "count": 370,
+          "hand": 4.189,
+          "mana": 0.505,
+          "own_atk": 4.735,
+          "enemy_atk": 7.292,
+          "own_life": 18.465,
+          "enemy_life": 25.684
+        }
+      },
+      "changed_games": 372,
+      "stats": {
+        "decisions": 12586,
+        "nodes": 41112,
+        "searches": 3535,
+        "routes_defend": 1211,
+        "changed": 2867,
+        "routes_finish_line": 79,
+        "hit_limit": 976,
+        "routes_lethal": 34,
+        "routes_spend_resource": 99,
+        "cut_chance": 2422,
+        "resource": 433,
+        "cut_own_deck_changed": 1335,
+        "kept_spend_counter": 17,
+        "predicted_empty": 152,
+        "kept_hand_space": 3,
+        "kept_possible_trigger": 6,
+        "routes_prevent_suicide": 12,
+        "stale_plan": 21,
+        "empty_chain": 3,
+        "cut_hidden_draw_or_zone_change": 9,
+        "cut_clone_legal_actions_changed": 4
+      },
+      "changes": {
+        "defend": 1211,
+        "follow_plan": 1291,
+        "finish_line": 79,
+        "lethal": 20,
+        "spend_resource": 93,
+        "prevent_suicide": 27,
+        "save_resource": 146
+      },
+      "resources": {
+        "coin": 186,
+        "innervate": 288,
+        "coin_end": 5,
+        "either_end": 10,
+        "innervate_end": 5
+      },
+      "endings": {
+        "all": 2550,
+        "can_attack": 15,
+        "non_resource_play": 2
+      },
+      "loss_end": {
+        "opp_attack": 195,
+        "opp_choose": 62,
+        "opp_play": 30,
+        "self_end_turn": 2
+      },
+      "lost_turn9_12": 113,
+      "mean_seconds": 4.914,
+      "total_steps": 25364
+    }
+  },
+  "contrasts": {
+    "search_minus_base": {
+      "delta": 0.052083333333333336,
+      "ci95": [
+        0.015625,
+        0.09114583333333333
+      ],
+      "positive": 37,
+      "negative": 18,
+      "zero": 137,
+      "same_path": 12,
+      "divergences": {
+        "defend": 231,
+        "spend_resource": 67,
+        "finish_line": 47,
+        "save_resource": 24,
+        "follow_plan": 3
+      },
+      "wins_from_losses": 40,
+      "losses_from_wins": 20,
+      "first_changes": {
+        "defend": {
+          "n": 231,
+          "net": 7
+        },
+        "spend_resource": {
+          "n": 67,
+          "net": 3
+        },
+        "finish_line": {
+          "n": 47,
+          "net": 6
+        },
+        "save_resource": {
+          "n": 24,
+          "net": 4
+        },
+        "follow_plan": {
+          "n": 3,
+          "net": 0
+        }
+      }
+    },
+    "v1_minus_base": {
+      "delta": 0.046875,
+      "ci95": [
+        0.010416666666666666,
+        0.08333333333333333
+      ],
+      "positive": 31,
+      "negative": 15,
+      "zero": 146,
+      "same_path": 24,
+      "divergences": {
+        "defend": 245,
+        "spend_resource": 61,
+        "finish_line": 16,
+        "prevent_suicide": 2,
+        "save_resource": 32,
+        "follow_plan": 4
+      },
+      "wins_from_losses": 36,
+      "losses_from_wins": 18,
+      "first_changes": {
+        "defend": {
+          "n": 245,
+          "net": 7
+        },
+        "spend_resource": {
+          "n": 61,
+          "net": 4
+        },
+        "finish_line": {
+          "n": 16,
+          "net": 3
+        },
+        "prevent_suicide": {
+          "n": 2,
+          "net": 1
+        },
+        "save_resource": {
+          "n": 32,
+          "net": 3
+        },
+        "follow_plan": {
+          "n": 4,
+          "net": 0
+        }
+      }
+    },
+    "search_minus_v1": {
+      "delta": 0.005208333333333333,
+      "ci95": [
+        -0.026041666666666668,
+        0.036458333333333336
+      ],
+      "positive": 19,
+      "negative": 16,
+      "zero": 157,
+      "same_path": 190,
+      "divergences": {
+        "defend": 111,
+        "follow_plan": 16,
+        "finish_line": 31,
+        "save_resource": 19,
+        "spend_resource": 13,
+        "prevent_suicide": 3,
+        "lethal": 1
+      },
+      "wins_from_losses": 19,
+      "losses_from_wins": 17,
+      "first_changes": {
+        "defend": {
+          "n": 111,
+          "net": 0
+        },
+        "follow_plan": {
+          "n": 16,
+          "net": 2
+        },
+        "finish_line": {
+          "n": 31,
+          "net": 0
+        },
+        "save_resource": {
+          "n": 19,
+          "net": 1
+        },
+        "spend_resource": {
+          "n": 13,
+          "net": -1
+        },
+        "prevent_suicide": {
+          "n": 3,
+          "net": 0
+        },
+        "lethal": {
+          "n": 1,
+          "net": 0
+        }
+      }
+    }
+  }
+}

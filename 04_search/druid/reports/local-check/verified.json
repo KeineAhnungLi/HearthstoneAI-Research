@@ -1,0 +1,92 @@
+[
+  {
+    "filename": "19130029-1-base.json",
+    "steps": 41,
+    "fields": [
+      "opening",
+      "first",
+      "steps",
+      "trace",
+      "result",
+      "interventions",
+      "counters",
+      "endings"
+    ],
+    "mismatch": []
+  },
+  {
+    "filename": "19130029-1-search.json",
+    "steps": 39,
+    "fields": [
+      "opening",
+      "first",
+      "steps",
+      "trace",
+      "result",
+      "interventions",
+      "counters",
+      "endings"
+    ],
+    "mismatch": []
+  },
+  {
+    "filename": "19130029-1-v1.json",
+    "steps": 39,
+    "fields": [
+      "opening",
+      "first",
+      "steps",
+      "trace",
+      "result",
+      "interventions",
+      "counters",
+      "endings"
+    ],
+    "mismatch": []
+  },
+  {
+    "filename": "19130029-2-base.json",
+    "steps": 96,
+    "fields": [
+      "opening",
+      "first",
+      "steps",
+      "trace",
+      "result",
+      "interventions",
+      "counters",
+      "endings"
+    ],
+    "mismatch": []
+  },
+  {
+    "filename": "19130029-2-search.json",
+    "steps": 82,
+    "fields": [
+      "opening",
+      "first",
+      "steps",
+      "trace",
+      "result",
+      "interventions",
+      "counters",
+      "endings"
+    ],
+    "mismatch": []
+  },
+  {
+    "filename": "19130029-2-v1.json",
+    "steps": 82,
+    "fields": [
+      "opening",
+      "first",
+      "steps",
+      "trace",
+      "result",
+      "interventions",
+      "counters",
+      "endings"
+    ],
+    "mismatch": []
+  }
+]

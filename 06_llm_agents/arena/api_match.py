@@ -1,3 +1,6 @@
+from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 """Real API series. Stepwise public observation only; one budget shared by all six boards."""
 from battle import *
 import concurrent.futures as cf

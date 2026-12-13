@@ -31,7 +31,7 @@
 
 - [柳牙时点模块](willow_pace.py) 提供 earlier_willow(view, selected_index, preview) 和隔离 Planner。合法性、生命缓冲与完整五格都通过才改，严格预览须实际看到本体和四条腿。[正常入口核验](willow-check.json)
 - [防守路线模块](defense_route.py) 提供 choose(view, original, preview)。原路线与备选均需能预览到合法结束，备选的可见生命缓冲从 ≤0 到 ≥2 且至少改善 4 才返回可逐手复核的动作键。严格预览如果把封印、子嗣或巨怪的技能选择省掉，该分支无法充当比较基准。20130050 第 31 步原封印实际有技能选择，严格预览漏掉选择，候选据此保留原动作。同一真实起点故意用结束作弱对照，候选选子嗣、凝视解 5 攻随从。对照和备选逐手实际跑通，可见缓冲 -2 到 +8，备选打完真实下一个敌回合剩 5 血。其余六个历史危险窗口也均保留原动作。这组探针验证了改选与回退路径。[防守定点核验](defense-check.json)
-- [胜转负逐局差异](regressions.json) · [原始动作摘要](regression-traces.txt) · [败局共性](trace-stats.json) · [公开窗口汇总](public-cohort.json) · [定点分支](branches)。
+- [胜转负逐局差异](regressions.json) · [原始动作摘要](regression-traces.txt) · [败局共性](trace-stats.json) · [公开窗口汇总](public-cohort.json) · 定点分支（历史路径 `branches`）。
 
 从 next 目录运行，TEMP 与 TMP 指向 review-loss-1213。使用现有冻结 DLL 和模型。
 

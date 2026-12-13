@@ -1,0 +1,292 @@
+{
+  "weights": {
+    "previous": "7cec67bd40113167eb9bb3cdc37c16f7cfdccf01c7dd3db56ec154c46de66dc6",
+    "bc": "449b7d4c0f6e40a99432743ad749dae514da274a029cc354fba02f5764aef189"
+  },
+  "sets": {
+    "top1000": {
+      "games": 16,
+      "recorders": 1,
+      "shared_with_archive": 0,
+      "filters": {},
+      "overlap": {
+        "26": 16
+      },
+      "reports": {
+        "previous": {
+          "all": {
+            "n": 334,
+            "top1_count": 138,
+            "top3_count": 230,
+            "top1": 0.41317,
+            "top3": 0.68862
+          },
+          "mulligan": {
+            "n": 16,
+            "top1_count": 6,
+            "top3_count": 10,
+            "top1": 0.375,
+            "top3": 0.625
+          },
+          "activate": {
+            "n": 20,
+            "top1_count": 6,
+            "top3_count": 13,
+            "top1": 0.3,
+            "top3": 0.65
+          },
+          "ordinary": {
+            "n": 298,
+            "top1_count": 121,
+            "top3_count": 200,
+            "top1": 0.40604,
+            "top3": 0.67114
+          },
+          "choose": {
+            "n": 20,
+            "top1_count": 11,
+            "top3_count": 20,
+            "top1": 0.55,
+            "top3": 1.0
+          },
+          "end_turn": {
+            "n": 43,
+            "top1_count": 27,
+            "top3_count": 39,
+            "top1": 0.62791,
+            "top3": 0.90698
+          },
+          "play": {
+            "n": 210,
+            "top1_count": 79,
+            "top3_count": 132,
+            "top1": 0.37619,
+            "top3": 0.62857
+          },
+          "hero_power": {
+            "n": 8,
+            "top1_count": 1,
+            "top3_count": 2,
+            "top1": 0.125,
+            "top3": 0.25
+          },
+          "attack": {
+            "n": 17,
+            "top1_count": 8,
+            "top3_count": 14,
+            "top1": 0.47059,
+            "top3": 0.82353
+          }
+        },
+        "bc": {
+          "all": {
+            "n": 334,
+            "top1_count": 151,
+            "top3_count": 250,
+            "top1": 0.4521,
+            "top3": 0.7485
+          },
+          "mulligan": {
+            "n": 16,
+            "top1_count": 7,
+            "top3_count": 10,
+            "top1": 0.4375,
+            "top3": 0.625
+          },
+          "activate": {
+            "n": 20,
+            "top1_count": 11,
+            "top3_count": 19,
+            "top1": 0.55,
+            "top3": 0.95
+          },
+          "ordinary": {
+            "n": 298,
+            "top1_count": 137,
+            "top3_count": 220,
+            "top1": 0.45973,
+            "top3": 0.73826
+          },
+          "choose": {
+            "n": 20,
+            "top1_count": 7,
+            "top3_count": 20,
+            "top1": 0.35,
+            "top3": 1.0
+          },
+          "end_turn": {
+            "n": 43,
+            "top1_count": 28,
+            "top3_count": 43,
+            "top1": 0.65116,
+            "top3": 1.0
+          },
+          "play": {
+            "n": 210,
+            "top1_count": 87,
+            "top3_count": 142,
+            "top1": 0.41429,
+            "top3": 0.67619
+          },
+          "hero_power": {
+            "n": 8,
+            "top1_count": 0,
+            "top3_count": 2,
+            "top1": 0.0,
+            "top3": 0.25
+          },
+          "attack": {
+            "n": 17,
+            "top1_count": 11,
+            "top3_count": 14,
+            "top1": 0.64706,
+            "top3": 0.82353
+          }
+        }
+      }
+    },
+    "diamond": {
+      "games": 14,
+      "recorders": 3,
+      "shared_with_archive": 0,
+      "filters": {},
+      "overlap": {
+        "28": 6,
+        "24": 6,
+        "30": 2
+      },
+      "reports": {
+        "previous": {
+          "all": {
+            "n": 347,
+            "top1_count": 142,
+            "top3_count": 248,
+            "top1": 0.40922,
+            "top3": 0.7147
+          },
+          "mulligan": {
+            "n": 14,
+            "top1_count": 5,
+            "top3_count": 11,
+            "top1": 0.35714,
+            "top3": 0.78571
+          },
+          "end_turn": {
+            "n": 32,
+            "top1_count": 21,
+            "top3_count": 29,
+            "top1": 0.65625,
+            "top3": 0.90625
+          },
+          "ordinary": {
+            "n": 317,
+            "top1_count": 134,
+            "top3_count": 222,
+            "top1": 0.42271,
+            "top3": 0.70032
+          },
+          "play": {
+            "n": 228,
+            "top1_count": 92,
+            "top3_count": 160,
+            "top1": 0.40351,
+            "top3": 0.70175
+          },
+          "hero_power": {
+            "n": 18,
+            "top1_count": 5,
+            "top3_count": 7,
+            "top1": 0.27778,
+            "top3": 0.38889
+          },
+          "attack": {
+            "n": 31,
+            "top1_count": 16,
+            "top3_count": 24,
+            "top1": 0.51613,
+            "top3": 0.77419
+          },
+          "activate": {
+            "n": 8,
+            "top1_count": 0,
+            "top3_count": 2,
+            "top1": 0.0,
+            "top3": 0.25
+          },
+          "choose": {
+            "n": 16,
+            "top1_count": 3,
+            "top3_count": 15,
+            "top1": 0.1875,
+            "top3": 0.9375
+          }
+        },
+        "bc": {
+          "all": {
+            "n": 347,
+            "top1_count": 164,
+            "top3_count": 259,
+            "top1": 0.47262,
+            "top3": 0.7464
+          },
+          "mulligan": {
+            "n": 14,
+            "top1_count": 8,
+            "top3_count": 10,
+            "top1": 0.57143,
+            "top3": 0.71429
+          },
+          "end_turn": {
+            "n": 32,
+            "top1_count": 23,
+            "top3_count": 30,
+            "top1": 0.71875,
+            "top3": 0.9375
+          },
+          "ordinary": {
+            "n": 317,
+            "top1_count": 151,
+            "top3_count": 235,
+            "top1": 0.47634,
+            "top3": 0.74132
+          },
+          "play": {
+            "n": 228,
+            "top1_count": 99,
+            "top3_count": 165,
+            "top1": 0.43421,
+            "top3": 0.72368
+          },
+          "hero_power": {
+            "n": 18,
+            "top1_count": 5,
+            "top3_count": 11,
+            "top1": 0.27778,
+            "top3": 0.61111
+          },
+          "attack": {
+            "n": 31,
+            "top1_count": 21,
+            "top3_count": 25,
+            "top1": 0.67742,
+            "top3": 0.80645
+          },
+          "activate": {
+            "n": 8,
+            "top1_count": 3,
+            "top3_count": 4,
+            "top1": 0.375,
+            "top3": 0.5
+          },
+          "choose": {
+            "n": 16,
+            "top1_count": 5,
+            "top3_count": 14,
+            "top1": 0.3125,
+            "top3": 0.875
+          }
+        }
+      }
+    }
+  }
+}

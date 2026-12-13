@@ -1,0 +1,416 @@
+{
+  "counts": {
+    "games": 384,
+    "instant_actions": 65,
+    "same_turn_actions": 63,
+    "miss_actions": 2,
+    "miss_turns": 1
+  },
+  "trials": [
+    {
+      "turn": 13,
+      "first_step": 46,
+      "archived_game_result": "LOST",
+      "proof_only_result": "WON",
+      "completed_this_turn": true,
+      "steps": [
+        {
+          "phase": "action",
+          "mana": 7,
+          "enemy": 13,
+          "old_limit": 30,
+          "proof": {
+            "index": 7,
+            "reason": "instant_lethal",
+            "damage": 13,
+            "line": [
+              "打出 Scorching Winds → 敌方英雄",
+              "打出 Arcane Barrage → 敌方英雄",
+              "打出 Sleet Storm → 敌方英雄",
+              "打出 Arcane Missiles",
+              "结算后按实际结果重算"
+            ],
+            "nodes": 18
+          },
+          "archived": {
+            "index": 7,
+            "kind": "play",
+            "source": "e2",
+            "target": "e11",
+            "placement": null,
+            "branch": null,
+            "selected": [],
+            "key": "20c1543d38c55ecc7bc0f625",
+            "source_card": "FIR_910",
+            "target_card": "HERO_10",
+            "selected_cards": []
+          },
+          "old_reason": "instant_lethal",
+          "hand": [
+            [
+              "FIR_910",
+              3
+            ],
+            [
+              "CATA_485",
+              1
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "TIME_855",
+              3
+            ],
+            [
+              "TIME_855",
+              3
+            ]
+          ],
+          "selected": {
+            "index": 7,
+            "kind": "play",
+            "source": "e2",
+            "target": "e11",
+            "placement": null,
+            "branch": null,
+            "selected": [],
+            "key": "20c1543d38c55ecc7bc0f625",
+            "source_card": "FIR_910",
+            "target_card": "HERO_10",
+            "selected_cards": []
+          }
+        },
+        {
+          "phase": "action",
+          "mana": 4,
+          "enemy": 10,
+          "old_limit": 18,
+          "proof": {
+            "index": 7,
+            "reason": "instant_lethal",
+            "damage": 10,
+            "line": [
+              "打出 Arcane Barrage → 敌方英雄",
+              "打出 Sleet Storm → 敌方英雄",
+              "打出 Arcane Missiles",
+              "结算后按实际结果重算"
+            ],
+            "nodes": 17
+          },
+          "archived": {
+            "index": 7,
+            "kind": "play",
+            "source": "e9",
+            "target": "e10",
+            "placement": null,
+            "branch": null,
+            "selected": [],
+            "key": "901e5f1b01e7f7da82d5da63",
+            "source_card": "TIME_855",
+            "target_card": "HERO_10",
+            "selected_cards": []
+          },
+          "old_reason": "instant_lethal",
+          "hand": [
+            [
+              "CATA_485",
+              1
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "TIME_855",
+              3
+            ],
+            [
+              "TIME_855",
+              3
+            ]
+          ],
+          "selected": {
+            "index": 7,
+            "kind": "play",
+            "source": "e9",
+            "target": "e10",
+            "placement": null,
+            "branch": null,
+            "selected": [],
+            "key": "901e5f1b01e7f7da82d5da63",
+            "source_card": "TIME_855",
+            "target_card": "HERO_10",
+            "selected_cards": []
+          }
+        },
+        {
+          "phase": "action",
+          "mana": 1,
+          "enemy": 7,
+          "old_limit": 6,
+          "proof": {
+            "index": 1,
+            "reason": "instant_lethal",
+            "damage": 7,
+            "line": [
+              "打出 Sleet Storm → 敌方英雄",
+              "打出 Arcane Missiles",
+              "结算后按实际结果重算"
+            ],
+            "nodes": 16
+          },
+          "archived": {
+            "index": 0,
+            "kind": "end_turn",
+            "source": null,
+            "target": null,
+            "placement": null,
+            "branch": null,
+            "selected": [],
+            "key": "17d4fdf0145a6ab642c7f4d6",
+            "source_card": null,
+            "target_card": null,
+            "selected_cards": []
+          },
+          "old_reason": "bc",
+          "hand": [
+            [
+              "CATA_485",
+              1
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "TIME_855",
+              3
+            ]
+          ],
+          "selected": {
+            "index": 1,
+            "kind": "play",
+            "source": "e2",
+            "target": "e9",
+            "placement": null,
+            "branch": null,
+            "selected": [],
+            "key": "465b85388a043bc0436565db",
+            "source_card": "CATA_485",
+            "target_card": "HERO_10",
+            "selected_cards": []
+          }
+        },
+        {
+          "phase": "action",
+          "mana": 0,
+          "enemy": 5,
+          "old_limit": 2,
+          "proof": {
+            "index": 1,
+            "reason": "instant_lethal",
+            "damage": 5,
+            "line": [
+              "打出 Arcane Missiles",
+              "结算后按实际结果重算"
+            ],
+            "nodes": 15
+          },
+          "archived": null,
+          "old_reason": null,
+          "hand": [
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "TIME_855",
+              3
+            ]
+          ],
+          "selected": {
+            "index": 1,
+            "kind": "play",
+            "source": "e2",
+            "target": null,
+            "placement": null,
+            "branch": null,
+            "selected": [],
+            "key": "e3f87e594b224161beacd0bf",
+            "source_card": "EX1_277",
+            "target_card": null,
+            "selected_cards": []
+          }
+        },
+        {
+          "phase": "action",
+          "mana": 0,
+          "enemy": 4,
+          "old_limit": 2,
+          "proof": {
+            "index": 1,
+            "reason": "instant_lethal",
+            "damage": 4,
+            "line": [
+              "打出 Arcane Missiles",
+              "打出 Arcane Missiles"
+            ],
+            "nodes": 4
+          },
+          "archived": null,
+          "old_reason": null,
+          "hand": [
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "TIME_855",
+              3
+            ]
+          ],
+          "selected": {
+            "index": 1,
+            "kind": "play",
+            "source": "e2",
+            "target": null,
+            "placement": null,
+            "branch": null,
+            "selected": [],
+            "key": "e3f87e594b224161beacd0bf",
+            "source_card": "EX1_277",
+            "target_card": null,
+            "selected_cards": []
+          }
+        },
+        {
+          "phase": "action",
+          "mana": 0,
+          "enemy": 2,
+          "old_limit": 2,
+          "proof": {
+            "index": 1,
+            "reason": "instant_lethal",
+            "damage": 2,
+            "line": [
+              "打出 Arcane Missiles"
+            ],
+            "nodes": 1
+          },
+          "archived": null,
+          "old_reason": null,
+          "hand": [
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "EX1_277",
+              0
+            ],
+            [
+              "TIME_855",
+              3
+            ]
+          ],
+          "selected": {
+            "index": 1,
+            "kind": "play",
+            "source": "e2",
+            "target": null,
+            "placement": null,
+            "branch": null,
+            "selected": [],
+            "key": "e3f87e594b224161beacd0bf",
+            "source_card": "EX1_277",
+            "target_card": null,
+            "selected_cards": []
+          }
+        }
+      ],
+      "file": "m10-dh-91700901-2.json"
+    }
+  ]
+}

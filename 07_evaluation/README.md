@@ -1,5 +1,6 @@
 # 怎样读懂这一轮实验
 
+- [前四名棋盘回放与精选看点](swiss/board/README.md) · [离线播放器](swiss/board/replay.html) · 8 局内战和 14 条关闭搜索的对照
 - [瑞士轮交互战报](swiss/瑞士轮战报.html) · [文字报告](swiss/README.md) · [140 项排名](../09_research/swiss-2026-12-14.csv) · [逐局结果](swiss/逐局对阵.csv)
 - [瞎子九套搜索的同局对照](swiss/瞎子同局对照.csv) · [法师败局分析](swiss/法师败局与Astra实验.md) · [可回看的 16 局漏斩与 Astra 决策](swiss/Astra与法师复盘.html)
 - [原始名册和牌表](swiss/frozen.json) · [保存的正式对局](swiss/league) · [替换搜索的对照局](swiss/ablation)

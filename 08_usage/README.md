@@ -1,5 +1,7 @@
 # 拿到仓库的第一天
 
+想先看实战，可以从默认分支[下载单文件棋盘播放器](../07_evaluation/swiss/board/README.md)。直接用浏览器打开即可，播放器不依赖下文的运行环境。
+
 ## 1. 环境
 
 已实测环境为 Windows x64、CPython 3.13.7、.NET 10.0.5、PyTorch 2.15.0 CPU。建议用较短的本地路径。保留根目录结构，命令都在仓库根目录执行。用 `git switch -c my-experiment` 离开只读的标签检出状态。若系统同时有多版 Python，先用 `py -3.13 -m venv .venv`。

@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>寻罪克瞎 · 棋盘回放</title>
+<style>__STYLE__</style></head>
+<body><main id="app">
+<header>
+<div class="brand"><div id="logo"></div><div><b>寻罪克瞎</b><small>瑞士轮 · 棋盘回放</small></div></div>
+<div class="menu"><button id="open" aria-haspopup="dialog"></button><button id="switch" title="同一种子的另一局">换座</button></div>
+<div class="utils"><button id="flip" title="上下翻转棋盘" aria-label="翻转棋盘"></button><button id="how" title="帮助" aria-label="帮助">?</button><button id="full" title="全屏 (F)" aria-label="全屏"></button></div>
+</header>
+<section class="content">
+<div class="stage">
+<div class="arena" id="arena">
+<div id="texture"></div>
+<div id="sides"></div>
+<div id="equator"><i></i><b id="turn"></b><i></i></div>
+<div id="fx" aria-hidden="true"></div>
+<div id="finish" hidden></div>
+</div>
+<div id="rack"></div>
+</div>
+<aside>
+<div id="action"></div>
+<div id="history"><div class="ht"><b>出牌记录</b><button id="jump">回到看点</button></div><div id="scroll"></div></div>
+<div class="compare"><label for="route">对照录像</label><select id="route"></select><div id="reason"></div></div>
+</aside>
+</section>
+<footer>
+<div class="seek"><span id="pos"></span><div id="line"><div id="ticks"></div><input aria-label="回放进度" id="seek" type="range" min="1" max="10" value="1"></div><span id="total"></span></div>
+<div class="controls">
+<div class="left"><button id="start">开局</button><button id="key">看点</button><button id="end">终局</button></div>
+<div class="transport"><button id="backTurn" aria-label="上一回合" title="上一回合"></button><button id="prev" aria-label="上一步" title="上一步 (←)"></button><button id="play" aria-label="开始播放" title="播放 / 暂停 (空格)"></button><button id="next" aria-label="下一步" title="下一步 (→)"></button><button id="nextTurn" aria-label="下一回合" title="下一回合"></button></div>
+<div class="right"><button id="state"></button><select aria-label="播放倍速" id="speed"><option value=".5">0.5×</option><option selected value="1">1×</option><option value="1.5">1.5×</option><option value="2">2×</option><option value="3">3×</option></select></div>
+</div></footer>
+</main>
+<dialog id="games"><div class="dhead"><h2>八局内战</h2><button data-close>×</button></div><div id="featured" aria-label="精选看点">
+<button data-highlight="3">3 血翻盘 <span>第 38 步</span></button>
+<button data-highlight="2">13 点斩杀 <span>第 76 步</span></button>
+<button data-highlight="0">二费抉择 <span>第 8 步</span></button>
+</div>
+<div id="group"></div></dialog>
+<dialog id="help"><div class="dhead"><h2>看回放</h2><button data-close>×</button></div>
+<p>点击顶部对阵切换录像或直达三处看点。点 ▶ 连续看，空格暂停。左右方向键逐手查看，按 F 全屏。点进度条跳到任意一步。点击棋盘上的单位或手牌，可以查看牌面说明。</p>
+<p>紫色和青色代表两名选手，位置固定。红色箭头指向攻击目标，金色箭头表示出牌或选择目标。手牌区只展示当前行动方在这一手开始时能看到的牌。做选择时，这里会显示真实选项。图案是本页绘制的识别符号。</p>
+<p>暂停时可以切换「行动前」与「结算后」。数字按每一手结算前后的净变化显示，含引擎自动推进。多段伤害不拆分，离场不一律视作死亡。攻击、回复与退场动效根据公开快照生成。</p>
+<p>对照录像只关闭指定一方的搜索，换回同一份 20,032 局 PPO B。切换时会定位到首处分歧。第 4 名 PPO B 10,016 是另一份权重，在正赛中没有搜索。两种路线后面的随机结果和选择可能不同。</p>
+<p class="fine">12 月 14 日瑞士轮 · SoloStone 37.2.2 候选版 · 8 局正赛与 14 局对照 · 1,321 手。全部在本地复走。此页不调用网络。</p></dialog>
+<dialog id="info"><div class="dhead"><span>卡牌详情</span><button data-close>×</button></div><div id="details"></div></dialog>
+<script>
+const D=__DATA__;
+__SPRITES__
+__CODE__
+</script></body></html>

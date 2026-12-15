@@ -6,6 +6,10 @@
 
 **第一次看项目**　[给协作者的两页说明](研究速览.md) · [七个卡组](05_decks/README.md) · [操作手册](08_usage/README.md) · [评估方法](07_evaluation/README.md) · [验收记录](08_usage/验收记录.md) · [版本表](03_models/registry/versions.csv)
 
+**直接看一局**　[棋盘播放器和精选对局](07_evaluation/swiss/board/README.md) · [单独下载播放器](https://github.com/KeineAhnungLi/HearthstoneAI-Research/raw/refs/heads/codex/research/07_evaluation/swiss/board/replay.html)
+
+下载后双击打开，默认停在 V3 剩 3 血、对方 28 血的第 38 步。点顶部对阵，可选二费抉择、13 点斩杀，或看前四名交手的全部 8 局。播放器在默认分支，下面的冻结标签保留原貌。
+
 **先看录像**　把仓库下载到本机，在浏览器打开 [1,400 局瑞士轮战报](07_evaluation/swiss/瑞士轮战报.html) 或 [Astra 逐手理由和 16 局漏斩](07_evaluation/swiss/Astra与法师复盘.html)。这两份页面有内嵌数据，GitHub 代码预览不执行页面脚本。
 
 ## 五分钟入门

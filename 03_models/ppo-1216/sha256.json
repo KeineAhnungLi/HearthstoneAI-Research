@@ -46,7 +46,7 @@
   "common/minion_shaman-bc.pt": "2f618d49af35a26a427e43e4901585c79dde4ca6f77978d8ee4ac1ff4305307e",
   "common/names.json": "294e0a79ad076cbdf0a8f2abe679f444ce8cb44ea1c1c4848da96f518ee48409",
   "common/pilot.py": "ba9338a92027b8df5b9915ab41ddba57fef31d45134d040dcce8ea9b768621c1",
-  "common/policy.py": "6e331905dd691c481f3db1ee58acc7a4eefe0f137776ba64795a21a11a40117f",
+  "common/policy.py": "a357a277f932942d6e671d71c0bf87f7c83aa167d9ed2230b0b076ae4ea84a0b",
   "common/specialist.pt": "4c3b2501c1dddf42d4ea58ed6fa28e0681cfea557bff187127c2a9e5274f6aa6",
   "common/spell.pt": "30b67db48bf06e15951fc71ad5ad9ee3e992d3103a9049f3a7fc270661630760",
   "common/spell_shaman-bc.pt": "eb200f9491b8bd3cef974b7a9b8df9b888cc2f3dcbc0be3a24718ed1fe94c719",

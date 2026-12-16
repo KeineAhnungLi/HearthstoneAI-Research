@@ -557,5 +557,104 @@ class TestHearthPilotAdapter(unittest.TestCase):
         self.assertEqual(raw_dh_spec["adapter"], "bc")
 
 
+class TestPolicySearchVisibleRoute(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        ppo_common = Path(__file__).resolve().parents[2] / "03_models" / "ppo-1216" / "common"
+        if str(ppo_common) not in sys.path:
+            sys.path.insert(0, str(ppo_common))
+        import policy as ppo_policy
+        cls.policy = ppo_policy
+
+    def _search_root_view(self):
+        view = copy.deepcopy(_sample_action_view())
+        # Ensure opponent has 0 secrets so Search does not short-circuit.
+        view["context"]["players"][1]["secretCount"] = 0
+        # Keep only end_turn (0), minion attack e3->e10 (1), hero attack e0->e8 (2).
+        view["legal_actions"] = [
+            view["legal_actions"][0],
+            view["legal_actions"][5],
+            view["legal_actions"][6],
+        ]
+        view["legal_mask"] = [True, True, True]
+        return view
+
+    def test_active_action_not_overridden_to_end_turn_by_visible_route(self):
+        root = self._search_root_view()
+        search = self.policy.Search("druid_cook")
+
+        # Child after attack (1): our hero lost 10 HP so static score dips well below root_score.
+        dipped = copy.deepcopy(root)
+        dipped["context"]["entities"][0]["health"] = 17
+        dipped["context"]["entities"][0]["damage"] = 13
+        dipped["legal_actions"] = [root["legal_actions"][0]]
+        dipped["legal_mask"] = [True]
+
+        def preview(path):
+            if path == (1,):
+                return "progress", dipped
+            return "chance", None
+
+        res = search.choose(
+            {"input": root},
+            {"action_index": 1},
+            preview=preview,
+            runner=None,
+        )
+        self.assertEqual(res["index"], 1)
+        self.assertEqual(res["reason"], "model")
+
+    def test_active_action_still_overridden_by_better_active_route(self):
+        root = self._search_root_view()
+        search = self.policy.Search("druid_cook")
+
+        dipped = copy.deepcopy(root)
+        dipped["context"]["entities"][0]["health"] = 17
+        dipped["context"]["entities"][0]["damage"] = 13
+        dipped["legal_actions"] = [root["legal_actions"][0]]
+        dipped["legal_mask"] = [True]
+
+        better = copy.deepcopy(root)
+        # Enemy hero takes heavy damage without costing our HP -> much higher static score.
+        better["context"]["entities"][8]["health"] = 5
+        better["context"]["entities"][8]["damage"] = 25
+        better["legal_actions"] = [root["legal_actions"][0]]
+        better["legal_mask"] = [True]
+
+        def preview(path):
+            if path == (1,):
+                return "progress", dipped
+            if path == (2,):
+                return "progress", better
+            return "chance", None
+
+        res = search.choose(
+            {"input": root},
+            {"action_index": 1},
+            preview=preview,
+            runner=None,
+        )
+        self.assertEqual(res["index"], 2)
+        self.assertEqual(res["reason"], "visible_route")
+
+    def test_self_loss_still_falls_back_to_end_turn(self):
+        root = self._search_root_view()
+        search = self.policy.Search("druid_cook")
+
+        def preview(path):
+            if path == (1,):
+                return "self_loss", None
+            return "chance", None
+
+        res = search.choose(
+            {"input": root},
+            {"action_index": 1},
+            preview=preview,
+            runner=None,
+        )
+        self.assertEqual(res["index"], 0)
+        self.assertEqual(res["reason"], "avoid_proved_self_loss")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -358,8 +358,17 @@ class Search:
             selected = max(best.values(), key=lambda r: r.score, default=None)
             reason = "avoid_proved_self_loss"
         if selected is None and base in best:
-            challenger = max(best.values(), key=lambda r: (r.score, r.path[0] == base, -len(r.path)))
-            if challenger.score > best[base].score + THRESHOLD[self.deck]:
+            candidates = (
+                best.values()
+                if base == end
+                else (r for action_idx, r in best.items() if action_idx != end)
+            )
+            challenger = max(
+                candidates,
+                key=lambda r: (r.score, r.path[0] == base, -len(r.path)),
+                default=None,
+            )
+            if challenger is not None and challenger.score > best[base].score + THRESHOLD[self.deck]:
                 selected, reason = challenger, "visible_route"
         if selected is None and clean_resource and end is not None and base not in best:
             status, child = preview((base,))

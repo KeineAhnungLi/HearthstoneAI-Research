@@ -141,10 +141,20 @@ def normalize_card_id(card_id: str | None) -> str:
     return card_id
 
 
+_HERO_POWER_SKIN_RE = re.compile(r"^(HERO_(?:0[1-9]|1[01]))(?:[a-z][a-z0-9]*)?(bp2?)$")
+
+
 def normalize_hero_power_id(card_id: str | None) -> str:
     if not card_id:
         return ""
-    return HERO_POWER_TO_ENGINE_ID.get(card_id, card_id)
+    direct = HERO_POWER_TO_ENGINE_ID.get(card_id)
+    if direct is not None:
+        return direct
+    match = _HERO_POWER_SKIN_RE.match(card_id)
+    if match:
+        base_id = f"{match.group(1)}{match.group(2)}"
+        return HERO_POWER_TO_ENGINE_ID.get(base_id, base_id)
+    return card_id
 
 
 def infer_class_from_hero_card(card_id: str | None, fallback: str = "WARRIOR") -> str:

@@ -1,0 +1,492 @@
+diff --git a/exp/AutoStoneReplayExport.cs b/exp/AutoStoneReplayExport.cs
+new file mode 100644
+index 0000000..d8c8e43
+--- /dev/null
++++ b/exp/AutoStoneReplayExport.cs
+@@ -0,0 +1,473 @@
++using System.Text.Json;
++using SabberStoneCore.Actions;
++using SabberStoneCore.Enums;
++using SabberStoneCore.Model;
++using SabberStoneCore.Model.Entities;
++using SabberStoneCore.Tasks.PlayerTasks;
++
++internal static partial class TurnValueExperiment
++{
++    private sealed class ReplayHumanActionDto
++    {
++        public string Type { get; set; } = "";
++        public string Source { get; set; } = "";
++        public string Target { get; set; } = "";
++        public int SourceEntityId { get; set; }
++        public int TargetEntityId { get; set; }
++        public int Position { get; set; } = -1;
++        public int ChooseOne { get; set; } = 0;
++        public string ChoiceCardId { get; set; } = "";
++        public int ChoiceEntityId { get; set; }
++    }
++
++    private sealed class ReplayExportRequestDto
++    {
++        public string Command { get; set; } = "step";
++        public AdvisorRequest Request { get; set; }
++        public ReplayHumanActionDto HumanAction { get; set; }
++        public bool TestApply { get; set; } = true;
++        public bool CaptureEot { get; set; } = false;
++    }
++
++    public static int AutoStoneReplayExport(string[] args)
++    {
++        Console.InputEncoding = Console.OutputEncoding = new System.Text.UTF8Encoding(false);
++        var options = args.Select(a => a.Split('=', 2)).Where(p => p.Length == 2).ToDictionary(p => p[0], p => p[1]);
++        var meta = ExperimentMeta.Load("black-empire");
++        var decks = LabReadDecks("all", meta, V7Path(options.GetValueOrDefault("decks", "standard-decks-top50.json")));
++        if (decks.Length == 0) throw new InvalidDataException("autostone-replay-export requires at least one reference deck.");
++        InstallPool(decks);
++        var brain = V7SearchBrain(options);
++
++        Write(new { status = "ready", backend = "autostone-replay-export", decks = decks.Length });
++        string line;
++        while ((line = Console.ReadLine()) != null)
++        {
++            if (string.IsNullOrWhiteSpace(line)) continue;
++            try
++            {
++                var input = JsonSerializer.Deserialize<ReplayExportRequestDto>(line, AdvisorJsonOpts);
++                Write(HandleReplayStep(input, meta, decks, brain));
++            }
++            catch (Exception ex) when (ex is not OutOfMemoryException)
++            {
++                Write(new { ok = false, errorType = ex.GetType().Name, error = ex.Message });
++            }
++        }
++        return 0;
++
++        static void Write(object payload)
++        {
++            Console.WriteLine(JsonSerializer.Serialize(payload));
++            Console.Out.Flush();
++        }
++    }
++
++    private static PlayerTaskType? ParseReplayActionType(string raw) => (raw ?? "").Trim().ToUpperInvariant() switch
++    {
++        "PLAY_CARD" or "PLAY" => PlayerTaskType.PLAY_CARD,
++        "MINION_ATTACK" => PlayerTaskType.MINION_ATTACK,
++        "HERO_ATTACK" => PlayerTaskType.HERO_ATTACK,
++        "HERO_POWER" => PlayerTaskType.HERO_POWER,
++        "END_TURN" => PlayerTaskType.END_TURN,
++        "USE_LOCATION" or "ACTIVATE_LOCATION" => PlayerTaskType.ACTIVATE_LOCATION,
++        "ACTIVATE_OLD_GOD" => PlayerTaskType.ACTIVATE_OLD_GOD,
++        "TRADE_CARD" or "TRADE" => PlayerTaskType.TRADE_CARD,
++        "PREPARE_CARD" or "PREPARE" => PlayerTaskType.PREPARE_CARD,
++        "CHOOSE" => PlayerTaskType.CHOOSE,
++        _ => null
++    };
++
++    private static bool ReplayCardMatches(string actual, string wanted)
++    {
++        if (string.IsNullOrEmpty(wanted)) return true;
++        return string.Equals(AutoLiveCardId(actual), AutoLiveCardId(wanted), StringComparison.OrdinalIgnoreCase);
++    }
++
++    private static (PlayerTask Task, string MatchKind) MatchReplayTask(
++        IReadOnlyList<PlayerTask> tasks,
++        ReplayHumanActionDto human,
++        Dictionary<int, int> liveIds,
++        Game game)
++    {
++        var wantedType = ParseReplayActionType(human?.Type);
++        if (wantedType == null || tasks.Count == 0) return (null, "illegal_in_fasterstone");
++
++        bool IsTypeMatch(PlayerTask t)
++        {
++            if (t.PlayerTaskType == wantedType.Value) return true;
++            if ((wantedType == PlayerTaskType.ACTIVATE_LOCATION || wantedType == PlayerTaskType.ACTIVATE_OLD_GOD) &&
++                t.PlayerTaskType is PlayerTaskType.ACTIVATE_LOCATION or PlayerTaskType.ACTIVATE_OLD_GOD)
++                return true;
++            if ((wantedType == PlayerTaskType.MINION_ATTACK || wantedType == PlayerTaskType.HERO_ATTACK) &&
++                t.PlayerTaskType is PlayerTaskType.MINION_ATTACK or PlayerTaskType.HERO_ATTACK)
++            {
++                if (string.Equals(human.Source, "__OWN_HERO__", StringComparison.OrdinalIgnoreCase))
++                    return t.PlayerTaskType == PlayerTaskType.HERO_ATTACK;
++                return false;
++            }
++            return false;
++        }
++
++        var byType = tasks.Where(IsTypeMatch).ToList();
++        if (byType.Count == 0) return (null, "illegal_in_fasterstone");
++        if (wantedType == PlayerTaskType.END_TURN) return (byType[0], "exact_match");
++
++        int LiveOf(IPlayable ent) => ent == null ? 0 : liveIds.GetValueOrDefault(ent.Id, 0);
++        string LabelOf(IPlayable ent)
++        {
++            if (ent == null) return "";
++            if (ent is Hero h) return h.Controller == game.Player1 ? "__OWN_HERO__" : "__ENEMY_HERO__";
++            return ent.Card?.Id ?? "";
++        }
++
++        bool ChooseOneOk(PlayerTask t) => human.ChooseOne <= 0 || t.ChooseOne == human.ChooseOne;
++
++        bool SourceIdOk(PlayerTask t)
++        {
++            if (wantedType == PlayerTaskType.HERO_ATTACK) return t.PlayerTaskType == PlayerTaskType.HERO_ATTACK;
++            if (wantedType == PlayerTaskType.HERO_POWER) return t.PlayerTaskType == PlayerTaskType.HERO_POWER;
++            if (human.SourceEntityId > 0) return LiveOf(t.Source) == human.SourceEntityId;
++            return ReplayCardMatches(LabelOf(t.Source), human.Source);
++        }
++
++        bool TargetIdOk(PlayerTask t)
++        {
++            bool wantsTarget = human.TargetEntityId > 0 || !string.IsNullOrEmpty(human.Target);
++            if (!wantsTarget) return t.ActionTarget == null;
++            if (t.ActionTarget == null) return false;
++            if (human.TargetEntityId > 0) return LiveOf(t.ActionTarget) == human.TargetEntityId;
++            if (string.Equals(human.Target, "__ENEMY_HERO__", StringComparison.OrdinalIgnoreCase))
++                return t.ActionTarget == game.Player2.Hero;
++            if (string.Equals(human.Target, "__OWN_HERO__", StringComparison.OrdinalIgnoreCase))
++                return t.ActionTarget == game.Player1.Hero;
++            return ReplayCardMatches(LabelOf(t.ActionTarget), human.Target);
++        }
++
++        bool PositionOk(PlayerTask t)
++        {
++            if (human.Position < 0) return true;
++            if (t is PlayCardTask play && play.ZonePosition >= 0)
++                return play.ZonePosition == human.Position;
++            return true;
++        }
++
++        // 1) Exact match on entity IDs + chooseOne + placement
++        var exact = byType.Where(t => SourceIdOk(t) && TargetIdOk(t) && ChooseOneOk(t) && PositionOk(t)).ToList();
++        if (exact.Count > 0) return (exact[0], "exact_match");
++
++        // 2) Placement-relaxed match on exact entity IDs + chooseOne
++        var relaxedPos = byType.Where(t => SourceIdOk(t) && TargetIdOk(t) && ChooseOneOk(t)).ToList();
++        if (relaxedPos.Count > 0) return (relaxedPos[0], "placement_relaxed");
++
++        // 3) Card-ID fallback
++        bool SourceCardOk(PlayerTask t)
++        {
++            if (wantedType == PlayerTaskType.HERO_ATTACK) return t.PlayerTaskType == PlayerTaskType.HERO_ATTACK;
++            if (wantedType == PlayerTaskType.HERO_POWER) return t.PlayerTaskType == PlayerTaskType.HERO_POWER;
++            if (string.Equals(human.Source, "__OWN_HERO__", StringComparison.OrdinalIgnoreCase))
++                return t.Source == game.Player1.Hero;
++            return !string.IsNullOrEmpty(human.Source) && ReplayCardMatches(LabelOf(t.Source), human.Source);
++        }
++
++        bool TargetCardOk(PlayerTask t)
++        {
++            bool wantsTarget = human.TargetEntityId > 0 || !string.IsNullOrEmpty(human.Target);
++            if (!wantsTarget) return t.ActionTarget == null;
++            if (t.ActionTarget == null) return false;
++            if (string.Equals(human.Target, "__ENEMY_HERO__", StringComparison.OrdinalIgnoreCase))
++                return t.ActionTarget == game.Player2.Hero;
++            if (string.Equals(human.Target, "__OWN_HERO__", StringComparison.OrdinalIgnoreCase))
++                return t.ActionTarget == game.Player1.Hero;
++            return !string.IsNullOrEmpty(human.Target) && ReplayCardMatches(LabelOf(t.ActionTarget), human.Target);
++        }
++
++        var byCard = byType.Where(t => SourceCardOk(t) && TargetCardOk(t) && ChooseOneOk(t)).ToList();
++        if (byCard.Count > 0) return (byCard[0], "card_id_fallback");
++
++        return (null, "illegal_in_fasterstone");
++    }
++
++    private static (string Reason, string Detail) DiagnoseReplayRejection(
++        Game game,
++        List<PlayerTask> rawLegal,
++        ReplayHumanActionDto human,
++        Dictionary<int, int> liveIds,
++        string[] unimplementedCards)
++    {
++        var p1 = game.Player1;
++        var p2 = game.Player2;
++        var wantedType = ParseReplayActionType(human?.Type);
++        string srcCard = AutoLiveCardId(human?.Source);
++        string tgtCard = AutoLiveCardId(human?.Target);
++
++        if (unimplementedCards.Any(c =>
++            (!string.IsNullOrEmpty(srcCard) && string.Equals(AutoLiveCardId(c), srcCard, StringComparison.OrdinalIgnoreCase)) ||
++            (!string.IsNullOrEmpty(tgtCard) && string.Equals(AutoLiveCardId(c), tgtCard, StringComparison.OrdinalIgnoreCase))))
++        {
++            return ("card_unimplemented", $"src={srcCard} tgt={tgtCard} unimplemented=[{string.Join(",", unimplementedCards)}]");
++        }
++
++        if (wantedType == PlayerTaskType.HERO_POWER)
++        {
++            var hp = p1.Hero.HeroPower;
++            if (hp != null && hp.Cost > p1.RemainingMana)
++                return ("mana_insufficient", $"hero_power={hp.Card?.Id} simCost={hp.Cost} simMana={p1.RemainingMana}");
++            bool anyHp = rawLegal.Any(t => t.PlayerTaskType == PlayerTaskType.HERO_POWER);
++            if (anyHp)
++                return ("target_blocked_or_invalid", $"hero_power={hp?.Card?.Id} wantedTgt={tgtCard} legalTgts=[{string.Join(",", rawLegal.Where(t => t.PlayerTaskType == PlayerTaskType.HERO_POWER).Select(t => t.ActionTarget?.Card?.Id ?? "none").Distinct().Take(6))}]");
++            return ("hero_power_unavailable", $"hero_power={hp?.Card?.Id} exhausted={hp?.IsExhausted} passive={hp?.IsPassiveHeroPower} cost={hp?.Cost} mana={p1.RemainingMana}");
++        }
++
++        if (wantedType is PlayerTaskType.HERO_ATTACK or PlayerTaskType.MINION_ATTACK)
++        {
++            IPlayable attacker = wantedType == PlayerTaskType.HERO_ATTACK
++                ? p1.Hero
++                : p1.BoardZone.FirstOrDefault(e => liveIds.GetValueOrDefault(e.Id, 0) == human.SourceEntityId)
++                    ?? p1.BoardZone.FirstOrDefault(e => ReplayCardMatches(e.Card?.Id, srcCard));
++            var sameAttacker = rawLegal.Where(t =>
++                t.PlayerTaskType == wantedType && (wantedType == PlayerTaskType.HERO_ATTACK || t.Source == attacker)).ToList();
++            if (sameAttacker.Count > 0)
++            {
++                var taunts = p2.BoardZone.OfType<Minion>().Where(m => m.HasTaunt && !m.IsDormant && !m.Untouchable).Select(m => m.Card.Id).ToArray();
++                var legalTgts = sameAttacker.Select(t => t.ActionTarget == p2.Hero ? "__ENEMY_HERO__" : t.ActionTarget?.Card?.Id ?? "").Distinct().Take(6);
++                return ("target_blocked_or_invalid", $"attacker={srcCard} wantedTgt={tgtCard} legalTgts=[{string.Join(",", legalTgts)}] oppTaunts=[{string.Join(",", taunts)}]");
++            }
++            if (attacker is Character ch)
++                return ("attacker_not_ready", $"attacker={srcCard} atk={ch.AttackDamage} exhausted={ch.IsExhausted} frozen={ch.IsFrozen} cantAtk={ch[GameTag.CANT_ATTACK]} attacks={ch[GameTag.NUM_ATTACKS_THIS_TURN]} dormant={(ch as Minion)?.IsDormant}");
++            return ("attacker_missing_from_board", $"attacker={srcCard} entityId={human?.SourceEntityId}");
++        }
++
++        if (wantedType == PlayerTaskType.PLAY_CARD)
++        {
++            var handCard = p1.HandZone.FirstOrDefault(e => liveIds.GetValueOrDefault(e.Id, 0) == human.SourceEntityId)
++                ?? p1.HandZone.FirstOrDefault(e => ReplayCardMatches(e.Card?.Id, srcCard));
++            if (handCard == null)
++                return ("source_missing_from_hand", $"src={srcCard} entityId={human?.SourceEntityId} hand=[{string.Join(",", p1.HandZone.Select(c => c.Card?.Id).Take(10))}]");
++            if (handCard.Cost > p1.RemainingMana)
++                return ("mana_insufficient", $"card={handCard.Card?.Id} simCost={handCard.Cost} simMana={p1.RemainingMana}");
++            var sameCard = rawLegal.Where(t => t.PlayerTaskType == PlayerTaskType.PLAY_CARD && t.Source == handCard).ToList();
++            if (sameCard.Count > 0)
++            {
++                if (human.ChooseOne > 0 && sameCard.All(t => t.ChooseOne != human.ChooseOne))
++                    return ("choose_one_branch_mismatch", $"card={handCard.Card?.Id} wantedBranch={human.ChooseOne} legalBranches=[{string.Join(",", sameCard.Select(t => t.ChooseOne).Distinct())}]");
++                var legalTgts = sameCard.Select(t => t.ActionTarget == null ? "none" : (t.ActionTarget == p2.Hero ? "__ENEMY_HERO__" : t.ActionTarget == p1.Hero ? "__OWN_HERO__" : t.ActionTarget.Card?.Id ?? "")).Distinct().Take(6);
++                return ("target_blocked_or_invalid", $"card={handCard.Card?.Id} wantedTgt={tgtCard} legalTgts=[{string.Join(",", legalTgts)}]");
++            }
++            if (handCard is Minion && p1.BoardZone.IsFull)
++                return ("board_full_in_sim", $"card={handCard.Card?.Id} boardCount={p1.BoardZone.Count}");
++            if (PlayLockRules.BlocksPlay(handCard))
++                return ("hand_play_locked", $"card={handCard.Card?.Id} cost={handCard.Cost} mana={p1.RemainingMana}");
++            return ("play_requirement_unmet", $"card={handCard.Card?.Id} cost={handCard.Cost} mana={p1.RemainingMana} board={p1.BoardZone.Count} oppBoard={p2.BoardZone.Count}");
++        }
++
++        if (wantedType is PlayerTaskType.ACTIVATE_LOCATION or PlayerTaskType.ACTIVATE_OLD_GOD)
++        {
++            var boardEnt = p1.BoardZone.FirstOrDefault(e => liveIds.GetValueOrDefault(e.Id, 0) == human.SourceEntityId)
++                ?? p1.BoardZone.FirstOrDefault(e => ReplayCardMatches(e.Card?.Id, srcCard));
++            var sameEnt = rawLegal.Where(t =>
++                t.PlayerTaskType is PlayerTaskType.ACTIVATE_LOCATION or PlayerTaskType.ACTIVATE_OLD_GOD && t.Source == boardEnt).ToList();
++            if (sameEnt.Count > 0)
++                return ("target_blocked_or_invalid", $"activate={srcCard} wantedTgt={tgtCard}");
++            return ("location_or_old_god_unavailable", $"src={srcCard} found={boardEnt != null} cooldown={boardEnt?[GameTag.LOCATION_ACTION_COOLDOWN]} exhausted={boardEnt?.IsExhausted}");
++        }
++
++        if (wantedType is PlayerTaskType.TRADE_CARD or PlayerTaskType.PREPARE_CARD)
++            return ("special_hand_action_unavailable", $"type={human?.Type} src={srcCard} mana={p1.RemainingMana} deck={p1.DeckZone.Count}");
++
++        return ("other_rule_mismatch", $"type={human?.Type} src={srcCard} tgt={tgtCard} rawLegal={rawLegal.Count}");
++    }
++
++    private static object HandleReplayStep(
++        ReplayExportRequestDto input,
++        ExperimentMeta meta,
++        ImportedDeck[] decks,
++        BrainOptions brain)
++    {
++        if (input == null || string.Equals(input.Command, "ping", StringComparison.OrdinalIgnoreCase))
++            return new { ok = true, type = "pong" };
++        var req = input.Request;
++        if (req == null)
++            return new { ok = false, errorType = "ArgumentNullException", error = "Missing Request payload." };
++
++        string reqType = (req.Type ?? "advise").ToLowerInvariant();
++        if (reqType == "mulligan")
++        {
++            var offered = req.Offered ?? [];
++            var missing = offered
++                .Select(c => c.CardId)
++                .Where(id => !string.IsNullOrEmpty(id) && (TryCard(id) is not { Implemented: true }))
++                .Distinct(StringComparer.Ordinal)
++                .ToArray();
++            return new
++            {
++                ok = true,
++                phase = "mulligan",
++                matchKind = missing.Length == 0 ? "mulligan_checked" : "mulligan_unimplemented_cards",
++                warnings = Array.Empty<string>(),
++                unimplementedCards = missing,
++                rawLegalCount = offered.Length,
++                filteredLegalCount = offered.Length
++            };
++        }
++
++        var warnings = new List<string>();
++        var liveIds = new Dictionary<int, int>();
++        var game = BuildLiveSnapshot(req, meta, warnings, out _, liveIds, ownTurn: true);
++        var distinctWarnings = warnings.Distinct(StringComparer.Ordinal).ToArray();
++        var unimplemented = distinctWarnings
++            .Where(w => w.Contains("未在 37.2.2 引擎实现", StringComparison.Ordinal))
++            .Select(w => w.Split(' ', StringSplitOptions.RemoveEmptyEntries).Skip(1).FirstOrDefault() ?? "")
++            .Where(s => !string.IsNullOrEmpty(s))
++            .Distinct(StringComparer.Ordinal)
++            .ToArray();
++
++        if (reqType == "choose")
++        {
++            var opts = req.ChoiceOptions ?? [];
++            var missingOpts = opts
++                .Select(o => o.CardId)
++                .Where(id => !string.IsNullOrEmpty(id) && (TryCard(id) is not { Implemented: true }))
++                .Distinct(StringComparer.Ordinal)
++                .ToArray();
++            return new
++            {
++                ok = true,
++                phase = "choice",
++                matchKind = missingOpts.Length == 0 ? "choice_options_checked" : "choice_unimplemented_options",
++                warnings = distinctWarnings,
++                unimplementedCards = unimplemented.Concat(missingOpts).Distinct(StringComparer.Ordinal).ToArray(),
++                rawLegalCount = opts.Length,
++                filteredLegalCount = opts.Length
++            };
++        }
++
++        var own = game.Player1;
++        var enemyClass = ParseCardClass(req.EnemyHero.Class);
++        var ownClass = ParseCardClass(req.OwnHero.Class);
++        var primary = decks.FirstOrDefault(d => d.Hero.Class == ownClass) ?? decks[0];
++        var opponent = decks.FirstOrDefault(d => d.Hero.Class == enemyClass) ?? decks[0];
++        int seed = unchecked(9173 * game.Turn + req.OwnHand.Length * 37 + 17);
++        var trace = new AutoMatchTrace(seed, primary, opponent, brain, captureOpening: false, privileged: false);
++        SeedAdvisorHistory(trace, own.PlayerId, req);
++        trace.Log(own.PlayerId).MarkHistorySynchronized(game);
++        trace.Log(3 - own.PlayerId).MarkHistorySynchronized(game);
++        trace.BeforeDecision(game);
++
++        var facts = trace.Facts(game, own);
++        var played = req.OppPlayed ?? [];
++        var deck = AutoAdvisorDeck(req);
++        var rawLegal = Legal(game, 0);
++        var filtered = AutoFilterActions(rawLegal, facts, own.Choice != null);
++
++        var (matchedTask, matchKind) = MatchReplayTask(filtered, input.HumanAction, liveIds, game);
++        PlayerTask[] finalOptions = filtered;
++        int chosenIdx = matchedTask != null ? Array.IndexOf(finalOptions, matchedTask) : -1;
++
++        if (matchedTask == null)
++        {
++            var (rawMatched, rawKind) = MatchReplayTask(rawLegal, input.HumanAction, liveIds, game);
++            if (rawMatched != null)
++            {
++                matchedTask = rawMatched;
++                matchKind = rawKind == "exact_match" ? "filtered_out_but_raw_legal" : $"filtered_out_{rawKind}";
++                chosenIdx = finalOptions.Length;
++                finalOptions = [.. finalOptions, rawMatched];
++            }
++        }
++
++        if (matchedTask == null)
++        {
++            var (reason, detail) = DiagnoseReplayRejection(game, rawLegal, input.HumanAction, liveIds, unimplemented);
++            return new
++            {
++                ok = true,
++                phase = "action",
++                matchKind = "illegal_in_fasterstone",
++                rejectReason = reason,
++                rejectDetail = detail,
++                warnings = distinctWarnings,
++                unimplementedCards = unimplemented,
++                rawLegalCount = rawLegal.Count,
++                filteredLegalCount = filtered.Length
++            };
++        }
++
++        var temporal = trace.Temporal(game, own, facts, played);
++        var state = EncodeAutoState(game, own, facts, played, temporal, trace.Log(own.PlayerId).TurnStep,
++            out var pointers, deck);
++        var actions = Array.ConvertAll(finalOptions, t => DescribeAutoAction(t, pointers));
++        var stats = AutoStats.Read(own);
++        var step = new AutoStep(
++            Seat: 1,
++            Turn: game.Turn,
++            EventCursor: 0,
++            State: state,
++            Actions: actions,
++            ChosenIdx: chosenIdx,
++            SoftProbs: null,
++            OwnHp: AutoJsonHp(stats.OwnHp),
++            OppHp: AutoJsonHp(stats.EnemyHp));
++
++        bool? applyOk = null;
++        string applyError = null;
++        AutoEot eot = null;
++        bool wantEot = input.CaptureEot || matchedTask.PlayerTaskType == PlayerTaskType.END_TURN;
++
++        if (input.TestApply || wantEot)
++        {
++            try
++            {
++                var after = game.CloneExact(history: false);
++                var cloneTask = after.CurrentPlayer.Options().FirstOrDefault(opt =>
++                    BotAction.From(opt).Equals(BotAction.From(matchedTask)));
++                if (cloneTask != null)
++                {
++                    Apply(after, cloneTask);
++                    applyOk = true;
++                    if (wantEot && after.State != State.COMPLETE)
++                    {
++                        var ending = after.Player1;
++                        var eotFacts = trace.Facts(after, ending);
++                        var eotState = EncodeAutoState(after, ending, eotFacts, played,
++                            trace.Temporal(after, ending, eotFacts, played),
++                            trace.Log(own.PlayerId).TurnStep, out _, deck);
++                        var eotStats = AutoStats.Read(ending);
++                        eot = new AutoEot(1, after.Turn, 0, eotState,
++                            AutoJsonHp(eotStats.OwnHp), AutoJsonHp(eotStats.EnemyHp));
++                    }
++                }
++                else
++                {
++                    applyOk = false;
++                    applyError = "Matched task vanished after CloneExact.";
++                }
++            }
++            catch (Exception ex) when (ex is not OutOfMemoryException)
++            {
++                applyOk = false;
++                applyError = $"{ex.GetType().Name}: {ex.Message}";
++            }
++        }
++
++        if (wantEot && eot == null)
++        {
++            eot = new AutoEot(1, game.Turn, 0, state, AutoJsonHp(stats.OwnHp), AutoJsonHp(stats.EnemyHp));
++        }
++
++        return new
++        {
++            ok = true,
++            phase = "action",
++            matchKind,
++            warnings = distinctWarnings,
++            unimplementedCards = unimplemented,
++            rawLegalCount = rawLegal.Count,
++            filteredLegalCount = filtered.Length,
++            applyOk,
++            applyError,
++            step,
++            eot
++        };
++    }
++}
+diff --git a/exp/Experiment.cs b/exp/Experiment.cs
+index e6a49a1..57838fe 100644
+--- a/exp/Experiment.cs
++++ b/exp/Experiment.cs
+@@ -133,6 +133,8 @@ internal static class Experiment
+             return TurnValueExperiment.AdvisorServe(args[1..]);
+         if (args.FirstOrDefault() == "autostone-advisor-serve")
+             return TurnValueExperiment.AutoStoneAdvisorServe(args[1..]);
++        if (args.FirstOrDefault() == "autostone-replay-export")
++            return TurnValueExperiment.AutoStoneReplayExport(args[1..]);
+         if (args.FirstOrDefault() == "advisor-test")
+             return TurnValueExperiment.AdvisorTest(args[1..]);
+         if (args.FirstOrDefault() == "advisor-live-smoke")

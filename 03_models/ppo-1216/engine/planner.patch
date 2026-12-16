@@ -1,0 +1,44 @@
+--- a/strong/common/strategy.py
++++ b/strong/common/strategy.py
+@@ -37,6 +37,16 @@
+         order=[SEAL,AURA,TREE] if me['maxMana']<=2 else [SEAL,'BE_204','CATA_139','BE_014',TREE]
+     return next((opts[k] for k in order if k in opts and k not in h),None)
+ 
++def seal_cost(e, me):
++    """Forecast from my visible copies. No hidden draw, no fixed cost across hotfixes."""
++    return min((e[ref]['cost'] for ref in me['hand']
++                if e[ref]['id'] == SEAL and isinstance(e[ref].get('cost'),int)), default=None)
++
++def reserve_for_seal(e, me):
++    # Only the single-coin, no-aura case calls this predicate.
++    cost=seal_cost(e,me)
++    return cost is not None and me['maxMana']+1+1==cost
++
+ def rank_next(v,lines):
+     e,me,op,b,t=policy.panel(v)
+     ids=[e[r]['id'] for r in me['hand']]
+@@ -46,11 +56,13 @@
+     aura=any(e[k]['id']==AURA and (e[k].get('objectiveRemaining') or 0)>1 for k in me.get('secrets',[]))
+     temp=sum(1 for k in me['hand'] if e[k]['id'] in policy.RESOURCE and e[k].get('cost')==0)
+     step=me['maxMana']+1+int(aura)
++    # Values are payoff weights, not mana prices.
+     keyw={'BE_204':5,'CATA_139':5,SEAL:4,'BE_014':3,TREE:1.5}
++    prices={'BE_204':6,'CATA_139':6,SEAL:seal_cost(e,me),'BE_014':4,TREE:2}
+     def future(budget,spares,hand):
+         return max([0]+[reward-(.9*max(0,cost-budget)) for name,cost,reward in
+-            [(k,6 if k in ['BE_204','CATA_139'] else 2 if k==TREE else 4,price) for k,price in keyw.items()]
+-            if name in hand and budget+spares>=cost])
++            [(k,prices[k],price) for k,price in keyw.items()]
++            if name in hand and cost is not None and budget+spares>=cost])
+     scored=[]
+     for line in lines:
+         c=line['card'];spent=len(line['seq'])-1
+@@ -149,7 +161,7 @@
+             # and the current proposal would spend it on a low-impact power.
+             if (COIN in h and INN not in h and not me.get('secrets') and sum(x['atk'] for x in t)<3
+                 and me['mana']==1 and policy.life(e[me['hero']])>14 and not any(a['kind']=='attack' for a in acts)
+-                and ((me['maxMana']==2 and SEAL in h) or (me['maxMana']==4 and set(h)&{'BE_204','CATA_139'}))
++                and (reserve_for_seal(e,me) or (me['maxMana']==4 and set(h)&{'BE_204','CATA_139'}))
+                 and policy.who(e,acts[idx])==COIN):
+                 status,w=probe((idx,))
+                 if status=='progress' and w and policy.protect(v,idx,w) is None and policy.ends(v) is not None:

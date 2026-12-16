@@ -1,0 +1,965 @@
+{
+  "clip": 0.2,
+  "decks": {
+    "demonhunter_cthun": {
+      "baseline": "dh-ppo-b-20032",
+      "cards": [
+        "BE_013",
+        "BE_014",
+        "BE_014",
+        "BE_204",
+        "BE_566",
+        "BE_566",
+        "BE_771",
+        "BE_771",
+        "CATA_528",
+        "CATA_528",
+        "CORE_BT_187",
+        "CORE_SCH_713",
+        "CORE_SCH_713",
+        "CORE_YOP_001",
+        "CORE_YOP_001",
+        "EDR_820",
+        "EDR_820",
+        "EDR_840",
+        "EDR_840",
+        "EDR_856",
+        "FIR_902",
+        "FIR_902",
+        "JAIL_719",
+        "JAIL_892",
+        "JAIL_892",
+        "JAIL_EVENT_100",
+        "TIME_047",
+        "TIME_047",
+        "TLC_902",
+        "TLC_902"
+      ],
+      "deck": {
+        "cards": [
+          {
+            "cardId": "BE_013",
+            "count": 1,
+            "name": "\u514b\u82cf\u6069\uff0c\u5e1d\u56fd\u4e4b\u773c"
+          },
+          {
+            "cardId": "BE_014",
+            "count": 2,
+            "name": "\u514b\u82cf\u6069\u7684\u5b50\u55e3"
+          },
+          {
+            "cardId": "BE_204",
+            "count": 1,
+            "name": "\u6ed1\u884c\u8005\u5de8\u602a"
+          },
+          {
+            "cardId": "BE_566",
+            "count": 2,
+            "name": "\u866b\u86c0\u7f20\u87d2"
+          },
+          {
+            "cardId": "BE_771",
+            "count": 2,
+            "name": "\u89e6\u987b\u523a\u97ad"
+          },
+          {
+            "cardId": "CATA_528",
+            "count": 2,
+            "name": "\u6d77\u6d0b\u5492\u7b26"
+          },
+          {
+            "cardId": "CORE_BT_187",
+            "count": 1,
+            "name": "\u51ef\u6069\u00b7\u65e5\u6012"
+          },
+          {
+            "cardId": "CORE_SCH_713",
+            "count": 2,
+            "name": "\u5f02\u6559\u4f4e\u9636\u7267\u5e08"
+          },
+          {
+            "cardId": "CORE_YOP_001",
+            "count": 2,
+            "name": "\u4f0a\u5229\u8fbe\u96f7\u7814\u4e60"
+          },
+          {
+            "cardId": "EDR_820",
+            "count": 2,
+            "name": "\u98de\u9f99\u4e4b\u7720"
+          },
+          {
+            "cardId": "EDR_840",
+            "count": 2,
+            "name": "\u6050\u6016\u6536\u5272"
+          },
+          {
+            "cardId": "EDR_856",
+            "count": 1,
+            "name": "\u68a6\u9b47\u4e4b\u738b\u8428\u7ef4\u65af"
+          },
+          {
+            "cardId": "FIR_902",
+            "count": 2,
+            "name": "\u71c3\u85aa\u5492\u7b26"
+          },
+          {
+            "cardId": "JAIL_719",
+            "count": 1,
+            "name": "\u4f0a\u8389\u8fbe\u00b7\u5bfb\u7f6a"
+          },
+          {
+            "cardId": "JAIL_892",
+            "count": 2,
+            "name": "\u5b87\u5b99\u5177\u8c61"
+          },
+          {
+            "cardId": "JAIL_EVENT_100",
+            "count": 1,
+            "name": "\u86d9\u751f"
+          },
+          {
+            "cardId": "TIME_047",
+            "count": 2,
+            "name": "\u72e1\u8bc8\u7684\u90ca\u72fc"
+          },
+          {
+            "cardId": "TLC_902",
+            "count": 2,
+            "name": "\u866b\u5bb3\u4fb5\u6270"
+          }
+        ],
+        "class_name": "demonhunter",
+        "fingerprint": "33b9e1385a35",
+        "games": 112,
+        "rank_cohort": "top1000"
+      },
+      "weight": "dh.pt"
+    },
+    "druid_cook": {
+      "baseline": "bc-verified-druid_cook",
+      "cards": [
+        "BE_193",
+        "BE_193",
+        "BE_208",
+        "BE_208",
+        "BE_855",
+        "BE_855",
+        "CATA_136",
+        "CORE_EDR_004_2026",
+        "CORE_EDR_004_2026",
+        "EDR_270",
+        "EDR_270",
+        "EDR_848",
+        "EDR_848",
+        "EDR_849",
+        "EDR_849",
+        "JAIL_202",
+        "JAIL_202",
+        "JAIL_507",
+        "JAIL_507",
+        "JAIL_860",
+        "JAIL_866",
+        "JAIL_866",
+        "JAIL_EVENT_100",
+        "TIME_701",
+        "TIME_701",
+        "TIME_702",
+        "TIME_702",
+        "TLC_603",
+        "TLC_EVENT_400",
+        "TLC_EVENT_400"
+      ],
+      "deck": {
+        "cards": [
+          {
+            "cardId": "BE_193",
+            "count": 2
+          },
+          {
+            "cardId": "BE_208",
+            "count": 2
+          },
+          {
+            "cardId": "BE_855",
+            "count": 2
+          },
+          {
+            "cardId": "CATA_136",
+            "count": 1
+          },
+          {
+            "cardId": "CORE_EDR_004_2026",
+            "count": 2
+          },
+          {
+            "cardId": "EDR_270",
+            "count": 2
+          },
+          {
+            "cardId": "EDR_848",
+            "count": 2
+          },
+          {
+            "cardId": "EDR_849",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_202",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_507",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_860",
+            "count": 1
+          },
+          {
+            "cardId": "JAIL_866",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_EVENT_100",
+            "count": 1
+          },
+          {
+            "cardId": "TIME_701",
+            "count": 2
+          },
+          {
+            "cardId": "TIME_702",
+            "count": 2
+          },
+          {
+            "cardId": "TLC_603",
+            "count": 1
+          },
+          {
+            "cardId": "TLC_EVENT_400",
+            "count": 2
+          }
+        ],
+        "class_name": "druid",
+        "fingerprint": "f786b39773e9"
+      },
+      "deckstring": "AAECAZICBNeXB9/AB93YB6f3Bw3igQf1gQeIgwfIrgeqrwesrwep2Af92QfK5wfl9gep+AeggQicgggAAA==",
+      "engine_missing": [],
+      "previous_checkpoint_fingerprint": "standard-shared-1213",
+      "prior_baseline": "dr-shaman-general",
+      "prior_weight": "general.pt",
+      "unknown_cards": [],
+      "weight": "druid_cook-bc.pt"
+    },
+    "druid_cthun": {
+      "baseline": "dr-druid-specialist",
+      "cards": [
+        "BE_013",
+        "BE_014",
+        "BE_014",
+        "BE_204",
+        "BE_204",
+        "BE_EVENT_106",
+        "BE_EVENT_106",
+        "CATA_131",
+        "CATA_131",
+        "CATA_139",
+        "CATA_140",
+        "CORE_EX1_169",
+        "CORE_EX1_169",
+        "CORE_UNG_205",
+        "CORE_UNG_205",
+        "EDR_000",
+        "EDR_844",
+        "EDR_856",
+        "END_007",
+        "END_007",
+        "END_011",
+        "END_011",
+        "FIR_907",
+        "FIR_959",
+        "MEND_046",
+        "TIME_701",
+        "TIME_701",
+        "TIME_702",
+        "TIME_702",
+        "TLC_100"
+      ],
+      "deck": {
+        "cards": [
+          {
+            "cardId": "BE_013",
+            "count": 1
+          },
+          {
+            "cardId": "BE_014",
+            "count": 2
+          },
+          {
+            "cardId": "BE_204",
+            "count": 2
+          },
+          {
+            "cardId": "BE_EVENT_106",
+            "count": 2
+          },
+          {
+            "cardId": "CATA_131",
+            "count": 2
+          },
+          {
+            "cardId": "CATA_139",
+            "count": 1
+          },
+          {
+            "cardId": "CATA_140",
+            "count": 1
+          },
+          {
+            "cardId": "CORE_EX1_169",
+            "count": 2
+          },
+          {
+            "cardId": "CORE_UNG_205",
+            "count": 2
+          },
+          {
+            "cardId": "EDR_000",
+            "count": 1
+          },
+          {
+            "cardId": "EDR_844",
+            "count": 1
+          },
+          {
+            "cardId": "EDR_856",
+            "count": 1
+          },
+          {
+            "cardId": "END_007",
+            "count": 2
+          },
+          {
+            "cardId": "END_011",
+            "count": 2
+          },
+          {
+            "cardId": "FIR_907",
+            "count": 1
+          },
+          {
+            "cardId": "FIR_959",
+            "count": 1
+          },
+          {
+            "cardId": "MEND_046",
+            "count": 1
+          },
+          {
+            "cardId": "TIME_701",
+            "count": 2
+          },
+          {
+            "cardId": "TIME_702",
+            "count": 2
+          },
+          {
+            "cardId": "TLC_100",
+            "count": 1
+          }
+        ],
+        "class_name": "druid",
+        "fingerprint": "9e49cb05bff1"
+      },
+      "deckstring": null,
+      "engine_missing": [],
+      "previous_checkpoint_fingerprint": "druid-strict-1213",
+      "unknown_cards": [],
+      "weight": "specialist.pt"
+    },
+    "frozen_minion_shaman": {
+      "baseline": "dr-shaman-general",
+      "cards": [
+        "BE_349",
+        "BE_349",
+        "BE_870",
+        "BE_870",
+        "CATA_153",
+        "CATA_190h",
+        "CATA_497",
+        "CATA_565",
+        "CATA_565",
+        "CATA_722",
+        "CATA_722",
+        "CORE_DMF_067",
+        "CORE_DMF_067",
+        "CORE_GIL_531",
+        "CORE_GIL_531",
+        "CORE_KAR_061",
+        "CORE_UNG_205",
+        "CORE_UNG_809",
+        "CORE_UNG_809",
+        "CORE_WC_042",
+        "CORE_WC_042",
+        "DINO_411",
+        "DINO_411",
+        "EDR_856",
+        "JAIL_457",
+        "JAIL_457",
+        "JAIL_800",
+        "JAIL_850",
+        "TLC_603",
+        "TLC_603"
+      ],
+      "deck": {
+        "cards": [
+          {
+            "cardId": "BE_349",
+            "count": 2
+          },
+          {
+            "cardId": "BE_870",
+            "count": 2
+          },
+          {
+            "cardId": "CATA_153",
+            "count": 1
+          },
+          {
+            "cardId": "CATA_190h",
+            "count": 1
+          },
+          {
+            "cardId": "CATA_497",
+            "count": 1
+          },
+          {
+            "cardId": "CATA_565",
+            "count": 2
+          },
+          {
+            "cardId": "CATA_722",
+            "count": 2
+          },
+          {
+            "cardId": "CORE_DMF_067",
+            "count": 2
+          },
+          {
+            "cardId": "CORE_GIL_531",
+            "count": 2
+          },
+          {
+            "cardId": "CORE_KAR_061",
+            "count": 1
+          },
+          {
+            "cardId": "CORE_UNG_205",
+            "count": 1
+          },
+          {
+            "cardId": "CORE_UNG_809",
+            "count": 2
+          },
+          {
+            "cardId": "CORE_WC_042",
+            "count": 2
+          },
+          {
+            "cardId": "DINO_411",
+            "count": 2
+          },
+          {
+            "cardId": "EDR_856",
+            "count": 1
+          },
+          {
+            "cardId": "JAIL_457",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_800",
+            "count": 1
+          },
+          {
+            "cardId": "JAIL_850",
+            "count": 1
+          },
+          {
+            "cardId": "TLC_603",
+            "count": 2
+          }
+        ],
+        "class_name": "shaman",
+        "fingerprint": "0e1fa8f0af75"
+      },
+      "deckstring": null,
+      "engine_missing": [],
+      "previous_checkpoint_fingerprint": "standard-shared-1213",
+      "unknown_cards": [],
+      "weight": "general.pt"
+    },
+    "minion_shaman": {
+      "baseline": "bc-verified-minion_shaman",
+      "cards": [
+        "BE_349",
+        "BE_349",
+        "BE_870",
+        "BE_870",
+        "CATA_153",
+        "CATA_190h",
+        "CATA_497",
+        "CATA_565",
+        "CATA_565",
+        "CATA_722",
+        "CATA_722",
+        "CORE_DMF_067",
+        "CORE_DMF_067",
+        "CORE_GIL_531",
+        "CORE_GIL_531",
+        "CORE_KAR_061",
+        "CORE_UNG_205",
+        "CORE_UNG_809",
+        "CORE_UNG_809",
+        "CORE_WC_042",
+        "CORE_WC_042",
+        "DINO_411",
+        "DINO_411",
+        "EDR_856",
+        "JAIL_457",
+        "JAIL_457",
+        "JAIL_800",
+        "JAIL_850",
+        "TLC_603",
+        "TLC_603"
+      ],
+      "deck": {
+        "cards": [
+          {
+            "cardId": "BE_349",
+            "count": 2
+          },
+          {
+            "cardId": "BE_870",
+            "count": 2
+          },
+          {
+            "cardId": "CATA_153",
+            "count": 1
+          },
+          {
+            "cardId": "CATA_190h",
+            "count": 1
+          },
+          {
+            "cardId": "CATA_497",
+            "count": 1
+          },
+          {
+            "cardId": "CATA_565",
+            "count": 2
+          },
+          {
+            "cardId": "CATA_722",
+            "count": 2
+          },
+          {
+            "cardId": "CORE_DMF_067",
+            "count": 2
+          },
+          {
+            "cardId": "CORE_GIL_531",
+            "count": 2
+          },
+          {
+            "cardId": "CORE_KAR_061",
+            "count": 1
+          },
+          {
+            "cardId": "CORE_UNG_205",
+            "count": 1
+          },
+          {
+            "cardId": "CORE_UNG_809",
+            "count": 2
+          },
+          {
+            "cardId": "CORE_WC_042",
+            "count": 2
+          },
+          {
+            "cardId": "DINO_411",
+            "count": 2
+          },
+          {
+            "cardId": "EDR_856",
+            "count": 1
+          },
+          {
+            "cardId": "JAIL_457",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_800",
+            "count": 1
+          },
+          {
+            "cardId": "JAIL_850",
+            "count": 1
+          },
+          {
+            "cardId": "TLC_603",
+            "count": 2
+          }
+        ],
+        "class_name": "shaman",
+        "fingerprint": "0e1fa8f0af75"
+      },
+      "deckstring": null,
+      "engine_missing": [],
+      "previous_checkpoint_fingerprint": "standard-shared-1213",
+      "prior_baseline": "dr-shaman-general",
+      "prior_weight": "general.pt",
+      "unknown_cards": [],
+      "weight": "minion_shaman-bc.pt"
+    },
+    "spell_shaman": {
+      "baseline": "bc-verified-spell_shaman",
+      "cards": [
+        "BE_114",
+        "BE_114",
+        "BE_349",
+        "BE_349",
+        "CAP_407",
+        "CAP_407",
+        "CATA_561",
+        "CATA_561",
+        "CATA_567",
+        "CATA_567",
+        "CATA_568",
+        "CATA_568",
+        "CORE_GIL_836",
+        "CORE_GIL_836",
+        "DINO_406",
+        "DINO_406",
+        "JAIL_458",
+        "JAIL_800",
+        "JAIL_801",
+        "JAIL_801",
+        "JAIL_803",
+        "JAIL_803",
+        "JAIL_805",
+        "JAIL_805",
+        "JAIL_987",
+        "JAIL_987",
+        "TIME_215",
+        "TIME_215",
+        "TIME_218",
+        "TIME_218"
+      ],
+      "deck": {
+        "cards": [
+          {
+            "cardId": "BE_114",
+            "count": 2
+          },
+          {
+            "cardId": "BE_349",
+            "count": 2
+          },
+          {
+            "cardId": "CAP_407",
+            "count": 2
+          },
+          {
+            "cardId": "CATA_561",
+            "count": 2
+          },
+          {
+            "cardId": "CATA_567",
+            "count": 2
+          },
+          {
+            "cardId": "CATA_568",
+            "count": 2
+          },
+          {
+            "cardId": "CORE_GIL_836",
+            "count": 2
+          },
+          {
+            "cardId": "DINO_406",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_458",
+            "count": 1
+          },
+          {
+            "cardId": "JAIL_800",
+            "count": 1
+          },
+          {
+            "cardId": "JAIL_801",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_803",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_805",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_987",
+            "count": 2
+          },
+          {
+            "cardId": "TIME_215",
+            "count": 2
+          },
+          {
+            "cardId": "TIME_218",
+            "count": 2
+          }
+        ],
+        "class_name": "shaman",
+        "fingerprint": "d91dbbf81e71"
+      },
+      "deckstring": null,
+      "engine_missing": [],
+      "previous_checkpoint_fingerprint": "d91dbbf81e71",
+      "prior_baseline": "old-shaman-29f293d8a61a",
+      "prior_weight": "spell.pt",
+      "unknown_cards": [],
+      "weight": "spell_shaman-bc.pt"
+    },
+    "warlock_face": {
+      "baseline": "dr-shaman-general",
+      "cards": [
+        "BE_005",
+        "BE_005",
+        "BE_086",
+        "BE_086",
+        "BE_726",
+        "BE_726",
+        "BE_EVENT_103",
+        "BE_EVENT_103",
+        "CAP_404",
+        "CORE_CS2_062",
+        "CORE_CS2_062",
+        "EDR_482",
+        "EDR_482",
+        "END_016",
+        "END_016",
+        "JAIL_398",
+        "JAIL_398",
+        "JAIL_509",
+        "JAIL_511",
+        "JAIL_511",
+        "JAIL_513",
+        "JAIL_513",
+        "JAIL_514",
+        "JAIL_514",
+        "JAIL_997",
+        "JAIL_997",
+        "TIME_027",
+        "TIME_027",
+        "TLC_451",
+        "TLC_451"
+      ],
+      "deck": {
+        "cards": [
+          {
+            "cardId": "BE_005",
+            "count": 2
+          },
+          {
+            "cardId": "BE_086",
+            "count": 2
+          },
+          {
+            "cardId": "BE_726",
+            "count": 2
+          },
+          {
+            "cardId": "BE_EVENT_103",
+            "count": 2
+          },
+          {
+            "cardId": "CAP_404",
+            "count": 1
+          },
+          {
+            "cardId": "CORE_CS2_062",
+            "count": 2
+          },
+          {
+            "cardId": "EDR_482",
+            "count": 2
+          },
+          {
+            "cardId": "END_016",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_398",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_509",
+            "count": 1
+          },
+          {
+            "cardId": "JAIL_511",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_513",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_514",
+            "count": 2
+          },
+          {
+            "cardId": "JAIL_997",
+            "count": 2
+          },
+          {
+            "cardId": "TIME_027",
+            "count": 2
+          },
+          {
+            "cardId": "TLC_451",
+            "count": 2
+          }
+        ],
+        "class_name": "warlock",
+        "fingerprint": "d87a9545ce1e"
+      },
+      "deckstring": "AAECAf0GAq3ZB9LgBw6PnwTRggeEmQelrQfGsgfb1wfe1wex2Qe32QeN3AeK9gea9gfp+Qf6iQgAAA==",
+      "engine_missing": [],
+      "previous_checkpoint_fingerprint": "standard-shared-1213",
+      "unknown_cards": [],
+      "weight": "general.pt"
+    }
+  },
+  "engine_sha256": {
+    "Bridge.deps.json": "7d540c79fade1b638a55c337b8adf7dac876d7705edcf04c88c045b3bfd27dcb",
+    "Bridge.dll": "141d972d234043cd937d2b7f0ba4cfb7b5bccf2357af701a1d227f15eb51909d",
+    "Bridge.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+    "HsSim.dll": "ecb586b14d6ec793ef828bf32a17d2cfa5e5d1f0f46fc64353286233d724a8c5",
+    "SabberStoneCore.dll": "53e8521c68ed679a10110a364e4ef8b9140b8840707a9de15cf9c7756d4f5634"
+  },
+  "entropy": 0.003,
+  "epochs": 2,
+  "eval_pairs": 100,
+  "evaluation_seed_base": 46300000,
+  "gae": 0.95,
+  "games_by_stage": [
+    512,
+    1536,
+    2960,
+    5008
+  ],
+  "local_files": {
+    "Bridge.dll": "141d972d234043cd937d2b7f0ba4cfb7b5bccf2357af701a1d227f15eb51909d",
+    "SabberStoneCore.dll": "53e8521c68ed679a10110a364e4ef8b9140b8840707a9de15cf9c7756d4f5634",
+    "druid_cook-bc.pt": "1a4b4349882c4bf3e1603e931e7792fd8fb206c5fbe282324fdfc4e3c2f5686d",
+    "minion_shaman-bc.pt": "2f618d49af35a26a427e43e4901585c79dde4ca6f77978d8ee4ac1ff4305307e",
+    "pilot.py": "ba9338a92027b8df5b9915ab41ddba57fef31d45134d040dcce8ea9b768621c1",
+    "refit.py": "76f4807ea3707a56f0910f4b6af5e1684e33eed2a462ba3ebac8991df4077edf",
+    "spell.pt": "30b67db48bf06e15951fc71ad5ad9ee3e992d3103a9049f3a7fc270661630760",
+    "spell_shaman-bc.pt": "eb200f9491b8bd3cef974b7a9b8df9b888cc2f3dcbc0be3a24718ed1fe94c719"
+  },
+  "max_steps": 700,
+  "minibatch": 64,
+  "opponents": [
+    "demonhunter_cthun",
+    "frozen_minion_shaman",
+    "druid_cthun",
+    "spell_shaman"
+  ],
+  "policy_lr": 3e-05,
+  "reference_kl": 0.02,
+  "remote_files": {
+    "Bridge.deps.json": "7d540c79fade1b638a55c337b8adf7dac876d7705edcf04c88c045b3bfd27dcb",
+    "Bridge.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+    "HsSim.dll": "ecb586b14d6ec793ef828bf32a17d2cfa5e5d1f0f46fc64353286233d724a8c5",
+    "ai_contract.py": "feb2d74c135ea6da854ed9250d91d1aa62c9b45e35c914678f7f74b9a4a02c62",
+    "arena.py": "bc4ee26b33df76b611df6a5dea9b31c357ceccbb58dedbc671b958abb61e85d9",
+    "deck_policy.py": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130",
+    "dh.pt": "5894a19ec56db9fd90c0899a77521f1d03649eac8ad042f9317ac9c0326223b1",
+    "general.pt": "1cc6fcf96c91386b102b76f8c71ad6fee9c51a964534410ff96963b8728e258d",
+    "specialist.pt": "4c3b2501c1dddf42d4ea58ed6fa28e0681cfea557bff187127c2a9e5274f6aa6"
+  },
+  "repair": {
+    "candidate": "zombeast",
+    "prior_engine": {
+      "Bridge.deps.json": "7d540c79fade1b638a55c337b8adf7dac876d7705edcf04c88c045b3bfd27dcb",
+      "Bridge.dll": "141d972d234043cd937d2b7f0ba4cfb7b5bccf2357af701a1d227f15eb51909d",
+      "Bridge.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+      "HsSim.dll": "ecb586b14d6ec793ef828bf32a17d2cfa5e5d1f0f46fc64353286233d724a8c5",
+      "SabberStoneCore.dll": "7fc7ec27a614b76961fa7027e2b349a4caab15f0418631f50370b545e278509f"
+    },
+    "proof": {
+      "action": 97,
+      "card": "MEND_045",
+      "next_turn": 18,
+      "seed": 20131534
+    }
+  },
+  "rollout_batch": 64,
+  "ruleset": "37.2.2-standard-260263-candidate1",
+  "terminal_rewards": {
+    "LOST": -1,
+    "TIED": 0,
+    "WON": 1
+  },
+  "tools": {
+    "lethal": false,
+    "scripted_mulligan": false,
+    "search": false,
+    "turn_guard": false
+  },
+  "train_decks": [
+    "spell_shaman"
+  ],
+  "training_seed_base": 26300000,
+  "value_lr": 0.0003,
+  "weights": {
+    "dh.pt": {
+      "input_sha256": "5894a19ec56db9fd90c0899a77521f1d03649eac8ad042f9317ac9c0326223b1",
+      "source_sha256": "7e2f7b119a11d007687229af75f8b358b7359535753bf5f3e2984391bbfa1aab"
+    },
+    "druid_cook-bc.pt": {
+      "bc_metadata_sha256": "c1eb280aac2b395491ca803afcb1c35ec2a47a162a221c58d57b680c73113ccd",
+      "input_sha256": "1a4b4349882c4bf3e1603e931e7792fd8fb206c5fbe282324fdfc4e3c2f5686d",
+      "source_sha256": "1a4b4349882c4bf3e1603e931e7792fd8fb206c5fbe282324fdfc4e3c2f5686d"
+    },
+    "general.pt": {
+      "input_sha256": "1cc6fcf96c91386b102b76f8c71ad6fee9c51a964534410ff96963b8728e258d",
+      "source_sha256": "1cc6fcf96c91386b102b76f8c71ad6fee9c51a964534410ff96963b8728e258d"
+    },
+    "minion_shaman-bc.pt": {
+      "bc_metadata_sha256": "6b3b28a912c6f5f2634ae6830cac8f466bdfb64731d565fc6ec22a6ddd18184e",
+      "input_sha256": "2f618d49af35a26a427e43e4901585c79dde4ca6f77978d8ee4ac1ff4305307e",
+      "source_sha256": "2f618d49af35a26a427e43e4901585c79dde4ca6f77978d8ee4ac1ff4305307e"
+    },
+    "specialist.pt": {
+      "input_sha256": "4c3b2501c1dddf42d4ea58ed6fa28e0681cfea557bff187127c2a9e5274f6aa6",
+      "source_sha256": "4c3b2501c1dddf42d4ea58ed6fa28e0681cfea557bff187127c2a9e5274f6aa6"
+    },
+    "spell.pt": {
+      "input_sha256": "30b67db48bf06e15951fc71ad5ad9ee3e992d3103a9049f3a7fc270661630760",
+      "source_sha256": "93ea467654eae80adeaeb7eb52df7d66968e33ebd51a2323e2be6b5b07af99c2"
+    },
+    "spell_shaman-bc.pt": {
+      "bc_metadata_sha256": "0125841ee3263513d2a1bc765d7d0dce698fb59944ac1464e2fe3ba6a244abad",
+      "input_sha256": "eb200f9491b8bd3cef974b7a9b8df9b888cc2f3dcbc0be3a24718ed1fe94c719",
+      "source_sha256": "eb200f9491b8bd3cef974b7a9b8df9b888cc2f3dcbc0be3a24718ed1fe94c719"
+    }
+  }
+}

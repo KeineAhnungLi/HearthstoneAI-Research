@@ -1,0 +1,92 @@
+{
+  "after": {
+    "action": {
+      "correct": 391,
+      "n": 650
+    },
+    "all": {
+      "correct": 494,
+      "n": 760
+    },
+    "changed": {
+      "correct": 88,
+      "n": 221
+    },
+    "choice": {
+      "correct": 74,
+      "n": 78
+    },
+    "mulligan": {
+      "correct": 29,
+      "n": 32
+    }
+  },
+  "before": {
+    "action": {
+      "correct": 455,
+      "n": 650
+    },
+    "all": {
+      "correct": 539,
+      "n": 760
+    },
+    "changed": {
+      "correct": 0,
+      "n": 221
+    },
+    "choice": {
+      "correct": 78,
+      "n": 78
+    },
+    "mulligan": {
+      "correct": 6,
+      "n": 32
+    }
+  },
+  "data": {
+    "counts": {
+      "train_games": 160,
+      "train_rows": 3601,
+      "validation_games": 32,
+      "validation_rows": 760
+    },
+    "encoder": "5f284e1279168fd9a7ab446b38593d58f063d2454a644102f4da526b4f343130",
+    "parent_sha256": "1cc6fcf96c91386b102b76f8c71ad6fee9c51a964534410ff96963b8728e258d",
+    "phases": {
+      "train_action": 3062,
+      "train_choice": 379,
+      "train_mulligan": 160,
+      "validation_action": 650,
+      "validation_choice": 78,
+      "validation_mulligan": 32
+    },
+    "relabels": {
+      "train_avoid_proved_self_loss": 11,
+      "train_deck_mulligan": 137,
+      "train_preserve_temporary_mana": 7,
+      "train_proved_lethal": 48,
+      "train_verified_prefix": 250,
+      "train_visible_route": 532,
+      "validation_avoid_proved_self_loss": 4,
+      "validation_deck_mulligan": 26,
+      "validation_preserve_temporary_mana": 4,
+      "validation_proved_lethal": 12,
+      "validation_verified_prefix": 61,
+      "validation_visible_route": 114
+    },
+    "source": "synthetic_teacher_only"
+  },
+  "data_sha256": "8727d27ede3a111fb9235fe47f1e0bc0c3fc761bef05ad5193fb212f41d0ace1",
+  "device": "Tesla T4",
+  "epochs": 3,
+  "losses": [
+    1.4952670226524818,
+    1.2932686987799824,
+    1.180555782212843
+  ],
+  "ppo_kl_reference": "original general.pt",
+  "ppo_kl_sha256": "1cc6fcf96c91386b102b76f8c71ad6fee9c51a964534410ff96963b8728e258d",
+  "seconds": 19.476286332,
+  "smoke": false,
+  "student_sha256": "500451abd6daaa13b2dd0797010e465bbbbc246e1d30f1134821e2e8538e7f7c"
+}

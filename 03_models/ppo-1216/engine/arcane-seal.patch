@@ -1,0 +1,36 @@
+--- a/solostone/engine/SabberStoneCore/src/Actions/Balance3702.cs
++++ b/solostone/engine/SabberStoneCore/src/Actions/Balance3702.cs
+@@ -9,7 +9,9 @@
+ #else
+         public static bool Enabled => false;
+ #endif
+-        public static string Id => Enabled ? "37.2.2-standard-260263-candidate1" : "37.0.0-local";
++        public static string Id => Enabled ? "37.2.2-standard-260263-hf-20261216-arcane-seal" : "37.0.0-local";
++        // December 15 (US) / 16 (CN) server hotfix. Same client build, separate save identity.
++        public static int ArcaneSealCost => Enabled ? 5 : 4;
+         public static int CthunWrath => Enabled ? 6 : 7;
+         public static int CthunDomainHealth => Enabled ? 2 : 3;
+         public static int CthunFanaticHealth => Enabled ? 2 : 3;
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EVENT/BattleOfYshaarj.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EVENT/BattleOfYshaarj.cs
+@@ -18,6 +18,7 @@
+         [StandardCard("BE_EVENT_106", 132663)]
+         internal static void ArcaneSeal(Card card)
+         {
++            if (Balance3702.Enabled) card.SetPrintedCost(Balance3702.ArcaneSealCost);
+             card.Implemented = true;
+             card.ExcludeFromLegacyRandomPools = true;
+             card.Power = new Power { PowerTask = new DecisionSpellTask("event/BE_EVENT_106/v1",
+--- a/solostone/engine/SabberStoneCore/src/Model/OfflineCardPools.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/OfflineCardPools.cs
+@@ -80,8 +80,8 @@
+         private static bool Matches(OfflinePoolPolicy.Member m, CardClass heroClass, OfflinePoolFilter f)
+         {
+             string hero = ClassName(heroClass);
+-            // The frozen catalog predates these 37.0.2 printed stat and cost changes.
+-            var patched = Balance3702.Enabled && m.CardId is ("JAIL_444" or "CATA_581" or "BE_722" or "BE_036")
++            // The frozen catalog predates these printed stat and cost changes, including Arcane Seal.
++            var patched = Balance3702.Enabled && m.CardId is ("JAIL_444" or "CATA_581" or "BE_722" or "BE_036" or "BE_EVENT_106")
+                 ? OfflinePoolManifest.Definition(m) : null;
+             int attack = patched?.ATK ?? m.Attack;
+             int cost = patched?.Cost ?? m.Cost;

@@ -1,0 +1,232 @@
+{
+  "finished": 1080,
+  "steps": 82280,
+  "headToHead": {
+    "cook": [
+      261216106
+    ],
+    "minion": [],
+    "split": [
+      261216100,
+      261216101,
+      261216102,
+      261216103,
+      261216104,
+      261216105,
+      261216107,
+      261216108,
+      261216109,
+      261216110,
+      261216111
+    ]
+  },
+  "reasonPairs": {
+    "chance": 468,
+    "hidden_draw_or_zone_change": 364,
+    "unprojected_gift_pair": 83,
+    "rewind_requires_baseline": 28,
+    "own_deck_changed": 15,
+    "preview_InvalidOperationException": 2,
+    "preview_NotSupportedException": 9,
+    "limitations": 2,
+    "pending_event": 2,
+    "clone_legal_actions_changed": 4
+  },
+  "excludingExceptionsAndCloneDifferences": {
+    "minion": {
+      "games": 212,
+      "points": 126.0,
+      "rate": 0.5943396226415094
+    },
+    "minionBC": {
+      "games": 208,
+      "points": 108.0,
+      "rate": 0.5192307692307693
+    },
+    "cook": {
+      "games": 214,
+      "points": 142.0,
+      "rate": 0.6635514018691588
+    },
+    "cthun": {
+      "games": 206,
+      "points": 74.0,
+      "rate": 0.3592233009708738
+    },
+    "spell": {
+      "games": 200,
+      "points": 96.0,
+      "rate": 0.48
+    },
+    "face": {
+      "games": 214,
+      "points": 87.0,
+      "rate": 0.40654205607476634
+    },
+    "dh": {
+      "games": 208,
+      "points": 125.0,
+      "rate": 0.6009615384615384
+    },
+    "dhDynamic": {
+      "games": 210,
+      "points": 124.0,
+      "rate": 0.5904761904761905
+    },
+    "dhB": {
+      "games": 212,
+      "points": 110.0,
+      "rate": 0.5188679245283019
+    },
+    "blood": {
+      "games": 216,
+      "points": 58.0,
+      "rate": 0.26851851851851855
+    }
+  },
+  "firstSeat": {
+    "LOST": 431,
+    "WON": 649
+  },
+  "choices": {
+    "cook": {
+      "opening": 216,
+      "regular": 7485,
+      "forced": 1479
+    },
+    "minion": {
+      "opening": 216,
+      "opening_diff": 139,
+      "regular": 7106,
+      "forced": 1020,
+      "regular_diff": 1500
+    },
+    "dh": {
+      "opening": 216,
+      "regular": 6424,
+      "forced": 1213,
+      "regular_diff": 1824
+    },
+    "dhDynamic": {
+      "opening": 216,
+      "regular": 6576,
+      "regular_diff": 1838,
+      "forced": 1212
+    },
+    "minionBC": {
+      "opening": 216,
+      "regular": 7700,
+      "regular_diff": 2235,
+      "forced": 987,
+      "opening_diff": 136
+    },
+    "dhB": {
+      "opening": 216,
+      "regular": 5517,
+      "forced": 1282
+    },
+    "spell": {
+      "opening": 216,
+      "regular": 7817,
+      "forced": 976,
+      "regular_diff": 1995,
+      "opening_diff": 102
+    },
+    "face": {
+      "opening": 216,
+      "regular": 5185,
+      "forced": 772
+    },
+    "cthun": {
+      "opening": 216,
+      "regular": 7547,
+      "regular_diff": 1574,
+      "forced": 1328,
+      "opening_diff": 43
+    },
+    "blood": {
+      "opening": 216,
+      "regular": 6908,
+      "forced": 1586
+    }
+  },
+  "changed": {
+    "cook": {},
+    "minion": {
+      "deck_mulligan": 139,
+      "visible_route": 964,
+      "verified_prefix": 500,
+      "proved_lethal": 30,
+      "avoid_proved_self_loss": 3,
+      "preserve_temporary_mana": 3
+    },
+    "dh": {
+      "tempo": 309,
+      "plan_next": 1111,
+      "proof": 103,
+      "proof_next": 150,
+      "closing": 151
+    },
+    "dhDynamic": {
+      "tempo": 280,
+      "plan_next": 1155,
+      "proof": 102,
+      "proof_next": 152,
+      "closing": 149
+    },
+    "minionBC": {
+      "visible_route": 1404,
+      "verified_prefix": 775,
+      "proved_lethal": 54,
+      "deck_mulligan": 136,
+      "avoid_proved_self_loss": 2
+    },
+    "dhB": {},
+    "spell": {
+      "visible_route": 1196,
+      "verified_prefix": 763,
+      "deck_mulligan": 102,
+      "preserve_temporary_mana": 6,
+      "proved_lethal": 21,
+      "avoid_proved_self_loss": 9
+    },
+    "face": {},
+    "cthun": {
+      "defend": 483,
+      "follow_plan": 504,
+      "save_resource": 37,
+      "druid_planner": 391,
+      "elise_tier2_for_copy": 41,
+      "prevent_suicide": 8,
+      "spend_resource": 50,
+      "lethal": 15,
+      "cthun_complete_missing_2": 8,
+      "cthun_glare_clear": 12,
+      "finish_line": 33,
+      "elise_pick_copy": 16,
+      "cthun_play_for_pair": 2,
+      "elise_copy_cthun_first": 2,
+      "cthun_rotate_body": 3,
+      "cthun_complete_missing_4": 1,
+      "cthun_use_body": 3,
+      "cthun_empowered_volley": 3,
+      "cthun_play_for_volley": 4,
+      "dragon_discount_first": 1
+    },
+    "blood": {}
+  },
+  "sealMana": {
+    "5": 115,
+    "6": 14,
+    "7": 32,
+    "8": 22,
+    "9": 10,
+    "10": 2,
+    "11": 4,
+    "12": 3,
+    "13": 1,
+    "14": 2,
+    "15": 2,
+    "16": 1
+  }
+}

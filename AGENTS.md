@@ -6,3 +6,4 @@
 - 小改动从一条失败记录定点复走。比较算法时锁定引擎、座位、对手、种子与工具开关，记录失败和未完成对局。先做小实验，避免无提示启动整轮、万局训练或付费调用。
 - 排查入口为 cli.py doctor、cli.py replay、cli.py import-replay、cli.py train smoke 和 cli.py audit-astra。所有演示默认离线。保持 API 密钥只由本机环境提供，不要提交本地 .env、个人日志、原始录制、账本或访问凭证。
 - 输出面向玩家时标明版本、真实训练规模和实战分母。历史胜率只在对应实验环境下解释。
+- 12 月 16 日的五套牌 PPO 走 03_models/ppo-1216/HANDOFF.md。切换设备先 doctor、固定两局和小样本验收。未指定训练规模时不擅自开长训。按原目录保管 .work 里的 last.pt 与 run.json。旧版 cli.py 与 v0.1-research 指向原研究快照。

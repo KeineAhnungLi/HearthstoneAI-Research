@@ -1,0 +1,11 @@
+﻿配置,留牌改选 / 可选,实战改选 / 可选,仅一个合法动作,按原因计数
+主厨德 PPO,0/216（0.0%）,0/7485（0.0%）,1479,—
+随从萨 PPO＋搜索,139/216（64.4%）,1500/7106（21.1%）,1020,visible_route × 964、verified_prefix × 500、deck_mulligan × 139、proved_lethal × 30、avoid_proved_self_loss × 3、preserve_temporary_mana × 3
+瞎子 V6 固定,0/216（0.0%）,1824/6424（28.4%）,1213,plan_next × 1111、tempo × 309、closing × 151、proof_next × 150、proof × 103
+瞎子 V6 动态,0/216（0.0%）,1838/6576（28.0%）,1212,plan_next × 1155、tempo × 280、proof_next × 152、closing × 149、proof × 102
+随从萨 BC＋搜索,136/216（63.0%）,2235/7700（29.0%）,987,visible_route × 1404、verified_prefix × 775、deck_mulligan × 136、proved_lethal × 54、avoid_proved_self_loss × 2
+瞎子 PPO B,0/216（0.0%）,0/5517（0.0%）,1282,—
+法萨 PPO＋搜索,102/216（47.2%）,1995/7817（25.5%）,976,visible_route × 1196、verified_prefix × 763、deck_mulligan × 102、proved_lethal × 21、avoid_proved_self_loss × 9、preserve_temporary_mana × 6
+打脸术 PPO,0/216（0.0%）,0/5185（0.0%）,772,—
+克德 PPO＋规划,43/216（19.9%）,1574/7547（20.9%）,1328,follow_plan × 504、defend × 483、druid_planner × 391、spend_resource × 50、elise_tier2_for_copy × 41、save_resource × 37、finish_line × 33、elise_pick_copy × 16、lethal × 15、cthun_glare_clear × 12、prevent_suicide × 8、cthun_complete_missing_2 × 8、cthun_play_for_volley × 4、cthun_rotate_body × 3、cthun_use_body × 3、cthun_empowered_volley × 3、cthun_play_for_pair × 2、elise_copy_cthun_first × 2、cthun_complete_missing_4 × 1、dragon_discount_first × 1
+血 DK 旧专精,0/216（0.0%）,0/6908（0.0%）,1586,—

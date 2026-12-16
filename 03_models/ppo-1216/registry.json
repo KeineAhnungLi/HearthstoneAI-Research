@@ -1,0 +1,413 @@
+{
+  "cook": {
+    "slug": "druid_cook",
+    "parameters": 994321,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "policy_sha256": "14d7286e89184637fea21fb97b4913d9343be486fc8de3ffef160ea9ff34c085",
+    "training": {
+      "method": "PPO",
+      "completed_games": 10016,
+      "stage": 4,
+      "parent": "bc-verified-druid_cook",
+      "initial_sha256": "1a4b4349882c4bf3e1603e931e7792fd8fb206c5fbe282324fdfc4e3c2f5686d",
+      "terminal_rewards": {
+        "WON": 1,
+        "TIED": 0,
+        "LOST": -1
+      },
+      "tools_disabled": true
+    },
+    "resume_sha256": "8a4f70a9be92af2da0b975122f353ee44dff50a1e7292c7a0715c584275551b2",
+    "training_seed": 26100000,
+    "evaluation_seed": 46100000,
+    "receipt": {
+      "accepted": 10016,
+      "discarded": 0,
+      "reason": "complete",
+      "seconds": 20970.268084583,
+      "slug": "druid_cook",
+      "target": 10016
+    },
+    "phases": {
+      "action": 308536,
+      "choice": 55487,
+      "mulligan": 10016
+    },
+    "updates": 158,
+    "eval": {
+      "arms": {
+        "base": {
+          "games": 200,
+          "outcomes": {
+            "LOST": 94,
+            "WON": 106
+          },
+          "score": 0.53
+        },
+        "ppo": {
+          "games": 200,
+          "outcomes": {
+            "LOST": 36,
+            "WON": 164
+          },
+          "score": 0.82
+        }
+      },
+      "bootstrap_95": [
+        0.21,
+        0.37
+      ],
+      "complete_pairs": 100,
+      "ppo_minus_base": 0.29
+    }
+  },
+  "cthun": {
+    "slug": "druid_cthun",
+    "parameters": 786193,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "policy_sha256": "c28fd8ff4b2783ba8215efac82b2deb5c0200f7bec69b280160dd1065f96cb38",
+    "training": {
+      "method": "PPO",
+      "completed_games": 10016,
+      "stage": 4,
+      "parent": "dr-druid-specialist",
+      "initial_sha256": "4c3b2501c1dddf42d4ea58ed6fa28e0681cfea557bff187127c2a9e5274f6aa6",
+      "terminal_rewards": {
+        "WON": 1,
+        "TIED": 0,
+        "LOST": -1
+      },
+      "tools_disabled": true
+    },
+    "resume_sha256": "d08f3dc9def110e02edb4350edc9e81197780c0b27f5a6c46006d570398665a7",
+    "training_seed": 26000000,
+    "evaluation_seed": 46000000,
+    "receipt": {
+      "accepted": 10016,
+      "discarded": 4,
+      "reason": "complete",
+      "seconds": 26220.146783142,
+      "slug": "druid_cthun",
+      "target": 10016
+    },
+    "phases": {
+      "action": 303582,
+      "choice": 72362,
+      "mulligan": 10016
+    },
+    "updates": 158,
+    "eval": {
+      "arms": {
+        "base": {
+          "games": 198,
+          "outcomes": {
+            "LOST": 117,
+            "WON": 81
+          },
+          "score": 0.4090909090909091
+        },
+        "ppo": {
+          "games": 198,
+          "outcomes": {
+            "LOST": 83,
+            "WON": 115
+          },
+          "score": 0.5808080808080808
+        }
+      },
+      "bootstrap_95": [
+        0.1111111111111111,
+        0.23737373737373738
+      ],
+      "complete_pairs": 99,
+      "ppo_minus_base": 0.1717171717171717
+    }
+  },
+  "minion": {
+    "slug": "minion_shaman",
+    "parameters": 993809,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "policy_sha256": "d4850a9ed9d01ef9f4093bc51e235cb2170960bd993311369690b08b9860e5af",
+    "training": {
+      "method": "PPO",
+      "completed_games": 10016,
+      "stage": 4,
+      "parent": "bc-verified-minion_shaman",
+      "initial_sha256": "2f618d49af35a26a427e43e4901585c79dde4ca6f77978d8ee4ac1ff4305307e",
+      "terminal_rewards": {
+        "WON": 1,
+        "TIED": 0,
+        "LOST": -1
+      },
+      "tools_disabled": true
+    },
+    "resume_sha256": "f4168e816dcdfdb7e49c6201d88ef4cb8c9c6ca81cc3e6080fedd4bac89dca88",
+    "training_seed": 26200000,
+    "evaluation_seed": 46200000,
+    "receipt": {
+      "accepted": 10016,
+      "discarded": 2,
+      "reason": "complete",
+      "seconds": 14014.77793464,
+      "slug": "minion_shaman",
+      "target": 10016
+    },
+    "phases": {
+      "action": 326515,
+      "choice": 18196,
+      "mulligan": 10016
+    },
+    "updates": 158,
+    "eval": {
+      "arms": {
+        "base": {
+          "games": 200,
+          "outcomes": {
+            "LOST": 100,
+            "WON": 100
+          },
+          "score": 0.5
+        },
+        "ppo": {
+          "games": 200,
+          "outcomes": {
+            "LOST": 37,
+            "WON": 163
+          },
+          "score": 0.815
+        }
+      },
+      "bootstrap_95": [
+        0.245,
+        0.385
+      ],
+      "complete_pairs": 100,
+      "ppo_minus_base": 0.315
+    }
+  },
+  "spell": {
+    "slug": "spell_shaman",
+    "parameters": 663809,
+    "config": {
+      "dim": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15
+    },
+    "policy_sha256": "0029fc5d0bf1db8bbfb7f69d2fcee4f941c1ce376cfeeb3493008c11645fedee",
+    "training": {
+      "method": "PPO",
+      "completed_games": 10016,
+      "stage": 4,
+      "parent": "bc-verified-spell_shaman",
+      "initial_sha256": "eb200f9491b8bd3cef974b7a9b8df9b888cc2f3dcbc0be3a24718ed1fe94c719",
+      "terminal_rewards": {
+        "WON": 1,
+        "TIED": 0,
+        "LOST": -1
+      },
+      "tools_disabled": true
+    },
+    "resume_sha256": "701101b7055ac82c0f07cd772d78d88f24636d546e59509fbb857dd1a918ed08",
+    "training_seed": 26300000,
+    "evaluation_seed": 46300000,
+    "receipt": {
+      "accepted": 10016,
+      "discarded": 10,
+      "reason": "complete",
+      "seconds": 19290.675503594,
+      "slug": "spell_shaman",
+      "target": 10016
+    },
+    "phases": {
+      "action": 315735,
+      "choice": 38712,
+      "mulligan": 10016
+    },
+    "updates": 158,
+    "eval": {
+      "arms": {
+        "base": {
+          "games": 196,
+          "outcomes": {
+            "LOST": 121,
+            "WON": 75
+          },
+          "score": 0.3826530612244898
+        },
+        "ppo": {
+          "games": 196,
+          "outcomes": {
+            "LOST": 72,
+            "WON": 124
+          },
+          "score": 0.6326530612244898
+        }
+      },
+      "bootstrap_95": [
+        0.1836734693877551,
+        0.3163265306122449
+      ],
+      "complete_pairs": 98,
+      "ppo_minus_base": 0.25
+    }
+  },
+  "face": {
+    "slug": "warlock_face",
+    "parameters": 993041,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "policy_sha256": "73ba3089cb8974c2860377e5fe8536914ba30977fc509a9f0e736e3f2817616d",
+    "training": {
+      "method": "PPO",
+      "completed_games": 10016,
+      "stage": 4,
+      "parent": "dr-shaman-general",
+      "initial_sha256": "1cc6fcf96c91386b102b76f8c71ad6fee9c51a964534410ff96963b8728e258d",
+      "terminal_rewards": {
+        "WON": 1,
+        "TIED": 0,
+        "LOST": -1
+      },
+      "tools_disabled": true
+    },
+    "resume_sha256": "d9f6af02b7ebcf46454a8d36d38df849895529b12fc5c4a81e8aea0a948319b4",
+    "training_seed": 26400000,
+    "evaluation_seed": 46400000,
+    "receipt": {
+      "accepted": 10016,
+      "discarded": 1,
+      "reason": "complete",
+      "seconds": 12471.274257472,
+      "slug": "warlock_face",
+      "target": 10016
+    },
+    "phases": {
+      "action": 210343,
+      "choice": 21597,
+      "mulligan": 10016
+    },
+    "updates": 158,
+    "eval": {
+      "arms": {
+        "base": {
+          "games": 200,
+          "outcomes": {
+            "LOST": 164,
+            "TIED": 2,
+            "WON": 34
+          },
+          "score": 0.175
+        },
+        "ppo": {
+          "games": 200,
+          "outcomes": {
+            "LOST": 68,
+            "WON": 132
+          },
+          "score": 0.66
+        }
+      },
+      "bootstrap_95": [
+        0.4075,
+        0.56
+      ],
+      "complete_pairs": 100,
+      "ppo_minus_base": 0.485
+    }
+  },
+  "warm": {
+    "slug": "warlock_face",
+    "parameters": 993041,
+    "config": {
+      "dim": 128,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.15,
+      "consequences": "enabled"
+    },
+    "policy_sha256": "c8253f195b5777f971289b908c815ba51b830a9e7f0da3db49ca4debc665b7f6",
+    "training": {
+      "method": "search_student_then_ppo",
+      "completed_games": 10016,
+      "stage": 4,
+      "parent": "teacher-student.pt",
+      "initial_sha256": "500451abd6daaa13b2dd0797010e465bbbbc246e1d30f1134821e2e8538e7f7c",
+      "terminal_rewards": {
+        "WON": 1,
+        "TIED": 0,
+        "LOST": -1
+      },
+      "tools_disabled": true,
+      "reference_sha256": "1cc6fcf96c91386b102b76f8c71ad6fee9c51a964534410ff96963b8728e258d"
+    },
+    "resume_sha256": "3a4279190ab6555e3c02738c63fd192d26d0d792b0718f194f4eb7f0d3fd7e21",
+    "training_seed": 26400000,
+    "evaluation_seed": 46400000,
+    "receipt": {
+      "accepted": 10016,
+      "discarded": 1,
+      "reason": "complete",
+      "seconds": 6878.385827599,
+      "slug": "warlock_face",
+      "target": 10016
+    },
+    "phases": {
+      "action": 211861,
+      "choice": 22215,
+      "mulligan": 10016
+    },
+    "updates": 158,
+    "eval": {
+      "arms": {
+        "base": {
+          "games": 200,
+          "outcomes": {
+            "LOST": 165,
+            "TIED": 2,
+            "WON": 33
+          },
+          "score": 0.17
+        },
+        "ppo": {
+          "games": 200,
+          "outcomes": {
+            "LOST": 67,
+            "TIED": 2,
+            "WON": 131
+          },
+          "score": 0.66
+        }
+      },
+      "bootstrap_95": [
+        0.405,
+        0.5725
+      ],
+      "complete_pairs": 100,
+      "ppo_minus_base": 0.49
+    }
+  }
+}

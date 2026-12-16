@@ -1,0 +1,447 @@
+--- a/Bridge/EngineProtocol.cs
++++ b/Bridge/EngineProtocol.cs
+@@ -955,7 +955,20 @@
+     static bool priorMask;
+     // Cursed Catacombs and Waveshaping show an owner-only prompt whose proxy cards
+     // point at deck entities. Keep only those exact bindings on the fair clone.
++    static bool TrackingOffer(Game copy,IPlayable real) {
++        var actor=copy.CurrentPlayer;
++        var pick=actor.Choice;
++        // Tracking offers the real entities themselves. Do not infer any other
++        // identity from deck position and never grant access to another player's deck.
++        return pick?.ChoiceType==ChoiceType.GENERAL && pick.ChoiceAction==ChoiceAction.STACK
++            && copy.IdEntityDic.TryGetValue(pick.SourceId,out var source)
++            && source.Controller.Id==actor.Id && source.Card.Id is "CORE_DS1_184" or "DS1_184"
++            && real.Controller.Id==actor.Id && real.Zone==actor.DeckZone && real is not Unknown
++            && real.AppliedEnchantments?.Any()!=true && real[GameTag.DARK_GIFT_ENTITY]==0
++            && pick.Choices.Contains(real.Id);
++    }
+     static bool PublicDeckOffer(Game copy,IPlayable real) {
++        if(TrackingOffer(copy,real))return true;
+         var actor=copy.CurrentPlayer;
+         var choice=actor.Choice;
+         if(choice?.ChoiceType!=ChoiceType.GENERAL||choice.ChoiceAction!=ChoiceAction.STACK
+@@ -967,6 +980,31 @@
+             && offer[DiscoverRealRules.BoundEntity]==real.Id && offer.Card.Id==real.Card.Id
+             && offer.Cost==real.Cost && offer.Zone==actor.SetasideZone);
+     }
++    // The policy sees card options and already applied Dark Gifts. It is not
++    // given the pending gift-to-option mapping, even for generated options.
++    // Never consult the gift IDs or rank actions via an unprojected pairing.
++    static bool UnprojectedGift(Game copy) =>
++        copy.CurrentPlayer.Choice is Choice prompt
++        && copy.IdEntityDic.TryGetValue(prompt.SourceId,out var executor)
++        && executor.Controller==copy.CurrentPlayer && executor.Card.Id=="EDR_102t";
++    // Only the current player's already offered proxies on the *fair* copy.
++    // A hidden attachment on any bound card invalidates the entire comparison.
++    // Do not identify the card or return an inferred attachment to the policy.
++    static bool IncompleteDeckPrompt(Game copy) {
++        var actor=copy.CurrentPlayer;
++        var pick=actor.Choice;
++        if(pick?.ChoiceType!=ChoiceType.GENERAL || pick.ChoiceAction!=ChoiceAction.STACK
++            || !copy.IdEntityDic.TryGetValue(pick.SourceId,out var source)
++            || source.Controller!=actor || source.Card.Id is not ("TIME_701" or "TLC_451")) return false;
++        foreach(int id in pick.Choices) {
++            if(!copy.IdEntityDic.TryGetValue(id,out var offer)||offer.Controller!=actor
++               || offer.Zone!=actor.SetasideZone || offer[GameTag.CREATOR]!=source.Id) continue;
++            if(copy.IdEntityDic.TryGetValue(offer[DiscoverRealRules.BoundEntity],out var real)
++               && real.Controller==actor && real.Zone==actor.DeckZone && real is not Unknown
++               && real.Card.Id==offer.Card.Id && real.AppliedEnchantments?.Any()==true) return true;
++        }
++        return false;
++    }
+     static Game PlanningClone(bool strict) {
+         if(!Object.ReferenceEquals(planSource,game)||planRevision!=revision||strict!=priorMask) {
+             var v=FairBotState.Create(game,game.CurrentPlayer.PlayerId,27191,DeckStyle.Tempo,new FairOptions{ StrictPlanningMask=strict });
+@@ -976,6 +1014,8 @@
+             var listed=game.CurrentPlayer.DeckCards.OrderBy(c=>c.Id).ToArray();
+             t.CurrentPlayer.DeckCards.Clear();
+             t.CurrentPlayer.DeckCards.AddRange(listed);
++            // No template is returned or cached when the prompt is incomplete.
++            if (strict && IncompleteDeckPrompt(t)) return null;
+             if (t.CurrentOpponent.HandZone.Any(x=>x is not Unknown)
+                 ||t.CurrentOpponent.DeckZone.Any(x=>x is not Unknown)
+                 ||t.CurrentPlayer.DeckZone.Any(x=>x is not Unknown&&!(strict&&PublicDeckOffer(t,x))))
+@@ -995,6 +1035,7 @@
+         if(path.Length>16)throw new ArgumentException("Plan preview requires 0–16 actions");
+         if(eventHost.Waiting||EventContinuationRules.HasPending(game))
+             return new {status="unknown",reason="pending_event"};
++        if(strict && UnprojectedGift(game))return new {status="unknown",reason="unprojected_gift_pair"};
+         int[] choices=outcomeOnly&&request.TryGetProperty("randomChoices",out var tape)
+             ? tape.EnumerateArray().Select(x=>x.GetInt32()).ToArray() : Array.Empty<int>();
+         int cursor=0;
+@@ -1003,6 +1044,7 @@
+         var history=events.TakeLast(30).ToList();
+         try {
+             var branch=PlanningClone(strict);
++            if(branch==null)return new {status="unknown",reason="unsupported_public_offer"};
+             // The fair simulation drops the Rewind transaction and has already
+             // kept the settled result. Only the exact public Keep option is
+             // equivalent. Never restore the authoritative baseline into a preview.
+@@ -1028,6 +1070,8 @@
+                 var actor=branch.ControllerById(owner);var enemy=actor.Opponent;
+                 if(branch.State==State.COMPLETE||branch.CurrentPlayer.Id!=owner||enemy.Choice!=null)
+                     return new {status="unknown",reason="turn_boundary"};
++                if(strict && UnprojectedGift(branch))return new {status="unknown",reason="unprojected_gift_pair"};
++                if(strict && IncompleteDeckPrompt(branch))return new {status="unknown",reason="unsupported_public_offer"};
+                 var legal=GuardLegal(branch);
+                 if(index<0||index>=legal.Count||legal[index].Controller.Id!=owner
+                     ||actor.Choice?.ChoiceType==ChoiceType.MULLIGAN)
+@@ -1041,10 +1085,12 @@
+                 int promised=0;
+                 if(hasOffer) {
+                     if(action is not ChooseTask ct||ct.Choices.Count!=1
+-                       ||!branch.IdEntityDic.TryGetValue(ct.Choices.Single(),out var offer)
+-                       ||!branch.IdEntityDic.TryGetValue(offer[DiscoverRealRules.BoundEntity],out var real)
+-                       ||!PublicDeckOffer(branch,real))return new {status="unknown",reason="unsupported_public_offer"};
+-                    promised=real.Id;
++                       ||!branch.IdEntityDic.TryGetValue(ct.Choices.Single(),out var offer))
++                        return new {status="unknown",reason="unsupported_public_offer"};
++                    if(TrackingOffer(branch,offer))promised=offer.Id;
++                    else if(branch.IdEntityDic.TryGetValue(offer[DiscoverRealRules.BoundEntity],out var real)
++                        && PublicDeckOffer(branch,real))promised=real.Id;
++                    else return new {status="unknown",reason="unsupported_public_offer"};
+                 }
+                 var enemyDeck=enemy.DeckZone.ToDictionary(c=>c.Id);
+                 var enemyHand=enemy.HandZone.Select(c=>c.Id).Order().ToArray();
+--- a/Bridge/FairBotState.cs
++++ b/Bridge/FairBotState.cs
+@@ -1437,7 +1437,11 @@
+         attachments.RemoveAll(a => fires.Contains(a));
+         foreach (var actor in attachments)
+         {
+-            if (actor.Target.AppliedEnchantments?.Contains(actor) == true) actor.Remove();
++            if (actor.Target.AppliedEnchantments?.Contains(actor) == true)
++            {
++                if (ReferenceEquals(actor.Target, old)) actor.RemoveForHiddenReplacement(old);
++                else actor.Remove();
++            }
+             else { actor.ActivatedTrigger?.Remove(); actor.OngoingEffect?.Remove(); }
+         }
+ #endif
+--- a/solostone/engine/SabberStoneCore/src/Actions/AfterAttackRules.cs
++++ b/solostone/engine/SabberStoneCore/src/Actions/AfterAttackRules.cs
+@@ -29,6 +29,8 @@
+ 
+         private static IPlayable[] PendingEntries(Game game) => PayloadRules.Entries(game.Player1.Hero, Pending)
+             .Concat(PayloadRules.Entries(game.Player2.Hero, Pending)).OrderBy(e => e.Id).ToArray();
++
++        internal static bool HasPending(Game game) => PendingEntries(game).Length != 0;
+ 
+         internal static EffectFrame TakeNext(Game game)
+         {
+--- a/solostone/engine/SabberStoneCore/src/Actions/Balance3702.cs
++++ b/solostone/engine/SabberStoneCore/src/Actions/Balance3702.cs
+@@ -9,7 +9,9 @@
+ #else
+         public static bool Enabled => false;
+ #endif
+-        public static string Id => Enabled ? "37.2.2-standard-260263-candidate1" : "37.0.0-local";
++        public static string Id => Enabled ? "37.2.2-standard-260263-hf-20261216-arcane-seal" : "37.0.0-local";
++        // December 15 (US) / 16 (CN) server hotfix. Same client build, separate save identity.
++        public static int ArcaneSealCost => Enabled ? 5 : 4;
+         public static int CthunWrath => Enabled ? 6 : 7;
+         public static int CthunDomainHealth => Enabled ? 2 : 3;
+         public static int CthunFanaticHealth => Enabled ? 2 : 3;
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Core2026/Tracking.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Core2026/Tracking.cs
+@@ -4,6 +4,7 @@
+ using SabberStoneCore.Enchants;
+ using SabberStoneCore.Enums;
+ using SabberStoneCore.Model;
++using SabberStoneCore.Model.Entities;
+ using SabberStoneCore.Tasks.SimpleTasks;
+ 
+ namespace SabberStoneCore.CardSets.Client.Core2026
+@@ -27,10 +28,28 @@
+                 if (picks.Count > 0)
+                 {
+                     Generic.CreateChoice(c, s, ChoiceType.GENERAL, ChoiceAction.STACK, picks);
+-                    c.Choice.AfterChooseTask = new CustomTask((game, player, source, chosen, _) =>
+-                        Generic.Draw(player, player.DeckZone.ToList().IndexOf(chosen)));
++                    c.Choice.AfterChooseTask = new DrawTrackingSelectionTask();
+                 }
+             }) };
+         }
+     }
+ }
++
++namespace SabberStoneCore.Tasks.SimpleTasks
++{
++    // The live choice owns a real entity from the player's deck. Persist a named,
++    // stateless continuation instead of serializing a runtime-created delegate.
++    internal sealed class DrawTrackingSelectionTask : SimpleTask
++    {
++        public override TaskState Process(in Game game, in Controller controller,
++            in IEntity source, in IPlayable target, in TaskStack stack = null)
++        {
++            if (target == null || target.Controller != controller) return TaskState.STOP;
++            int index = controller.DeckZone.ToList().IndexOf(target);
++            if (index < 0) return TaskState.STOP;
++            using var historyShuffle = game.Facts.Shuffle(controller.Id);
++            Generic.Draw(controller, index);
++            return TaskState.COMPLETE;
++        }
++    }
++}
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EVENT/BattleOfYshaarj.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/EVENT/BattleOfYshaarj.cs
+@@ -18,6 +18,7 @@
+         [StandardCard("BE_EVENT_106", 132663)]
+         internal static void ArcaneSeal(Card card)
+         {
++            if (Balance3702.Enabled) card.SetPrintedCost(Balance3702.ArcaneSealCost);
+             card.Implemented = true;
+             card.ExcludeFromLegacyRandomPools = true;
+             card.Power = new Power { PowerTask = new DecisionSpellTask("event/BE_EVENT_106/v1",
+--- a/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/Platysaur.cs
++++ b/solostone/engine/SabberStoneCore/src/CardSets/Client/Sets/THE_LOST_CITY/Platysaur.cs
+@@ -25,6 +25,7 @@
+         {
+             card.Implemented = true;
+             card.Power = new Power { DeathrattleTask = new CustomTask((g, c, s, t, stack) => {
++                if (t is Enchantment) g.CheckPrivateDrawLink(c);
+                 if (t is Enchantment memory && g.IdEntityDic.TryGetValue(memory.ScriptTag1, out var drawn) && drawn.Zone == c.HandZone)
+                     new DiscardTask(EntityType.TARGET).Process(g, c, s, drawn);
+             }) };
+--- a/solostone/engine/SabberStoneCore/src/Effects/SelectEntityThenContinueTask.cs
++++ b/solostone/engine/SabberStoneCore/src/Effects/SelectEntityThenContinueTask.cs
+@@ -50,13 +50,17 @@
+             return TaskState.SUSPENDED;
+         }
+ 
+-        internal bool IsEligible(Game game, Controller controller, EffectFrame frame, int id)
++        internal bool IsEligible(Game game, Controller controller, EffectFrame frame, int id, bool inFlight = false)
+         {
+             if (Spec == null) return game.IdEntityDic.TryGetValue(id, out var entity) &&
+                 entity.Controller == controller && entity.Zone == controller.HandZone;
+             if (!frame.OfferEntityIds.Contains(id)) return false;
+             // Cost and character getters warm caches. Isolate validation of untrusted answers.
+-            if (Spec.IsBoard || Spec.MaximumCurrentCost.HasValue)
++            // An in-flight automatic recipe has just rebuilt the offer via Matches on this
++            // same game. Recheck the selector there, including target scope and exclusions.
++            // CloneExact is illegal while legacy scopes are active. Normal external
++            // requests still validate on an isolated copy as before.
++            if (!inFlight && (Spec.IsBoard || Spec.MaximumCurrentCost.HasValue))
+             {
+                 var copy = game.CloneExact();
+                 return SelectorSpec.Matches(copy, copy.ControllerById(controller.Id), frame, Spec, id);
+--- a/solostone/engine/SabberStoneCore/src/Enchants/AuraEffects.cs
++++ b/solostone/engine/SabberStoneCore/src/Enchants/AuraEffects.cs
+@@ -220,7 +220,7 @@
+ 
+ 		public bool Rush
+ 		{
+-			get => _data[8] > 0;
++			get => Type == CardType.MINION && _data[8] > 0;
+ 			set => _data[8] = value ? 1 : 0;
+ 		}
+ 
+--- a/solostone/engine/SabberStoneCore/src/Model/AnalysisRandom.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/AnalysisRandom.cs
+@@ -19,6 +19,14 @@
+         internal void CheckAnalysisDraw(IPlayable playable)
+         {
+             if (rejectUnknownAnalysisDraws && playable is Unknown) throw new HiddenAnalysisDrawException();
++        }
++
++        // A public effect can depend on a private draw-to-hand link. A strict
++        // preview must stop before even consulting a projected entity number.
++        internal void CheckPrivateDrawLink(Controller owner)
++        {
++            if (rejectUnknownAnalysisDraws && owner != CurrentPlayer)
++                throw new HiddenAnalysisDrawException();
+         }
+ 
+         private int analysisReadyPlay;
+--- a/solostone/engine/SabberStoneCore/src/Model/Entities/Enchantment.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/Entities/Enchantment.cs
+@@ -417,8 +417,20 @@
+             if (aura != null) Power.Aura?.Activate(this);
+         }
+ 
+-		public void Remove()
+-		{
++		public void Remove() => RemoveCore(refreshDisplay: true);
++
++        // Used only while the fair copy is discarding this target's identity.
++        // A private card's display can depend on its unprojected residence.
++        // A normal removal must still refresh the visible counters.
++        public void RemoveForHiddenReplacement(IPlayable removed)
++        {
++            if (!ReferenceEquals(removed, Target))
++                throw new ArgumentException("Replacement must own this enchantment.");
++            RemoveCore(refreshDisplay: !Game.HistoryFacts.IsProjected);
++        }
++
++        private void RemoveCore(bool refreshDisplay)
++        {
+             if (_rebindingController) return;
+             Actions.InfinityRules.Removing(this);
+             // A committed bearer's normal text can put it in the graveyard before its after-play event.
+@@ -465,7 +477,7 @@
+             if (Power.Enchant?.Effects.Any(effect => effect.Tag == GameTag.CHOOSE_BOTH) == true
+                 && !Target.AppliedEnchantments.Any(e => e.Power.Enchant?.Effects.Any(effect => effect.Tag == GameTag.CHOOSE_BOTH) == true))
+                 Target[GameTag.CHOOSE_BOTH] = 0;
+-            if (removedPayload && Target is IPlayable payloadTarget) payloadTarget.Card.UpdateHistoryDisplays(payloadTarget);
++            if (refreshDisplay && removedPayload && Target is IPlayable payloadTarget) payloadTarget.Card.UpdateHistoryDisplays(payloadTarget);
+             if (gift)
+             {
+                 this[GameTag.ZONE] = (int)Enums.Zone.REMOVEDFROMGAME;
+--- a/solostone/engine/SabberStoneCore/src/Model/Events/ResolutionScheduler.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/Events/ResolutionScheduler.cs
+@@ -158,6 +158,10 @@
+             Func<Controller, int> select = null, bool isolatePendingChoice = false)
+         {
+             if (HasSuspendedEffect && !isolatePendingChoice) throw new InvalidOperationException("Cannot cast over a pending player decision.");
++            // An isolated trigger can suspend inside the enclosing attack's death
++            // pass. Its automatic answer must not pop the attacker's queued prompt.
++            // ResolveAttackBlock will drain that payload after cleanup in its own scope.
++            bool deferOuterAttack = isolatePendingChoice && Actions.AfterAttackRules.HasPending(game);
+             var caller = _effects;
+             var player1Choice = game.Player1.Choice;
+             var player2Choice = game.Player2.Choice;
+@@ -178,9 +182,9 @@
+                     var observed = select == null ? game.TakeAnalysisAutomaticSelection(choice.SourceId) : null;
+                     if (observed != null)
+                         selected = choice.Choices.Single(id => game.IdEntityDic[id].Card.Id == observed);
+-                    if ((select != null || observed != null) && (!choice.Choices.Contains(selected) || !ValidateSelection(game, selected)))
++                    if ((select != null || observed != null) && (!choice.Choices.Contains(selected) || !ValidateSelectionCore(game, selected, duringAutomaticEffect: true)))
+                         throw new InvalidOperationException("Invalid hosted event selection.");
+-                    ResumeEffect(game, selected);
++                    ResumeEffectCore(game, selected, !deferOuterAttack);
+                 }
+             }
+             finally
+@@ -191,7 +195,10 @@
+             }
+         }
+ 
+-        internal void ResumeEffect(Game game, int selected)
++        internal void ResumeEffect(Game game, int selected) =>
++            ResumeEffectCore(game, selected, flushAttack: true);
++
++        private void ResumeEffectCore(Game game, int selected, bool flushAttack)
+         {
+             var frame = SuspendedEffect ?? throw new InvalidOperationException("No suspended effect.");
+             game.Facts.AdmitDefinition(game.IdEntityDic[selected].Card);
+@@ -220,7 +227,7 @@
+             Actions.AutoPlayRules.DrainDiscover(game.ControllerById(frame.ControllerId));
+             // Nested frames share the root's source; a parked Outcast play also owns the work it queued.
+             Actions.OutcastRules.AfterResume(game, frame.SourceId);
+-            Actions.AfterAttackRules.Flush(game);
++            if (flushAttack) Actions.AfterAttackRules.Flush(game);
+         }
+ 
+         internal void CancelSuspendedEffect(Game game)
+@@ -325,12 +332,15 @@
+             return TaskState.COMPLETE;
+         }
+ 
+-        internal bool ValidateSelection(Game game, int selected)
++        internal bool ValidateSelection(Game game, int selected) =>
++            ValidateSelectionCore(game, selected, duringAutomaticEffect: false);
++
++        private bool ValidateSelectionCore(Game game, int selected, bool duringAutomaticEffect)
+         {
+             var frame = SuspendedEffect;
+             var task = EffectFrameRecipes.Resolve(frame.RecipeKey)[frame.NextStep - 1];
+             var controller = game.ControllerById(frame.ControllerId);
+-            return task is SelectEntityThenContinueTask select ? select.IsEligible(game, controller, frame, selected) :
++            return task is SelectEntityThenContinueTask select ? select.IsEligible(game, controller, frame, selected, duringAutomaticEffect && !IsQuiescent) :
+                 task is DiscoverThenContinueTask discover ? discover.Eligible(controller, selected) :
+                 !(task is DiscoverEntitiesWithDarkGiftThenContinueTask deckGift) || deckGift.IsEligible(game, controller, selected);
+         }
+--- a/solostone/engine/SabberStoneCore/src/Model/Game.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/Game.cs
+@@ -1667,7 +1667,9 @@
+ 				using (Resolution.Enter(ResolutionKind.DeathResolution))
+                     ProcessTasks(); // Death Resolution Phase
+ 				ResolveReborns();
+-			} while (DeadMinions.Count != 0 || DeadBoardObjects.Count != 0);
++			    // A deathrattle can queue only a weapon. Consume that last death
++                // before the next external action opens its continuation snapshot.
++            } while (DeadMinions.Count != 0 || DeadBoardObjects.Count != 0 || ClearWeapons != null);
+ 			TaskQueue.EndEvent();
+             if (Actions.LifecycleRules.ContinueDeaths(this)) DeathProcessingAndAuraUpdate();
+ 
+--- a/solostone/engine/SabberStoneCore/src/Model/OfflineCardPools.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/OfflineCardPools.cs
+@@ -80,8 +80,8 @@
+         private static bool Matches(OfflinePoolPolicy.Member m, CardClass heroClass, OfflinePoolFilter f)
+         {
+             string hero = ClassName(heroClass);
+-            // The frozen catalog predates these 37.0.2 printed stat and cost changes.
+-            var patched = Balance3702.Enabled && m.CardId is ("JAIL_444" or "CATA_581" or "BE_722" or "BE_036")
++            // The frozen catalog predates these printed stat and cost changes, including Arcane Seal.
++            var patched = Balance3702.Enabled && m.CardId is ("JAIL_444" or "CATA_581" or "BE_722" or "BE_036" or "BE_EVENT_106")
+                 ? OfflinePoolManifest.Definition(m) : null;
+             int attack = patched?.ATK ?? m.Attack;
+             int cost = patched?.Cost ?? m.Cost;
+--- a/solostone/engine/SabberStoneCore/src/Model/Zones/HandZone.cs
++++ b/solostone/engine/SabberStoneCore/src/Model/Zones/HandZone.cs
+@@ -271,6 +271,18 @@
+ 
+         public override void ChangeEntity(IPlayable oldEntity, IPlayable newEntity)
+         {
++            // Fair-view redaction keeps the slot and entity id but replaces the
++            // card with a typeless placeholder. Retire existing hand-aura links
++            // while they still point at their typed target. Never copy the aura
++            // onto Unknown; it may itself reveal the private card's tribe.
++            if (newEntity is Unknown && oldEntity is not Unknown && newEntity.Id == oldEntity.Id
++                && oldEntity.Zone == this && Game.Auras.Count != 0)
++            {
++                foreach (var aura in Game.Auras.OfType<Aura>().Where(a =>
++                    a.Type == AuraType.HAND || a.Type == AuraType.HANDS || a.Type == AuraType.OP_HAND
++                    || a.Type == AuraType.HAND_AND_BOARD).ToArray())
++                    aura.DeApply(oldEntity);
++            }
+             base.ChangeEntity(oldEntity, newEntity);
+             CostRules.RefreshHandAuras(Game);
+         }
+--- a/solostone/engine/SabberStoneCore/src/Tasks/SimpleTasks/FilterTask.cs
++++ b/solostone/engine/SabberStoneCore/src/Tasks/SimpleTasks/FilterTask.cs
+@@ -59,7 +59,10 @@
+ 				var filtered = new List<IPlayable>(stack.Playables.Count);
+ 				foreach (IPlayable p in stack.Playables)
+ 				{
+-					bool flag = true;
++					// An unknown candidate is not evidence of a failed predicate.
++                    // Cut only strict previews, before testing its identity.
++                    if (p is Unknown && _relaConditions.Length != 0) game.CheckAnalysisDraw(p);
++                    bool flag = true;
+ 					for (int i = 0; i < _relaConditions.Length; i++)
+ 						flag = flag && _relaConditions[i].Eval(entities[0], p);
+ 					if (flag)
+@@ -74,7 +77,10 @@
+ 				var filtered = new List<IPlayable>(stack.Playables.Count);
+ 				foreach (IPlayable p in stack?.Playables)
+ 				{
+-					bool flag = true;
++					// An unknown candidate is not evidence of a failed predicate.
++                    // Cut only strict previews, before testing its identity.
++                    if (p is Unknown && _selfConditions.Length != 0) game.CheckAnalysisDraw(p);
++                    bool flag = true;
+ 					for (int i = 0; i < _selfConditions.Length; i++)
+ 						if (_selfConditions[i] != null)
+ 							flag = flag && _selfConditions[i].Eval(p);
+--- a/solostone/engine/SabberStoneCore/src/Tasks/SimpleTasks/IncludeTask.cs
++++ b/solostone/engine/SabberStoneCore/src/Tasks/SimpleTasks/IncludeTask.cs
+@@ -472,7 +472,16 @@
+ 					throw new NotImplementedException();
+ 			}
+ 
+-			if (centre == null)
++			// A repeat keeps the original target. When it has left play, the
++            // target and its neighbours are both absent. Independent effects
++            // later in this cast still have to run.
++            if (_type == EntityType.TARGET && target == null && source is Spell spell
++                && Actions.RepeatRules.IsRepeating(spell))
++            {
++                stack.Playables = Array.Empty<Minion>();
++                return TaskState.COMPLETE;
++            }
++            if (centre == null)
+ 				throw new Exception($"Can't obtain adjacent minions of non-minion. (Source:{source}, Target:{target}");
+ 
+ 			if (!(centre.Zone is BoardZone zone))

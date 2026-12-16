@@ -56,6 +56,58 @@ def doctor(args):
             check(snap['ruleset']==m.RULE and not snap['faulted'],'failed startup')
         finally:br.close()
     print('OK',len(T) if args.all else len(PICKS),'policies loaded + .NET bridge',m.RULE)
+def hearthpilot_duel(args):
+    import hearthpilot_adapter as hp
+    if args.games<1:raise SystemExit('局数至少 1。')
+    folder=group('hearthpilot-duel');print(folder,flush=True)
+    cfg=hp.HearthPilotConfig(
+        hp_root=args.hp_root,
+        ckpt=args.hp_ckpt,
+        worker=args.hp_worker,
+        decks=args.hp_decks,
+        device=args.hp_device,
+        bf16=args.hp_bf16,
+        label=args.hp_label,
+        rollout_k=args.hp_rollout_k,
+        gumbel_m=args.hp_gumbel_m,
+        lethal_k=args.hp_lethal_k,
+        lethal_ms=args.hp_lethal_ms,
+        mull_draws=args.hp_mull_draws,
+        eot_eval=args.hp_eot_eval,
+        ev_rerank_top=args.hp_ev_rerank_top,
+        ev_prior_lambda=args.hp_ev_prior_lambda,
+    )
+    if args.suite=='ppo1216':
+        summary=hp.run_ppo1216_hearthpilot_duel(
+            hp_deck_key=args.hp_deck,
+            opponent_key=args.opponent,
+            games=args.games,
+            seed=args.seed,
+            output_dir=folder,
+            config=cfg,
+            rules=args.rules,
+            raw_mode=args.raw,
+            opponent_adapter=args.opponent_adapter,
+        )
+    else:
+        import match as m
+        opp=resolve(args.opponent)
+        hp_deck_id=resolve(args.hp_deck)
+        summary=hp.run_hearthpilot_duel(
+            hp_deck_entry=T[hp_deck_id],
+            opponent_id=opp,
+            games=args.games,
+            seed=args.seed,
+            output_dir=folder,
+            config=cfg,
+            match_mod=m,
+            roster=T,
+        )
+    stats=summary['adapter_stats']
+    print('SCORES',summary['scores'],'HP_STATS',
+          {k:stats[k] for k in ('calls','exact_matches','placement_relaxed','card_id_fallbacks',
+                                'candidate_fallbacks','hard_fallbacks','advisor_errors',
+                                'warnings_count','avg_call_ms','max_call_ms','mismatch_total')})
 def duel(args):
     import match as m,torch
     a,b=resolve(args.a),resolve(args.b)
@@ -157,6 +209,30 @@ def main():
     for n in ['doctor','list']:
         sp=sub.add_parser(n);sp.add_argument('--all',action='store_true')
     sp=sub.add_parser('duel');sp.add_argument('--a',default='dh');sp.add_argument('--b',default='blood-dk');sp.add_argument('--games',type=int,default=2);sp.add_argument('--seed',type=int,default=7271415)
+    sp=sub.add_parser('hearthpilot-duel')
+    sp.add_argument('--suite',choices=('swiss','ppo1216'),default='swiss')
+    sp.add_argument('--rules',choices=('hotfix','training'),default='hotfix')
+    sp.add_argument('--raw',action='store_true')
+    sp.add_argument('--opponent-adapter',choices=('auto','bc','search','druid','dh-search'),default='auto')
+    sp.add_argument('--hp-deck',default='druid')
+    sp.add_argument('--opponent',default='dh')
+    sp.add_argument('--games',type=int,default=2)
+    sp.add_argument('--seed',type=int,default=7271415)
+    sp.add_argument('--hp-root',type=Path,default=Path(os.getenv('HEARTHPILOT_ROOT','/tmp/HearthPilot')))
+    sp.add_argument('--hp-ckpt',type=Path,default=Path(os.getenv('HEARTHPILOT_CKPT','/tmp/hearthpilot-weights/hearthpilot-r12a-eotv3-mild-18k.pt')))
+    sp.add_argument('--hp-worker',type=Path,default=None)
+    sp.add_argument('--hp-decks',type=Path,default=None)
+    sp.add_argument('--hp-device',choices=('auto','cpu','cuda','mps'),default='auto')
+    sp.add_argument('--hp-bf16',action=argparse.BooleanOptionalAction,default=None)
+    sp.add_argument('--hp-label',default='HearthPilot')
+    sp.add_argument('--hp-rollout-k',type=int,default=None)
+    sp.add_argument('--hp-gumbel-m',type=int,default=None)
+    sp.add_argument('--hp-lethal-k',type=int,default=None)
+    sp.add_argument('--hp-lethal-ms',type=int,default=15)
+    sp.add_argument('--hp-mull-draws',type=int,default=None)
+    sp.add_argument('--hp-eot-eval',default='delta')
+    sp.add_argument('--hp-ev-rerank-top',type=int,default=None)
+    sp.add_argument('--hp-ev-prior-lambda',type=float,default=None)
     sp=sub.add_parser('swiss');sp.add_argument('--rounds',type=int,default=1);sp.add_argument('--workers',type=int,default=2)
     sp=sub.add_parser('replay');sp.add_argument('--seed',type=int);sp.add_argument('--round',type=int,default=1);sp.add_argument('--seat',type=int,default=0)
     for n in ['agent','play']:
@@ -188,5 +264,6 @@ def main():
         if (data/'train.py').exists():child(data/'train.py','--data',data,'--out',folder,'--device',args.device,'--epochs',args.epochs)
         child('03_models/train_prepared.py','--dataset',data/'prepared.json.gz','--output',folder,'--device',args.device,'--epochs',args.epochs,'--threads','2')
     elif args.cmd=='agent' and resolve(args.opponent)!=resolve('dh'):raise SystemExit('冻结的 Astra 协议仅使用 V6 对手。')
+    elif args.cmd=='hearthpilot-duel':hearthpilot_duel(args)
     else:globals()[args.cmd](args)
 if __name__=='__main__':main()

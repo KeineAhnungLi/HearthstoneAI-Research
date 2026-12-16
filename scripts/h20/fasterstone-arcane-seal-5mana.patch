@@ -1,0 +1,73 @@
+diff --git a/exp/AdvisorLiveSmoke.Retail372.cs b/exp/AdvisorLiveSmoke.Retail372.cs
+index 204b7b8..5aa1092 100644
+--- a/exp/AdvisorLiveSmoke.Retail372.cs
++++ b/exp/AdvisorLiveSmoke.Retail372.cs
+@@ -600,7 +600,7 @@ internal static partial class TurnValueExperiment
+             var seal = game.Player1.HandZone.Single();
+             Assert(PoweredUp.IsMet(seal), "Arcane Seal did not detect the imported starting C'Thun");
+             Play(game, seal.Id);
+-            Assert(game.Player1.BaseMana == 6 && game.Player1.RemainingMana == 1,
++            Assert(game.Player1.BaseMana == 6 && game.Player1.RemainingMana == 0,
+                 "C'Thun Druid Arcane Seal did not grant an empty Mana Crystal");
+             ResolveSummonChoice(game);
+             Console.WriteLine($"advisor-live-smoke: {label} imported and simulated with 0 warnings");
+@@ -667,7 +667,7 @@ internal static partial class TurnValueExperiment
+                 "Arcane Seal lost the C'Thun start-deck condition in the fair clone");
+             var after = fair.Apply(BotAction.From(PlayOption(fair.FingerprintGame.Player1.Options(),
+                 fair.FingerprintGame.Player1.HandZone.Single().Id))).FingerprintGame;
+-            Assert(after.Player1.BaseMana == 6 && after.Player1.RemainingMana == 1,
++            Assert(after.Player1.BaseMana == 6 && after.Player1.RemainingMana == 0,
+                 "Arcane Seal needs to grant an empty Mana Crystal");
+             ResolveSummonChoice(after);
+ 
+@@ -694,7 +694,7 @@ internal static partial class TurnValueExperiment
+             game = Build(request);
+             Assert(!PoweredUp.IsMet(game.Player1.HandZone.Single()), "Arcane Seal highlighted with only C'Thun ability progress");
+             Play(game, game.Player1.HandZone.Single().Id);
+-            Assert(game.Player1.BaseMana == 10 && game.Player1.RemainingMana == 6 && game.Player1.Choice == null,
++            Assert(game.Player1.BaseMana == 10 && game.Player1.RemainingMana == 5 && game.Player1.Choice == null,
+                 "Arcane Seal exceeded the Mana Crystal cap or offered an unearned C'Thun choice");
+         }
+ 
+diff --git a/fasterstone/engine/SabberStoneCore/resources/Data/OfflinePoolCatalog.xml b/fasterstone/engine/SabberStoneCore/resources/Data/OfflinePoolCatalog.xml
+index f967efe..03f54c0 100644
+--- a/fasterstone/engine/SabberStoneCore/resources/Data/OfflinePoolCatalog.xml
++++ b/fasterstone/engine/SabberStoneCore/resources/Data/OfflinePoolCatalog.xml
+@@ -20164,7 +20164,7 @@
+       <Dependency cardId="DMF_004t1e" />
+       <Dependency cardId="DMF_004t5e" />
+     </Card>
+-    <Card dbfId="132663" cardId="BE_EVENT_106" scope="Inactive" set="EVENT" proofKey="AdvisorLiveSmoke" registrationKind="standard-module" type="SPELL" cost="4" attack="0" health="0" rarity="EPIC" spellSchool="ARCANE">
++    <Card dbfId="132663" cardId="BE_EVENT_106" scope="Inactive" set="EVENT" proofKey="AdvisorLiveSmoke" registrationKind="standard-module" type="SPELL" cost="5" attack="0" health="0" rarity="EPIC" spellSchool="ARCANE">
+       <Class name="DRUID" />
+       <Tag id="48" value="4" />
+       <Tag id="199" value="2" />
+diff --git a/fasterstone/facts/violet-hold-2026-09.json b/fasterstone/facts/violet-hold-2026-09.json
+index fdf0092..277595f 100644
+--- a/fasterstone/facts/violet-hold-2026-09.json
++++ b/fasterstone/facts/violet-hold-2026-09.json
+@@ -8658,7 +8658,7 @@
+ {"id":"BE_EVENT_103e","dbf":130664,"name":"Binding","text":"","textHash":"e3b0c44298fc1c14","tags":[[183,1941],[199,12],[202,6],[321,0]]},
+ {"id":"BE_EVENT_104","dbf":132666,"name":"The First Corrupted","text":"[x]<b>Battlecry</b>: If you've played a\nhigher Cost card while holding\nthis, <b>Discover</b> any <b>Corrupted</b>\ncard from the past.","textHash":"a46be27efbd09cdd","tags":[[45,4],[47,2],[48,3],[183,1941],[199,5],[202,4],[203,4],[218,1],[321,1],[2589,1]],"refs":[[415,1],[1524,1]]},
+ {"id":"BE_EVENT_105","dbf":132665,"name":"Fallen Horusath","text":"<b>Battlecry</b>: If you've played an\n<b>Old God</b> this game, spin the Wheel of Yogg-Saron.","textHash":"caf216bdadaa9647","tags":[[45,6],[47,6],[48,6],[183,1941],[199,4],[202,4],[203,4],[218,1],[321,1],[2589,1]]},
+-{"id":"BE_EVENT_106","dbf":132663,"name":"Arcane Seal","text":"[x]Gain an empty Mana Crystal.\nIf C'Thun started in\nyour deck, choose one of\nits abilities to trigger.","textHash":"614e902d7d28128f","tags":[[48,4],[183,1941],[199,2],[202,5],[203,4],[321,1],[1635,1],[2589,1]]},
++{"id":"BE_EVENT_106","dbf":132663,"name":"Arcane Seal","text":"[x]Gain an empty Mana Crystal.\nIf C'Thun started in\nyour deck, choose one of\nits abilities to trigger.","textHash":"614e902d7d28128f","tags":[[48,5],[183,1941],[199,2],[202,5],[203,4],[321,1],[1635,1],[2589,1]]},
+ {"id":"BE_EVENT_107","dbf":132533,"name":"Remnant of the Empire","text":"<b>Battlecry:</b> Spend 3 Armor to choose a C'Thun ability to trigger.","textHash":"91b99798db83c4f8","tags":[[45,3],[47,3],[48,3],[183,1941],[199,10],[202,4],[203,4],[218,1],[321,1],[2589,1]]},
+ {"id":"BE_EVENT_108","dbf":132536,"name":"Whispers of the Old Gods","text":"Your <b>Old Gods</b> cost (2) less this game. Draw 2 cards.","textHash":"012fc0e30b3dd847","tags":[[48,4],[183,1941],[199,7],[202,5],[203,4],[321,1],[1635,6]]},
+ {"id":"BE_EVENT_108e","dbf":134972,"name":"Loyal Servant","text":"Cost Reduced.","textHash":"a9381efd9ce7686e","tags":[[183,1994],[199,7],[202,6],[321,0]]},
+diff --git a/fasterstone/tests/engine-proof/Retail3722Proof.cs b/fasterstone/tests/engine-proof/Retail3722Proof.cs
+index 177fd9f..cc1fc9e 100644
+--- a/fasterstone/tests/engine-proof/Retail3722Proof.cs
++++ b/fasterstone/tests/engine-proof/Retail3722Proof.cs
+@@ -24,9 +24,9 @@ internal static class Retail3722Proof
+             var player = game.Player1;
+             player.BaseMana = 5;
+             var seal = Add(player, "BE_EVENT_106");
+-            Core2026Proof.Check(seal.Card.Implemented && seal.Cost == 4, "Arcane Seal is a playable 4-Cost spell");
++            Core2026Proof.Check(seal.Card.Implemented && seal.Cost == 5, "Arcane Seal is a playable 5-Cost spell");
+             Core2026Proof.Check(game.Process(PlayCardTask.Any(player, seal)), "Arcane Seal play accepted");
+-            Core2026Proof.Check(player.BaseMana == 6 && player.RemainingMana == 1, "Arcane Seal grants an empty Mana Crystal");
++            Core2026Proof.Check(player.BaseMana == 6 && player.RemainingMana == 0, "Arcane Seal grants an empty Mana Crystal");
+             Core2026Proof.Check((player.Choice != null) == initialCthun, "Arcane Seal offers a choice only with C'Thun in the starting deck");
+             if (initialCthun)
+             {

@@ -7,6 +7,7 @@
 | 文件 | 用途 |
 |---|---|
 | `fasterstone-arcane-seal-5mana.patch` | 将 HearthPilot `FasterStone` 中的奥术封印 `BE_EVENT_106` 从 4 费同步为 5 费（含 `Retail3722Proof` 与 `AdvisorLiveSmoke` 断言更新） |
+| `hearthpilot-advisor-dormant-taunt.patch` | 修复 HearthPilot `AdvisorEngine.cs` 中苏醒休眠随从（如 `EDR_840t2`、`TIME_046`）被锁死在 `IsDormant=true` 导致绕嘲讽打脸的同步 Bug，并支持显式 `DormantTurns` 同步 |
 | `ppo1216-6decks.json` | 对应 `03_models/ppo-1216/protocol.json` 的 6 套主力构筑（主厨德、随从萨、克苏恩德、法术萨、打脸术、寻罪克瞎）标准卡组代码 |
 | `00_setup_ceph.sh` | 幂等初始化 `.NET 10`、`venv`、两仓库、5 费补丁编译验收、V6 权重下载与 `ppo-1216 doctor` |
 | `01_run_cook_hotfix_ppo.sh` | `cook` 主厨德 5 费热修 `--device cuda` 续训（支持 `MODE=smoke\|bench\|full`） |

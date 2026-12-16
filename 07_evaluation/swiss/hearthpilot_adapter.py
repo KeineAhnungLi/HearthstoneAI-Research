@@ -16,6 +16,7 @@ import json
 import os
 from pathlib import Path
 import queue
+import re
 import shutil
 import sqlite3
 import subprocess
@@ -83,6 +84,52 @@ ADVISOR_TYPE_TO_KIND = {
 }
 
 CTHUN_ABILITY_IDS = frozenset({"BE_013t1", "BE_013t2", "BE_013t3", "BE_013t4", "BE_013t6"})
+
+HAND_LOCK_ENCHANTMENT_IDS = (
+    "EDR_234e2",
+    "EDR_526e",
+    "JAIL_987e",
+)
+
+KNOWN_DORMANT_TURNS = {
+    "EDR_840t1": 1,
+    "EDR_840t": 2,
+    "EDR_840t2": 3,
+    "TIME_046": 3,
+    "EDR_469": 2,
+    "CORE_BT_156": 2,
+    "JAIL_850": 1,
+}
+
+_DORMANT_TEXT_RE = re.compile(
+    r"(?:Dormant\s+for\s+|休眠\s*)(\d+)\s*(?:turns?|回合)",
+    re.IGNORECASE,
+)
+
+
+def _infer_initial_dormant_turns(entity: dict[str, Any]) -> int:
+    explicit = entity.get("dormantTurns")
+    if isinstance(explicit, int) and not isinstance(explicit, bool) and explicit > 0:
+        return explicit
+    raw_dormant = entity.get("dormant")
+    if isinstance(raw_dormant, int) and not isinstance(raw_dormant, bool) and raw_dormant > 1:
+        return raw_dormant
+    cid = normalize_card_id(entity.get("id"))
+    if cid in KNOWN_DORMANT_TURNS:
+        return KNOWN_DORMANT_TURNS[cid]
+    text = str(entity.get("text") or "")
+    match = _DORMANT_TEXT_RE.search(text)
+    if match:
+        return max(1, int(match.group(1)))
+    return 1
+
+
+def _resolve_fatigue(side_info: dict[str, Any], fallback: int = 0) -> int:
+    if side_info.get("fatigue") is not None:
+        return max(0, int(side_info["fatigue"]))
+    if side_info.get("nextFatigue") is not None:
+        return max(0, int(side_info["nextFatigue"]) - 1)
+    return max(0, int(fallback))
 
 
 def normalize_card_id(card_id: str | None) -> str:
@@ -369,6 +416,24 @@ class PublicMatchTracker:
         self.prev_own_field_ids: list[str] = []
         self.prev_enemy_field_ids: list[str] = []
         self.folded_followup: dict[str, Any] | None = None
+        self.own_fatigue: int = 0
+        self.enemy_fatigue: int = 0
+        self.dormant_turns_by_side: dict[str, list[tuple[str, int]]] = {
+            "self": [],
+            "opponent": [],
+        }
+        self.current_dormant_turns: dict[str, int] = {}
+        self.inferred_enemy_stealth_refs: set[str] = set()
+
+    def observe_public_fatigue(
+        self,
+        own_next_fatigue: int | None,
+        opp_next_fatigue: int | None,
+    ) -> None:
+        if own_next_fatigue is not None:
+            self.own_fatigue = max(0, int(own_next_fatigue) - 1)
+        if opp_next_fatigue is not None:
+            self.enemy_fatigue = max(0, int(opp_next_fatigue) - 1)
 
     def _sync_history(self, history: list[dict[str, Any]]) -> None:
         """Consume newly appended public history entries without double counting."""
@@ -411,8 +476,10 @@ class PublicMatchTracker:
             elif turn > 0:
                 self.we_went_first = (turn % 2) == 1
 
-        if turn != self.current_turn:
-            if self.current_turn > 0 and phase != "mulligan":
+        prev_turn = self.current_turn
+        is_new_turn = turn != prev_turn
+        if is_new_turn:
+            if prev_turn > 0 and phase != "mulligan":
                 self.own_last_turn_played_cards = list(self.own_this_turn_played_cards)
                 self.own_this_turn_played_cards = []
                 self.opp_last_turn_played_cards = []
@@ -423,6 +490,7 @@ class PublicMatchTracker:
             self.own_gained_armor_this_turn = False
             self.last_own_armor = int(own_hero.get("armor") or 0)
             self.folded_followup = None
+            self.inferred_enemy_stealth_refs = set()
         else:
             armor_now = int(own_hero.get("armor") or 0)
             if armor_now > self.last_own_armor:
@@ -438,6 +506,44 @@ class PublicMatchTracker:
             if r in entities and entities[r].get("type") == "MINION"
         ]
         opp_side = next(p for p in ctx["players"] if p["side"] == "opponent")
+        self.own_fatigue = _resolve_fatigue(own_side, self.own_fatigue)
+        self.enemy_fatigue = _resolve_fatigue(opp_side, self.enemy_fatigue)
+
+        ticks_elapsed = (
+            max(1, (turn - prev_turn) // 2)
+            if is_new_turn and prev_turn > 0 and phase != "mulligan" and turn > prev_turn
+            else 0
+        )
+        new_dormant_by_ref: dict[str, int] = {}
+        for side_name, side_obj in (("self", own_side), ("opponent", opp_side)):
+            prev_pool: dict[str, list[int]] = {}
+            for cid, rem in self.dormant_turns_by_side[side_name]:
+                ticked = max(1, rem - ticks_elapsed) if ticks_elapsed > 0 else rem
+                prev_pool.setdefault(cid, []).append(ticked)
+            updated_list: list[tuple[str, int]] = []
+            for r in side_obj.get("field") or ():
+                ent = entities.get(r)
+                if not ent or not ent.get("dormant"):
+                    continue
+                cid = normalize_card_id(ent.get("id"))
+                explicit_turns = ent.get("dormantTurns")
+                raw_dormant = ent.get("dormant")
+                if isinstance(explicit_turns, int) and not isinstance(explicit_turns, bool) and explicit_turns > 0:
+                    rem = explicit_turns
+                    if prev_pool.get(cid):
+                        prev_pool[cid].pop(0)
+                elif isinstance(raw_dormant, int) and not isinstance(raw_dormant, bool) and raw_dormant > 1:
+                    rem = raw_dormant
+                    if prev_pool.get(cid):
+                        prev_pool[cid].pop(0)
+                elif prev_pool.get(cid):
+                    rem = prev_pool[cid].pop(0)
+                else:
+                    rem = _infer_initial_dormant_turns(ent)
+                updated_list.append((cid, rem))
+                new_dormant_by_ref[r] = rem
+            self.dormant_turns_by_side[side_name] = updated_list
+        self.current_dormant_turns = new_dormant_by_ref
         enemy_field_ids = [
             normalize_card_id(entities[r].get("id"))
             for r in opp_side.get("field") or ()
@@ -539,6 +645,7 @@ def _hero_dto(
     is_own: bool = False,
     attack_targets_by_ref: dict[str, set[str | None]] | None = None,
     hero_power_legal: bool | None = None,
+    fatigue: int = 0,
 ) -> dict[str, Any]:
     hero_ref = side_info.get("hero")
     power_ref = side_info.get("power")
@@ -622,7 +729,7 @@ def _hero_dto(
         "HeroPowerId": normalize_hero_power_id(power.get("id")),
         "HeroPowerCost": hp_cost,
         "HeroPowerExhausted": hp_exhausted,
-        "Fatigue": 0,
+        "Fatigue": _resolve_fatigue(side_info, fatigue),
         "Corpses": max(0, int(side_info.get("corpses") or 0)),
         "SpellsPlayedThisGame": max(0, spells_played),
         "Weapon": weapon_dto,
@@ -633,15 +740,43 @@ def _hand_card_dto(
     entity: dict[str, Any],
     ref_to_id: dict[str, int],
     id_to_ref: dict[int, str],
+    *,
+    playable_hand_refs: set[str] | None = None,
+    available_mana: int | None = None,
+    own_board_count: int | None = None,
 ) -> dict[str, Any]:
     cid = normalize_card_id(entity.get("id"))
+    ref = entity["ref"]
     card_type = str(entity.get("type") or "")
     health = entity.get("durability") if card_type == "WEAPON" else entity.get("health")
+    cost = max(0, int(entity.get("cost") or 0))
+    preparing = bool(entity.get("preparing"))
+    lock_enchant = next(
+        (
+            str(e.get("id"))
+            for e in (entity.get("effects") or ())
+            if isinstance(e, dict) and str(e.get("id") or "") in HAND_LOCK_ENCHANTMENT_IDS
+        ),
+        None,
+    )
+    cant_play = bool(entity.get("cantPlay")) or (lock_enchant is not None)
+    if (
+        not cant_play
+        and not preparing
+        and playable_hand_refs is not None
+        and available_mana is not None
+        and cost <= available_mana
+        and ref not in playable_hand_refs
+    ):
+        board_has_space = own_board_count is None or own_board_count < 7
+        if card_type == "WEAPON" or (card_type in ("MINION", "LOCATION") and board_has_space):
+            cant_play = True
+
     dto: dict[str, Any] = {
-        "EntityId": _entity_int_id(entity["ref"], ref_to_id, id_to_ref),
+        "EntityId": _entity_int_id(ref, ref_to_id, id_to_ref),
         "CardId": cid,
         "CardType": card_type,
-        "Cost": max(0, int(entity.get("cost") or 0)),
+        "Cost": cost,
         "Attack": max(0, int(entity.get("atk") or 0)),
         "Health": max(0, int(health or 0)),
         "Taunt": bool(entity.get("taunt")),
@@ -654,9 +789,12 @@ def _hand_card_dto(
         "Stealth": bool(entity.get("stealth")),
         "Poisonous": bool(entity.get("poisonous")),
         "Elusive": bool(entity.get("elusive")),
-        "Preparing": bool(entity.get("preparing")),
+        "Preparing": preparing,
         "Prepared": bool(entity.get("prepared")),
+        "CantPlay": cant_play,
     }
+    if lock_enchant:
+        dto["LockEnchantment"] = lock_enchant
     recipe = entity.get("assembleRecipe")
     if isinstance(recipe, list) and len(recipe) >= 3 and (recipe[1] or recipe[2]):
         dto["ModularPart1"] = int(recipe[1] or 0)
@@ -674,6 +812,8 @@ def _board_entity_dto(
     attack_targets_by_ref: dict[str, set[str | None]] | None = None,
     opp_hero_ref: str | None = None,
     opp_has_taunt: bool = False,
+    opp_has_attackable_minions: bool = False,
+    inferred_stealth: bool = False,
     tracker: PublicMatchTracker | None = None,
 ) -> dict[str, Any]:
     cid = normalize_card_id(entity.get("id"))
@@ -700,6 +840,7 @@ def _board_entity_dto(
 
     is_rush = bool(entity.get("rush"))
     is_windfury = bool(entity.get("windfury") or entity.get("megaWindfury"))
+    atk_val = max(0, int(entity.get("atk") or 0))
     exhausted = bool(entity.get("exhausted"))
     cant_attack = bool(entity.get("cantAttack"))
     attacks_this_turn = max(0, int(entity.get("attacksThisTurn") or 0))
@@ -715,16 +856,39 @@ def _board_entity_dto(
             else:
                 num_turns_in_play = 2
         elif not can_activate:
-            exhausted = True
-            cant_attack = True
-            num_turns_in_play = 0
-            attacks_this_turn = max(attacks_this_turn, 2 if is_windfury else 1)
+            if (
+                atk_val > 0
+                and not entity.get("exhausted")
+                and not entity.get("frozen")
+                and not entity.get("dormant")
+                and attacks_this_turn == 0
+            ):
+                if is_rush and not opp_has_attackable_minions:
+                    exhausted = False
+                    num_turns_in_play = 1
+                else:
+                    exhausted = True
+                    cant_attack = True
+                    num_turns_in_play = 0
+                    attacks_this_turn = max(attacks_this_turn, 2 if is_windfury else 1)
+            elif atk_val > 0:
+                exhausted = True
+                num_turns_in_play = 0
+                attacks_this_turn = max(attacks_this_turn, 2 if is_windfury else 1)
+
+    is_dormant = bool(entity.get("dormant"))
+    dormant_turns = 0
+    if is_dormant:
+        if tracker is not None and ref in tracker.current_dormant_turns:
+            dormant_turns = max(1, int(tracker.current_dormant_turns[ref]))
+        else:
+            dormant_turns = _infer_initial_dormant_turns(entity)
 
     dto: dict[str, Any] = {
         "EntityId": _entity_int_id(ref, ref_to_id, id_to_ref),
         "CardId": cid,
         "Cost": max(0, int(entity.get("cost") or 0)),
-        "Attack": max(0, int(entity.get("atk") or 0)),
+        "Attack": atk_val,
         "Health": max_hp,
         "Damage": damage,
         "Taunt": bool(entity.get("taunt")),
@@ -734,10 +898,11 @@ def _board_entity_dto(
         "Exhausted": exhausted,
         "AttacksThisTurn": attacks_this_turn,
         "NumTurnsInPlay": num_turns_in_play,
-        "Stealth": bool(entity.get("stealth")),
+        "Stealth": bool(entity.get("stealth")) or inferred_stealth,
         "Immune": bool(entity.get("immune")),
         "Silenced": bool(entity.get("silenced")),
-        "Dormant": 1 if entity.get("dormant") else 0,
+        "Dormant": 1 if is_dormant else 0,
+        "DormantTurns": dormant_turns,
         "Reborn": bool(entity.get("reborn")),
         "Rush": is_rush,
         "Charge": bool(entity.get("charge")),
@@ -817,18 +982,25 @@ def build_advisor_request(
         return req, id_to_ref
 
     activatable_refs: set[str] | None = None
+    playable_hand_refs: set[str] | None = None
     attack_targets_by_ref: dict[str, set[str | None]] | None = None
     hero_power_legal: bool | None = None
     opp_hero_ref = opp_side.get("hero")
+    opp_field_refs = [r for r in (opp_side.get("field") or ()) if r in entities]
     opp_has_taunt = any(
-        bool(entities.get(r, {}).get("taunt")) and not bool(entities.get(r, {}).get("stealth"))
-        for r in (opp_side.get("field") or ())
+        bool(entities[r].get("taunt"))
+        and not bool(entities[r].get("stealth"))
+        and not bool(entities[r].get("dormant"))
+        for r in opp_field_refs
     )
+    inferred_enemy_stealth: set[str] = set(tracker.inferred_enemy_stealth_refs)
     if phase == "action":
         legal_actions = view.get("legal_actions") or []
         legal_mask = view.get("legal_mask") or [True] * len(legal_actions)
         activatable_refs = set()
+        playable_hand_refs = set()
         attack_targets_by_ref = {}
+        all_targeted_refs: set[str] = set()
         hero_power_legal = False
         for idx, act in enumerate(legal_actions):
             if not legal_mask[idx]:
@@ -836,13 +1008,61 @@ def build_advisor_request(
             k = act.get("kind")
             if k == "hero_power":
                 hero_power_legal = True
+            tgt_r = act.get("target")
+            if tgt_r:
+                all_targeted_refs.add(tgt_r)
             src_r = act.get("source")
             if not src_r:
                 continue
-            if k == "activate":
+            if k == "play":
+                playable_hand_refs.add(src_r)
+            elif k == "activate":
                 activatable_refs.add(src_r)
             elif k == "attack":
-                attack_targets_by_ref.setdefault(src_r, set()).add(act.get("target"))
+                attack_targets_by_ref.setdefault(src_r, set()).add(tgt_r)
+
+        # Any minion that is legally targetable right now cannot be stealthed.
+        inferred_enemy_stealth -= all_targeted_refs
+        tracker.inferred_enemy_stealth_refs -= all_targeted_refs
+
+        # Infer enemy Stealth strictly from board-wide attack probes in legal_actions.
+        board_wide_probe_targets: set[str | None] = set()
+        has_board_wide_probe = False
+        for targets in attack_targets_by_ref.values():
+            if opp_hero_ref in targets or (targets and not opp_has_taunt):
+                has_board_wide_probe = True
+                board_wide_probe_targets.update(targets)
+        if has_board_wide_probe:
+            for r in opp_field_refs:
+                ent = entities[r]
+                is_loc = str(ent.get("type") or "") == "LOCATION" or (
+                    ent.get("durability") is not None and ent.get("health") is None
+                )
+                if is_loc or ent.get("dormant") or ent.get("immune"):
+                    continue
+                if r not in board_wide_probe_targets:
+                    inferred_enemy_stealth.add(r)
+                    tracker.inferred_enemy_stealth_refs.add(r)
+
+        opp_has_taunt = any(
+            bool(entities[r].get("taunt"))
+            and not bool(entities[r].get("stealth"))
+            and not bool(entities[r].get("dormant"))
+            and r not in inferred_enemy_stealth
+            for r in opp_field_refs
+        )
+
+    opp_has_attackable_minions = any(
+        not (
+            str(entities[r].get("type") or "") == "LOCATION"
+            or (entities[r].get("durability") is not None and entities[r].get("health") is None)
+        )
+        and not bool(entities[r].get("dormant"))
+        and not bool(entities[r].get("stealth"))
+        and not bool(entities[r].get("immune"))
+        and r not in inferred_enemy_stealth
+        for r in opp_field_refs
+    )
 
     own_hero = _hero_dto(
         own_side,
@@ -854,10 +1074,27 @@ def build_advisor_request(
         is_own=True,
         attack_targets_by_ref=attack_targets_by_ref,
         hero_power_legal=hero_power_legal,
+        fatigue=tracker.own_fatigue,
     )
-    enemy_hero = _hero_dto(opp_side, entities, ref_to_id, id_to_ref, opp_class)
+    enemy_hero = _hero_dto(
+        opp_side,
+        entities,
+        ref_to_id,
+        id_to_ref,
+        opp_class,
+        fatigue=tracker.enemy_fatigue,
+    )
+    own_mana_rem = max(0, int(own_side.get("mana") or 0))
+    own_board_refs = [r for r in (own_side.get("field") or ()) if r in entities]
     own_hand = [
-        _hand_card_dto(entities[r], ref_to_id, id_to_ref)
+        _hand_card_dto(
+            entities[r],
+            ref_to_id,
+            id_to_ref,
+            playable_hand_refs=playable_hand_refs,
+            available_mana=own_mana_rem,
+            own_board_count=len(own_board_refs),
+        )
         for r in (own_side.get("hand") or ())
         if r in entities
     ]
@@ -871,15 +1108,20 @@ def build_advisor_request(
             attack_targets_by_ref=attack_targets_by_ref,
             opp_hero_ref=opp_hero_ref,
             opp_has_taunt=opp_has_taunt,
+            opp_has_attackable_minions=opp_has_attackable_minions,
             tracker=tracker,
         )
-        for r in (own_side.get("field") or ())
-        if r in entities
+        for r in own_board_refs
     ]
     enemy_board = [
-        _board_entity_dto(entities[r], ref_to_id, id_to_ref)
-        for r in (opp_side.get("field") or ())
-        if r in entities
+        _board_entity_dto(
+            entities[r],
+            ref_to_id,
+            id_to_ref,
+            inferred_stealth=(r in inferred_enemy_stealth),
+            tracker=tracker,
+        )
+        for r in opp_field_refs
     ]
     own_secrets = [
         {
@@ -1144,6 +1386,145 @@ def _default_legal_fallback(view: dict[str, Any]) -> int:
     raise RuntimeError("No legal action available in view")
 
 
+def _safe_action_fallback(
+    view: dict[str, Any],
+    preferred_step: dict[str, Any] | None,
+    id_to_ref: dict[int, str],
+) -> int:
+    """Choose a safe active fallback during action phase instead of blindly ending turn."""
+    ctx = view["context"]
+    if ctx.get("phase") != "action":
+        return _default_legal_fallback(view)
+
+    legal_actions = view["legal_actions"]
+    legal_mask = view.get("legal_mask") or [True] * len(legal_actions)
+    legal_indices = [idx for idx, ok in enumerate(legal_mask) if ok]
+    if not legal_indices:
+        raise RuntimeError("No legal action available in view")
+
+    entities = {e["ref"]: e for e in ctx["entities"]}
+    own_side = next(p for p in ctx["players"] if p["side"] == "self")
+    opp_side = next(p for p in ctx["players"] if p["side"] == "opponent")
+    opp_hero_ref = opp_side.get("hero")
+    own_hero_ref = own_side.get("hero")
+
+    def is_safe_target(act: dict[str, Any]) -> bool:
+        tgt = act.get("target")
+        if tgt is None:
+            return True
+        ent = entities.get(tgt, {})
+        return ent.get("owner") == "opponent"
+
+    def attack_rank(idx: int) -> tuple[int, int, int, int]:
+        act = legal_actions[idx]
+        tgt = act.get("target")
+        if tgt == opp_hero_ref:
+            return (2, 0, 0, -idx)
+        ent = entities.get(tgt, {})
+        return (
+            1,
+            1 if ent.get("taunt") else 0,
+            int(ent.get("atk") or 0),
+            -int(ent.get("health") or 0),
+        )
+
+    def play_rank(idx: int) -> tuple[int, int, int, int]:
+        act = legal_actions[idx]
+        src = entities.get(act.get("source"), {})
+        cid = normalize_card_id(src.get("id"))
+        is_coin = 1 if cid == "GAME_005" else 0
+        cost = int(src.get("cost") or 0)
+        untargeted = 1 if act.get("target") is None else 0
+        return (1 - is_coin, cost, untargeted, -idx)
+
+    pref_kind: str | None = None
+    pref_src_ref: str | None = None
+    pref_src_card: str = ""
+    if isinstance(preferred_step, dict):
+        raw_type = str(preferred_step.get("type") or "").upper()
+        pref_kind = ADVISOR_TYPE_TO_KIND.get(raw_type)
+        if pref_kind == "end_turn":
+            return _default_legal_fallback(view)
+        src_eid = int(preferred_step.get("sourceEntityId") or 0)
+        if src_eid > 0 and src_eid in id_to_ref:
+            pref_src_ref = id_to_ref[src_eid]
+        pref_src_card = normalize_card_id(str(preferred_step.get("source") or ""))
+        if pref_src_ref is None and pref_src_card == "__OWN_HERO__":
+            pref_src_ref = own_hero_ref
+
+    def matches_pref_source(act: dict[str, Any]) -> bool:
+        if pref_src_ref is not None:
+            return act.get("source") == pref_src_ref
+        if pref_src_card and pref_src_card not in ("__OWN_HERO__", "__ENEMY_HERO__"):
+            return normalize_card_id(entities.get(act.get("source"), {}).get("id")) == pref_src_card
+        return False
+
+    # 1) Same kind + same source (e.g. attack redirected to active Taunt, or spell to another valid enemy target).
+    if pref_kind is not None:
+        same_src = [
+            idx
+            for idx in legal_indices
+            if legal_actions[idx].get("kind") == pref_kind and matches_pref_source(legal_actions[idx])
+        ]
+        if same_src:
+            if pref_kind == "attack":
+                return max(same_src, key=attack_rank)
+            safe_same_src = [idx for idx in same_src if is_safe_target(legal_actions[idx])]
+            if safe_same_src:
+                return safe_same_src[0]
+
+        # 2) Same kind with any legal source.
+        same_kind = [idx for idx in legal_indices if legal_actions[idx].get("kind") == pref_kind]
+        if same_kind:
+            if pref_kind == "attack":
+                return max(same_kind, key=attack_rank)
+            safe_same_kind = [idx for idx in same_kind if is_safe_target(legal_actions[idx])]
+            if safe_same_kind:
+                if pref_kind == "play":
+                    non_coin = [
+                        idx
+                        for idx in safe_same_kind
+                        if normalize_card_id(entities.get(legal_actions[idx].get("source"), {}).get("id")) != "GAME_005"
+                    ]
+                    if non_coin:
+                        return max(non_coin, key=play_rank)
+                else:
+                    return safe_same_kind[0]
+
+    # 3) Active-turn rescue: prefer safe active actions before ending a turn with unspent mana / attacks.
+    safe_activates = [
+        idx
+        for idx in legal_indices
+        if legal_actions[idx].get("kind") == "activate" and is_safe_target(legal_actions[idx])
+    ]
+    if safe_activates:
+        return safe_activates[0]
+
+    safe_plays = [
+        idx
+        for idx in legal_indices
+        if legal_actions[idx].get("kind") == "play"
+        and is_safe_target(legal_actions[idx])
+        and normalize_card_id(entities.get(legal_actions[idx].get("source"), {}).get("id")) != "GAME_005"
+    ]
+    if safe_plays:
+        return max(safe_plays, key=play_rank)
+
+    legal_attacks = [idx for idx in legal_indices if legal_actions[idx].get("kind") == "attack"]
+    if legal_attacks:
+        return max(legal_attacks, key=attack_rank)
+
+    safe_powers = [
+        idx
+        for idx in legal_indices
+        if legal_actions[idx].get("kind") == "hero_power" and is_safe_target(legal_actions[idx])
+    ]
+    if safe_powers:
+        return safe_powers[0]
+
+    return _default_legal_fallback(view)
+
+
 def map_advisor_response(
     view: dict[str, Any],
     response: dict[str, Any],
@@ -1281,7 +1662,7 @@ def map_advisor_response(
                 warnings=warnings,
             )
 
-    idx = _default_legal_fallback(view)
+    idx = _safe_action_fallback(view, first_step, id_to_ref)
     return MappingResult(
         index=idx,
         reason="hp_hard_fallback",
@@ -1406,6 +1787,22 @@ class HearthPilotBridgeClient:
         self.proc = None
 
 
+def _extract_public_next_fatigue(raw: dict[str, Any]) -> tuple[int | None, int | None]:
+    """Extract only the two public `nextFatigue` counters from a Bridge snapshot."""
+    current = raw.get("current")
+    own_nf: int | None = None
+    opp_nf: int | None = None
+    for p in raw.get("players") or ():
+        nf = p.get("nextFatigue")
+        if nf is None:
+            continue
+        if p.get("entity") == current:
+            own_nf = int(nf)
+        else:
+            opp_nf = int(nf)
+    return own_nf, opp_nf
+
+
 class HearthPilotPlayer:
     """Actor-only player wrapping HearthPilotBridgeClient for Bridge.dll games."""
 
@@ -1438,7 +1835,14 @@ class HearthPilotPlayer:
         )
         return self.tracker
 
-    def choose(self, view: dict[str, Any]) -> tuple[int, str]:
+    def choose(
+        self,
+        view: dict[str, Any],
+        *,
+        public_next_fatigue: tuple[int | None, int | None] | None = None,
+    ) -> tuple[int, str]:
+        if public_next_fatigue is not None:
+            self.tracker.observe_public_fatigue(*public_next_fatigue)
         self.tracker.observe_view(view)
         legal_actions = view["legal_actions"]
         if len(legal_actions) == 1:
@@ -1578,7 +1982,9 @@ def play_hearthpilot_vs_local_game(
             first = seats[raw["turnOwner"]]
 
         if seat_idx == hp_seat:
-            chosen_idx, reason = hp_player.choose(v)
+            chosen_idx, reason = hp_player.choose(
+                v, public_next_fatigue=_extract_public_next_fatigue(raw)
+            )
             base_idx = chosen_idx
         else:
             if len(acts) > 1:
@@ -1882,7 +2288,9 @@ def play_hearthpilot_vs_ppo1216_game(
             first = seats[raw["turnOwner"]]
 
         if seat_idx == hp_seat:
-            chosen_idx, reason = hp_player.choose(v)
+            chosen_idx, reason = hp_player.choose(
+                v, public_next_fatigue=_extract_public_next_fatigue(raw)
+            )
             base_idx = chosen_idx
         else:
             if len(acts) > 1:

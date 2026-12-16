@@ -54,25 +54,30 @@ if [[ ! -d "${HS_DIR}/.git" ]]; then
 fi
 git -C "${HS_DIR}" rev-parse --short HEAD
 
-echo "[5/6] Syncing HearthPilot + applying 5-mana Arcane Seal patch + building Release..."
+echo "[5/6] Syncing HearthPilot + applying patches + building Release..."
 HP_DIR="${CEPH_ROOT}/repos/HearthPilot"
 if [[ ! -d "${HP_DIR}/.git" ]]; then
   git clone "${HP_REPO_URL}" "${HP_DIR}"
 fi
 git -C "${HP_DIR}" fetch --tags origin || true
-PATCH_FILE="${HS_DIR}/scripts/h20/fasterstone-arcane-seal-5mana.patch"
-if [[ ! -f "${PATCH_FILE}" ]]; then
-  PATCH_FILE="${SCRIPT_DIR}/fasterstone-arcane-seal-5mana.patch"
-fi
-if git -C "${HP_DIR}" apply --check "${PATCH_FILE}" 2>/dev/null; then
-  git -C "${HP_DIR}" apply "${PATCH_FILE}"
-  echo "Applied 5-mana Arcane Seal patch to ${HP_DIR}."
-elif git -C "${HP_DIR}" apply --check --reverse "${PATCH_FILE}" 2>/dev/null; then
-  echo "5-mana Arcane Seal patch already applied in ${HP_DIR}."
-else
-  echo "ERROR: ${HP_DIR} has conflicting state for ${PATCH_FILE}." >&2
-  exit 1
-fi
+for PATCH_NAME in \
+  "fasterstone-arcane-seal-5mana.patch" \
+  "hearthpilot-advisor-dormant-taunt.patch"
+do
+  PATCH_FILE="${HS_DIR}/scripts/h20/${PATCH_NAME}"
+  if [[ ! -f "${PATCH_FILE}" ]]; then
+    PATCH_FILE="${SCRIPT_DIR}/${PATCH_NAME}"
+  fi
+  if git -C "${HP_DIR}" apply --check "${PATCH_FILE}" 2>/dev/null; then
+    git -C "${HP_DIR}" apply "${PATCH_FILE}"
+    echo "Applied ${PATCH_NAME} to ${HP_DIR}."
+  elif git -C "${HP_DIR}" apply --check --reverse "${PATCH_FILE}" 2>/dev/null; then
+    echo "${PATCH_NAME} already applied in ${HP_DIR}."
+  else
+    echo "ERROR: ${HP_DIR} has conflicting state for ${PATCH_FILE}." >&2
+    exit 1
+  fi
+done
 "${DOTNET_ROOT}/dotnet" build "${HP_DIR}/exp/Experiment.csproj" -c Release -nologo
 "${DOTNET_ROOT}/dotnet" "${HP_DIR}/exp/bin/Release/net10.0/Experiment.dll" advisor-live-smoke | tail -n 5
 

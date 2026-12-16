@@ -218,7 +218,7 @@ class TestHearthPilotAdapter(unittest.TestCase):
         self.assertEqual(res.mismatch_kind, "candidate_fallback")
         self.assertIn("FAKE_999", res.detail)
 
-        # Neither line[0] nor candidates match -> explicit hard_fallback to end_turn (index 0).
+        # Neither line[0] nor candidates match on an active 6-mana turn -> hard_fallback rescues with safe play (BE_014, index 3).
         res2 = hp.map_advisor_response(
             view,
             {
@@ -228,8 +228,151 @@ class TestHearthPilotAdapter(unittest.TestCase):
             },
             id_to_ref,
         )
-        self.assertEqual(res2.index, 0)
+        self.assertEqual(res2.index, 3)
         self.assertEqual(res2.mismatch_kind, "hard_fallback")
+
+        # When only end_turn is legal, hard_fallback falls back to end_turn (index 0).
+        end_only = copy.deepcopy(view)
+        end_only["legal_actions"] = [view["legal_actions"][0]]
+        end_only["legal_mask"] = [True]
+        res3 = hp.map_advisor_response(
+            end_only,
+            {
+                "ok": True,
+                "line": [{"type": "PLAY_CARD", "source": "FAKE_999", "sourceEntityId": 999}],
+                "candidates": [],
+            },
+            id_to_ref,
+        )
+        self.assertEqual(res3.index, 0)
+        self.assertEqual(res3.mismatch_kind, "hard_fallback")
+
+    def test_hard_fallback_redirects_same_source_attack_to_taunt(self):
+        view = copy.deepcopy(_sample_action_view())
+        # Enemy minion e10 has Taunt, so hero e0 can only attack e10 (not enemy hero e8).
+        view["context"]["entities"][-1]["taunt"] = True
+        view["legal_actions"] = [
+            {"kind": "end_turn", "source": None, "target": None, "placement": None, "branch": None, "selected": [], "key": "k0"},
+            {"kind": "attack", "source": "e0", "target": "e10", "placement": None, "branch": None, "selected": [], "key": "k_taunt"},
+        ]
+        view["legal_mask"] = [True, True]
+        tracker = hp.PublicMatchTracker("寻罪克瞎", "demonhunter", view["context"]["knownDeck"])
+        tracker.observe_view(view)
+        _, id_to_ref = hp.build_advisor_request(view, tracker)
+        ref_to_id = {v: k for k, v in id_to_ref.items()}
+
+        res = hp.map_advisor_response(
+            view,
+            {
+                "ok": True,
+                "line": [{"type": "HERO_ATTACK", "source": "__OWN_HERO__", "sourceEntityId": ref_to_id["e0"], "target": "__ENEMY_HERO__", "targetEntityId": ref_to_id["e8"]}],
+                "candidates": [],
+            },
+            id_to_ref,
+        )
+        self.assertEqual(res.index, 1)
+        self.assertEqual(res.mismatch_kind, "hard_fallback")
+
+    def test_infer_enemy_stealth_and_own_cant_attack_from_legal_actions(self):
+        view = copy.deepcopy(_sample_action_view())
+        # Add stealthed TIME_047 without a `stealth` tag (frozen Bridge.dll omits it), plus a 0-atk own minion and a cant-attack 4-atk own minion.
+        view["context"]["entities"].extend([
+            {"ref": "e11", "id": "TIME_047", "type": "MINION", "zone": "field", "owner": "opponent",
+             "cost": 2, "atk": 3, "health": 2, "maxHealth": 2, "damage": 0, "exhausted": True, "attacksThisTurn": 0},
+            {"ref": "e12", "id": "CORE_EX1_009", "type": "MINION", "zone": "field", "owner": "self",
+             "cost": 1, "atk": 0, "health": 4, "maxHealth": 4, "damage": 0, "exhausted": False, "attacksThisTurn": 0},
+            {"ref": "e13", "id": "CORE_EX1_045", "type": "MINION", "zone": "field", "owner": "self",
+             "cost": 2, "atk": 4, "health": 5, "maxHealth": 5, "damage": 0, "exhausted": False, "attacksThisTurn": 0},
+        ])
+        view["context"]["players"][1]["field"].append("e11")
+        view["context"]["players"][0]["field"].extend(["e12", "e13"])
+        # Hero e0 can attack enemy hero e8 and e10, NOT e11 -> e11 must be inferred as Stealth.
+        view["legal_actions"].append(
+            {"kind": "attack", "source": "e0", "target": "e10", "placement": None, "branch": None, "selected": [], "key": "k_e0_e10"}
+        )
+        view["legal_mask"].append(True)
+
+        tracker = hp.PublicMatchTracker("克苏恩德", "druid", view["context"]["knownDeck"])
+        tracker.observe_view(view)
+        req, _ = hp.build_advisor_request(view, tracker)
+
+        enemy_by_cid = {b["CardId"]: b for b in req["EnemyBoard"]}
+        self.assertTrue(enemy_by_cid["TIME_047"]["Stealth"])
+        self.assertFalse(enemy_by_cid["BE_566"]["Stealth"])
+
+        own_by_cid = {b["CardId"]: b for b in req["OwnBoard"]}
+        self.assertFalse(own_by_cid["CORE_EX1_009"]["CantAttack"])
+        self.assertTrue(own_by_cid["CORE_EX1_045"]["CantAttack"])
+
+        # Same-turn persistence even after attackers are spent.
+        step2 = copy.deepcopy(view)
+        step2["legal_actions"] = [a for a in step2["legal_actions"] if a["kind"] != "attack"]
+        step2["legal_mask"] = [True] * len(step2["legal_actions"])
+        tracker.observe_view(step2)
+        req2, _ = hp.build_advisor_request(step2, tracker)
+        self.assertTrue({b["CardId"]: b for b in req2["EnemyBoard"]}["TIME_047"]["Stealth"])
+
+        # Next turn clears inferred stealth until re-observed.
+        next_turn = copy.deepcopy(step2)
+        next_turn["context"]["turn"] = 7
+        tracker.observe_view(next_turn)
+        req3, _ = hp.build_advisor_request(next_turn, tracker)
+        self.assertFalse({b["CardId"]: b for b in req3["EnemyBoard"]}["TIME_047"]["Stealth"])
+
+    def test_hand_cant_play_fatigue_and_dormant_turns_sync(self):
+        view = copy.deepcopy(_sample_action_view())
+        # Add EDR_234 locked spell, unplayable affordable minion (without explicit effect), and a normal untargeted-blocked spell.
+        view["context"]["entities"].extend([
+            {"ref": "e20", "id": "CATA_565", "type": "MINION", "zone": "hand", "owner": "self", "cost": 5, "atk": 4, "health": 5,
+             "effects": [{"id": "EDR_234e2", "name": "Locked"}]},
+            {"ref": "e21", "id": "CORE_GIL_531", "type": "MINION", "zone": "hand", "owner": "self", "cost": 3, "atk": 3, "health": 4},
+            {"ref": "e22", "id": "CORE_CS2_029", "type": "SPELL", "zone": "hand", "owner": "self", "cost": 4},
+            {"ref": "e23", "id": "EDR_840t2", "type": "MINION", "zone": "field", "owner": "opponent",
+             "cost": 3, "atk": 4, "health": 6, "maxHealth": 6, "damage": 0, "taunt": False, "dormant": True},
+        ])
+        view["context"]["players"][0]["hand"].extend(["e20", "e21", "e22"])
+        view["context"]["players"][1]["field"].append("e23")
+
+        tracker = hp.PublicMatchTracker("随从萨", "shaman", view["context"]["knownDeck"])
+        tracker.observe_public_fatigue(4, 2)
+        tracker.observe_view(view)
+        req, _ = hp.build_advisor_request(view, tracker)
+
+        # Fatigue synced from nextFatigue (4 -> 3, 2 -> 1).
+        self.assertEqual(req["OwnHero"]["Fatigue"], 3)
+        self.assertEqual(req["EnemyHero"]["Fatigue"], 1)
+
+        # CantPlay + LockEnchantment synced without false positives on spells.
+        hand_by_cid = {h["CardId"]: h for h in req["OwnHand"]}
+        self.assertTrue(hand_by_cid["CATA_565"]["CantPlay"])
+        self.assertEqual(hand_by_cid["CATA_565"]["LockEnchantment"], "EDR_234e2")
+        self.assertTrue(hand_by_cid["CORE_GIL_531"]["CantPlay"])
+        self.assertFalse(hand_by_cid["CORE_CS2_029"]["CantPlay"])
+        self.assertFalse(hand_by_cid["BE_014"]["CantPlay"])
+
+        # DormantTurns initialized to 3 for EDR_840t2, ticks down on next own turn, and clears when awake.
+        enemy_by_cid = {b["CardId"]: b for b in req["EnemyBoard"]}
+        self.assertEqual(enemy_by_cid["EDR_840t2"]["Dormant"], 1)
+        self.assertEqual(enemy_by_cid["EDR_840t2"]["DormantTurns"], 3)
+
+        t7 = copy.deepcopy(view)
+        t7["context"]["turn"] = 7
+        tracker.observe_view(t7)
+        req_t7, _ = hp.build_advisor_request(t7, tracker)
+        self.assertEqual({b["CardId"]: b for b in req_t7["EnemyBoard"]}["EDR_840t2"]["DormantTurns"], 2)
+
+        t9 = copy.deepcopy(view)
+        t9["context"]["turn"] = 9
+        for ent in t9["context"]["entities"]:
+            if ent["ref"] == "e23":
+                ent["dormant"] = False
+                ent["taunt"] = True
+        tracker.observe_view(t9)
+        req_t9, _ = hp.build_advisor_request(t9, tracker)
+        awake = {b["CardId"]: b for b in req_t9["EnemyBoard"]}["EDR_840t2"]
+        self.assertEqual(awake["Dormant"], 0)
+        self.assertEqual(awake["DormantTurns"], 0)
+        self.assertTrue(awake["Taunt"])
 
     def test_mulligan_and_choose_roundtrip(self):
         mull_view = {

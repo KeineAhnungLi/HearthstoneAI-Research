@@ -23,7 +23,7 @@ echo "[3/4] Syncing filesystems and computing SHA-256 manifest..."
 sync
 (
   cd "${RUN_DIR}"
-  find . -type f \( -name "*.pt" -o -name "receipt.json" -o -name "progress.json" -o -name "run.json" -o -name "*-evaluation.json" -o -name "exit-log.jsonl" -o -name "report.md" \) \
+  find . -type f \( -name "*.pt" -o -name "receipt.json" -o -name "progress.json" -o -name "run.json" -o -name "*summary*.json" -o -name "*-evaluation.json" -o -name "*.jsonl" -o -name "report.md" \) \
     | sort \
     | xargs -r sha256sum
 ) > "${MANIFEST}.tmp"

@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
-# Reproduce HearthPilot core conclusions on 1x H20 + 32 vCPU:
-#   1) raw      : V6 (r12a) 0-search raw policy vs FasterStone v5 heuristic
-#   2) gumbel   : V6 + Gumbel Sequential Halving + EOT neural value vs v5 (delta over raw)
-#   3) eot      : V6 + Gumbel + static heuristic EOT (v63_static) vs v5 (proves neural EOT uplift)
-#   4) headline : V6 (r12a) + Beam EV + bounded prior (lambda=0.002) vs frozen v6-3722-baseline
+# Reproduce HearthPilot core conclusions on 1x H20 + 32 vCPU using ONLY publicly released V6 checkpoints
+# (NO dependency on unpublished v5 meta-s0.json or v63-unistone-g4):
+#   1) raw      : r12a vs frozen v6-3722-baseline, 0-search raw policy (rollout_k=1, lethal_ms=0)
+#   2) gumbel   : r12a vs frozen v6-3722-baseline, Gumbel Sequential Halving + Neural EOT (rollout_k=16, gumbel_m=8)
+#   3) eot      : r12a vs frozen v6-3722-baseline, Gumbel + neural_h heuristic blend (eot_h_lambda=0.5, compares vs pure Neural EOT)
+#   4) headline : HearthPilot README headline: r12a + Beam EV + bounded prior (lambda=0.002) vs frozen v6-3722-baseline
 #   5) h2h      : Cross-ecosystem Bridge.dll 5-mana hotfix duels vs ppo-1216 (cook, cook:search, dh, minion)
 #
 # Usage:
@@ -32,10 +33,9 @@ WORKER_DLL="${HP_DIR}/exp/bin/Release/net10.0/Experiment.dll"
 DOTNET_BIN="${DOTNET_ROOT}/dotnet"
 
 SEEDS="${SEEDS:-100}"            # 100 paired seeds = 200 games (~4-5 min/stage on H20); 200 = exact 400g README repro
-WORKERS="${WORKERS:-24}"         # 24 worker threads across 8 shard procs for 32 vCPU
-PROCS="${PROCS:-8}"
+WORKERS="${WORKERS:-24}"         # 24 worker threads for 32 vCPU
 FIRST_SEED="${FIRST_SEED:-6800000}"
-DECK_MODE="${DECK_MODE:-top50}"  # top50 (original pool) | focus6 (our 6 ppo-1216 decks)
+DECK_MODE="${DECK_MODE:-top50}"  # top50 (standard-decks-v3722.json) | focus6 (our 6 ppo-1216 decks)
 STEPS="${STEPS:-raw gumbel eot headline h2h}"
 H2H_GAMES="${H2H_GAMES:-20}"     # games per ppo-1216 matchup on GPU
 GPU_PORT="${GPU_PORT:-8766}"
@@ -47,19 +47,20 @@ for req in "${CKPT_V6}" "${WORKER_DLL}" "${DOTNET_BIN}"; do
   fi
 done
 
-DECKS_ORIG="${HP_DIR}/exp/standard-decks-top50.json"
-DECKS_BAK="${HP_DIR}/exp/standard-decks-top50.json.repro.bak"
 FOCUS_DECKS="${HS_DIR}/scripts/h20/ppo1216-6decks.json"
-HEADLINE_DECKS="${HP_DIR}/exp/standard-decks-v3722.json"
-SERVER_PID=""
+if [[ "${DECK_MODE}" == "focus6" ]]; then
+  DUEL_DECKS="${FOCUS_DECKS}"
+  echo "Repro deck pool: focus6 (${DUEL_DECKS})"
+else
+  DUEL_DECKS="${HP_DIR}/exp/standard-decks-v3722.json"
+  echo "Repro deck pool: v3722 (${DUEL_DECKS})"
+fi
 
+SERVER_PID=""
 cleanup() {
   if [[ -n "${SERVER_PID}" ]] && kill -0 "${SERVER_PID}" 2>/dev/null; then
     kill "${SERVER_PID}" 2>/dev/null || true
     wait "${SERVER_PID}" 2>/dev/null || true
-  fi
-  if [[ -f "${DECKS_BAK}" ]]; then
-    mv -f "${DECKS_BAK}" "${DECKS_ORIG}"
   fi
 }
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -78,97 +79,102 @@ trap 'on_reclaim_signal SIGTERM' TERM
 trap 'on_reclaim_signal SIGINT' INT
 trap 'on_reclaim_signal SIGHUP' HUP
 
-if [[ "${DECK_MODE}" == "focus6" ]]; then
-  cp "${DECKS_ORIG}" "${DECKS_BAK}"
-  cp "${FOCUS_DECKS}" "${DECKS_ORIG}"
-  HEADLINE_DECKS="${FOCUS_DECKS}"
-  echo "Repro deck pool: focus6 (${FOCUS_DECKS})"
-else
-  echo "Repro deck pool: default (${DECKS_ORIG} / ${HEADLINE_DECKS})"
-fi
-
 has_step() {
   [[ " ${STEPS} " == *" $1 "* ]]
 }
 
-if has_step raw; then
-  echo "=== [1/5] Raw 0-search policy vs v5 (${SEEDS} seeds = $((SEEDS * 2)) games) ==="
-  "${VENV_PY}" -u "${HP_DIR}/exp/eval_autostone.py" \
-    --ckpt "${CKPT_V6}" \
-    --out "${OUT_DIR}/01-raw-0search.jsonl" \
-    --first "${FIRST_SEED}" --seeds "${SEEDS}" \
-    --workers "${WORKERS}" --procs "${PROCS}" \
-    --search-mode legacy --rollout-k 1 --lethal-k 0 --lethal-ms 0 \
-    --device cuda --bf16 --dotnet "${DOTNET_BIN}" --worker "${WORKER_DLL}" \
-    2>&1 | tee "${LOG_DIR}/repro-01-raw.log"
-fi
-
-if has_step gumbel; then
-  echo "=== [2/5] Gumbel Sequential Halving + Neural EOT vs v5 (${SEEDS} seeds) ==="
-  BASE_ARG=()
-  [[ -f "${OUT_DIR}/01-raw-0search.jsonl" ]] && BASE_ARG=(--baseline "${OUT_DIR}/01-raw-0search.jsonl")
-  "${VENV_PY}" -u "${HP_DIR}/exp/eval_autostone.py" \
-    --ckpt "${CKPT_V6}" \
-    --out "${OUT_DIR}/02-gumbel-neural-eot.jsonl" \
-    --first "${FIRST_SEED}" --seeds "${SEEDS}" \
-    --workers "${WORKERS}" --procs "${PROCS}" \
-    --search-mode gumbel --rollout-k 16 --gumbel-m 8 --lethal-k 64 --eot-eval neural \
-    "${BASE_ARG[@]}" \
-    --device cuda --bf16 --dotnet "${DOTNET_BIN}" --worker "${WORKER_DLL}" \
-    2>&1 | tee "${LOG_DIR}/repro-02-gumbel.log"
-fi
-
-if has_step eot; then
-  echo "=== [3/5] Gumbel + Heuristic Static EOT (v63_static) vs v5 (ablation vs neural EOT) ==="
-  BASE_ARG=()
-  [[ -f "${OUT_DIR}/02-gumbel-neural-eot.jsonl" ]] && BASE_ARG=(--baseline "${OUT_DIR}/02-gumbel-neural-eot.jsonl")
-  "${VENV_PY}" -u "${HP_DIR}/exp/eval_autostone.py" \
-    --ckpt "${CKPT_V6}" \
-    --out "${OUT_DIR}/03-gumbel-static-eot.jsonl" \
-    --first "${FIRST_SEED}" --seeds "${SEEDS}" \
-    --workers "${WORKERS}" --procs "${PROCS}" \
-    --search-mode gumbel --rollout-k 16 --gumbel-m 8 --lethal-k 64 --eot-eval v63_static \
-    "${BASE_ARG[@]}" \
-    --device cuda --bf16 --dotnet "${DOTNET_BIN}" --worker "${WORKER_DLL}" \
-    2>&1 | tee "${LOG_DIR}/repro-03-eot-static.log"
-fi
-
-if has_step headline; then
-  echo "=== [4/5] README Headline: r12a + Beam EV + prior(0.002) vs frozen v6-3722-baseline ==="
+ensure_gpu_server() {
+  if [[ -n "${SERVER_PID}" ]] && kill -0 "${SERVER_PID}" 2>/dev/null; then
+    return 0
+  fi
   if [[ ! -s "${CKPT_BASE}" ]]; then
-    echo "Downloading frozen baseline checkpoint -> ${CKPT_BASE}..."
+    echo "Downloading published frozen baseline -> ${CKPT_BASE}..."
+    mkdir -p "$(dirname "${CKPT_BASE}")"
     curl -fL --retry 3 -o "${CKPT_BASE}.tmp" "${CKPT_BASE_URL}"
     mv "${CKPT_BASE}.tmp" "${CKPT_BASE}"
   fi
+  echo "Starting shared GPU inference server (ckpt0=r12a, ckpt1=v6-3722-baseline) on port ${GPU_PORT}..."
   "${VENV_PY}" -u "${HP_DIR}/exp/autostone_gpu_server.py" \
     --port "${GPU_PORT}" --device cuda --bf16 --fast-sampling \
     --ckpt0 "${CKPT_V6}" --ckpt1 "${CKPT_BASE}" \
     > "${LOG_DIR}/repro-gpu-server.log" 2>&1 &
   SERVER_PID=$!
-  for _ in $(seq 1 60); do
+  for _ in $(seq 1 90); do
     if "${VENV_PY}" -c "import socket; s=socket.create_connection(('127.0.0.1', ${GPU_PORT}), 0.5); s.close()" 2>/dev/null; then
-      break
+      return 0
     fi
     sleep 1
   done
+  echo "ERROR: GPU inference server failed to listen on port ${GPU_PORT}. See ${LOG_DIR}/repro-gpu-server.log" >&2
+  exit 1
+}
+
+run_paired_duel() {
+  local name="$1"
+  local out_jsonl="$2"
+  local log_file="$3"
+  local baseline_jsonl="$4"
+  shift 4
+
+  ensure_gpu_server
   (
     cd "${HP_DIR}"
     "${DOTNET_BIN}" "${WORKER_DLL}" autostone-duel \
       "model=gpu:127.0.0.1:${GPU_PORT}/0" \
       "opp_model=gpu:127.0.0.1:${GPU_PORT}/1" \
-      "decks=${HEADLINE_DECKS}" \
+      "decks=${DUEL_DECKS}" \
       "first=${FIRST_SEED}" "seeds=${SEEDS}" "workers=${WORKERS}" \
-      "search_mode=beam_ev" "ev_rerank_top=4" "gumbel_scale=0" "eot_eval=neural" \
-      "ev_prior_lambda=0.002" "opp_ev_prior_lambda=0" "lethal_ms=0" \
-      "out=${OUT_DIR}/04-headline-r12a-vs-v6base.jsonl"
-  ) 2>&1 | tee "${LOG_DIR}/repro-04-headline.log"
+      "$@" \
+      "out=${out_jsonl}"
+  ) 2>&1 | tee "${log_file}"
+
+  local base_arg=()
+  [[ -n "${baseline_jsonl}" && -f "${baseline_jsonl}" ]] && base_arg=(--baseline "${baseline_jsonl}")
   "${VENV_PY}" -u "${HP_DIR}/exp/eval_autostone.py" \
-    --analyze-only "${OUT_DIR}/04-headline-r12a-vs-v6base.jsonl" \
-    2>&1 | tee -a "${LOG_DIR}/repro-04-headline.log"
-  kill "${SERVER_PID}" 2>/dev/null || true
-  wait "${SERVER_PID}" 2>/dev/null || true
-  SERVER_PID=""
+    --analyze-only "${out_jsonl}" "${base_arg[@]}" \
+    2>&1 | tee -a "${log_file}"
+}
+
+if has_step raw; then
+  echo "=== [1/5] Raw 0-search policy: r12a vs frozen v6-3722-baseline (${SEEDS} seeds = $((SEEDS * 2)) games) ==="
+  run_paired_duel "raw" \
+    "${OUT_DIR}/01-raw-0search.jsonl" \
+    "${LOG_DIR}/repro-01-raw.log" \
+    "" \
+    "search_mode=legacy" "rollout_k=1" "lethal_k=0" "lethal_ms=0"
 fi
+
+if has_step gumbel; then
+  echo "=== [2/5] Gumbel Sequential Halving + Neural EOT: r12a vs frozen v6-3722-baseline (${SEEDS} seeds) ==="
+  run_paired_duel "gumbel" \
+    "${OUT_DIR}/02-gumbel-neural-eot.jsonl" \
+    "${LOG_DIR}/repro-02-gumbel.log" \
+    "${OUT_DIR}/01-raw-0search.jsonl" \
+    "search_mode=gumbel" "rollout_k=16" "gumbel_m=8" "lethal_k=64" "eot_eval=neural"
+fi
+
+if has_step eot; then
+  echo "=== [3/5] Gumbel + Heuristic-blended EOT (neural_h, lambda=0.5) vs pure Neural EOT ==="
+  run_paired_duel "eot" \
+    "${OUT_DIR}/03-gumbel-neural-h.jsonl" \
+    "${LOG_DIR}/repro-03-eot-neural-h.log" \
+    "${OUT_DIR}/02-gumbel-neural-eot.jsonl" \
+    "search_mode=gumbel" "rollout_k=16" "gumbel_m=8" "lethal_k=64" "eot_eval=neural_h" "eot_h_lambda=0.5"
+fi
+
+if has_step headline; then
+  echo "=== [4/5] README Headline: r12a + Beam EV + prior(0.002) vs frozen v6-3722-baseline ==="
+  run_paired_duel "headline" \
+    "${OUT_DIR}/04-headline-r12a-vs-v6base.jsonl" \
+    "${LOG_DIR}/repro-04-headline.log" \
+    "" \
+    "search_mode=beam_ev" "ev_rerank_top=4" "gumbel_scale=0" "eot_eval=neural" \
+    "ev_prior_lambda=0.002" "opp_ev_prior_lambda=0" "lethal_ms=0"
+fi
+
+# Stop shared GPU server before h2h (hearthpilot-duel launches its own Advisor GPU server)
+cleanup
+SERVER_PID=""
 
 if has_step h2h; then
   echo "=== [5/5] Cross-Ecosystem GPU Head-to-Head (5-mana hotfix Bridge.dll, ${H2H_GAMES}g/deck) ==="

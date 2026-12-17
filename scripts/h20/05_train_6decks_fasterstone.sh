@@ -136,8 +136,8 @@ if [[ "${ALGO}" == "exit" ]]; then
     --workers "${WORKERS}"
     --procs "${PROCS}"
     --eval-seeds "${EVAL_SEEDS}"
-    --eval-rounds "${ROUNDS}"
-    --eval-0search-rounds "${ROUNDS}"
+    --eval-rounds ""
+    --eval-0search-rounds ""
     --first-rollout-seed "${FIRST_SEED}"
     --v6fast-weight 0
     --self-weight 0.6

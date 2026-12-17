@@ -1,0 +1,56 @@
+diff --git a/exp/AdvisorEngine.cs b/exp/AdvisorEngine.cs
+index 1af2c81..a7781df 100644
+--- a/exp/AdvisorEngine.cs
++++ b/exp/AdvisorEngine.cs
+@@ -1023,6 +1023,20 @@ internal static partial class TurnValueExperiment
+ 
+     private static void RestoreLiveMinion(Game game, Minion m, LiveBoardEntityDto b)
+     {
++        m[GameTag.SILENCED] = b.Silenced ? 1 : 0;
++        if (b.Dormant <= 0)
++        {
++            if (DormantRules.HasState(m))
++            {
++                DormantRules.LeavePlay(m);
++                if (!b.Silenced) BoardZone.ActivateAura(m);
++                foreach (var aura in m.Controller.BoardZone.Auras.ToArray()) aura.EntityAdded(m);
++                foreach (var aura in m.Controller.BoardZone.AdjacentAuras) aura.BoardChanged = true;
++            }
++            m[GameTag.DORMANT] = 0;
++            m[GameTag.DORMANT_VISUAL] = 0;
++            m[GameTag.UNTOUCHABLE] = 0;
++        }
+         // The live snapshot already includes active auras. Leave their deltas in the engine.
+         bool hasDormantStatEnchant = b.Dormant > 0 && !b.Silenced && (b.Enchantments ?? Array.Empty<string>())
+             .Select(TryCard)
+@@ -1039,7 +1053,6 @@ internal static partial class TurnValueExperiment
+         if (b.CantAttack) m[GameTag.CANT_ATTACK] = 1;
+         m[GameTag.STEALTH] = b.Stealth ? 1 : 0;
+         m[GameTag.IMMUNE] = b.Immune ? 1 : 0;
+-        m[GameTag.SILENCED] = b.Silenced ? 1 : 0;
+         m[GameTag.REBORN] = b.Reborn ? 1 : 0;
+         m[GameTag.RUSH] = b.Rush ? 1 : 0;
+         m[GameTag.CHARGE] = b.Charge ? 1 : 0;
+@@ -1051,12 +1064,6 @@ internal static partial class TurnValueExperiment
+         m[GameTag.SPELLPOWER] = Math.Max(0, b.SpellPower);
+         if (b.ScriptData1 != 0) m[GameTag.TAG_SCRIPT_DATA_NUM_1] = b.ScriptData1;
+         if (b.ScriptData2 > 0) m[GameTag.TAG_SCRIPT_DATA_NUM_2] = b.ScriptData2;
+-        if (b.Dormant <= 0 && !DormantRules.HasState(m))
+-        {
+-            m[GameTag.DORMANT] = 0;
+-            m[GameTag.DORMANT_VISUAL] = 0;
+-            m[GameTag.UNTOUCHABLE] = 0;
+-        }
+         m[GameTag.NUM_TURNS_IN_PLAY] = Math.Max(0, b.NumTurnsInPlay);
+         game.SyncLiveMinionReadiness(m, b.Exhausted, b.NumTurnsInPlay, b.AttacksThisTurn);
+         if ((b.UsedAbilities != null && b.UsedAbilities.Length > 0) || b.OldGodActivationsThisTurn > 0)
+@@ -1065,7 +1072,8 @@ internal static partial class TurnValueExperiment
+ 
+     private static void SyncLiveDormantMinion(Game game, Minion m, LiveBoardEntityDto b, List<string> warnings)
+     {
+-        if (b.Dormant <= 0 || b.Silenced || DormantRules.HasState(m)) return;
++        if (b.Dormant <= 0 || b.Silenced) return;
++        if (DormantRules.HasState(m) && (b.DormantTurns <= 0 || DormantRules.TurnsRemaining(m) == b.DormantTurns)) return;
+         var enchantmentIds = b.Enchantments ?? Array.Empty<string>();
+         var statEnchantments = enchantmentIds
+             .Select(TryCard)

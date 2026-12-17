@@ -1,5 +1,7 @@
 # 1× H20 + ceph 无人值守运行手册（12/17 11:00–15:00 UTC+8）
 
+> **运行实录与复盘**：2026-12-17 4 小时 H20 实跑结果、`/jizhicfs/hearthstone-h20/` 归档清单与下阶段 T4 复盘教训见 [`09_research/h20-run-2026-12-17.md`](../../09_research/h20-run-2026-12-17.md)。
+
 本目录包含 `FasterStone` 5 费奥术封印补丁、`ppo-1216` 6 卡组目标池 JSON 以及 4 个幂等脚本，全部中间文件与 checkpoint 直写 `${CEPH_ROOT}`（默认 `/ceph/hearthstone-h20`），避免容器 15:00 回收丢数据。
 
 ## 文件清单

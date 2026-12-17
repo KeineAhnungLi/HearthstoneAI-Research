@@ -13,6 +13,8 @@
 | `01_run_cook_hotfix_ppo.sh` | `cook` 主厨德 5 费热修 `--device cuda` 续训（支持 `MODE=smoke\|bench\|full`） |
 | `02_run_pilot_exit_5mana.sh` | 在 5 费补丁版 `FasterStone` 上从 V6 热启跑 ExIt 迭代标定（自动挂载/恢复 6 卡组池） |
 | `03_sync_and_verify.sh` | 14:45 停机刷盘，检查锁与进程，生成所有 `.pt`/收据的 `SHA256SUMS.txt` |
+| `04_repro_pilot_conclusions.sh` | 一键复现 HearthPilot 核心结论（0-search vs Gumbel vs 静态 EOT vs README Beam-EV 基线）及 H20 GPU 跨生态 H2H |
+| `05_train_6decks_fasterstone.sh` | 将我方 6 卡组注入 FasterStone 启动 RL 训练，支持 `ALGO=exit`（ExIt）与 `ALGO=ppo`（原生 clipped GRPO/PPO），并可选接真实回放 `value-ft` 热启动 |
 
 ## 12/17 11:00 进容器后复制即跑
 

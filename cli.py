@@ -166,6 +166,9 @@ def main():
             sp.add_argument('--model',choices=('gpt-6.3-astra',),default='gpt-6.3-astra')
         else:sp.add_argument('--seed',type=int,default=7271413)
     sp=sub.add_parser('import-replay');sp.add_argument('--file',type=Path);sp.add_argument('--output',type=Path,default=OUT/'replay-demo')
+    sp.add_argument('--provider',choices=('hsreplay','firestone','hsbox'),default='hsreplay')
+    sp.add_argument('--id',dest='replay_alias',default=None)
+    sp.add_argument('--metadata',type=Path,default=None)
     sp=sub.add_parser('train');sp.add_argument('kind',choices=['smoke','bc','rank','mage-heads']);sp.add_argument('--output',type=Path)
     sp.add_argument('--deck',default='dh',choices=list(PICKS)+['dh','mage','blood-dk','druid','shaman','spell-shaman','rogue'])
     sp.add_argument('--epochs',type=int,default=1);sp.add_argument('--device',choices=['cpu','cuda'],default='cpu')
@@ -174,7 +177,15 @@ def main():
     if args.cmd=='list':
         for k in T if args.all else PICKS.values():print(k,T[k]['name'],T[k]['params'])
     elif args.cmd=='audit-astra':child('06_llm_agents/arena/check_api.py')
-    elif args.cmd=='import-replay':child('02_replays/import_replay.py',*(['--source',args.file.resolve()]if args.file else ['--demo']),'--output',args.output.resolve())
+    elif args.cmd=='import-replay':
+        extra=[]
+        if args.file:
+            extra.extend(['--source',args.file.resolve(),'--provider',args.provider])
+            if args.replay_alias:extra.extend(['--id',args.replay_alias])
+            if args.metadata:extra.extend(['--metadata',args.metadata.resolve()])
+        else:
+            extra.append('--demo')
+        child('02_replays/import_replay.py',*extra,'--output',args.output.resolve())
     elif args.cmd=='train':
         if args.kind=='rank':child('04_search/dh-pilot-1212/refit_release.py')
         if args.epochs<1:p.error('epochs must be positive')

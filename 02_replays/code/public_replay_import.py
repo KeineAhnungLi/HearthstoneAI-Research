@@ -4,6 +4,7 @@ Only the recorded player's perspective is eligible. XML decks are unordered know
 own-deck metadata; they never reveal entity identities or opponent hidden cards.
 """
 import argparse
+import base64
 from collections import Counter
 import hashlib
 import json
@@ -105,6 +106,42 @@ def packet_recorder(game):
                     optionsWithControlledActor=actor_packets)
 
 
+def _decode_deckstring_cards(deckstring):
+    try:
+        from hearthstone.deckstrings import Deck
+        return list(Deck.from_deckstring(deckstring).cards)
+    except ModuleNotFoundError:
+        raw = base64.b64decode(deckstring.strip())
+        pos = 0
+        def read_varint():
+            nonlocal pos
+            shift = 0
+            val = 0
+            while True:
+                if pos >= len(raw):
+                    raise ValueError('unexpected EOF in deckstring')
+                b = raw[pos]
+                pos += 1
+                val |= (b & 0x7F) << shift
+                if not (b & 0x80):
+                    return val
+                shift += 7
+        if read_varint() != 0 or read_varint() != 1:
+            raise ValueError('unsupported deckstring header')
+        read_varint()  # format
+        for _ in range(read_varint()):
+            read_varint()  # hero dbfId
+        cards = []
+        for count in (1, 2):
+            for _ in range(read_varint()):
+                cards.append((read_varint(), count))
+        for _ in range(read_varint()):
+            dbf = read_varint()
+            cnt = read_varint()
+            cards.append((dbf, cnt))
+        return cards
+
+
 def convert(path, provider, external_id, metadata=None, support=None, *, artifact_root=None):
     data = xml_bytes(Path(path).read_bytes()); root = ET.fromstring(data)
     games = root.findall('Game')
@@ -129,11 +166,10 @@ def convert(path, provider, external_id, metadata=None, support=None, *, artifac
     deck_counts = Counter(c.get('id') for c in own[0].findall('./Deck/Card'))
     # Firestone keeps its decklist in review metadata. Do not infer it from revealed cards.
     if not deck_counts and metadata and isinstance(metadata.get('playerDecklist'),str):
-        from hearthstone.deckstrings import Deck
         by_dbf = {c.get('dbfId'):cid for cid,c in support.cards.items()}
         try:
-            decoded = Deck.from_deckstring(metadata['playerDecklist'])
-            deck_counts = Counter({by_dbf[dbf]:count for dbf,count in decoded.cards})
+            decoded_cards = _decode_deckstring_cards(metadata['playerDecklist'])
+            deck_counts = Counter({by_dbf[dbf]:count for dbf,count in decoded_cards})
         except (ValueError, KeyError): pass
     deck = [{'cardId':cid, 'count':n, 'name':support.cards.get(cid,{}).get('name',cid)} for cid,n in sorted(deck_counts.items())]
     ids.update(deck_counts)

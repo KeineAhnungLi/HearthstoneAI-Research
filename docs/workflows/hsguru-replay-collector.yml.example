@@ -1,0 +1,99 @@
+# Draft GitHub Actions workflow for scheduled HSGuru/Firestone replay collection.
+# Intentionally stored under docs/workflows/*.example so pushing this branch
+# does NOT register or trigger any external cron automatically.
+#
+# To enable:
+#   1. Copy to .github/workflows/hsguru-replay-collector.yml
+#   2. Point --listing-dir (or --listing-file) to your synced listing snapshots,
+#      or run on a self-hosted runner that holds the local browser inbox.
+#   3. Raw XML downloads stay under .work/ and are never committed to Git.
+
+name: HSGuru Standard Replay Collector (Draft)
+
+on:
+  workflow_dispatch:
+    inputs:
+      patch:
+        description: "Patch label or client build number (e.g. 37.2.2 or 260263)"
+        required: false
+        default: "37.2.2"
+      limit:
+        description: "Max new replays per run"
+        required: false
+        default: "20"
+      verify_import:
+        description: "Run cli.py import-replay verification"
+        required: false
+        type: boolean
+        default: true
+  # Uncomment only when ready to activate scheduled runs:
+  # schedule:
+  #   - cron: "15 */2 * * *"
+
+concurrency:
+  group: hsguru-replay-collector
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore collector state cache
+        uses: actions/cache@v4
+        with:
+          path: .work/hsguru-replays/state.json
+          key: hsguru-collector-state-${{ github.run_id }}
+          restore-keys: |
+            hsguru-collector-state-
+
+      - name: Probe HSGuru accessibility
+        id: probe
+        continue-on-error: true
+        run: |
+          python3 -B scripts/collect_hsguru_replays.py \
+            --probe-only \
+            --patch "${{ inputs.patch || '37.2.2' }}" \
+            --rank top_legend > .work/probe.json
+
+      - name: Run incremental collection cycle
+        run: |
+          mkdir -p .work/hsguru-inbox .work/hsguru-replays
+          ARGS=(
+            --output-dir .work/hsguru-replays
+            --limit "${{ inputs.limit || '20' }}"
+            --delay 1.5
+          )
+          if [ -n "${{ inputs.patch }}" ]; then
+            ARGS+=(--patch "${{ inputs.patch }}")
+          fi
+          if [ "${{ inputs.verify_import }}" != "false" ]; then
+            ARGS+=(--verify-import)
+          fi
+          # Prefer local/synced listing snapshots if present; otherwise probe direct URL.
+          if [ -n "$(ls -A .work/hsguru-inbox 2>/dev/null)" ]; then
+            ARGS+=(--listing-dir .work/hsguru-inbox)
+          fi
+          python3 -B scripts/collect_hsguru_replays.py "${ARGS[@]}"
+
+      - name: Upload run summary and state (no raw XML committed to Git)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hsguru-collector-summary-${{ github.run_id }}
+          retention-days: 14
+          path: |
+            .work/probe.json
+            .work/hsguru-replays/latest-run.json
+            .work/hsguru-replays/state.json

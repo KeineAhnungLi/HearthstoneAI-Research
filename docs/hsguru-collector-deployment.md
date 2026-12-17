@@ -139,11 +139,59 @@ python -B scripts/collect_hsguru_replays.py `
 
 ---
 
-## 3. GitHub Actions 定时 Workflow 草案（默认未启用）
+## 3. GitHub Actions 定时任务：托管 runner 抓不到列表，因此不启用 cron
 
-草案文件位于 `docs/workflows/hsguru-replay-collector.yml.example`。
-- 故意放在 `docs/workflows/` 而非 `.github/workflows/`，推送分支**不会**自动触发外部 cron。
-- 如确需启用：
-  1. 复制为 `.github/workflows/hsguru-replay-collector.yml`；
-  2. 确认列表来源（推荐通过自托管 runner + 本地列表目录，或受控对象存储中的 `public-links.json` 同步给 workflow）；
-  3. 仅将统计摘要上传为 Actions Artifact，**切勿**把大量原始 XML 自动提交回 Git 仓库。
+2026-12-17 16:18（上海）在出站不受限的云端环境复测：
+
+| 地址 | 结果 |
+|---|---|
+| `www.hsguru.com/replays?format=2&rank=top_legend&period=patch_37.2.2` | HTTP 403，`cf-mitigated: challenge` |
+| `api.hsguru.com/replays?format=2` | HTTP 403，`cf-mitigated: challenge` |
+| `hsreplay.net/robots.txt` 与 `/api/v1/live/replay_feed/` | HTTP 403，`cf-mitigated: challenge` |
+| Firestone `patches.json` | HTTP 200。最新构筑补丁仍是 **37.2.2 / build 260263**（2026-12-10） |
+| Firestone 标准传说卡组统计 CDN | HTTP 200，约 4.2 MB，`reviewId` / `replayKey` / `buildNumber` 出现次数都是 0 |
+
+GitHub 托管 runner 与这台云主机同属机房出口。列表接口在这里已经被 Cloudflare 拦住，所以没有把会稳定失败的 cron 放进 `.github/workflows/`。`docs/workflows/hsguru-replay-collector.yml.example` 仍只是草案。
+
+Firestone 单局下载在已经拿到 `reviewId` 时仍然可用。新局列表要靠能打开 HSGuru 的普通浏览器，把当页 JSON/HTML 放进收集目录。
+
+## 4. 增量同步到 GitHub Release（不进代码分支）
+
+`scripts/publish_replay_release.py` 只打包收集目录里尚未发布的 `source.xml` 与 `review.json`，上传到长期 prerelease 标签 `replays-standard` 的附件。标签指向收集器提交，用来挂资产；回放压缩包不进入 `codex/research` 或本功能分支的文件树。发布时使用 `--latest=false`，避免盖掉 `v0.1-research` 的 Latest 标记。
+
+本机先看会上传多少条，不打到 GitHub：
+
+```bash
+python3 -B scripts/publish_replay_release.py \
+  --output-dir .work/hsguru-daemon/output \
+  --dry-run
+```
+
+## 5. Mac 定时抓取并推送
+
+在能登录 GitHub 的 Mac 上（`gh auth login`，账号需能给本仓库创建 Release）：
+
+```bash
+cd /path/to/HearthstoneAI-Research
+git fetch origin cursor/hsguru-replay-collector
+git switch cursor/hsguru-replay-collector
+mkdir -p .work/hsguru-daemon/listings .work/hsguru-daemon/output
+chmod +x scripts/macos_hsguru_sync.sh
+# 可选：把浏览器导出的 HSGuru 列表 json/html 放进 .work/hsguru-daemon/listings
+scripts/macos_hsguru_sync.sh
+```
+
+验证：脚本打印的 JSON 里 `status` 为 `nothing_new`（目录里没有新 XML）或 `published`（并带 `release_url`）。发布成功后打开 `https://github.com/KeineAhnungLi/HearthstoneAI-Research/releases/tag/replays-standard`，应看到 `standard-时间戳.tar.gz` 与同名 `.manifest.json`，代码分支的 `git status` 不出现这些压缩包。
+
+每 6 小时跑一次的 launchd 模板在 `docs/macos/com.hearthstoneai.hsguru-replay-sync.plist.example`。把其中的 `REPLACE_REPO_ROOT` 换成仓库绝对路径后：
+
+```bash
+cp docs/macos/com.hearthstoneai.hsguru-replay-sync.plist.example \
+  "$HOME/Library/LaunchAgents/com.hearthstoneai.hsguru-replay-sync.plist"
+# 编辑 plist，替换 REPLACE_REPO_ROOT
+launchctl bootout "gui/$(id -u)/com.hearthstoneai.hsguru-replay-sync" 2>/dev/null || true
+launchctl bootstrap "gui/$(id -u)" "$HOME/Library/LaunchAgents/com.hearthstoneai.hsguru-replay-sync.plist"
+launchctl kickstart -k "gui/$(id -u)/com.hearthstoneai.hsguru-replay-sync"
+```
+
+日志在 `.work/hsguru-daemon/launchd.out.log` 与 `launchd.err.log`。直接探测若再次得到 Cloudflare 403，这一轮不会上传空包。

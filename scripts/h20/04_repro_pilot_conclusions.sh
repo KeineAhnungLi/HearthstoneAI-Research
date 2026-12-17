@@ -62,7 +62,21 @@ cleanup() {
     mv -f "${DECKS_BAK}" "${DECKS_ORIG}"
   fi
 }
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+AUTO_RECLAIM_ON_SIGNAL="${AUTO_RECLAIM_ON_SIGNAL:-1}"
+on_reclaim_signal() {
+  local sig="$1"
+  echo "[04_repro_pilot_conclusions] Caught ${sig}; cleaning up and triggering reclaim..." >&2
+  cleanup
+  if [[ "${AUTO_RECLAIM_ON_SIGNAL}" == "1" && -x "${SCRIPT_DIR}/99_auto_reclaim.sh" ]]; then
+    bash "${SCRIPT_DIR}/99_auto_reclaim.sh" --now || true
+  fi
+  exit 143
+}
 trap cleanup EXIT
+trap 'on_reclaim_signal SIGTERM' TERM
+trap 'on_reclaim_signal SIGINT' INT
+trap 'on_reclaim_signal SIGHUP' HUP
 
 if [[ "${DECK_MODE}" == "focus6" ]]; then
   cp "${DECKS_ORIG}" "${DECKS_BAK}"

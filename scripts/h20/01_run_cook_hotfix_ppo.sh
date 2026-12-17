@@ -3,6 +3,20 @@
 # All rollouts, last.pt checkpoints, progress.json, and receipt.json write directly to ceph.
 set -euo pipefail
 
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+AUTO_RECLAIM_ON_SIGNAL="${AUTO_RECLAIM_ON_SIGNAL:-1}"
+on_reclaim_signal() {
+  local sig="$1"
+  echo "[01_run_cook_hotfix_ppo] Caught ${sig}; triggering clean reclaim..." >&2
+  if [[ "${AUTO_RECLAIM_ON_SIGNAL}" == "1" && -x "${SCRIPT_DIR}/99_auto_reclaim.sh" ]]; then
+    bash "${SCRIPT_DIR}/99_auto_reclaim.sh" --now || true
+  fi
+  exit 143
+}
+trap 'on_reclaim_signal SIGTERM' TERM
+trap 'on_reclaim_signal SIGINT' INT
+trap 'on_reclaim_signal SIGHUP' HUP
+
 CEPH_ROOT="${CEPH_ROOT:-/ceph/hearthstone-h20}"
 HS_DIR="${HS_DIR:-${CEPH_ROOT}/repos/HearthstoneAI-Research}"
 VENV_PY="${VENV_PY:-${CEPH_ROOT}/tools/venv/bin/python}"

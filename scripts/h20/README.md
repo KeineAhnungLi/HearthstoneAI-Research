@@ -15,6 +15,7 @@
 | `03_sync_and_verify.sh` | 14:45 停机刷盘，检查锁与进程，生成所有 `.pt`/收据的 `SHA256SUMS.txt` |
 | `04_repro_pilot_conclusions.sh` | 一键复现 HearthPilot 核心结论（0-search vs Gumbel vs 静态 EOT vs README Beam-EV 基线）及 H20 GPU 跨生态 H2H |
 | `05_train_6decks_fasterstone.sh` | 将我方 6 卡组注入 FasterStone 启动 RL 训练，支持 `ALGO=exit`（ExIt）与 `ALGO=ppo`（原生 clipped GRPO/PPO），并可选接真实回放 `value-ft` 热启动 |
+| `99_auto_reclaim.sh` | GPU 到期自动回收/清理守护脚本（支持 `--watch` 定时/信号触发、`--now` 立即回收、`--dry-run` 预演；幂等防重入，清理 GPU/CPU 进程、刷盘 `ceph`、`SHA256SUMS.txt` 与 `/tmp` 临时文件，完整保留 `${CEPH_ROOT}`） |
 
 ## 12/17 11:00 进容器后复制即跑
 

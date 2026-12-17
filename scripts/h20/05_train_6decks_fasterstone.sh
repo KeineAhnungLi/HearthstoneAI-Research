@@ -102,11 +102,25 @@ restore_decks() {
     mv -f "${DECKS_BAK}" "${DECKS_ORIG}"
   fi
 }
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+AUTO_RECLAIM_ON_SIGNAL="${AUTO_RECLAIM_ON_SIGNAL:-1}"
+on_reclaim_signal() {
+  local sig="$1"
+  echo "[05_train_6decks_fasterstone] Caught ${sig}; restoring decks and triggering clean reclaim..." >&2
+  restore_decks
+  if [[ "${AUTO_RECLAIM_ON_SIGNAL}" == "1" && -x "${SCRIPT_DIR}/99_auto_reclaim.sh" ]]; then
+    bash "${SCRIPT_DIR}/99_auto_reclaim.sh" --now || true
+  fi
+  exit 143
+}
 if [[ ! -f "${DECKS_BAK}" ]]; then
   cp "${DECKS_ORIG}" "${DECKS_BAK}"
 fi
 cp "${FOCUS_DECKS}" "${DECKS_ORIG}"
 trap restore_decks EXIT
+trap 'on_reclaim_signal SIGTERM' TERM
+trap 'on_reclaim_signal SIGINT' INT
+trap 'on_reclaim_signal SIGHUP' HUP
 echo "Mounted 6-deck ppo-1216 pool -> ${DECKS_ORIG}"
 
 if [[ "${ALGO}" == "exit" ]]; then

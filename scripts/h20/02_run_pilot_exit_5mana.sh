@@ -47,6 +47,21 @@ restore_decks() {
   fi
 }
 
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+AUTO_RECLAIM_ON_SIGNAL="${AUTO_RECLAIM_ON_SIGNAL:-1}"
+on_reclaim_signal() {
+  local sig="$1"
+  echo "[02_run_pilot_exit_5mana] Caught ${sig}; restoring decks and triggering clean reclaim..." >&2
+  restore_decks
+  if [[ "${AUTO_RECLAIM_ON_SIGNAL}" == "1" && -x "${SCRIPT_DIR}/99_auto_reclaim.sh" ]]; then
+    bash "${SCRIPT_DIR}/99_auto_reclaim.sh" --now || true
+  fi
+  exit 143
+}
+trap 'on_reclaim_signal SIGTERM' TERM
+trap 'on_reclaim_signal SIGINT' INT
+trap 'on_reclaim_signal SIGHUP' HUP
+
 if [[ "${DECK_MODE}" == "focus6" ]]; then
   if [[ ! -f "${FOCUS_DECKS}" ]]; then
     echo "ERROR: Missing 6-deck pool JSON: ${FOCUS_DECKS}" >&2
